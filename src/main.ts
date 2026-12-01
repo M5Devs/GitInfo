@@ -1,16 +1,20 @@
 import './style.css';
-import { parseGitHubRepo } from './utils/parser';
+import { parseRepoInput, type ParsedRepo } from './utils/parser';
 import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime } from './utils/formatters';
 import { calculateLanguageBreakdown } from './utils/languages';
 import {
-  fetchRepoDetails,
   fetchRateLimit,
   checkUserStarredRepo,
   checkUserSponsoringAccount,
   detectPrivateRepoScope,
   getEffectiveGitHubToken,
-  GitHubApiError,
 } from './api/github';
+import {
+  fetchPlatformRepo,
+  getPlatformBaseUrl,
+  getPlatformLabel,
+} from './api/platform';
+import { PlatformApiError, type Platform, type RepoData } from './api/types';
 import { isVipSponsor } from './utils/sponsors';
 import {
   getStoredPat,
@@ -27,13 +31,20 @@ import {
   getAuthType,
   getPrivateRepoAccessEnabled,
   setPrivateRepoAccessEnabled,
+  getStoredGitLabToken,
+  setStoredGitLabToken,
+  getStoredCodebergToken,
+  setStoredCodebergToken,
   signOut,
   initiateGitHubOAuth,
   initiatePrivateOAuth,
+  initiateGitLabOAuth,
+  initiateCodebergOAuth,
   handleOAuthCallback,
 } from './utils/auth';
 import {
   applyRepoVisibilityBadge,
+  applyPlatformBadge,
   getErrorPresentation,
   GITHUB_PAT_PREFILL_URL,
   type InspectionErrorKind,
@@ -89,9 +100,24 @@ const dropdownSigninGithubBtn = document.getElementById('dropdown-signin-github-
 const dropdownLogoutBtn = document.getElementById('dropdown-logout-btn') as HTMLButtonElement;
 const vaultGithubBadge = document.getElementById('vault-github-badge') as HTMLElement;
 const vaultGithubMasked = document.getElementById('vault-github-masked') as HTMLElement;
+const vaultGithubConnectBtn = document.getElementById('vault-github-connect-btn') as HTMLButtonElement;
 const vaultGithubEditBtn = document.getElementById('vault-github-edit-btn') as HTMLButtonElement;
+
+const vaultGitlabBadge = document.getElementById('vault-gitlab-badge') as HTMLElement;
+const vaultGitlabMasked = document.getElementById('vault-gitlab-masked') as HTMLElement;
 const vaultGitlabConnectBtn = document.getElementById('vault-gitlab-connect-btn') as HTMLButtonElement;
-const vaultGiteaConnectBtn = document.getElementById('vault-gitea-connect-btn') as HTMLButtonElement;
+const vaultGitlabManualBtn = document.getElementById('vault-gitlab-manual-btn') as HTMLButtonElement;
+const vaultGitlabDisconnectBtn = document.getElementById('vault-gitlab-disconnect-btn') as HTMLButtonElement;
+const vaultGitlabForm = document.getElementById('vault-gitlab-form') as HTMLFormElement;
+const vaultGitlabInput = document.getElementById('vault-gitlab-input') as HTMLInputElement;
+
+const vaultCodebergBadge = document.getElementById('vault-codeberg-badge') as HTMLElement;
+const vaultCodebergMasked = document.getElementById('vault-codeberg-masked') as HTMLElement;
+const vaultCodebergConnectBtn = document.getElementById('vault-codeberg-connect-btn') as HTMLButtonElement;
+const vaultCodebergManualBtn = document.getElementById('vault-codeberg-manual-btn') as HTMLButtonElement;
+const vaultCodebergDisconnectBtn = document.getElementById('vault-codeberg-disconnect-btn') as HTMLButtonElement;
+const vaultCodebergForm = document.getElementById('vault-codeberg-form') as HTMLFormElement;
+const vaultCodebergInput = document.getElementById('vault-codeberg-input') as HTMLInputElement;
 
 // View Containers
 const inspectView = document.getElementById('inspect-view') as HTMLElement;
@@ -120,7 +146,9 @@ const ownerAvatar = document.getElementById('owner-avatar') as HTMLImageElement;
 const ownerLink = document.getElementById('owner-link') as HTMLAnchorElement;
 const repoLink = document.getElementById('repo-link') as HTMLAnchorElement;
 const repoVisibility = document.getElementById('repo-visibility') as HTMLElement;
+const repoPlatformBadge = document.getElementById('repo-platform-badge') as HTMLElement;
 const githubUrlBtn = document.getElementById('github-url-btn') as HTMLAnchorElement;
+const viewPlatformLabel = document.getElementById('view-platform-label') as HTMLElement;
 const shareLinkBtn = document.getElementById('share-link-btn') as HTMLButtonElement;
 const repoDescription = document.getElementById('repo-description') as HTMLParagraphElement;
 const homepageContainer = document.getElementById('homepage-container') as HTMLElement;
@@ -175,7 +203,9 @@ function setupAnnouncementBanner(): void {
 
 let currentBillingCycle: 'monthly' | 'annually' = 'monthly';
 let currentRepoIsPrivate = false;
+let currentInspection: ParsedRepo | null = null;
 let lastErrorKind: InspectionErrorKind = 'generic';
+let lastErrorPlatform: Platform = 'github';
 
 // Helper function to show elegant toast messages
 export function showToast(message: string): void {
@@ -209,9 +239,15 @@ async function init(): Promise<void> {
   try {
     const authResult = await handleOAuthCallback();
     if (authResult) {
-      await runVerificationChecks();
+      updatePatUI();
       updateUserHeaderUI();
-      refreshRateLimitData();
+
+      if (authResult.provider === 'github') {
+        await runVerificationChecks();
+        refreshRateLimitData();
+      } else {
+        showToast(`${getPlatformLabel(authResult.provider)} connected. 🎉`);
+      }
     }
   } catch (err) {
     console.error('Failed to exchange OAuth code:', err);
@@ -302,9 +338,9 @@ function handleRouteChanged(route: RouteState): void {
     const repoParam = route.queryParams.get('repo');
     if (repoParam) {
       repoInput.value = repoParam;
-      const parsed = parseGitHubRepo(repoParam);
+      const parsed = parseRepoInput(repoParam);
       if (parsed) {
-        inspectRepo(parsed.owner, parsed.repo);
+        inspectRepo(parsed);
       }
     }
   }
@@ -374,7 +410,70 @@ function maskVaultToken(token: string): string {
   if (token.startsWith('github_pat_')) return 'github_pat_••••••••';
   if (token.startsWith('ghp_')) return 'ghp_••••••••';
   if (token.startsWith('gho_')) return 'gho_••••••••';
+  if (token.startsWith('glpat-')) return 'glpat-••••••••';
+  if (token.startsWith('gldt-')) return 'gldt-••••••••';
+  if (token.startsWith('codeberg_')) return 'codeberg_••••••••';
   return '••••••••';
+}
+
+function applyVaultProviderStatus(
+  badge: HTMLElement,
+  masked: HTMLElement,
+  disconnectBtn: HTMLButtonElement,
+  token: string | null
+): void {
+  const connected = Boolean(token);
+
+  if (badge) {
+    badge.textContent = connected ? 'Connected' : 'Not connected';
+    badge.className = connected
+      ? 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/10 text-emerald-300 border border-emerald-500/30'
+      : 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700';
+  }
+
+  if (masked) {
+    masked.textContent = token ? maskVaultToken(token) : '—';
+  }
+
+  if (disconnectBtn) {
+    disconnectBtn.classList.toggle('hidden', !connected);
+  }
+}
+
+function showVaultTokenForm(form: HTMLFormElement, input: HTMLInputElement): void {
+  if (!form || !input) return;
+  form.classList.remove('hidden');
+  form.classList.add('flex');
+  input.focus();
+}
+
+function hideVaultTokenForm(form: HTMLFormElement): void {
+  if (!form) return;
+  form.classList.add('hidden');
+  form.classList.remove('flex');
+}
+
+function toggleVaultTokenForm(form: HTMLFormElement, input: HTMLInputElement): void {
+  if (!form || !input) return;
+  if (form.classList.contains('hidden')) {
+    showVaultTokenForm(form, input);
+  } else {
+    hideVaultTokenForm(form);
+  }
+}
+
+function openVaultForPlatform(platform: Platform): void {
+  rateLimitDropdown.classList.remove('hidden');
+  rateLimitDropdown.classList.add('flex');
+
+  if (platform === 'gitlab') {
+    showVaultTokenForm(vaultGitlabForm, vaultGitlabInput);
+  } else if (platform === 'codeberg') {
+    showVaultTokenForm(vaultCodebergForm, vaultCodebergInput);
+  } else {
+    patModal.classList.remove('hidden');
+    patInput.focus();
+  }
 }
 
 function updatePatUI(): void {
@@ -410,6 +509,19 @@ function updatePatUI(): void {
   if (vaultGithubEditBtn) {
     vaultGithubEditBtn.textContent = currentPat ? 'Remove / Edit' : 'Add Token';
   }
+
+  applyVaultProviderStatus(
+    vaultGitlabBadge,
+    vaultGitlabMasked,
+    vaultGitlabDisconnectBtn,
+    getStoredGitLabToken()
+  );
+  applyVaultProviderStatus(
+    vaultCodebergBadge,
+    vaultCodebergMasked,
+    vaultCodebergDisconnectBtn,
+    getStoredCodebergToken()
+  );
 }
 
 function updateUserHeaderUI(): void {
@@ -713,19 +825,19 @@ function setupEventListeners(): void {
     e.preventDefault();
     const query = repoInput.value.trim();
     if (!query) {
-      showInputError('Please enter a GitHub repository URL or owner/repo string.');
+      showInputError('Please enter a GitHub, GitLab, or Codeberg repository URL or owner/repo string.');
       return;
     }
 
-    const parsed = parseGitHubRepo(query);
+    const parsed = parseRepoInput(query);
     if (!parsed) {
-      showInputError('Invalid repository format. Please use "owner/repo" or "https://github.com/owner/repo".');
+      showInputError('Invalid repository format. Use "owner/repo" or a github.com, gitlab.com, or codeberg.org URL.');
       return;
     }
 
     hideInputError();
-    navigateTo(`/?repo=${encodeURIComponent(`${parsed.owner}/${parsed.repo}`)}`);
-    inspectRepo(parsed.owner, parsed.repo);
+    navigateTo(`/?repo=${encodeURIComponent(parsed.canonicalUrl)}`);
+    inspectRepo(parsed);
   });
 
   presetBtns.forEach((btn) => {
@@ -734,10 +846,10 @@ function setupEventListeners(): void {
       if (repoAttr) {
         repoInput.value = repoAttr;
         hideInputError();
-        const parsed = parseGitHubRepo(repoAttr);
+        const parsed = parseRepoInput(repoAttr);
         if (parsed) {
-          navigateTo(`/?repo=${encodeURIComponent(`${parsed.owner}/${parsed.repo}`)}`);
-          inspectRepo(parsed.owner, parsed.repo);
+          navigateTo(`/?repo=${encodeURIComponent(parsed.canonicalUrl)}`);
+          inspectRepo(parsed);
         }
       }
     });
@@ -800,10 +912,15 @@ function setupEventListeners(): void {
     patModal.classList.add('hidden');
 
     const query = repoInput.value.trim();
-    if (query) {
-      const parsed = parseGitHubRepo(query);
+    if (currentInspection) {
+      inspectRepo(
+        currentInspection,
+        currentInspection.platform === 'github' ? newToken || undefined : undefined
+      );
+    } else if (query) {
+      const parsed = parseRepoInput(query);
       if (parsed) {
-        inspectRepo(parsed.owner, parsed.repo, newToken || undefined);
+        inspectRepo(parsed, parsed.platform === 'github' ? newToken || undefined : undefined);
       }
     }
   });
@@ -883,12 +1000,90 @@ function setupEventListeners(): void {
     patInput.focus();
   });
 
-  vaultGitlabConnectBtn?.addEventListener('click', () => {
-    showToast('GitLab token vault is coming soon. 🦊');
+  vaultGithubConnectBtn?.addEventListener('click', () => {
+    rateLimitDropdown.classList.add('hidden');
+    rateLimitDropdown.classList.remove('flex');
+    initiateGitHubOAuth();
   });
 
-  vaultGiteaConnectBtn?.addEventListener('click', () => {
-    showToast('Codeberg / Gitea token vault is coming soon. 🏔️');
+  vaultGitlabConnectBtn?.addEventListener('click', () => {
+    if (!initiateGitLabOAuth()) {
+      showToast('GitLab OAuth is not configured. Add a personal access token instead. 🦊');
+      showVaultTokenForm(vaultGitlabForm, vaultGitlabInput);
+    }
+  });
+
+  vaultGitlabManualBtn?.addEventListener('click', () => {
+    toggleVaultTokenForm(vaultGitlabForm, vaultGitlabInput);
+  });
+
+  vaultGitlabDisconnectBtn?.addEventListener('click', () => {
+    setStoredGitLabToken(null);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('GitLab token removed from the Vault.');
+    if (currentInspection?.platform === 'gitlab') {
+      inspectRepo(currentInspection);
+    }
+  });
+
+  vaultGitlabForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const token = vaultGitlabInput.value.trim();
+    if (!token) {
+      vaultGitlabInput.focus();
+      return;
+    }
+
+    setStoredGitLabToken(token);
+    vaultGitlabInput.value = '';
+    hideVaultTokenForm(vaultGitlabForm);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('GitLab token saved in the Vault. 🦊');
+    if (currentInspection?.platform === 'gitlab') {
+      inspectRepo(currentInspection, token);
+    }
+  });
+
+  vaultCodebergConnectBtn?.addEventListener('click', () => {
+    if (!initiateCodebergOAuth()) {
+      showToast('Codeberg OAuth is not configured. Add a personal access token instead. 🏔️');
+      showVaultTokenForm(vaultCodebergForm, vaultCodebergInput);
+    }
+  });
+
+  vaultCodebergManualBtn?.addEventListener('click', () => {
+    toggleVaultTokenForm(vaultCodebergForm, vaultCodebergInput);
+  });
+
+  vaultCodebergDisconnectBtn?.addEventListener('click', () => {
+    setStoredCodebergToken(null);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('Codeberg token removed from the Vault.');
+    if (currentInspection?.platform === 'codeberg') {
+      inspectRepo(currentInspection);
+    }
+  });
+
+  vaultCodebergForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const token = vaultCodebergInput.value.trim();
+    if (!token) {
+      vaultCodebergInput.focus();
+      return;
+    }
+
+    setStoredCodebergToken(token);
+    vaultCodebergInput.value = '';
+    hideVaultTokenForm(vaultCodebergForm);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('Codeberg token saved in the Vault. 🏔️');
+    if (currentInspection?.platform === 'codeberg') {
+      inspectRepo(currentInspection, token);
+    }
   });
 
   dropdownSigninGithubBtn.addEventListener('click', () => {
@@ -907,7 +1102,13 @@ function setupEventListeners(): void {
     rateLimitDropdown.classList.remove('flex');
   });
 
-  errorActionBtn.addEventListener('click', () => {
+  errorActionBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (lastErrorPlatform !== 'github') {
+      openVaultForPlatform(lastErrorPlatform);
+      return;
+    }
+
     if (lastErrorKind === 'rateLimit') {
       initiateGitHubOAuth();
     }
@@ -933,9 +1134,13 @@ function setupEventListeners(): void {
     activatePat(token, true);
 
     const query = repoInput.value.trim();
-    const parsed = query ? parseGitHubRepo(query) : null;
-    if (parsed) {
-      inspectRepo(parsed.owner, parsed.repo, token);
+    if (currentInspection) {
+      inspectRepo(currentInspection, token);
+    } else if (query) {
+      const parsed = parseRepoInput(query);
+      if (parsed) {
+        inspectRepo(parsed, token);
+      }
     }
     privatePatInput.value = '';
 
@@ -961,15 +1166,24 @@ function hideInputError(): void {
   inputError.textContent = '';
 }
 
-async function inspectRepo(owner: string, repo: string, tokenOverride?: string): Promise<void> {
+async function inspectRepo(parsed: ParsedRepo, tokenOverride?: string): Promise<void> {
+  currentInspection = parsed;
   showLoading();
 
   try {
-    const data = await fetchRepoDetails(owner, repo, tokenOverride);
-    renderDashboard(data.repo, data.languages);
-    refreshRateLimitData();
+    const repoData = await fetchPlatformRepo(
+      parsed.platform,
+      parsed.owner,
+      parsed.repo,
+      tokenOverride
+    );
+    renderDashboard(repoData);
+
+    if (parsed.platform === 'github') {
+      refreshRateLimitData();
+    }
   } catch (err: any) {
-    if (err instanceof GitHubApiError) {
+    if (err instanceof PlatformApiError) {
       const kind: InspectionErrorKind = err.isRateLimit
         ? 'rateLimit'
         : err.isNotFound
@@ -977,9 +1191,13 @@ async function inspectRepo(owner: string, repo: string, tokenOverride?: string):
           : err.isForbidden
             ? 'forbidden'
             : 'generic';
-      showError(err.message, kind);
+      if (err.platform !== 'github') {
+        updatePatUI();
+        updateUserHeaderUI();
+      }
+      showError(err.message, kind, err.platform);
     } else {
-      showError('An unexpected error occurred. Please try again.', 'generic');
+      showError('An unexpected error occurred. Please try again.', 'generic', parsed.platform);
     }
   }
 }
@@ -992,19 +1210,26 @@ function showLoading(): void {
   loadingSkeleton.classList.add('flex');
 }
 
-function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
+function showError(
+  msg: string,
+  kind: InspectionErrorKind = 'generic',
+  platform: Platform = currentInspection?.platform ?? 'github'
+): void {
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
   repoDashboard.classList.add('hidden');
   currentRepoIsPrivate = false;
   lastErrorKind = kind;
+  lastErrorPlatform = platform;
 
-  const presentation = getErrorPresentation(kind, getAuthType(), msg);
+  const presentation = getErrorPresentation(kind, getAuthType(), msg, platform);
   errorTitle.textContent = presentation.title;
   errorMessage.textContent = presentation.message;
 
   const isPrivate = kind === 'notFound' || kind === 'forbidden';
-  if (isPrivate) {
+  const showPrivateOptions = isPrivate && platform === 'github';
+
+  if (showPrivateOptions) {
     privateAccessOptions.classList.remove('hidden');
     privateAccessOptions.classList.add('flex');
     privatePatError.classList.add('hidden');
@@ -1019,7 +1244,7 @@ function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
       ? `${base} bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold shadow-lg shadow-amber-500/20`
       : `${base} bg-indigo-600 hover:bg-indigo-500 text-white font-medium`;
 
-  if (presentation.showAction && !isPrivate) {
+  if (presentation.showAction && !showPrivateOptions) {
     errorActionBtn.textContent = presentation.actionLabel;
     errorActionBtn.classList.remove('hidden');
   } else {
@@ -1029,22 +1254,24 @@ function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
   errorCard.classList.remove('hidden');
 }
 
-function renderDashboard(repo: any, rawLanguages: Record<string, number>): void {
+function renderDashboard(repo: RepoData): void {
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
   errorCard.classList.add('hidden');
 
-  currentRepoIsPrivate = repo.private === true;
+  currentRepoIsPrivate = repo.isPrivate;
   applyRepoVisibilityBadge(repoVisibility, currentRepoIsPrivate);
+  applyPlatformBadge(repoPlatformBadge, repo.platform);
 
-  ownerAvatar.src = repo.owner.avatar_url;
-  ownerAvatar.alt = `${repo.owner.login} avatar`;
-  ownerLink.href = repo.owner.html_url;
-  ownerLink.textContent = repo.owner.login;
+  ownerAvatar.src = repo.avatarUrl;
+  ownerAvatar.alt = `${repo.owner} avatar`;
+  ownerLink.href = `${getPlatformBaseUrl(repo.platform)}/${repo.owner}`;
+  ownerLink.textContent = repo.owner;
 
-  repoLink.href = repo.html_url;
-  repoLink.textContent = repo.name;
-  githubUrlBtn.href = repo.html_url;
+  repoLink.href = repo.htmlUrl;
+  repoLink.textContent = repo.repo;
+  githubUrlBtn.href = repo.htmlUrl;
+  viewPlatformLabel.textContent = `View on ${getPlatformLabel(repo.platform)}`;
 
   repoDescription.textContent = repo.description || 'No description provided for this repository.';
   if (repo.homepage) {
@@ -1057,11 +1284,19 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
     homepageContainer.classList.remove('flex');
   }
 
-  const formattedSize = formatRepoSize(repo.size);
-  heroSizeValue.textContent = formattedSize.formattedString;
-  heroSizeRaw.textContent = `(${formatNumber(repo.size)} KB raw)`;
+  const formattedSize = formatRepoSize(repo.sizeRawKb);
+  const hasSize = repo.sizeRawKb > 0;
 
-  if (formattedSize.weightCategory === 'feather') {
+  heroSizeValue.textContent = hasSize ? formattedSize.formattedString : '—';
+  heroSizeRaw.textContent = hasSize
+    ? `(${formatNumber(repo.sizeRawKb)} KB raw)`
+    : '(size requires an authenticated token)';
+
+  if (!hasSize) {
+    weightBadge.textContent = 'Unknown ⚪ Weight';
+    weightBadge.className =
+      'px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-400 border border-slate-700';
+  } else if (formattedSize.weightCategory === 'feather') {
     weightBadge.textContent = 'Feather 🪶 Weight';
     weightBadge.className =
       'px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/20';
@@ -1092,8 +1327,8 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
     gaugeBar.style.width = `${formattedSize.gaugePercentage}%`;
   }, 100);
 
-  if (repo.size > 102400) {
-    shallowCloneCmd.textContent = `git clone --depth 1 https://github.com/${repo.owner.login}/${repo.name}.git`;
+  if (repo.sizeRawKb > 102400) {
+    shallowCloneCmd.textContent = `git clone --depth 1 ${repo.shallowCloneUrl}`;
     shallowCloneBanner.classList.remove('hidden');
     shallowCloneBanner.classList.add('flex');
   } else {
@@ -1101,53 +1336,58 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
     shallowCloneBanner.classList.remove('flex');
   }
 
-  statStars.textContent = formatNumber(repo.stargazers_count);
-  statForks.textContent = formatNumber(repo.forks_count);
-  statWatchers.textContent = formatNumber(repo.subscribers_count ?? repo.watchers_count);
-  statIssues.textContent = formatNumber(repo.open_issues_count);
+  statStars.textContent = formatNumber(repo.stars);
+  statForks.textContent = formatNumber(repo.forks);
+  statWatchers.textContent = formatNumber(repo.watchers ?? repo.stars);
+  statIssues.textContent = formatNumber(repo.openIssues);
 
-  metaLicense.textContent = repo.license?.spdx_id || repo.license?.name || 'No License';
-  metaBranch.textContent = repo.default_branch || 'main';
-  metaPushed.textContent = formatRelativeTime(repo.pushed_at);
-
+  metaLicense.textContent = repo.license || 'No License';
+  metaBranch.textContent = repo.defaultBranch || 'main';
+  metaPushed.textContent = formatRelativeTime(repo.lastPushed);
 
   // Render ZIP Snapshot direct download and estimate
-  const zipSnapshot = estimateZipSnapshot(repo.size);
-  const zipSizeDisplay = document.getElementById("zip-size-display");
-  const zipSavingsBadge = document.getElementById("zip-savings-badge");
-  const zipComparisonText = document.getElementById("zip-comparison-text");
-  const downloadZipBtn = document.getElementById("download-zip-btn") as HTMLAnchorElement;
+  const zipSnapshot = estimateZipSnapshot(repo.sizeRawKb);
+  const zipSizeDisplay = document.getElementById('zip-size-display');
+  const zipSavingsBadge = document.getElementById('zip-savings-badge');
+  const zipComparisonText = document.getElementById('zip-comparison-text');
+  const downloadZipBtn = document.getElementById('download-zip-btn') as HTMLAnchorElement;
 
-  if (zipSizeDisplay) zipSizeDisplay.textContent = zipSnapshot.formattedZipSize;
+  if (zipSizeDisplay) zipSizeDisplay.textContent = hasSize ? zipSnapshot.formattedZipSize : '—';
   if (zipSavingsBadge) {
-    zipSavingsBadge.textContent = currentRepoIsPrivate
-      ? 'Private repository — authorized access'
-      : `${zipSnapshot.savingsPercentage}% lighter — no Git history`;
+    if (currentRepoIsPrivate) {
+      zipSavingsBadge.textContent = 'Private repository — authorized access';
+    } else if (!hasSize) {
+      zipSavingsBadge.textContent = 'Estimate unavailable';
+    } else {
+      zipSavingsBadge.textContent = `${zipSnapshot.savingsPercentage}% lighter — no Git history`;
+    }
   }
   if (zipComparisonText) {
-    zipComparisonText.textContent = currentRepoIsPrivate
-      ? 'Private repository — sign in to GitHub to download this snapshot.'
-      : zipSnapshot.comparisonText;
+    if (currentRepoIsPrivate) {
+      zipComparisonText.textContent = 'Private repository — use your platform token to download this snapshot.';
+    } else if (!hasSize) {
+      zipComparisonText.textContent = 'Repository size is unavailable without an authenticated token.';
+    } else {
+      zipComparisonText.textContent = zipSnapshot.comparisonText;
+    }
   }
 
-  const defaultBranch = repo.default_branch || "main";
-  const zipUrl = `https://github.com/${repo.owner.login}/${repo.name}/archive/refs/heads/${defaultBranch}.zip`;
   if (downloadZipBtn) {
-    downloadZipBtn.href = zipUrl;
+    downloadZipBtn.href = repo.zipDownloadUrl;
   }
 
-  if (!currentRepoIsPrivate) {
-    const codeloadUrl = `https://codeload.github.com/${repo.owner.login}/${repo.name}/zip/refs/heads/${defaultBranch}`;
-    fetch(codeloadUrl, { method: "HEAD" })
+  if (repo.platform === 'github' && !currentRepoIsPrivate && hasSize) {
+    const codeloadUrl = `https://codeload.github.com/${repo.owner}/${repo.repo}/zip/refs/heads/${repo.defaultBranch}`;
+    fetch(codeloadUrl, { method: 'HEAD' })
       .then((res) => {
-        const len = res.headers.get("content-length");
+        const len = res.headers.get('content-length');
         if (len) {
           const bytes = parseInt(len, 10);
           if (!isNaN(bytes) && bytes > 0) {
             const zipKB = bytes / 1024;
             const formatted = formatRepoSize(zipKB);
             if (zipSizeDisplay) zipSizeDisplay.textContent = formatted.formattedString;
-            const savings = Math.min(99, Math.max(0, Math.round((1 - zipKB / repo.size) * 100)));
+            const savings = Math.min(99, Math.max(0, Math.round((1 - zipKB / repo.sizeRawKb) * 100)));
             if (zipSavingsBadge) zipSavingsBadge.textContent = `${savings}% lighter — no Git history`;
           }
         }
@@ -1155,7 +1395,7 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
       .catch(() => {});
   }
 
-  renderLanguages(rawLanguages);
+  renderLanguages(repo.languages);
 
   repoDashboard.classList.remove('hidden');
   repoDashboard.classList.add('flex');

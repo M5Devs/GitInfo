@@ -4,22 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GitInfo — Repository Size & Metrics Inspector</title>
-    <meta name="description" content="Inspect and analyze GitHub repository size (KB to GB), programming languages, stars, license, and health metrics instantly before you clone." />
+    <meta name="description" content="Inspect and analyze GitHub, GitLab, and Codeberg repository size (KB to GB), programming languages, stars, license, and health metrics instantly before you clone." />
     <meta name="keywords" content="github, repo size, repository size calculator, gitinfo, developer tools, open source" />
     <link rel="canonical" href="https://gitinfo.pages.dev" />
 
     <!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://gitinfo.pages.dev" />
-    <meta property="og:title" content="GitInfo — Inspect GitHub Repositories & Sizes" />
-    <meta property="og:description" content="Calculate formatted repository size (KB to GB), language breakdowns, and repo health metrics before cloning!" />
+    <meta property="og:title" content="GitInfo — Inspect GitHub, GitLab & Codeberg Repositories" />
+    <meta property="og:description" content="Calculate formatted repository size (KB to GB), language breakdowns, and repo health metrics across GitHub, GitLab, and Codeberg before cloning!" />
     <meta property="og:site_name" content="GitInfo" />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://gitinfo.pages.dev" />
-    <meta name="twitter:title" content="GitInfo — Inspect GitHub Repositories & Sizes" />
-    <meta name="twitter:description" content="Calculate formatted repository size (KB to GB), language breakdowns, and repo health metrics before cloning!" />
+    <meta name="twitter:title" content="GitInfo — Inspect GitHub, GitLab & Codeberg Repositories" />
+    <meta name="twitter:description" content="Calculate formatted repository size (KB to GB), language breakdowns, and repo health metrics across GitHub, GitLab, and Codeberg before cloning!" />
 
     <!-- Favicon (SVG) -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23818cf8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4'/><path d='M9 18c-4.51 2-5-2-7-2'/></svg>" />
@@ -148,22 +148,59 @@
               <div class="pt-2 border-t border-slate-800 flex flex-col gap-2">
                 <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Connected Platform Tokens &amp; Vault 🔑</div>
 
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-xs text-slate-300">GitHub PAT</span>
-                  <span id="vault-github-badge" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Not connected</span>
-                </div>
-                <div class="flex items-center justify-between gap-2">
-                  <code id="vault-github-masked" class="font-mono text-[11px] text-slate-500">—</code>
-                  <button id="vault-github-edit-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">Add Token</button>
+                <!-- GitHub -->
+                <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-medium text-slate-300">🐙 GitHub</span>
+                    <span id="vault-github-badge" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Not connected</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-2">
+                    <code id="vault-github-masked" class="font-mono text-[11px] text-slate-500">—</code>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <button id="vault-github-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">1-Click Connect</button>
+                      <button id="vault-github-edit-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">Add Token</button>
+                    </div>
+                  </div>
                 </div>
 
-                <div class="flex items-center justify-between gap-2 text-xs pt-1">
-                  <span class="text-slate-300">🦊 GitLab Token</span>
-                  <button id="vault-gitlab-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">+ Connect Token</button>
+                <!-- GitLab -->
+                <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-medium text-slate-300">🦊 GitLab</span>
+                    <span id="vault-gitlab-badge" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Not connected</span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <code id="vault-gitlab-masked" class="font-mono text-[11px] text-slate-500 truncate">—</code>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <button id="vault-gitlab-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">1-Click Connect</button>
+                      <button id="vault-gitlab-manual-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">Manual Token</button>
+                      <button id="vault-gitlab-disconnect-btn" type="button" class="hidden text-[11px] font-semibold text-rose-400 hover:underline">Clear</button>
+                    </div>
+                  </div>
+                  <form id="vault-gitlab-form" class="hidden flex-col gap-1.5">
+                    <input id="vault-gitlab-input" type="password" autocomplete="off" spellcheck="false" placeholder="glpat-..." class="w-full rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[11px] text-slate-100 placeholder:text-slate-500 focus:border-indigo-500 focus:outline-none" />
+                    <button type="submit" class="w-full rounded-lg bg-indigo-600 px-2 py-1.5 text-[11px] font-semibold text-white hover:bg-indigo-500">Save GitLab Token</button>
+                  </form>
                 </div>
-                <div class="flex items-center justify-between gap-2 text-xs">
-                  <span class="text-slate-300">🏔️ Codeberg / Gitea Token</span>
-                  <button id="vault-gitea-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">+ Connect Token</button>
+
+                <!-- Codeberg -->
+                <div class="rounded-xl border border-slate-800 bg-slate-950/60 p-2.5 flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-medium text-slate-300">🏔️ Codeberg</span>
+                    <span id="vault-codeberg-badge" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Not connected</span>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <code id="vault-codeberg-masked" class="font-mono text-[11px] text-slate-500 truncate">—</code>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <button id="vault-codeberg-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">1-Click Connect</button>
+                      <button id="vault-codeberg-manual-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline">Manual Token</button>
+                      <button id="vault-codeberg-disconnect-btn" type="button" class="hidden text-[11px] font-semibold text-rose-400 hover:underline">Clear</button>
+                    </div>
+                  </div>
+                  <form id="vault-codeberg-form" class="hidden flex-col gap-1.5">
+                    <input id="vault-codeberg-input" type="password" autocomplete="off" spellcheck="false" placeholder="Codeberg access token" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[11px] text-slate-100 placeholder:text-slate-500 focus:border-indigo-500 focus:outline-none" />
+                    <button type="submit" class="w-full rounded-lg bg-indigo-600 px-2 py-1.5 text-[11px] font-semibold text-white hover:bg-indigo-500">Save Codeberg Token</button>
+                  </form>
                 </div>
               </div>
 
@@ -274,10 +311,10 @@
         <section class="flex flex-col items-center text-center gap-5 sm:gap-6 pt-2 pb-2 sm:pb-4 max-w-full">
           <div class="space-y-2 max-w-2xl px-1">
             <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-100 to-slate-400 bg-clip-text text-transparent break-words leading-tight">
-              Inspect GitHub Repositories & Sizes
+              Inspect GitHub, GitLab & Codeberg Repositories
             </h1>
             <p class="text-xs sm:text-base text-slate-400 max-w-xl mx-auto leading-relaxed">
-              Get instant repository breakdown, exact formatted size, language percentages, and star metrics.
+              Get instant repository breakdown, exact formatted size, language percentages, and star metrics across GitHub, GitLab, and Codeberg.
             </p>
           </div>
 
@@ -290,7 +327,7 @@
               <input
                 type="text"
                 id="repo-input"
-                placeholder="e.g. facebook/react or vercel/next.js"
+                placeholder="e.g. facebook/react, gitlab.com/gitlab-org/gitlab, codeberg.org/forgejo/forgejo"
                 autocomplete="off"
                 spellcheck="false"
                 class="w-full bg-slate-900/90 border border-slate-700/80 rounded-2xl pl-10 sm:pl-12 pr-24 sm:pr-28 py-3 sm:py-3.5 text-xs sm:text-base text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 shadow-xl transition-all"
@@ -412,18 +449,21 @@
                     <span class="text-slate-600">/</span>
                     <a id="repo-link" href="#" target="_blank" rel="noopener" class="text-slate-100 hover:text-indigo-400 text-lg sm:text-xl font-bold transition-colors truncate"></a>
                   </div>
-                  <span id="repo-visibility" class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 w-fit mt-1">Public Repository</span>
+                  <div class="flex items-center gap-1.5 flex-wrap mt-1">
+                    <span id="repo-platform-badge" class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-800 text-slate-200 border border-slate-600 w-fit">🐙 GitHub</span>
+                    <span id="repo-visibility" class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 w-fit">Public Repository</span>
+                  </div>
                 </div>
               </div>
 
-              <!-- GitHub External Link & Share Buttons -->
+              <!-- Platform External Link & Share Buttons -->
               <div class="flex items-center gap-2 flex-wrap shrink-0">
                 <button id="share-link-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 text-xs font-semibold text-indigo-300 hover:text-white border border-indigo-500/30 transition-all shadow-sm focus:outline-none">
                   <span>Share</span>
                   <span class="text-sm">🔗</span>
                 </button>
                 <a id="github-url-btn" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-xs font-medium text-slate-200 border border-slate-700 transition-colors w-fit">
-                  <span>View on GitHub</span>
+                  <span id="view-platform-label">View on GitHub</span>
                   <svg class="w-3.5 h-3.5 text-slate-400 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                 </a>
               </div>

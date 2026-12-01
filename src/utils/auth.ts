@@ -51,6 +51,12 @@ const LEGACY_KEYS = [
 
 // Default Client ID for GitHub OAuth app if not set in Vite env
 export const GITHUB_CLIENT_ID = import.meta.env.VITE_GITHUB_CLIENT_ID || 'Ov23liGitInfoDefault';
+export const GITLAB_CLIENT_ID = import.meta.env.VITE_GITLAB_CLIENT_ID || '';
+export const CODEBERG_CLIENT_ID = import.meta.env.VITE_CODEBERG_CLIENT_ID || '';
+export const GITLAB_OAUTH_SCOPE = 'read_api read_user';
+export const CODEBERG_OAUTH_SCOPE = 'read:repository read:user';
+
+export type OAuthProvider = 'github' | 'gitlab' | 'codeberg';
 
 function readStorage(key: string): string | null {
   try {
@@ -343,6 +349,54 @@ export function getVaultToken(
   }
 }
 
+export function getStoredGitLabToken(): string | null {
+  return getUserSession()?.vault.gitlabToken || null;
+}
+
+export function setStoredGitLabToken(token: string | null): void {
+  updateUserSession((session) => {
+    if (token && token.trim()) {
+      session.vault.gitlabToken = token.trim();
+      if (session.plan === 'guest') session.plan = 'pro';
+    } else {
+      delete session.vault.gitlabToken;
+      reconcilePlan(session);
+    }
+  });
+}
+
+export function getStoredCodebergToken(): string | null {
+  return getUserSession()?.vault.codebergToken || null;
+}
+
+export function setStoredCodebergToken(token: string | null): void {
+  updateUserSession((session) => {
+    if (token && token.trim()) {
+      session.vault.codebergToken = token.trim();
+      if (session.plan === 'guest') session.plan = 'pro';
+    } else {
+      delete session.vault.codebergToken;
+      reconcilePlan(session);
+    }
+  });
+}
+
+export function getStoredGiteaToken(): string | null {
+  return getUserSession()?.vault.giteaToken || null;
+}
+
+export function setStoredGiteaToken(token: string | null): void {
+  updateUserSession((session) => {
+    if (token && token.trim()) {
+      session.vault.giteaToken = token.trim();
+      if (session.plan === 'guest') session.plan = 'pro';
+    } else {
+      delete session.vault.giteaToken;
+      reconcilePlan(session);
+    }
+  });
+}
+
 export function getStoredUserProfile(): UserProfile | null {
   const session = getUserSession();
   if (!session) return null;
@@ -415,6 +469,27 @@ export function setStoredPlan(plan: PlanTier): void {
   });
 }
 
+/**
+ * Clears only GitHub credentials after a GitHub 401 while preserving tokens
+ * for other connected platforms in the Vault.
+ */
+export function clearGitHubSession(): void {
+  updateUserSession((session) => {
+    delete session.oauthToken;
+    delete session.vault.githubPat;
+    delete session.profile;
+    delete session.gigachadVerified;
+    delete session.patronVerified;
+    session.username = '';
+    session.avatarUrl = '';
+
+    if (session.plan === 'gigachad' || session.plan === 'patron') {
+      session.plan = 'pro';
+    }
+    reconcilePlan(session);
+  });
+}
+
 export function signOut(): void {
   setUserSession(null);
   setPrivateRepoAccessEnabled(false);
@@ -435,7 +510,7 @@ export async function fetchGitHubUserProfile(token: string): Promise<UserProfile
 
   if (!res.ok) {
     if (res.status === 401) {
-      signOut();
+      clearGitHubSession();
     }
     throw new Error(`Failed to fetch GitHub profile (${res.status})`);
   }
@@ -457,9 +532,26 @@ interface OAuthTokenResult {
   hasRepoScope: boolean;
 }
 
-async function requestOAuthToken(code: string): Promise<OAuthTokenResult> {
-  const endpoint = '/api/auth/github';
-  const res = await fetch(`${endpoint}?code=${encodeURIComponent(code)}`, {
+interface OAuthTokenPayload {
+  access_token?: string;
+  token_type?: string;
+  scope?: string;
+  has_repo_scope?: boolean;
+  error?: string;
+  error_description?: string;
+}
+
+async function requestProviderToken(
+  endpoint: string,
+  code: string,
+  redirectUri?: string
+): Promise<OAuthTokenPayload> {
+  const params = new URLSearchParams({ code });
+  if (redirectUri) {
+    params.set('redirect_uri', redirectUri);
+  }
+
+  const res = await fetch(`${endpoint}?${params.toString()}`, {
     method: 'GET',
     headers: {
       Accept: 'application/json',
@@ -477,7 +569,16 @@ async function requestOAuthToken(code: string): Promise<OAuthTokenResult> {
     throw new Error(errorMsg);
   }
 
-  const data = await res.json();
+  const data: OAuthTokenPayload = await res.json();
+  if (data.error) {
+    throw new Error(data.error_description || data.error);
+  }
+
+  return data;
+}
+
+async function requestOAuthToken(code: string): Promise<OAuthTokenResult> {
+  const data = await requestProviderToken('/api/auth/github', code);
   if (!data.access_token) {
     throw new Error('No access_token returned from OAuth endpoint');
   }
@@ -508,12 +609,37 @@ export function buildGitHubOAuthUrl(
   )}&redirect_uri=${encodeURIComponent(redirectUri)}&scope=${encodeURIComponent(scope)}`;
 }
 
-export function initiateGitHubOAuth(
-  clientId = GITHUB_CLIENT_ID,
-  privateRepoAccess = getPrivateRepoAccessEnabled(),
-): void {
-  setPrivateRepoAccessEnabled(privateRepoAccess);
+export function buildGitLabOAuthUrl(
+  clientId: string,
+  redirectUri: string,
+  scope = GITLAB_OAUTH_SCOPE
+): string {
+  const params = new URLSearchParams({
+    client_id: clientId,
+    redirect_uri: redirectUri,
+    response_type: 'code',
+    state: 'gitlab',
+    scope,
+  });
+  return `https://gitlab.com/oauth/authorize?${params.toString()}`;
+}
 
+export function buildCodebergOAuthUrl(
+  clientId: string,
+  redirectUri: string,
+  scope = CODEBERG_OAUTH_SCOPE
+): string {
+  const params = new URLSearchParams({
+    client_id: clientId,
+    redirect_uri: redirectUri,
+    response_type: 'code',
+    state: 'codeberg',
+    scope,
+  });
+  return `https://codeberg.org/login/oauth/authorize?${params.toString()}`;
+}
+
+function storeOAuthReturnUrl(): void {
   try {
     sessionStorage.setItem(
       OAUTH_RETURN_URL_KEY,
@@ -522,9 +648,39 @@ export function initiateGitHubOAuth(
   } catch {
     // Ignore storage errors
   }
+}
+
+export function initiateGitHubOAuth(
+  clientId = GITHUB_CLIENT_ID,
+  privateRepoAccess = getPrivateRepoAccessEnabled(),
+): void {
+  setPrivateRepoAccessEnabled(privateRepoAccess);
+  storeOAuthReturnUrl();
 
   const redirectUri = window.location.origin + window.location.pathname;
   window.location.href = buildGitHubOAuthUrl(clientId, redirectUri, privateRepoAccess);
+}
+
+export function initiateGitLabOAuth(clientId = GITLAB_CLIENT_ID): boolean {
+  if (!clientId) {
+    return false;
+  }
+
+  storeOAuthReturnUrl();
+  const redirectUri = window.location.origin + window.location.pathname;
+  window.location.href = buildGitLabOAuthUrl(clientId, redirectUri);
+  return true;
+}
+
+export function initiateCodebergOAuth(clientId = CODEBERG_CLIENT_ID): boolean {
+  if (!clientId) {
+    return false;
+  }
+
+  storeOAuthReturnUrl();
+  const redirectUri = window.location.origin + window.location.pathname;
+  window.location.href = buildCodebergOAuthUrl(clientId, redirectUri);
+  return true;
 }
 
 /**
@@ -549,9 +705,18 @@ function restoreOAuthReturnUrl(): void {
   }
 }
 
-export async function handleOAuthCallback(): Promise<{ token: string; profile: UserProfile } | null> {
+export interface OAuthCallbackResult {
+  provider: OAuthProvider;
+  token: string;
+  profile?: UserProfile;
+}
+
+export async function handleOAuthCallback(): Promise<OAuthCallbackResult | null> {
   const urlParams = new URLSearchParams(window.location.search);
   const code = urlParams.get('code');
+  const state = urlParams.get('state');
+  const provider: OAuthProvider =
+    state === 'gitlab' ? 'gitlab' : state === 'codeberg' ? 'codeberg' : 'github';
 
   if (!code) {
     return null;
@@ -566,6 +731,25 @@ export async function handleOAuthCallback(): Promise<{ token: string; profile: U
   window.history.replaceState({}, document.title, cleanPath);
 
   try {
+    if (provider === 'gitlab' || provider === 'codeberg') {
+      const endpoint = provider === 'gitlab' ? '/api/auth/gitlab' : '/api/auth/codeberg';
+      const redirectUri = window.location.origin + window.location.pathname;
+      const tokenData = await requestProviderToken(endpoint, code, redirectUri);
+
+      if (!tokenData.access_token) {
+        throw new Error(`No access_token returned from ${provider} OAuth endpoint`);
+      }
+
+      if (provider === 'gitlab') {
+        setStoredGitLabToken(tokenData.access_token);
+      } else {
+        setStoredCodebergToken(tokenData.access_token);
+      }
+
+      restoreOAuthReturnUrl();
+      return { provider, token: tokenData.access_token };
+    }
+
     const { token, hasRepoScope } = await requestOAuthToken(code);
     setStoredOAuthToken(token);
 
@@ -579,7 +763,7 @@ export async function handleOAuthCallback(): Promise<{ token: string; profile: U
     }
 
     restoreOAuthReturnUrl();
-    return { token, profile };
+    return { provider: 'github', token, profile };
   } catch (err) {
     console.error('OAuth callback error:', err);
     throw err;

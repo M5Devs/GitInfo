@@ -1,38 +1,15 @@
-import {
-  getUserSession,
-  getStoredPat,
-  getStoredOAuthToken,
-  setStoredPat,
-  PAT_STORAGE_KEY,
-  signOut,
-} from '../utils/auth';
+import { clearGitHubSession } from '../utils/auth';
+import { getEffectiveGitHubToken } from './tokens';
+import { PlatformApiError, type PlatformDriver, type RepoData } from './types';
 
-export { getStoredPat, setStoredPat, PAT_STORAGE_KEY };
+export {
+  getEffectiveGitHubToken,
+  getEffectiveGitLabToken,
+  getEffectiveCodebergToken,
+  getEffectiveGiteaToken,
+} from './tokens';
 
-/**
- * Central token resolver for GitHub requests.
- * A user-supplied PAT wins over OAuth because orgs like UnrealEngine often
- * require a personal token even when an OAuth session exists.
- */
-export function getEffectiveGitHubToken(): string | null {
-  const session = getUserSession();
-  const pat = session?.vault.githubPat || getStoredPat();
-  if (pat) return pat;
-  return session?.oauthToken || getStoredOAuthToken();
-}
-
-/** Vault-backed resolvers for the upcoming multi-platform integrations. */
-export function getEffectiveGitLabToken(): string | null {
-  return getUserSession()?.vault.gitlabToken || null;
-}
-
-export function getEffectiveCodebergToken(): string | null {
-  return getUserSession()?.vault.codebergToken || null;
-}
-
-export function getEffectiveGiteaToken(): string | null {
-  return getUserSession()?.vault.giteaToken || null;
-}
+export { getStoredPat, setStoredPat, PAT_STORAGE_KEY } from '../utils/auth';
 
 export interface GitHubRepoData {
   id: number;
@@ -68,7 +45,7 @@ export interface GitHubRepoData {
 
 export type GitHubLanguagesData = Record<string, number>;
 
-export interface RepoDetails {
+interface GitHubRepoResponse {
   repo: GitHubRepoData;
   languages: GitHubLanguagesData;
 }
@@ -80,20 +57,54 @@ export interface RateLimitStatus {
   used: number;
 }
 
-export class GitHubApiError extends Error {
-  status: number;
-  isRateLimit: boolean;
-  isNotFound: boolean;
-  isForbidden: boolean;
-
+export class GitHubApiError extends PlatformApiError {
   constructor(message: string, status: number, options: { isRateLimit?: boolean } = {}) {
-    super(message);
+    super('github', message, status, options);
     this.name = 'GitHubApiError';
-    this.status = status;
-    this.isRateLimit = options.isRateLimit === true;
-    this.isNotFound = status === 404;
-    this.isForbidden = status === 403;
   }
+}
+
+export class GitHubDriver implements PlatformDriver {
+  readonly platform = 'github' as const;
+
+  async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
+    const raw = await fetchGitHubRepo(owner, repo, tokenOverride);
+    return normalizeGitHubRepo(raw.repo, raw.languages, owner, repo);
+  }
+}
+
+function normalizeGitHubRepo(
+  repoData: GitHubRepoData,
+  languages: GitHubLanguagesData,
+  fallbackOwner: string,
+  fallbackRepo: string
+): RepoData {
+  const owner = repoData.owner?.login || fallbackOwner;
+  const repo = repoData.name || fallbackRepo;
+  const branch = repoData.default_branch || 'main';
+
+  return {
+    platform: 'github',
+    owner,
+    repo,
+    name: repoData.name || repo,
+    description: repoData.description || '',
+    isPrivate: repoData.private === true,
+    sizeRawKb: repoData.size || 0,
+    stars: repoData.stargazers_count || 0,
+    forks: repoData.forks_count || 0,
+    openIssues: repoData.open_issues_count || 0,
+    watchers: repoData.subscribers_count ?? repoData.watchers_count,
+    license: repoData.license?.spdx_id || repoData.license?.name || 'No License',
+    defaultBranch: branch,
+    lastPushed: repoData.pushed_at || '',
+    languages,
+    zipDownloadUrl: `https://github.com/${owner}/${repo}/archive/refs/heads/${branch}.zip`,
+    shallowCloneUrl: `https://github.com/${owner}/${repo}.git`,
+    htmlUrl: repoData.html_url || `https://github.com/${owner}/${repo}`,
+    avatarUrl: repoData.owner?.avatar_url || '',
+    homepage: repoData.homepage || null,
+  };
 }
 
 export async function fetchRateLimit(customToken?: string): Promise<RateLimitStatus> {
@@ -110,7 +121,7 @@ export async function fetchRateLimit(customToken?: string): Promise<RateLimitSta
 
   if (!res.ok) {
     if (res.status === 401) {
-      signOut();
+      clearGitHubSession();
     }
     throw new GitHubApiError(`Failed to fetch rate limit (${res.status})`, res.status);
   }
@@ -156,7 +167,7 @@ export async function detectPrivateRepoScope(token: string): Promise<boolean> {
   }
 }
 
-export async function fetchRepoDetails(owner: string, repo: string, customPat?: string): Promise<RepoDetails> {
+async function fetchGitHubRepo(owner: string, repo: string, customPat?: string): Promise<GitHubRepoResponse> {
   const pat = customPat !== undefined ? customPat : getEffectiveGitHubToken();
 
   const headers: Record<string, string> = {
@@ -177,7 +188,7 @@ export async function fetchRepoDetails(owner: string, repo: string, customPat?: 
 
     if (!repoRes.ok) {
       if (repoRes.status === 401) {
-        signOut();
+        clearGitHubSession();
         throw new GitHubApiError('Authentication token invalid or expired. Signed out.', 401);
       } else if (repoRes.status === 404) {
         throw new GitHubApiError(
@@ -245,6 +256,14 @@ export async function fetchRepoDetails(owner: string, repo: string, customPat?: 
   }
 }
 
+export async function fetchRepoDetails(
+  owner: string,
+  repo: string,
+  customPat?: string
+): Promise<RepoData> {
+  return new GitHubDriver().fetchRepo(owner, repo, customPat);
+}
+
 export async function checkUserStarredRepo(
   owner: string,
   repo: string,
@@ -264,7 +283,7 @@ export async function checkUserStarredRepo(
     });
 
     if (res.status === 401) {
-      signOut();
+      clearGitHubSession();
       return false;
     }
 
@@ -310,7 +329,7 @@ export async function checkUserSponsoringAccount(
     });
 
     if (res.status === 401) {
-      signOut();
+      clearGitHubSession();
       return false;
     }
 

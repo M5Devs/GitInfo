@@ -77,8 +77,8 @@ describe('GitHub API Module', () => {
 
     const result = await fetchRepoDetails('facebook', 'react');
 
-    expect(result.repo.name).toBe('react');
-    expect(result.repo.size).toBe(180000);
+    expect(result.name).toBe('react');
+    expect(result.sizeRawKb).toBe(180000);
     expect(result.languages).toEqual(mockLanguages);
   });
 
@@ -226,9 +226,9 @@ describe('GitHub API Module', () => {
 
     const result = await fetchRepoDetails('EpicGames', 'UnrealEngine');
 
-    expect(result.repo.private).toBe(true);
+    expect(result.isPrivate).toBe(true);
 
-    const badge = getRepoVisibilityBadge(result.repo.private);
+    const badge = getRepoVisibilityBadge(result.isPrivate);
     expect(badge.label).toBe('🔒 Private Repository (Authorized Access)');
     expect(badge.className).toContain('amber');
     expect(badge.className).toContain('shadow-');

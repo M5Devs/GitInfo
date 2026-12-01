@@ -26,6 +26,12 @@ describe('Compare Module', () => {
     expect(result.ratioText).toBe('Invalid size comparison');
   });
 
+  it('reports unavailable size comparisons when a platform hides size data', () => {
+    const result = calculateWeightComparison(0, 32000, 'gitlab-org/gitlab', 'forgejo/forgejo');
+    expect(result.lighterRepo).toBe('equal');
+    expect(result.ratioText).toBe('Size comparison unavailable');
+  });
+
   it('renders compare HTML template container', () => {
     const html = renderCompareHTML();
     expect(html).toContain('Repository Comparison');

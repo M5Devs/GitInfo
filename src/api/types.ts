@@ -1,0 +1,52 @@
+export type Platform = 'github' | 'gitlab' | 'codeberg';
+
+export interface RepoData {
+  platform: Platform;
+  owner: string;
+  repo: string;
+  name: string;
+  description: string;
+  isPrivate: boolean;
+  sizeRawKb: number;
+  stars: number;
+  forks: number;
+  openIssues: number;
+  watchers?: number;
+  license: string;
+  defaultBranch: string;
+  lastPushed: string;
+  languages: Record<string, number>;
+  zipDownloadUrl: string;
+  shallowCloneUrl: string;
+  htmlUrl: string;
+  avatarUrl: string;
+  homepage?: string | null;
+}
+
+export interface PlatformDriver {
+  readonly platform: Platform;
+  fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData>;
+}
+
+export class PlatformApiError extends Error {
+  platform: Platform;
+  status: number;
+  isRateLimit: boolean;
+  isNotFound: boolean;
+  isForbidden: boolean;
+
+  constructor(
+    platform: Platform,
+    message: string,
+    status: number,
+    options: { isRateLimit?: boolean } = {}
+  ) {
+    super(message);
+    this.name = 'PlatformApiError';
+    this.platform = platform;
+    this.status = status;
+    this.isRateLimit = options.isRateLimit === true;
+    this.isNotFound = status === 404;
+    this.isForbidden = status === 403;
+  }
+}

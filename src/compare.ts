@@ -1,7 +1,8 @@
-import { parseGitHubRepo } from './utils/parser';
+import { parseRepoInput } from './utils/parser';
 import { formatRepoSize, formatNumber, formatRelativeTime } from './utils/formatters';
 import { calculateLanguageBreakdown } from './utils/languages';
-import { fetchRepoDetails, GitHubApiError } from './api/github';
+import { fetchPlatformRepo } from './api/platform';
+import { PlatformApiError, type RepoData } from './api/types';
 
 export function calculateWeightComparison(sizeA: number, sizeB: number, nameA: string, nameB: string): {
   lighterRepo: 'A' | 'B' | 'equal';
@@ -11,16 +12,20 @@ export function calculateWeightComparison(sizeA: number, sizeB: number, nameA: s
     return { lighterRepo: 'equal', ratioText: 'Invalid size comparison' };
   }
 
+  if (sizeA === 0 || sizeB === 0) {
+    return { lighterRepo: 'equal', ratioText: 'Size comparison unavailable' };
+  }
+
   if (sizeA === sizeB) {
     return { lighterRepo: 'equal', ratioText: 'Both repositories are identical in size' };
   }
 
   if (sizeA < sizeB) {
-    const ratio = sizeA === 0 ? '1.0' : (sizeB / sizeA).toFixed(1);
+    const ratio = (sizeB / sizeA).toFixed(1);
     const text = `${nameA} is ${ratio}x lighter than ${nameB}`;
     return { lighterRepo: 'A', ratioText: text };
   } else {
-    const ratio = sizeB === 0 ? '1.0' : (sizeA / sizeB).toFixed(1);
+    const ratio = (sizeA / sizeB).toFixed(1);
     const text = `${nameB} is ${ratio}x lighter than ${nameA}`;
     return { lighterRepo: 'B', ratioText: text };
   }
@@ -80,7 +85,7 @@ export function renderCompareHTML(): string {
       <!-- Compare Loading State -->
       <div id="compare-loading" class="hidden flex-col items-center justify-center py-12 gap-3 text-slate-400 animate-pulse">
         <div class="w-8 h-8 border-2 border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
-        <span class="text-xs font-mono">Fetching comparison data from GitHub...</span>
+        <span class="text-xs font-mono">Fetching comparison data from connected platforms...</span>
       </div>
 
       <!-- Compare Dashboard Results -->
@@ -184,21 +189,21 @@ export async function executeComparison(repoAStr: string, repoBStr: string): Pro
   compareLoading.classList.remove('hidden');
   compareLoading.classList.add('flex');
 
-  const parsedA = parseGitHubRepo(repoAStr);
-  const parsedB = parseGitHubRepo(repoBStr);
+  const parsedA = parseRepoInput(repoAStr);
+  const parsedB = parseRepoInput(repoBStr);
 
   if (!parsedA || !parsedB) {
     compareLoading.classList.add('hidden');
     compareLoading.classList.remove('flex');
-    compareError.textContent = 'Invalid repository input. Please specify valid "owner/repo" strings.';
+    compareError.textContent = 'Invalid repository input. Use owner/repo or a GitHub, GitLab, or Codeberg URL.';
     compareError.classList.remove('hidden');
     return;
   }
 
   try {
     const [dataA, dataB] = await Promise.all([
-      fetchRepoDetails(parsedA.owner, parsedA.repo),
-      fetchRepoDetails(parsedB.owner, parsedB.repo),
+      fetchPlatformRepo(parsedA.platform, parsedA.owner, parsedA.repo),
+      fetchPlatformRepo(parsedB.platform, parsedB.owner, parsedB.repo),
     ]);
 
     renderCompareResults(dataA, dataB);
@@ -210,7 +215,7 @@ export async function executeComparison(repoAStr: string, repoBStr: string): Pro
   } catch (err: any) {
     compareLoading.classList.add('hidden');
     compareLoading.classList.remove('flex');
-    if (err instanceof GitHubApiError) {
+    if (err instanceof PlatformApiError) {
       compareError.textContent = `Comparison failed: ${err.message}`;
     } else {
       compareError.textContent = 'Comparison failed: Unable to fetch repository details.';
@@ -238,15 +243,15 @@ function getWeightBadgeInfo(weightCategory: string): { label: string; className:
   }
 }
 
-function renderCompareResults(dataA: any, dataB: any): void {
-  const repoA = dataA.repo;
-  const repoB = dataB.repo;
+function renderCompareResults(repoA: RepoData, repoB: RepoData): void {
+  const nameA = `${repoA.owner}/${repoA.repo}`;
+  const nameB = `${repoB.owner}/${repoB.repo}`;
 
   // Header Table Titles
   const thRepoA = document.getElementById('th-repo-a');
   const thRepoB = document.getElementById('th-repo-b');
-  if (thRepoA) thRepoA.textContent = repoA.full_name;
-  if (thRepoB) thRepoB.textContent = repoB.full_name;
+  if (thRepoA) thRepoA.textContent = nameA;
+  if (thRepoB) thRepoB.textContent = nameB;
 
   // Weight Battle
   const weightNameA = document.getElementById('weight-name-a');
@@ -257,16 +262,20 @@ function renderCompareResults(dataA: any, dataB: any): void {
   const weightBadgeB = document.getElementById('weight-badge-b');
   const weightRatioBadge = document.getElementById('weight-ratio-badge');
 
-  const sizeA = formatRepoSize(repoA.size);
-  const sizeB = formatRepoSize(repoB.size);
+  const sizeA = repoA.sizeRawKb > 0 ? formatRepoSize(repoA.sizeRawKb) : null;
+  const sizeB = repoB.sizeRawKb > 0 ? formatRepoSize(repoB.sizeRawKb) : null;
 
-  if (weightNameA) weightNameA.textContent = repoA.full_name;
-  if (weightNameB) weightNameB.textContent = repoB.full_name;
-  if (weightSizeA) weightSizeA.textContent = sizeA.formattedString;
-  if (weightSizeB) weightSizeB.textContent = sizeB.formattedString;
+  if (weightNameA) weightNameA.textContent = nameA;
+  if (weightNameB) weightNameB.textContent = nameB;
+  if (weightSizeA) weightSizeA.textContent = sizeA ? sizeA.formattedString : '—';
+  if (weightSizeB) weightSizeB.textContent = sizeB ? sizeB.formattedString : '—';
 
-  const badgeAInfo = getWeightBadgeInfo(sizeA.weightCategory);
-  const badgeBInfo = getWeightBadgeInfo(sizeB.weightCategory);
+  const badgeAInfo = sizeA
+    ? getWeightBadgeInfo(sizeA.weightCategory)
+    : { label: 'Unknown ⚪', className: 'bg-slate-800 text-slate-400 border-slate-700' };
+  const badgeBInfo = sizeB
+    ? getWeightBadgeInfo(sizeB.weightCategory)
+    : { label: 'Unknown ⚪', className: 'bg-slate-800 text-slate-400 border-slate-700' };
 
   if (weightBadgeA) {
     weightBadgeA.textContent = badgeAInfo.label;
@@ -277,7 +286,7 @@ function renderCompareResults(dataA: any, dataB: any): void {
     weightBadgeB.className = `px-3 py-1 rounded-full text-xs font-semibold capitalize border ${badgeBInfo.className}`;
   }
 
-  const comparison = calculateWeightComparison(repoA.size, repoB.size, repoA.full_name, repoB.full_name);
+  const comparison = calculateWeightComparison(repoA.sizeRawKb, repoB.sizeRawKb, nameA, nameB);
   if (weightRatioBadge) {
     weightRatioBadge.textContent = comparison.ratioText;
   }
@@ -294,24 +303,24 @@ function renderCompareResults(dataA: any, dataB: any): void {
   const tdLicenseA = document.getElementById('td-license-a');
   const tdLicenseB = document.getElementById('td-license-b');
 
-  if (tdStarsA) tdStarsA.textContent = `${formatNumber(repoA.stargazers_count)} ${repoA.stargazers_count > repoB.stargazers_count ? '👑' : ''}`;
-  if (tdStarsB) tdStarsB.textContent = `${formatNumber(repoB.stargazers_count)} ${repoB.stargazers_count > repoA.stargazers_count ? '👑' : ''}`;
+  if (tdStarsA) tdStarsA.textContent = `${formatNumber(repoA.stars)} ${repoA.stars > repoB.stars ? '👑' : ''}`;
+  if (tdStarsB) tdStarsB.textContent = `${formatNumber(repoB.stars)} ${repoB.stars > repoA.stars ? '👑' : ''}`;
 
-  if (tdForksA) tdForksA.textContent = `${formatNumber(repoA.forks_count)} ${repoA.forks_count > repoB.forks_count ? '👑' : ''}`;
-  if (tdForksB) tdForksB.textContent = `${formatNumber(repoB.forks_count)} ${repoB.forks_count > repoA.forks_count ? '👑' : ''}`;
+  if (tdForksA) tdForksA.textContent = `${formatNumber(repoA.forks)} ${repoA.forks > repoB.forks ? '👑' : ''}`;
+  if (tdForksB) tdForksB.textContent = `${formatNumber(repoB.forks)} ${repoB.forks > repoA.forks ? '👑' : ''}`;
 
-  if (tdIssuesA) tdIssuesA.textContent = formatNumber(repoA.open_issues_count);
-  if (tdIssuesB) tdIssuesB.textContent = formatNumber(repoB.open_issues_count);
+  if (tdIssuesA) tdIssuesA.textContent = formatNumber(repoA.openIssues);
+  if (tdIssuesB) tdIssuesB.textContent = formatNumber(repoB.openIssues);
 
-  if (tdPushedA) tdPushedA.textContent = formatRelativeTime(repoA.pushed_at);
-  if (tdPushedB) tdPushedB.textContent = formatRelativeTime(repoB.pushed_at);
+  if (tdPushedA) tdPushedA.textContent = formatRelativeTime(repoA.lastPushed);
+  if (tdPushedB) tdPushedB.textContent = formatRelativeTime(repoB.lastPushed);
 
-  if (tdLicenseA) tdLicenseA.textContent = repoA.license?.spdx_id || repoA.license?.name || 'N/A';
-  if (tdLicenseB) tdLicenseB.textContent = repoB.license?.spdx_id || repoB.license?.name || 'N/A';
+  if (tdLicenseA) tdLicenseA.textContent = repoA.license || 'N/A';
+  if (tdLicenseB) tdLicenseB.textContent = repoB.license || 'N/A';
 
   // Languages
-  renderCompareLanguages(dataA.languages, 'a', repoA.full_name);
-  renderCompareLanguages(dataB.languages, 'b', repoB.full_name);
+  renderCompareLanguages(repoA.languages, 'a', nameA);
+  renderCompareLanguages(repoB.languages, 'b', nameB);
 }
 
 function renderCompareLanguages(languages: Record<string, number>, targetKey: 'a' | 'b', repoName: string): void {

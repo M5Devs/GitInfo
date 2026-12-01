@@ -1,7 +1,49 @@
+import type { Platform } from '../api/types';
+
 export type AuthType = 'oauth' | 'pat' | 'guest';
 export type InspectionErrorKind = 'notFound' | 'forbidden' | 'rateLimit' | 'generic';
 
 const VISIBILITY_BASE = 'inline-flex items-center px-2 py-0.5 rounded-full text-[10px] w-fit mt-1';
+const PLATFORM_BADGE_BASE = 'inline-flex items-center px-2 py-0.5 rounded-full text-[10px] w-fit';
+
+const PLATFORM_LABELS: Record<Platform, string> = {
+  github: 'GitHub',
+  gitlab: 'GitLab',
+  codeberg: 'Codeberg',
+};
+
+export interface PlatformBadge {
+  label: string;
+  className: string;
+}
+
+export function getPlatformBadge(platform: Platform): PlatformBadge {
+  if (platform === 'gitlab') {
+    return {
+      label: '🦊 GitLab',
+      className: `${PLATFORM_BADGE_BASE} font-semibold bg-orange-500/15 text-orange-300 border border-orange-500/30`,
+    };
+  }
+
+  if (platform === 'codeberg') {
+    return {
+      label: '🏔️ Codeberg',
+      className: `${PLATFORM_BADGE_BASE} font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30`,
+    };
+  }
+
+  return {
+    label: '🐙 GitHub',
+    className: `${PLATFORM_BADGE_BASE} font-semibold bg-slate-800 text-slate-200 border border-slate-600`,
+  };
+}
+
+export function applyPlatformBadge(element: HTMLElement | null, platform: Platform): void {
+  if (!element) return;
+  const badge = getPlatformBadge(platform);
+  element.textContent = badge.label;
+  element.className = badge.className;
+}
 
 export interface RepoVisibilityBadge {
   label: string;
@@ -63,8 +105,21 @@ export function getErrorPresentation(
   kind: InspectionErrorKind,
   _authType: AuthType,
   message = '',
+  platform: Platform = 'github',
 ): ErrorPresentation {
   if (kind === 'notFound' || kind === 'forbidden') {
+    if (platform !== 'github') {
+      const label = PLATFORM_LABELS[platform];
+      return {
+        title: `Private ${label} Repository or Not Found`,
+        message: `Repository not found or private. Add a ${label} personal access token in the Vault to inspect it.`,
+        actionLabel: 'Open Token Vault',
+        showAction: true,
+        showSamlNote: false,
+        actionTone: 'amber',
+      };
+    }
+
     return {
       title: 'Private Repository or Not Found',
       message: PRIVATE_REPO_MESSAGE,
@@ -76,6 +131,18 @@ export function getErrorPresentation(
   }
 
   if (kind === 'rateLimit') {
+    if (platform !== 'github') {
+      const label = PLATFORM_LABELS[platform];
+      return {
+        title: `${label} API Rate Limit Exceeded`,
+        message,
+        actionLabel: 'Open Token Vault',
+        showAction: true,
+        showSamlNote: false,
+        actionTone: 'indigo',
+      };
+    }
+
     return {
       title: 'API Rate Limit Exceeded',
       message,
