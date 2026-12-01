@@ -166,6 +166,7 @@ const homepageLink = document.getElementById('homepage-link') as HTMLAnchorEleme
 // Hero Metrics
 const heroSizeValue = document.getElementById('hero-size-value') as HTMLElement;
 const heroSizeRaw = document.getElementById('hero-size-raw') as HTMLElement;
+const heroSizeNote = document.getElementById('hero-size-note') as HTMLElement;
 const weightBadge = document.getElementById('weight-badge') as HTMLElement;
 const gaugeBar = document.getElementById('gauge-bar') as HTMLElement;
 
@@ -1336,11 +1337,23 @@ function renderDashboard(repo: RepoData): void {
 
   const formattedSize = formatRepoSize(repo.sizeRawKb);
   const hasSize = repo.sizeRawKb > 0;
+  const estimatedPrefix = repo.isEstimatedSourceSize ? '~ ' : '';
 
-  heroSizeValue.textContent = hasSize ? formattedSize.formattedString : '—';
+  heroSizeValue.textContent = hasSize ? `${estimatedPrefix}${formattedSize.formattedString}` : '—';
   heroSizeRaw.textContent = hasSize
     ? `(${formatNumber(repo.sizeRawKb)} KB raw)`
     : '(size requires an authenticated token)';
+
+  if (repo.sizeSource === 'languages') {
+    heroSizeNote.textContent = '(Calculated from source code languages)';
+    heroSizeNote.classList.remove('hidden');
+  } else if (repo.sizeSource === 'archive') {
+    heroSizeNote.textContent = '(Calculated from archive snapshot)';
+    heroSizeNote.classList.remove('hidden');
+  } else {
+    heroSizeNote.textContent = '';
+    heroSizeNote.classList.add('hidden');
+  }
 
   if (!hasSize) {
     weightBadge.textContent = 'Unknown ⚪ Weight';
@@ -1397,17 +1410,33 @@ function renderDashboard(repo: RepoData): void {
 
   // Render ZIP Snapshot direct download and estimate
   const zipSnapshot = estimateZipSnapshot(repo.sizeRawKb);
+  const actualZipSizeKb =
+    repo.zipSnapshotSizeKb && repo.zipSnapshotSizeKb > 0 ? repo.zipSnapshotSizeKb : null;
   const zipSizeDisplay = document.getElementById('zip-size-display');
   const zipSavingsBadge = document.getElementById('zip-savings-badge');
   const zipComparisonText = document.getElementById('zip-comparison-text');
   const downloadZipBtn = document.getElementById('download-zip-btn') as HTMLAnchorElement;
 
-  if (zipSizeDisplay) zipSizeDisplay.textContent = hasSize ? zipSnapshot.formattedZipSize : '—';
+  if (zipSizeDisplay) {
+    zipSizeDisplay.textContent = hasSize
+      ? actualZipSizeKb
+        ? formatRepoSize(actualZipSizeKb).formattedString
+        : zipSnapshot.formattedZipSize
+      : '—';
+  }
   if (zipSavingsBadge) {
     if (currentRepoIsPrivate) {
       zipSavingsBadge.textContent = 'Private repository — authorized access';
     } else if (!hasSize) {
       zipSavingsBadge.textContent = 'Estimate unavailable';
+    } else if (actualZipSizeKb) {
+      zipSavingsBadge.textContent =
+        repo.sizeSource === 'archive'
+          ? 'Archive snapshot measured'
+          : `${Math.min(
+              99,
+              Math.max(0, Math.round((1 - actualZipSizeKb / repo.sizeRawKb) * 100))
+            )}% lighter — no Git history`;
     } else {
       zipSavingsBadge.textContent = `${zipSnapshot.savingsPercentage}% lighter — no Git history`;
     }
@@ -1417,6 +1446,10 @@ function renderDashboard(repo: RepoData): void {
       zipComparisonText.textContent = 'Private repository — use your platform token to download this snapshot.';
     } else if (!hasSize) {
       zipComparisonText.textContent = 'Repository size is unavailable without an authenticated token.';
+    } else if (actualZipSizeKb) {
+      zipComparisonText.textContent = `Measured ZIP snapshot size: ${formatRepoSize(
+        actualZipSizeKb
+      ).formattedString}`;
     } else {
       zipComparisonText.textContent = zipSnapshot.comparisonText;
     }

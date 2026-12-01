@@ -1,6 +1,13 @@
 import { setStoredGitLabToken } from '../utils/auth';
 import { getEffectiveGitLabToken } from './tokens';
-import { PlatformApiError, type PlatformDriver, type RepoData } from './types';
+import {
+  PlatformApiError,
+  type PlatformDriver,
+  type RepoData,
+  type RepoSizeSource,
+} from './types';
+
+const BYTES_PER_LANGUAGE_PERCENT_ESTIMATE = 1024 * 1024;
 
 interface GitLabProject {
   id: number;
@@ -18,7 +25,7 @@ interface GitLabProject {
   open_issues_count: number;
   statistics?: {
     repository_size?: number;
-  };
+  } | null;
   namespace?: {
     full_path?: string;
     path?: string;
@@ -50,6 +57,48 @@ function getGitLabHeaders(token?: string | null): Record<string, string> {
   }
 
   return headers;
+}
+
+function buildGitLabArchiveUrl(
+  pathWithNamespace: string,
+  branch: string,
+  repo: string
+): string {
+  return `https://gitlab.com/${pathWithNamespace}/-/archive/${branch}/${repo}-${branch}.zip`;
+}
+
+function looksLikeLanguagePercentages(
+  languages: Record<string, number>,
+  total: number
+): boolean {
+  const values = Object.values(languages).filter((value) => Number.isFinite(value) && value > 0);
+  return (
+    values.length > 0 &&
+    Math.abs(total - 100) <= 5 &&
+    values.every((value) => value <= 100)
+  );
+}
+
+async function fetchArchiveSizeKb(
+  archiveUrl: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetch(archiveUrl, { method: 'HEAD', headers });
+    if (!response.ok) {
+      return null;
+    }
+
+    const contentLength = response.headers.get('content-length');
+    if (!contentLength) {
+      return null;
+    }
+
+    const bytes = Number(contentLength);
+    return Number.isFinite(bytes) && bytes > 0 ? bytes / 1024 : null;
+  } catch {
+    return null;
+  }
 }
 
 export class GitLabDriver implements PlatformDriver {
@@ -131,7 +180,30 @@ export class GitLabDriver implements PlatformDriver {
         // Keep the project's own count when statistics are unavailable.
       }
 
-      return normalizeGitLabProject(project, languages, openIssues, owner, repo);
+      const pathWithNamespace = project.path_with_namespace || target;
+      const repoName = project.path || repo;
+      const branch = project.default_branch || 'main';
+      const officialSizeBytes = project.statistics?.repository_size ?? 0;
+      const totalLanguageBytes = Object.values(languages).reduce(
+        (sum, bytes) => sum + (Number.isFinite(bytes) && bytes > 0 ? bytes : 0),
+        0
+      );
+      const archiveSizeKb =
+        officialSizeBytes <= 0 && totalLanguageBytes <= 0
+          ? await fetchArchiveSizeKb(
+              buildGitLabArchiveUrl(pathWithNamespace, branch, repoName),
+              headers
+            )
+          : null;
+
+      return normalizeGitLabProject(
+        project,
+        languages,
+        openIssues,
+        owner,
+        repo,
+        archiveSizeKb
+      );
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
@@ -151,13 +223,41 @@ function normalizeGitLabProject(
   languages: Record<string, number>,
   openIssues: number,
   fallbackOwner: string,
-  fallbackRepo: string
+  fallbackRepo: string,
+  archiveSizeKb: number | null
 ): RepoData {
   const pathWithNamespace = project.path_with_namespace || `${fallbackOwner}/${fallbackRepo}`;
   const owner = project.namespace?.full_path || fallbackOwner;
   const repo = project.path || fallbackRepo;
   const branch = project.default_branch || 'main';
   const repositorySizeBytes = project.statistics?.repository_size || 0;
+  const totalLanguageBytes = Object.values(languages).reduce(
+    (sum, bytes) => sum + (Number.isFinite(bytes) && bytes > 0 ? bytes : 0),
+    0
+  );
+
+  let sizeRawKb = repositorySizeBytes > 0 ? Math.round(repositorySizeBytes / 1024) : 0;
+  let sizeSource: RepoSizeSource | undefined =
+    repositorySizeBytes > 0 ? 'statistics' : undefined;
+  let isEstimatedSourceSize = false;
+
+  if (sizeRawKb <= 0 && totalLanguageBytes > 0) {
+    // Real GitLab language responses are percentages, while the task's
+    // fallback assumes byte counts. Treat a ~100 total as percentages and
+    // convert it into a conservative source-size estimate.
+    const estimatedBytes = looksLikeLanguagePercentages(languages, totalLanguageBytes)
+      ? totalLanguageBytes * BYTES_PER_LANGUAGE_PERCENT_ESTIMATE
+      : totalLanguageBytes;
+    sizeRawKb = Math.max(1, Math.round(estimatedBytes / 1024));
+    sizeSource = 'languages';
+    isEstimatedSourceSize = true;
+  }
+
+  if (sizeRawKb <= 0 && archiveSizeKb && archiveSizeKb > 0) {
+    sizeRawKb = Math.max(1, Math.round(archiveSizeKb));
+    sizeSource = 'archive';
+    isEstimatedSourceSize = true;
+  }
 
   return {
     platform: 'gitlab',
@@ -166,7 +266,10 @@ function normalizeGitLabProject(
     name: project.name || repo,
     description: project.description || '',
     isPrivate: project.visibility !== 'public',
-    sizeRawKb: Math.round(repositorySizeBytes / 1024),
+    sizeRawKb,
+    sizeSource,
+    isEstimatedSourceSize,
+    zipSnapshotSizeKb: archiveSizeKb && archiveSizeKb > 0 ? archiveSizeKb : undefined,
     stars: project.star_count || 0,
     forks: project.forks_count || 0,
     openIssues,
@@ -178,7 +281,7 @@ function normalizeGitLabProject(
     defaultBranch: branch,
     lastPushed: project.last_activity_at || '',
     languages,
-    zipDownloadUrl: `https://gitlab.com/${pathWithNamespace}/-/archive/${branch}/${repo}-${branch}.zip`,
+    zipDownloadUrl: buildGitLabArchiveUrl(pathWithNamespace, branch, repo),
     shallowCloneUrl: `https://gitlab.com/${pathWithNamespace}.git`,
     htmlUrl: project.web_url || `https://gitlab.com/${pathWithNamespace}`,
     avatarUrl: project.avatar_url || project.namespace?.avatar_url || '',

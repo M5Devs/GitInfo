@@ -1,5 +1,7 @@
 export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea';
 
+export type RepoSizeSource = 'statistics' | 'languages' | 'archive';
+
 export interface RepoData {
   platform: Platform;
   owner: string;
@@ -8,6 +10,9 @@ export interface RepoData {
   description: string;
   isPrivate: boolean;
   sizeRawKb: number;
+  sizeSource?: RepoSizeSource;
+  isEstimatedSourceSize?: boolean;
+  zipSnapshotSizeKb?: number;
   stars: number;
   forks: number;
   openIssues: number;

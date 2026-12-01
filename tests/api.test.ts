@@ -10,6 +10,8 @@ import {
   PAT_STORAGE_KEY,
 } from '../src/api/github';
 import { setStoredOAuthToken, getStoredOAuthToken, getUserSession } from '../src/utils/auth';
+import { GitLabDriver } from '../src/api/gitlab';
+import { formatRepoSize } from '../src/utils/formatters';
 import {
   getRepoVisibilityBadge,
   applyRepoVisibilityBadge,
@@ -440,5 +442,79 @@ describe('GitHub API Module', () => {
       expect(isSponsoring).toBe(false);
       expect(getStoredOAuthToken()).toBeNull();
     });
+  });
+});
+
+describe('GitLab size fallback', () => {
+  const project = {
+    id: 1,
+    name: 'demo',
+    path: 'demo',
+    path_with_namespace: 'group/demo',
+    description: 'Demo project',
+    visibility: 'public',
+    web_url: 'https://gitlab.com/group/demo',
+    avatar_url: null,
+    default_branch: 'main',
+    last_activity_at: '2026-01-01T00:00:00Z',
+    star_count: 10,
+    forks_count: 2,
+    open_issues_count: 3,
+    statistics: null,
+    namespace: { full_path: 'group' },
+    license: null,
+  };
+
+  beforeEach(() => {
+    vi.stubGlobal('fetch', vi.fn());
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it('sums language bytes when GitLab statistics are null', async () => {
+    const languages = {
+      TypeScript: 80 * 1024 * 1024,
+      JavaScript: 40 * 1024 * 1024,
+    };
+
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => project })
+      .mockResolvedValueOnce({ ok: true, json: async () => languages })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ statistics: { counts: { opened: 3 } } }),
+      });
+
+    const result = await new GitLabDriver().fetchRepo('group', 'demo');
+    const formatted = formatRepoSize(result.sizeRawKb);
+
+    expect(result.sizeRawKb).toBe(122880);
+    expect(result.sizeSource).toBe('languages');
+    expect(result.isEstimatedSourceSize).toBe(true);
+    expect(formatted.formattedString).toBe('120.00 MB');
+    expect(formatted.weightCategory).toBe('heavy');
+  });
+
+  it('falls back to the archive content length when languages are unavailable', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => project })
+      .mockResolvedValueOnce({ ok: true, json: async () => ({}) })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ statistics: { counts: { opened: 3 } } }),
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        headers: new Headers({ 'content-length': String(5 * 1024 * 1024) }),
+      });
+
+    const result = await new GitLabDriver().fetchRepo('group', 'demo');
+
+    expect(result.sizeRawKb).toBe(5120);
+    expect(result.zipSnapshotSizeKb).toBe(5120);
+    expect(result.sizeSource).toBe('archive');
+    expect(result.isEstimatedSourceSize).toBe(true);
   });
 });
