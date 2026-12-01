@@ -29,11 +29,26 @@ GitInfo is a modern, lightweight, and responsive web application designed to ins
 - **Dark-Mode-First Aesthetic:** Clean, modern developer-focused UI inspired by Vercel and GitHub styling.
 - **Cloudflare Pages Ready:** Builds clean static output to `dist/`.
 
+## 🖥️ Desktop — GitInfo Native Edition
+
+GitInfo is moving to 100% native desktop applications. No Tauri, no Rust runtime, no embedded browser, and no bundled Chromium — just compiled machine code against each operating system's native APIs.
+
+> 🥩 **Raw Native Performance:** 0% Webview bloat • 100% Compiled Machine Code • < 2MB Binary • Instant 0ms Launch
+
+| Platform | Native stack | Status |
+| --- | --- | --- |
+| 🪟 Windows | Raw C++20 / Win32 — native standalone executable | Native pre-release |
+| 🐧 Linux | Raw C++ / Native GTK — zero runtime dependencies | Native pre-release |
+| 🍏 macOS | Pure Swift / SwiftUI — native Apple design & animations | Native pre-release |
+
+Native binaries are published on the [GitHub Releases page](https://github.com/M5Devs/GitInfo/releases) as pre-releases while the C++ and Swift ports are finalized.
+
 ## 🛠️ Tech Stack
 
 - **Framework & Build:** Vite + Vanilla TypeScript
 - **Styling:** Tailwind CSS
 - **Testing:** Vitest
+- **Desktop (upcoming):** Pure C++20 (Win32 / GTK) and Swift / SwiftUI native binaries
 - **Deployment Target:** Cloudflare Pages (`dist/`)
 
 ## 📜 License

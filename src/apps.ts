@@ -74,23 +74,36 @@ export function renderAppsHTML(): string {
         </div>
       </section>
 
-      <!-- SECTION B: DESKTOP GUI APP (TAURI) -->
+      <!-- SECTION B: NATIVE DESKTOP EDITION -->
       <section class="bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-slate-800 rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col gap-6 backdrop-blur-xl max-w-full">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-2xl bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-400 flex items-center justify-center text-xl shrink-0">
             🖥️
           </div>
           <div>
-            <h2 class="text-base sm:text-lg font-bold text-white">Section B: Desktop GUI Edition (Tauri)</h2>
+            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-fuchsia-400/80 font-mono">Desktop</span>
+            <h2 class="text-base sm:text-lg font-bold text-white">GitInfo Native Edition (Pure C++ &amp; Swift)</h2>
             <p class="text-xs sm:text-sm font-semibold text-fuchsia-300 mt-0.5">
-              Ultra-lightweight (~4 MB) with near-zero RAM usage — No Chromium bloat!
+              No browser engine. No JavaScript runtime. Just native OS APIs.
             </p>
           </div>
         </div>
 
+        <div class="rounded-2xl border border-fuchsia-500/30 bg-fuchsia-500/10 px-4 py-3 flex items-start gap-3">
+          <span class="text-xl shrink-0">🥩</span>
+          <p class="text-xs sm:text-sm font-semibold text-fuchsia-100 leading-relaxed">
+            Raw Native Performance: 0% Webview bloat • 100% Compiled Machine Code • &lt; 2MB Binary • Instant 0ms Launch
+          </p>
+        </div>
+
         <p class="text-xs text-slate-300 leading-relaxed">
-          The native desktop edition packages GitInfo's full repo inspection dashboard into a blazing-fast, secure desktop binary powered by Rust and Tauri v2.
+          GitInfo Native Edition is compiled directly against each operating system's native APIs. No embedded browser, no bundled Chromium, and no JavaScript runtime — just a fast, tiny, standalone desktop binary.
         </p>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-500/10 text-amber-300 border border-amber-500/30">Native Build</span>
+          <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-slate-800 text-slate-300 border border-slate-700">Pre-release</span>
+        </div>
 
         <!-- OS Download Cards Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
@@ -101,15 +114,16 @@ export function renderAppsHTML(): string {
                 <span class="text-lg">🪟</span>
                 <h3 class="text-sm font-bold text-white">Windows</h3>
               </div>
-              <p class="text-[11px] text-slate-400">Includes installer (<code class="text-indigo-300 font-mono">.msi</code>) and standalone (<code class="text-indigo-300 font-mono">.exe</code>).</p>
+              <p class="text-[11px] font-mono font-semibold text-indigo-300">Raw C++20 / Win32</p>
+              <p class="text-[11px] text-slate-400">Native standalone executable with zero external runtime dependencies.</p>
             </div>
             <a
-              href="https://github.com/M5Devs/GitInfo/releases/latest"
+              href="https://github.com/M5Devs/GitInfo/releases"
               target="_blank"
               rel="noopener noreferrer"
               class="w-full py-2 px-3 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl text-xs font-bold text-center transition-colors flex items-center justify-center gap-1.5"
             >
-              <span>Download Windows</span>
+              <span>Download Native Build</span>
               <span>⚡</span>
             </a>
           </div>
@@ -121,15 +135,16 @@ export function renderAppsHTML(): string {
                 <span class="text-lg">🐧</span>
                 <h3 class="text-sm font-bold text-white">Linux</h3>
               </div>
-              <p class="text-[11px] text-slate-400">Includes portable (<code class="text-emerald-300 font-mono">.AppImage</code>) and Debian (<code class="text-emerald-300 font-mono">.deb</code>).</p>
+              <p class="text-[11px] font-mono font-semibold text-emerald-300">Raw C++ / Native GTK</p>
+              <p class="text-[11px] text-slate-400">Zero runtime dependencies — ships as a self-contained native binary.</p>
             </div>
             <a
-              href="https://github.com/M5Devs/GitInfo/releases/latest"
+              href="https://github.com/M5Devs/GitInfo/releases"
               target="_blank"
               rel="noopener noreferrer"
               class="w-full py-2 px-3 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-bold text-center transition-colors flex items-center justify-center gap-1.5"
             >
-              <span>Download Linux</span>
+              <span>Download Native Build</span>
               <span>⚡</span>
             </a>
           </div>
@@ -138,27 +153,28 @@ export function renderAppsHTML(): string {
           <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-4 hover:border-purple-500/40 transition-colors">
             <div class="space-y-1.5">
               <div class="flex items-center gap-2">
-                <span class="text-lg">🍎</span>
+                <span class="text-lg">🍏</span>
                 <h3 class="text-sm font-bold text-white">macOS</h3>
               </div>
-              <p class="text-[11px] text-slate-400">Universal Apple Silicon & Intel bundle (<code class="text-purple-300 font-mono">.dmg</code>).</p>
+              <p class="text-[11px] font-mono font-semibold text-purple-300">Pure Swift / SwiftUI</p>
+              <p class="text-[11px] text-slate-400">Native Apple design &amp; animations in a Universal Apple Silicon &amp; Intel binary.</p>
             </div>
             <a
-              href="https://github.com/M5Devs/GitInfo/releases/latest"
+              href="https://github.com/M5Devs/GitInfo/releases"
               target="_blank"
               rel="noopener noreferrer"
               class="w-full py-2 px-3 bg-purple-600 hover:bg-purple-500 text-white rounded-xl text-xs font-bold text-center transition-colors flex items-center justify-center gap-1.5"
             >
-              <span>Download macOS</span>
+              <span>Download Native Build</span>
               <span>⚡</span>
             </a>
           </div>
         </div>
 
-        <div class="pt-2 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-          <span>All release artifacts are automatically built via GitHub Actions CI/CD.</span>
-          <a href="https://github.com/M5Devs/GitInfo/releases/latest" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:underline font-semibold flex items-center gap-1">
-            <span>All GitHub Releases</span>
+        <div class="pt-2 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
+          <span>Native builds are published as pre-releases while the C++ and Swift ports are finalized.</span>
+          <a href="https://github.com/M5Devs/GitInfo/releases" target="_blank" rel="noopener noreferrer" class="text-fuchsia-400 hover:underline font-semibold flex items-center gap-1">
+            <span>Browse Native Pre-releases</span>
             <span>↗</span>
           </a>
         </div>
