@@ -236,6 +236,9 @@
           <p class="text-[11px] text-slate-400 leading-relaxed">
             Allows inspecting private repositories that your GitHub account has explicit access to. Tokens remain strictly client-side in your local browser.
           </p>
+          <p class="text-[11px] text-amber-200/70 leading-relaxed">
+            If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.
+          </p>
           <p class="text-[11px] text-slate-500 leading-relaxed">
             Manual PATs: use a classic token with the <code class="bg-slate-800 px-1 py-0.5 rounded text-indigo-300 font-mono">repo</code> scope, or a fine-grained token with <code class="bg-slate-800 px-1 py-0.5 rounded text-indigo-300 font-mono">Contents: Read</code> access.
           </p>
@@ -324,12 +327,15 @@
             <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
           </div>
           <div class="space-y-1">
-            <h3 id="error-title" class="text-base sm:text-lg font-bold text-slate-100">Repository Not Found</h3>
-            <p id="error-message" class="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">We couldn't fetch details for this repository.</p>
+            <h3 id="error-title" class="text-base sm:text-lg font-bold text-slate-100">Private Repository or Not Found</h3>
+            <p id="error-message" class="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).</p>
           </div>
           <button id="error-action-btn" type="button" class="hidden mt-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium rounded-xl transition-colors">
-            Add Personal Access Token
+            Sign In with Private Access (1-Click)
           </button>
+          <p id="error-saml-note" class="hidden text-[11px] text-amber-200/80 max-w-md mx-auto leading-relaxed">
+            If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.
+          </p>
         </section>
 
         <!-- Main Repository Dashboard Component -->

@@ -14,7 +14,9 @@ import {
   getRepoVisibilityBadge,
   applyRepoVisibilityBadge,
   getErrorPresentation,
-  REPOSITORY_NOT_FOUND_GUIDANCE,
+  PRIVATE_REPO_MESSAGE,
+  PRIVATE_REPO_ACTION_LABEL,
+  SAML_SSO_NOTE,
 } from '../src/utils/repoVisibility';
 
 describe('GitHub API Module', () => {
@@ -89,11 +91,75 @@ describe('GitHub API Module', () => {
     await expect(fetchRepoDetails('nonexistent', 'repo')).rejects.toMatchObject({
       status: 404,
       isNotFound: true,
+      isRateLimit: false,
     });
 
     const presentation = getErrorPresentation('notFound', 'guest');
-    expect(presentation.message).toBe(REPOSITORY_NOT_FOUND_GUIDANCE);
-    expect(presentation.actionLabel).toBe('Add Token with Private Access');
+    expect(presentation.title).toBe('Private Repository or Not Found');
+    expect(presentation.message).toBe(PRIVATE_REPO_MESSAGE);
+    expect(presentation.message).toBe(
+      'This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).'
+    );
+    expect(presentation.actionLabel).toBe(PRIVATE_REPO_ACTION_LABEL);
+    expect(presentation.actionLabel).toBe('Sign In with Private Access (1-Click)');
+    expect(presentation.showAction).toBe(true);
+    expect(presentation.showSamlNote).toBe(true);
+    expect(SAML_SSO_NOTE).toContain("'Grant'");
+  });
+
+  it('classifies 403 access forbidden as private, not rate limit', async () => {
+    const headers = new Headers();
+    headers.set('x-ratelimit-remaining', '42');
+
+    (fetch as any).mockResolvedValueOnce({
+      ok: false,
+      status: 403,
+      statusText: 'Forbidden',
+      headers,
+      json: async () => ({ message: 'Must have admin rights to Repository.' }),
+    });
+
+    await expect(fetchRepoDetails('EpicGames', 'UnrealEngine')).rejects.toMatchObject({
+      status: 403,
+      isForbidden: true,
+      isRateLimit: false,
+    });
+  });
+
+  it('classifies 403 as rate limit only when the API message says rate limit', async () => {
+    const headers = new Headers();
+    headers.set('x-ratelimit-remaining', '42');
+
+    (fetch as any).mockResolvedValueOnce({
+      ok: false,
+      status: 403,
+      statusText: 'Forbidden',
+      headers,
+      json: async () => ({ message: 'API rate limit exceeded for 203.0.113.1.' }),
+    });
+
+    await expect(fetchRepoDetails('facebook', 'react')).rejects.toMatchObject({
+      status: 403,
+      isRateLimit: true,
+    });
+  });
+
+  it('does not classify 429 without rate-limit evidence as rate limit', async () => {
+    const headers = new Headers();
+    headers.set('x-ratelimit-remaining', '42');
+
+    (fetch as any).mockResolvedValueOnce({
+      ok: false,
+      status: 429,
+      statusText: 'Too Many Requests',
+      headers,
+      json: async () => ({ message: 'Something else went wrong.' }),
+    });
+
+    await expect(fetchRepoDetails('facebook', 'react')).rejects.toMatchObject({
+      status: 429,
+      isRateLimit: false,
+    });
   });
 
   it('returns private: true and the private badge for authorized private repos', async () => {
@@ -155,11 +221,23 @@ describe('GitHub API Module', () => {
     expect(element.className).toContain('shadow-');
   });
 
-  it('uses the re-authorize action for authenticated 404s', () => {
-    const presentation = getErrorPresentation('notFound', 'oauth');
-    expect(presentation.actionLabel).toBe('Re-authorize with Private Scope');
-    expect(presentation.actionTone).toBe('amber');
+  it('offers the same 1-click OAuth action for 404 and 403 errors', () => {
+    for (const kind of ['notFound', 'forbidden'] as const) {
+      const presentation = getErrorPresentation(kind, 'pat');
+      expect(presentation.title).toBe('Private Repository or Not Found');
+      expect(presentation.actionLabel).toBe('Sign In with Private Access (1-Click)');
+      expect(presentation.actionTone).toBe('amber');
+      expect(presentation.showAction).toBe(true);
+      expect(presentation.showSamlNote).toBe(true);
+    }
+  });
+
+  it('offers OAuth sign-in for rate limit errors instead of a PAT prompt', () => {
+    const presentation = getErrorPresentation('rateLimit', 'guest', 'Rate limit reached.');
+    expect(presentation.actionLabel).toBe('Sign In with GitHub (5,000 req/hr)');
+    expect(presentation.actionTone).toBe('indigo');
     expect(presentation.showAction).toBe(true);
+    expect(presentation.showSamlNote).toBe(false);
   });
 
   describe('detectPrivateRepoScope', () => {
@@ -222,6 +300,7 @@ describe('GitHub API Module', () => {
       status: 403,
       statusText: 'Forbidden',
       headers,
+      json: async () => ({ message: 'API rate limit exceeded' }),
     });
 
     try {

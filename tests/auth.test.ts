@@ -17,6 +17,7 @@ import {
   getPrivateRepoAccessEnabled,
   setPrivateRepoAccessEnabled,
   buildGitHubOAuthUrl,
+  initiatePrivateOAuth,
   OAUTH_SCOPE_STANDARD,
   OAUTH_SCOPE_PRIVATE,
   OAUTH_RETURN_URL_KEY,
@@ -117,7 +118,26 @@ describe('Auth Utility Module', () => {
 
     const withPrivate = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', true));
     expect(withPrivate.searchParams.get('scope')).toBe(OAUTH_SCOPE_PRIVATE);
-    expect(withPrivate.searchParams.get('scope')).toBe('read:user,repo');
+    expect(withPrivate.searchParams.get('scope')).toBe('repo,read:user');
+  });
+
+  it('initiatePrivateOAuth requests repo scope and preserves the return URL', () => {
+    const originalLocation = window.location;
+    delete (window as any).location;
+    (window as any).location = {
+      origin: 'http://localhost',
+      pathname: '/',
+      search: '?repo=EpicGames/UnrealEngine',
+      href: '',
+    };
+
+    initiatePrivateOAuth('client123');
+
+    expect((window as any).location.href).toContain('scope=repo%2Cread%3Auser');
+    expect(getPrivateRepoAccessEnabled()).toBe(true);
+    expect(sessionStorage.getItem(OAUTH_RETURN_URL_KEY)).toBe('/?repo=EpicGames/UnrealEngine');
+
+    (window as any).location = originalLocation;
   });
 
   it('clears all credentials and verifications on signOut', () => {
@@ -185,7 +205,7 @@ describe('Auth Utility Module', () => {
     (fetch as any)
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ access_token: 'gho_private', scope: 'read:user,repo' }),
+        json: async () => ({ access_token: 'gho_private', scope: 'repo,read:user' }),
       })
       .mockResolvedValueOnce({
         ok: true,
@@ -242,7 +262,7 @@ describe('Auth Utility Module', () => {
     (fetch as any)
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ access_token: 'gho_return', scope: 'read:user,repo' }),
+        json: async () => ({ access_token: 'gho_return', scope: 'repo,read:user' }),
       })
       .mockResolvedValueOnce({
         ok: true,

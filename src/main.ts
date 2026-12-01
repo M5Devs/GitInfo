@@ -28,6 +28,7 @@ import {
   setPrivateRepoAccessEnabled,
   signOut,
   initiateGitHubOAuth,
+  initiatePrivateOAuth,
   handleOAuthCallback,
 } from './utils/auth';
 import {
@@ -97,6 +98,7 @@ const errorCard = document.getElementById('error-card') as HTMLElement;
 const errorTitle = document.getElementById('error-title') as HTMLElement;
 const errorMessage = document.getElementById('error-message') as HTMLElement;
 const errorActionBtn = document.getElementById('error-action-btn') as HTMLButtonElement;
+const errorSamlNote = document.getElementById('error-saml-note') as HTMLElement;
 const enablePrivateScopeBtn = document.getElementById('enable-private-scope-btn') as HTMLButtonElement;
 const privateAccessStatus = document.getElementById('private-access-status') as HTMLElement;
 const repoDashboard = document.getElementById('repo-dashboard') as HTMLElement;
@@ -850,13 +852,14 @@ function setupEventListeners(): void {
   });
 
   errorActionBtn.addEventListener('click', () => {
-    if (lastErrorKind === 'notFound' && getAuthType() === 'oauth') {
-      initiateGitHubOAuth(undefined, true);
+    if (lastErrorKind === 'rateLimit') {
+      initiateGitHubOAuth();
       return;
     }
 
-    patModal.classList.remove('hidden');
-    patInput.focus();
+    if (lastErrorKind === 'notFound' || lastErrorKind === 'forbidden') {
+      initiatePrivateOAuth();
+    }
   });
 }
 
@@ -879,11 +882,13 @@ async function inspectRepo(owner: string, repo: string): Promise<void> {
     refreshRateLimitData();
   } catch (err: any) {
     if (err instanceof GitHubApiError) {
-      const kind: InspectionErrorKind = err.isNotFound
-        ? 'notFound'
-        : err.isRateLimit
-          ? 'rateLimit'
-          : 'generic';
+      const kind: InspectionErrorKind = err.isRateLimit
+        ? 'rateLimit'
+        : err.isNotFound
+          ? 'notFound'
+          : err.isForbidden
+            ? 'forbidden'
+            : 'generic';
       showError(err.message, kind);
     } else {
       showError('An unexpected error occurred. Please try again.', 'generic');
@@ -921,6 +926,12 @@ function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
     errorActionBtn.classList.remove('hidden');
   } else {
     errorActionBtn.classList.add('hidden');
+  }
+
+  if (presentation.showSamlNote) {
+    errorSamlNote.classList.remove('hidden');
+  } else {
+    errorSamlNote.classList.add('hidden');
   }
 
   errorCard.classList.remove('hidden');

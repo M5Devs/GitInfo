@@ -19,7 +19,7 @@ export const PRIVATE_REPO_ACCESS_KEY = 'gitinfo_private_repo_access';
 export const OAUTH_RETURN_URL_KEY = 'gitinfo_oauth_return_url';
 
 export const OAUTH_SCOPE_STANDARD = 'read:user';
-export const OAUTH_SCOPE_PRIVATE = 'read:user,repo';
+export const OAUTH_SCOPE_PRIVATE = 'repo,read:user';
 
 // Default Client ID for GitHub OAuth app if not set in Vite env
 export const GITHUB_CLIENT_ID = import.meta.env.VITE_GITHUB_CLIENT_ID || 'Ov23liGitInfoDefault';
@@ -282,6 +282,14 @@ export function initiateGitHubOAuth(
 
   const redirectUri = window.location.origin + window.location.pathname;
   window.location.href = buildGitHubOAuthUrl(clientId, redirectUri, privateRepoAccess);
+}
+
+/**
+ * Starts the one-click OAuth upgrade for private repository access.
+ * The pre-redirect URL is stored so the callback can re-inspect the same repo.
+ */
+export function initiatePrivateOAuth(clientId = GITHUB_CLIENT_ID): void {
+  initiateGitHubOAuth(clientId, true);
 }
 
 function restoreOAuthReturnUrl(): void {

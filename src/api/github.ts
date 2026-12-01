@@ -52,13 +52,15 @@ export class GitHubApiError extends Error {
   status: number;
   isRateLimit: boolean;
   isNotFound: boolean;
+  isForbidden: boolean;
 
-  constructor(message: string, status: number) {
+  constructor(message: string, status: number, options: { isRateLimit?: boolean } = {}) {
     super(message);
     this.name = 'GitHubApiError';
     this.status = status;
-    this.isRateLimit = status === 403 || status === 429;
+    this.isRateLimit = options.isRateLimit === true;
     this.isNotFound = status === 404;
+    this.isForbidden = status === 403;
   }
 }
 
@@ -150,19 +152,36 @@ export async function fetchRepoDetails(owner: string, repo: string, customPat?: 
           `Repository "${owner}/${repo}" was not found or is private.`,
           404
         );
-      } else if (repoRes.status === 403) {
+      } else if (repoRes.status === 403 || repoRes.status === 429) {
         const rateLimitRemaining = repoRes.headers.get('x-ratelimit-remaining');
-        if (rateLimitRemaining === '0') {
+        let apiMessage = '';
+        try {
+          const body = await repoRes.json();
+          apiMessage = typeof body?.message === 'string' ? body.message : '';
+        } catch {
+          // Body may be empty or unparseable
+        }
+
+        const isRateLimit = rateLimitRemaining === '0' || /rate limit/i.test(apiMessage);
+        if (isRateLimit) {
           throw new GitHubApiError(
-            'GitHub API rate limit exceeded. Please add a Personal Access Token (PAT) or sign in with GitHub to continue.',
-            403
+            'GitHub API rate limit exceeded. Please sign in with GitHub to continue.',
+            repoRes.status,
+            { isRateLimit: true }
           );
-        } else {
+        }
+
+        if (repoRes.status === 403) {
           throw new GitHubApiError(
-            'Access forbidden. If this repository is private, a valid token is required.',
+            'This repository is private or requires explicit organization access.',
             403
           );
         }
+
+        throw new GitHubApiError(
+          `GitHub API error (${repoRes.status}): ${repoRes.statusText}`,
+          repoRes.status
+        );
       } else {
         throw new GitHubApiError(
           `GitHub API error (${repoRes.status}): ${repoRes.statusText}`,

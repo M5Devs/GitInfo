@@ -1,5 +1,5 @@
 export type AuthType = 'oauth' | 'pat' | 'guest';
-export type InspectionErrorKind = 'notFound' | 'rateLimit' | 'generic';
+export type InspectionErrorKind = 'notFound' | 'forbidden' | 'rateLimit' | 'generic';
 
 const VISIBILITY_BASE = 'inline-flex items-center px-2 py-0.5 rounded-full text-[10px] w-fit mt-1';
 
@@ -32,13 +32,19 @@ export function applyRepoVisibilityBadge(element: HTMLElement | null, isPrivate:
   element.className = badge.className;
 }
 
-export const REPOSITORY_NOT_FOUND_GUIDANCE =
-  'Repository not found or private. If this is a private/organization repository (like EpicGames/UnrealEngine), ensure you are signed in with an authorized account and have granted private repo permissions.';
+export const PRIVATE_REPO_MESSAGE =
+  'This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).';
 
-export function getNotFoundActionLabel(authType: AuthType): string {
-  return authType === 'oauth'
-    ? 'Re-authorize with Private Scope'
-    : 'Add Token with Private Access';
+export const PRIVATE_REPO_ACTION_LABEL = 'Sign In with Private Access (1-Click)';
+
+export const SAML_SSO_NOTE =
+  "If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.";
+
+/** @deprecated Use PRIVATE_REPO_MESSAGE. */
+export const REPOSITORY_NOT_FOUND_GUIDANCE = PRIVATE_REPO_MESSAGE;
+
+export function getNotFoundActionLabel(_authType: AuthType): string {
+  return PRIVATE_REPO_ACTION_LABEL;
 }
 
 export interface ErrorPresentation {
@@ -46,20 +52,22 @@ export interface ErrorPresentation {
   message: string;
   actionLabel: string;
   showAction: boolean;
+  showSamlNote: boolean;
   actionTone: 'amber' | 'indigo';
 }
 
 export function getErrorPresentation(
   kind: InspectionErrorKind,
-  authType: AuthType,
+  _authType: AuthType,
   message = '',
 ): ErrorPresentation {
-  if (kind === 'notFound') {
+  if (kind === 'notFound' || kind === 'forbidden') {
     return {
-      title: 'Repository Not Found or Private',
-      message: REPOSITORY_NOT_FOUND_GUIDANCE,
-      actionLabel: getNotFoundActionLabel(authType),
+      title: 'Private Repository or Not Found',
+      message: PRIVATE_REPO_MESSAGE,
+      actionLabel: PRIVATE_REPO_ACTION_LABEL,
       showAction: true,
+      showSamlNote: true,
       actionTone: 'amber',
     };
   }
@@ -68,8 +76,9 @@ export function getErrorPresentation(
     return {
       title: 'API Rate Limit Exceeded',
       message,
-      actionLabel: 'Add Personal Access Token',
+      actionLabel: 'Sign In with GitHub (5,000 req/hr)',
       showAction: true,
+      showSamlNote: false,
       actionTone: 'indigo',
     };
   }
@@ -79,6 +88,7 @@ export function getErrorPresentation(
     message,
     actionLabel: '',
     showAction: false,
+    showSamlNote: false,
     actionTone: 'indigo',
   };
 }
