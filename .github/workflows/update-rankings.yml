@@ -20,14 +20,12 @@ jobs:
         with:
           node-version: 20
 
-      - name: Fetch Latest GitHub Rankings
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/fetch-rankings.js
+      - name: Sync Modular Rankings
+        run: node scripts/sync-rankings.js
 
       - name: Commit and Push Updated Rankings
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/data/rankings.json
+          git add public/data/rankings
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update rankings data [automated]" && git push)

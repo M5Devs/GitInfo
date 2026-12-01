@@ -1,183 +1,263 @@
-import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import {
-  FALLBACK_RANKINGS,
-  SUPPORTED_LANGUAGES,
-  filterRankings,
-  sortRankings,
+  DEFAULT_CATEGORY,
+  RANKING_CATEGORIES,
+  resolveCategorySlug,
+  getCategoryMeta,
+  getRankingsUrl,
+  updateDocumentTitle,
+  fetchCategoryRankings,
   renderExploreHTML,
+  renderRankingRows,
   initExploreEvents,
-  fetchRankingsData,
 } from '../src/explore';
 
-describe('Explore Page - Rankings Engine Logic', () => {
-  it('contains valid FALLBACK_RANKINGS with all required properties', () => {
-    expect(FALLBACK_RANKINGS.length).toBeGreaterThan(5);
-    FALLBACK_RANKINGS.forEach((repo) => {
-      expect(repo).toHaveProperty('id');
-      expect(repo).toHaveProperty('name');
-      expect(repo).toHaveProperty('full_name');
-      expect(repo.owner).toHaveProperty('login');
-      expect(repo.owner).toHaveProperty('avatar_url');
-      expect(repo).toHaveProperty('stargazers_count');
-      expect(repo).toHaveProperty('forks_count');
-      expect(repo).toHaveProperty('language');
-      expect(repo).toHaveProperty('size');
-      expect(repo).toHaveProperty('sizeFormatted');
-      expect(repo).toHaveProperty('weightCategory');
-      expect(repo).toHaveProperty('weightLabel');
-    });
+const samplePayload = {
+  category: 'actionscript',
+  label: 'ActionScript',
+  title: 'Top 100 ActionScript Repositories',
+  source: 'https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md',
+  lastUpdated: '2026-12-01T00:00:00.000Z',
+  repos: [
+    {
+      rank: 1,
+      name: 'VVVVVV',
+      full_name: 'TerryCavanagh/VVVVVV',
+      owner: 'TerryCavanagh',
+      avatar_url: 'https://github.com/TerryCavanagh.png?size=80',
+      html_url: 'https://github.com/TerryCavanagh/VVVVVV',
+      stars: 8063,
+      forks: 608,
+      language: 'ActionScript',
+      description: 'The source code to VVVVVV!',
+    },
+    {
+      rank: 2,
+      name: 'flashlib',
+      full_name: 'flashlib/flashlib',
+      owner: 'flashlib',
+      avatar_url: 'https://github.com/flashlib.png?size=80',
+      html_url: 'https://github.com/flashlib/flashlib',
+      stars: 1200,
+      forks: 90,
+      language: 'ActionScript',
+      description: 'A tiny <b>library</b> & toolkit',
+    },
+  ],
+};
+
+function mockFetchSuccess(payload: unknown = samplePayload) {
+  const fetchMock = vi.fn().mockResolvedValue({ ok: true, json: async () => payload });
+  vi.stubGlobal('fetch', fetchMock);
+  return fetchMock;
+}
+
+describe('Explore Rankings Engine - Categories', () => {
+  it('registers every required category with a unique slug', () => {
+    const slugs = RANKING_CATEGORIES.map((entry) => entry.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+
+    [
+      'top-100-stars',
+      'top-100-forks',
+      'typescript',
+      'javascript',
+      'python',
+      'rust',
+      'go',
+      'c',
+      'cpp',
+      'csharp',
+      'dart',
+      'actionscript',
+      'html',
+      'css',
+      'php',
+      'swift',
+      'kotlin',
+      'ruby',
+      'shell',
+    ].forEach((slug) => expect(slugs).toContain(slug));
   });
 
-  describe('filterRankings', () => {
-    it('returns all repos when language is "All" or empty', () => {
-      expect(filterRankings(FALLBACK_RANKINGS, 'All')).toHaveLength(FALLBACK_RANKINGS.length);
-      expect(filterRankings(FALLBACK_RANKINGS, '')).toHaveLength(FALLBACK_RANKINGS.length);
-    });
-
-    it('filters repos by specific languages correctly', () => {
-      const tsRepos = filterRankings(FALLBACK_RANKINGS, 'TypeScript');
-      expect(tsRepos.length).toBeGreaterThan(0);
-      tsRepos.forEach((repo) => {
-        expect(repo.language.toLowerCase()).toBe('typescript');
-      });
-
-      const rustRepos = filterRankings(FALLBACK_RANKINGS, 'Rust');
-      expect(rustRepos.length).toBeGreaterThan(0);
-      rustRepos.forEach((repo) => {
-        expect(repo.language.toLowerCase()).toBe('rust');
-      });
-
-      const cppRepos = filterRankings(FALLBACK_RANKINGS, 'C++');
-      expect(cppRepos.length).toBeGreaterThan(0);
-      cppRepos.forEach((repo) => {
-        expect(repo.language.toLowerCase()).toBe('c++');
-      });
-    });
-
-    it('handles case insensitivity when filtering', () => {
-      const pyReposLower = filterRankings(FALLBACK_RANKINGS, 'python');
-      const pyReposMixed = filterRankings(FALLBACK_RANKINGS, 'PyThOn');
-      expect(pyReposLower.length).toBe(pyReposMixed.length);
-      expect(pyReposLower.length).toBeGreaterThan(0);
-    });
+  it('defaults to the top-100-stars category', () => {
+    expect(DEFAULT_CATEGORY).toBe('top-100-stars');
+    expect(resolveCategorySlug()).toBe(DEFAULT_CATEGORY);
+    expect(resolveCategorySlug('')).toBe(DEFAULT_CATEGORY);
+    expect(resolveCategorySlug('ActionScript')).toBe('actionscript');
   });
 
-  describe('sortRankings', () => {
-    it('sorts repositories descending by stars', () => {
-      const sorted = sortRankings(FALLBACK_RANKINGS, 'stars');
-      for (let i = 0; i < sorted.length - 1; i++) {
-        expect(sorted[i].stargazers_count).toBeGreaterThanOrEqual(sorted[i + 1].stargazers_count);
-      }
-    });
-
-    it('sorts repositories descending by forks', () => {
-      const sorted = sortRankings(FALLBACK_RANKINGS, 'forks');
-      for (let i = 0; i < sorted.length - 1; i++) {
-        expect(sorted[i].forks_count).toBeGreaterThanOrEqual(sorted[i + 1].forks_count);
-      }
-    });
-
-    it('sorts repositories descending by size (heaviest to lightest)', () => {
-      const sorted = sortRankings(FALLBACK_RANKINGS, 'size');
-      for (let i = 0; i < sorted.length - 1; i++) {
-        expect(sorted[i].size).toBeGreaterThanOrEqual(sorted[i + 1].size);
-      }
-      expect(sorted[0].full_name).toBe('chromium/chromium');
-    });
+  it('builds human friendly titles for known and unknown categories', () => {
+    expect(getCategoryMeta('actionscript').title).toBe('Top 100 ActionScript Repositories');
+    expect(getCategoryMeta('cpp').title).toBe('Top 100 C++ Repositories');
+    expect(getCategoryMeta('top-100-forks').title).toBe('Top 100 Forked Repositories');
+    expect(getCategoryMeta('elm').title).toBe('Top 100 Elm Repositories');
   });
 
-  describe('fetchRankingsData', () => {
-    it('falls back to FALLBACK_RANKINGS when fetch fails', async () => {
-      vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('Network error')));
-      const data = await fetchRankingsData();
-      expect(data).toEqual(FALLBACK_RANKINGS);
-      vi.unstubAllGlobals();
-    });
-
-    it('returns parsed rankings from rankings.json when fetch succeeds', async () => {
-      const mockData = {
-        lastUpdated: '2025-01-01T00:00:00.000Z',
-        repos: [
-          {
-            id: 99,
-            name: 'test-repo',
-            full_name: 'test/test-repo',
-            owner: { login: 'test', avatar_url: 'https://example.com/avatar.png', html_url: 'https://github.com/test' },
-            html_url: 'https://github.com/test/test-repo',
-            description: 'A test repo',
-            stargazers_count: 5000,
-            forks_count: 500,
-            language: 'TypeScript',
-            size: 1024,
-            sizeFormatted: '1.00 MB',
-            weightCategory: 'light',
-            weightLabel: 'Light 🟢',
-          },
-        ],
-      };
-
-      vi.stubGlobal(
-        'fetch',
-        vi.fn().mockResolvedValue({
-          ok: true,
-          json: async () => mockData,
-        })
-      );
-
-      const data = await fetchRankingsData();
-      expect(data).toHaveLength(1);
-      expect(data[0].full_name).toBe('test/test-repo');
-      vi.unstubAllGlobals();
-    });
+  it('points each category at its own JSON file', () => {
+    expect(getRankingsUrl('TypeScript')).toContain('/data/rankings/typescript.json');
+    expect(getRankingsUrl('top-100-forks')).toContain('/data/rankings/top-100-forks.json');
   });
 });
 
-describe('Explore Page - UI & DOM Rendering', () => {
+describe('Explore Rankings Engine - Data loading', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it('fetches only the requested category file', async () => {
+    const fetchMock = mockFetchSuccess();
+
+    const data = await fetchCategoryRankings('actionscript');
+
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(String(fetchMock.mock.calls[0][0])).toContain('/data/rankings/actionscript.json');
+    expect(data?.repos).toHaveLength(2);
+    expect(data?.repos[0].full_name).toBe('TerryCavanagh/VVVVVV');
+    expect(data?.repos[0].stars).toBe(8063);
+    expect(data?.label).toBe('ActionScript');
+  });
+
+  it('normalizes legacy GitHub API shaped repositories', async () => {
+    mockFetchSuccess({
+      repos: [
+        {
+          name: 'react',
+          full_name: 'facebook/react',
+          owner: { login: 'facebook', avatar_url: 'https://example.com/facebook.png' },
+          html_url: 'https://github.com/facebook/react',
+          description: 'UI library',
+          stargazers_count: 232000,
+          forks_count: 46800,
+          language: 'JavaScript',
+        },
+      ],
+    });
+
+    const data = await fetchCategoryRankings('javascript');
+    expect(data?.repos[0]).toMatchObject({
+      rank: 1,
+      owner: 'facebook',
+      avatar_url: 'https://example.com/facebook.png',
+      stars: 232000,
+      forks: 46800,
+    });
+  });
+
+  it('returns null when the category file is missing or the request fails', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
+    expect(await fetchCategoryRankings('missing')).toBeNull();
+
+    vi.stubGlobal('fetch', vi.fn().mockRejectedValue(new Error('network down')));
+    expect(await fetchCategoryRankings('rust')).toBeNull();
+  });
+});
+
+describe('Explore Rankings Engine - Rendering', () => {
+  beforeEach(() => {
+    document.title = 'GitInfo — Repository Size & Metrics Inspector';
+  });
+
+  it('updates the document title per category', () => {
+    updateDocumentTitle('actionscript');
+    expect(document.title).toBe('Top 100 ActionScript Repositories — GitInfo');
+
+    updateDocumentTitle('top-100-forks');
+    expect(document.title).toBe('Top 100 Forked Repositories — GitInfo');
+  });
+
+  it('renders a chip for every category and marks the active one', () => {
+    const container = document.createElement('div');
+    container.innerHTML = renderExploreHTML('rust');
+
+    const chips = container.querySelectorAll('.category-chip');
+    expect(chips).toHaveLength(RANKING_CATEGORIES.length);
+
+    const active = container.querySelector('[data-category="rust"]');
+    expect(active?.getAttribute('aria-current')).toBe('page');
+    expect(active?.getAttribute('href')).toBe('/explore/rust');
+    expect(container.textContent).toContain('Top 100 Rust Repositories');
+  });
+
+  it('renders the ranking table columns and loading spinner', () => {
+    const container = document.createElement('div');
+    container.innerHTML = renderExploreHTML(DEFAULT_CATEGORY);
+
+    const headers = Array.from(container.querySelectorAll('th')).map((th) =>
+      th.textContent?.trim(),
+    );
+    expect(headers).toEqual(['Rank', 'Repository', 'Stars', 'Forks', 'Inspect']);
+    expect(container.querySelector('.rankings-spinner')).not.toBeNull();
+  });
+
+  it('renders rows with rank, avatar, stars, forks and inspect link', () => {
+    const html = renderRankingRows(samplePayload.repos);
+    const container = document.createElement('div');
+    container.innerHTML = `<table><tbody>${html}</tbody></table>`;
+
+    const rows = container.querySelectorAll('.ranking-row');
+    expect(rows).toHaveLength(2);
+    expect(rows[0].textContent).toContain('#1');
+    expect(rows[0].textContent).toContain('TerryCavanagh/VVVVVV');
+    expect(rows[0].querySelector('img')?.getAttribute('src')).toContain('TerryCavanagh.png');
+    expect(rows[0].textContent).toContain('8,063');
+
+    const inspect = rows[0].querySelector('.inspect-repo-btn') as HTMLAnchorElement;
+    expect(inspect.getAttribute('href')).toBe('/?repo=TerryCavanagh%2FVVVVVV');
+  });
+
+  it('escapes untrusted repository descriptions', () => {
+    const html = renderRankingRows(samplePayload.repos);
+    expect(html).toContain('&lt;b&gt;library&lt;/b&gt; &amp; toolkit');
+    expect(html).not.toContain('<b>library</b>');
+  });
+});
+
+describe('Explore Rankings Engine - Interaction', () => {
   let container: HTMLElement;
 
   beforeEach(() => {
     container = document.createElement('div');
-    container.innerHTML = renderExploreHTML();
+    container.innerHTML = renderExploreHTML('actionscript');
+    window.history.replaceState({}, '', '/explore/actionscript');
   });
 
-  it('renders language filter pills for all supported languages', () => {
-    SUPPORTED_LANGUAGES.forEach((lang) => {
-      const pill = container.querySelector(`[data-lang="${lang}"]`);
-      expect(pill).not.toBeNull();
-    });
+  afterEach(() => {
+    vi.unstubAllGlobals();
   });
 
-  it('renders sort control buttons for stars, forks, and size', () => {
-    expect(container.querySelector('[data-sort="stars"]')).not.toBeNull();
-    expect(container.querySelector('[data-sort="forks"]')).not.toBeNull();
-    expect(container.querySelector('[data-sort="size"]')).not.toBeNull();
+  it('loads the category data and renders the ranking table', async () => {
+    mockFetchSuccess();
+
+    await initExploreEvents(container, 'actionscript');
+
+    const rows = container.querySelectorAll('.ranking-row');
+    expect(rows).toHaveLength(2);
+    expect(container.querySelector('#rankings-count-label')?.textContent).toContain(
+      'Showing 2 repositories',
+    );
+    expect(container.textContent).toContain('TerryCavanagh/VVVVVV');
+    expect(document.title).toBe('Top 100 ActionScript Repositories — GitInfo');
   });
 
-  it('initializes explore events and renders ranking cards', async () => {
-    initExploreEvents(container);
+  it('navigates to the inspector when Inspect is clicked', async () => {
+    mockFetchSuccess();
+    await initExploreEvents(container, 'actionscript');
 
-    const cards = container.querySelectorAll('.ranking-card');
-    expect(cards.length).toBeGreaterThan(0);
+    const inspect = container.querySelector('.inspect-repo-btn') as HTMLAnchorElement;
+    inspect.click();
 
-    // Test language pill click
-    const rustPill = container.querySelector('[data-lang="Rust"]') as HTMLButtonElement;
-    expect(rustPill).not.toBeNull();
-    rustPill.click();
+    expect(window.location.pathname).toBe('/');
+    expect(window.location.search).toBe('?repo=TerryCavanagh%2FVVVVVV');
+  });
 
-    const filteredCards = container.querySelectorAll('.ranking-card');
-    expect(filteredCards.length).toBeGreaterThan(0);
-    expect(container.textContent).toContain('Rust');
+  it('shows an empty state when the category file cannot be loaded', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
 
-    // Reset back to All
-    const allPill = container.querySelector('[data-lang="All"]') as HTMLButtonElement;
-    expect(allPill).not.toBeNull();
-    allPill.click();
+    await initExploreEvents(container, 'actionscript');
 
-    // Test size sort
-    const sizeSortBtn = container.querySelector('[data-sort="size"]') as HTMLButtonElement;
-    expect(sizeSortBtn).not.toBeNull();
-    sizeSortBtn.click();
-
-    expect(container.textContent).toContain('chromium/chromium');
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
+    expect(container.textContent).toContain('Unable to load ActionScript rankings.');
+    expect(container.textContent).toContain('node scripts/sync-rankings.js');
   });
 });

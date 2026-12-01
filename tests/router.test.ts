@@ -40,6 +40,24 @@ describe("SPA Router Module", () => {
     expect(normalizePath("/unknown")).toBe("/");
   });
 
+  it("normalizes dynamic explore category paths", () => {
+    expect(normalizePath("/explore/typescript")).toBe("/explore/typescript");
+    expect(normalizePath("/explore/TypeScript")).toBe("/explore/typescript");
+    expect(normalizePath("/explore/actionscript/")).toBe("/explore/actionscript");
+    expect(normalizePath("/explore/top-100-forks")).toBe("/explore/top-100-forks");
+    expect(normalizePath("/explore/not_a_slug")).toBe("/");
+  });
+
+  it("exposes the explore category on the route state", () => {
+    window.history.replaceState({}, "", "/explore/rust");
+    const route = getCurrentRoute();
+    expect(route.path).toBe("/explore/rust");
+    expect(route.category).toBe("rust");
+
+    window.history.replaceState({}, "", "/explore");
+    expect(getCurrentRoute().category).toBeUndefined();
+  });
+
   it("gets current route and query params", () => {
     window.history.replaceState({}, "", "/compare?a=facebook/react&b=vuejs/core");
     const route = getCurrentRoute();
@@ -69,6 +87,13 @@ describe("SPA Router Module", () => {
 
     expect(compareLink?.classList.contains("bg-indigo-600/20")).toBe(true);
     expect(inspectLink?.classList.contains("bg-indigo-600/20")).toBe(false);
+  });
+
+  it("keeps the Explore nav link active on category subpaths", () => {
+    updateActiveNavLinks("/explore/actionscript");
+
+    const exploreLink = document.querySelector('[data-nav-link="/explore"]');
+    expect(exploreLink?.classList.contains("bg-indigo-600/20")).toBe(true);
   });
 
   it("intercepts clicks on data-nav-link links", () => {

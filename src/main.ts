@@ -29,9 +29,9 @@ import {
 } from './utils/auth';
 import { getPricingTiers } from './utils/pricing';
 import { calculateFuelGauge } from './utils/rateLimit';
-import { initRouter, navigateTo, RouteState } from './router';
+import { initRouter, navigateTo, RouteState, isExplorePath } from './router';
 import { renderCompareHTML, executeComparison } from './compare';
-import { renderExploreHTML, initExploreEvents } from './explore';
+import { renderExploreHTML, initExploreEvents, DEFAULT_CATEGORY } from './explore';
 import { renderAppsHTML, initAppsEvents } from './apps';
 
 // DOM Element References
@@ -203,6 +203,11 @@ async function init(): Promise<void> {
 }
 
 function handleRouteChanged(route: RouteState): void {
+  const isExploreRoute = isExplorePath(route.path);
+  if (!isExploreRoute) {
+    document.title = 'GitInfo — Repository Size & Metrics Inspector';
+  }
+
   // Hide all view containers
   inspectView.classList.add('hidden');
   inspectView.classList.remove('flex');
@@ -232,16 +237,17 @@ function handleRouteChanged(route: RouteState): void {
     if (valA && valB) {
       executeComparison(valA, valB);
     }
-  } else if (route.path === '/explore') {
+  } else if (isExploreRoute) {
     exploreView.classList.remove('hidden');
     exploreView.classList.add('flex');
 
-    exploreView.innerHTML = renderExploreHTML();
-    initExploreEvents(exploreView);
-    } else if (route.path === "/apps") {
+    const category = route.category || DEFAULT_CATEGORY;
+    exploreView.innerHTML = renderExploreHTML(category);
+    void initExploreEvents(exploreView, category);
+  } else if (route.path === '/apps') {
     if (appsView) {
-      appsView.classList.remove("hidden");
-      appsView.classList.add("flex");
+      appsView.classList.remove('hidden');
+      appsView.classList.add('flex');
       appsView.innerHTML = renderAppsHTML();
       initAppsEvents(appsView, showToast);
     }
