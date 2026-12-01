@@ -31,11 +31,22 @@ interface GiteaRepository {
   };
 }
 
+function normalizeHost(customHost?: string, fallback = 'gitea.com'): string {
+  const value = customHost?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '');
+  return value || fallback;
+}
+
 export class GiteaDriver implements PlatformDriver {
   readonly platform = 'gitea' as const;
 
-  async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
+  async fetchRepo(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string
+  ): Promise<RepoData> {
     const token = tokenOverride !== undefined ? tokenOverride : getEffectiveGiteaToken();
+    const host = normalizeHost(customHost);
     const headers: Record<string, string> = {
       Accept: 'application/json',
     };
@@ -44,7 +55,7 @@ export class GiteaDriver implements PlatformDriver {
       headers.Authorization = `token ${token.trim()}`;
     }
 
-    const baseUrl = `https://gitea.com/api/v1/repos/${owner}/${repo}`;
+    const baseUrl = `https://${host}/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
 
     try {
       const repoRes = await fetch(baseUrl, { headers });
@@ -100,7 +111,7 @@ export class GiteaDriver implements PlatformDriver {
         languages = {};
       }
 
-      return normalizeGiteaRepository(repository, languages, owner, repo);
+      return normalizeGiteaRepository(repository, languages, owner, repo, host);
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
@@ -135,7 +146,8 @@ function normalizeGiteaRepository(
   repository: GiteaRepository,
   languages: Record<string, number>,
   fallbackOwner: string,
-  fallbackRepo: string
+  fallbackRepo: string,
+  host: string
 ): RepoData {
   const owner = repository.owner?.login || repository.owner?.username || fallbackOwner;
   const repo = repository.name || fallbackRepo;
@@ -143,6 +155,7 @@ function normalizeGiteaRepository(
 
   return {
     platform: 'gitea',
+    host,
     owner,
     repo,
     name: repo,
@@ -157,9 +170,9 @@ function normalizeGiteaRepository(
     defaultBranch: branch,
     lastPushed: repository.updated_at || '',
     languages,
-    zipDownloadUrl: `https://gitea.com/${owner}/${repo}/archive/${branch}.zip`,
-    shallowCloneUrl: `https://gitea.com/${owner}/${repo}.git`,
-    htmlUrl: repository.html_url || `https://gitea.com/${owner}/${repo}`,
+    zipDownloadUrl: `https://${host}/${owner}/${repo}/archive/${branch}.zip`,
+    shallowCloneUrl: `https://${host}/${owner}/${repo}.git`,
+    htmlUrl: repository.html_url || `https://${host}/${owner}/${repo}`,
     avatarUrl: repository.owner?.avatar_url || repository.avatar_url || '',
     homepage: repository.website || null,
   };

@@ -35,6 +35,7 @@ export const GIGACHAD_VERIFIED_KEY = 'gitinfo_gigachad_verified';
 export const PATRON_VERIFIED_KEY = 'gitinfo_patron_verified';
 export const PRIVATE_REPO_ACCESS_KEY = 'gitinfo_private_repo_access';
 export const OAUTH_RETURN_URL_KEY = 'gitinfo_oauth_return_url';
+export const PENDING_OAUTH_PROVIDER_KEY = 'pending_oauth_provider';
 
 export const OAUTH_SCOPE_STANDARD = 'read:user';
 export const OAUTH_SCOPE_PRIVATE = 'read:user,repo';
@@ -57,6 +58,34 @@ export const GITLAB_OAUTH_SCOPE = 'read_api read_user';
 export const CODEBERG_OAUTH_SCOPE = 'read:repository read:user';
 
 export type OAuthProvider = 'github' | 'gitlab' | 'codeberg';
+
+function parseOAuthProvider(value: string | null): OAuthProvider | null {
+  return value === 'github' || value === 'gitlab' || value === 'codeberg' ? value : null;
+}
+
+export function getPendingOAuthProvider(): OAuthProvider | null {
+  try {
+    return parseOAuthProvider(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY));
+  } catch {
+    return null;
+  }
+}
+
+export function clearPendingOAuthProvider(): void {
+  try {
+    sessionStorage.removeItem(PENDING_OAUTH_PROVIDER_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function storePendingOAuthProvider(provider: OAuthProvider): void {
+  try {
+    sessionStorage.setItem(PENDING_OAUTH_PROVIDER_KEY, provider);
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 function readStorage(key: string): string | null {
   try {
@@ -493,6 +522,7 @@ export function clearGitHubSession(): void {
 export function signOut(): void {
   setUserSession(null);
   setPrivateRepoAccessEnabled(false);
+  clearPendingOAuthProvider();
   try {
     sessionStorage.removeItem(OAUTH_RETURN_URL_KEY);
   } catch {
@@ -546,16 +576,18 @@ async function requestProviderToken(
   code: string,
   redirectUri?: string
 ): Promise<OAuthTokenPayload> {
-  const params = new URLSearchParams({ code });
+  const body: Record<string, string> = { code };
   if (redirectUri) {
-    params.set('redirect_uri', redirectUri);
+    body.redirect_uri = redirectUri;
   }
 
-  const res = await fetch(`${endpoint}?${params.toString()}`, {
-    method: 'GET',
+  const res = await fetch(endpoint, {
+    method: 'POST',
     headers: {
       Accept: 'application/json',
+      'Content-Type': 'application/json',
     },
+    body: JSON.stringify(body),
   });
 
   if (!res.ok) {
@@ -606,7 +638,9 @@ export function buildGitHubOAuthUrl(
   const scope = privateRepoAccess ? OAUTH_SCOPE_PRIVATE : OAUTH_SCOPE_STANDARD;
   return `https://github.com/login/oauth/authorize?client_id=${encodeURIComponent(
     clientId
-  )}&redirect_uri=${encodeURIComponent(redirectUri)}&scope=${encodeURIComponent(scope)}`;
+  )}&redirect_uri=${encodeURIComponent(redirectUri)}&scope=${encodeURIComponent(
+    scope
+  )}&state=github`;
 }
 
 export function buildGitLabOAuthUrl(
@@ -655,6 +689,7 @@ export function initiateGitHubOAuth(
   privateRepoAccess = getPrivateRepoAccessEnabled(),
 ): void {
   setPrivateRepoAccessEnabled(privateRepoAccess);
+  storePendingOAuthProvider('github');
   storeOAuthReturnUrl();
 
   const redirectUri = window.location.origin + window.location.pathname;
@@ -666,6 +701,7 @@ export function initiateGitLabOAuth(clientId = GITLAB_CLIENT_ID): boolean {
     return false;
   }
 
+  storePendingOAuthProvider('gitlab');
   storeOAuthReturnUrl();
   const redirectUri = window.location.origin + window.location.pathname;
   window.location.href = buildGitLabOAuthUrl(clientId, redirectUri);
@@ -677,6 +713,7 @@ export function initiateCodebergOAuth(clientId = CODEBERG_CLIENT_ID): boolean {
     return false;
   }
 
+  storePendingOAuthProvider('codeberg');
   storeOAuthReturnUrl();
   const redirectUri = window.location.origin + window.location.pathname;
   window.location.href = buildCodebergOAuthUrl(clientId, redirectUri);
@@ -716,9 +753,10 @@ export async function handleOAuthCallback(): Promise<OAuthCallbackResult | null>
   const code = urlParams.get('code');
   const state = urlParams.get('state');
   const provider: OAuthProvider =
-    state === 'gitlab' ? 'gitlab' : state === 'codeberg' ? 'codeberg' : 'github';
+    parseOAuthProvider(state) ?? getPendingOAuthProvider() ?? 'github';
 
   if (!code) {
+    clearPendingOAuthProvider();
     return null;
   }
 
@@ -767,5 +805,7 @@ export async function handleOAuthCallback(): Promise<OAuthCallbackResult | null>
   } catch (err) {
     console.error('OAuth callback error:', err);
     throw err;
+  } finally {
+    clearPendingOAuthProvider();
   }
 }

@@ -4,6 +4,7 @@ export type RepoSizeSource = 'statistics' | 'languages' | 'archive';
 
 export interface RepoData {
   platform: Platform;
+  host?: string;
   owner: string;
   repo: string;
   name: string;
@@ -30,7 +31,12 @@ export interface RepoData {
 
 export interface PlatformDriver {
   readonly platform: Platform;
-  fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData>;
+  fetchRepo(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string
+  ): Promise<RepoData>;
 }
 
 export class PlatformApiError extends Error {

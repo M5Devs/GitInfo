@@ -1,5 +1,5 @@
 import './style.css';
-import { parseRepoInput, type ParsedRepo } from './utils/parser';
+import { resolveRepoInput, type ParsedRepo } from './utils/parser';
 import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime } from './utils/formatters';
 import { calculateLanguageBreakdown } from './utils/languages';
 import {
@@ -348,10 +348,11 @@ function handleRouteChanged(route: RouteState): void {
     const repoParam = route.queryParams.get('repo');
     if (repoParam) {
       repoInput.value = repoParam;
-      const parsed = parseRepoInput(repoParam);
-      if (parsed) {
-        inspectRepo(parsed);
-      }
+      void resolveRepoInput(repoParam).then((parsed) => {
+        if (parsed) {
+          inspectRepo(parsed);
+        }
+      });
     }
   }
 }
@@ -435,7 +436,7 @@ function applyVaultProviderStatus(
   const connected = Boolean(token);
 
   if (badge) {
-    badge.textContent = connected ? 'Connected' : 'Not connected';
+    badge.textContent = connected ? 'Connected ✅' : 'Not connected';
     badge.className = connected
       ? 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/10 text-emerald-300 border border-emerald-500/30'
       : 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700';
@@ -839,17 +840,19 @@ function setupEventListeners(): void {
     hideInputError();
   });
 
-  searchForm.addEventListener('submit', (e) => {
+  searchForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const query = repoInput.value.trim();
     if (!query) {
-      showInputError('Please enter a GitHub, GitLab, or Codeberg repository URL or owner/repo string.');
+      showInputError('Please enter a GitHub, GitLab, Codeberg, or Gitea repository URL or owner/repo string.');
       return;
     }
 
-    const parsed = parseRepoInput(query);
+    const parsed = await resolveRepoInput(query);
     if (!parsed) {
-      showInputError('Invalid repository format. Use "owner/repo" or a github.com, gitlab.com, or codeberg.org URL.');
+      showInputError(
+        'Invalid repository format. Use "owner/repo" or a GitHub, GitLab, Codeberg, Gitea, or self-hosted Git URL.'
+      );
       return;
     }
 
@@ -859,12 +862,12 @@ function setupEventListeners(): void {
   });
 
   presetBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', async () => {
       const repoAttr = btn.getAttribute('data-repo');
       if (repoAttr) {
         repoInput.value = repoAttr;
         hideInputError();
-        const parsed = parseRepoInput(repoAttr);
+        const parsed = await resolveRepoInput(repoAttr);
         if (parsed) {
           navigateTo(`/?repo=${encodeURIComponent(parsed.canonicalUrl)}`);
           inspectRepo(parsed);
@@ -936,7 +939,7 @@ function setupEventListeners(): void {
         currentInspection.platform === 'github' ? newToken || undefined : undefined
       );
     } else if (query) {
-      const parsed = parseRepoInput(query);
+      const parsed = await resolveRepoInput(query);
       if (parsed) {
         inspectRepo(parsed, parsed.platform === 'github' ? newToken || undefined : undefined);
       }
@@ -1188,7 +1191,7 @@ function setupEventListeners(): void {
     if (currentInspection) {
       inspectRepo(currentInspection, token);
     } else if (query) {
-      const parsed = parseRepoInput(query);
+      const parsed = await resolveRepoInput(query);
       if (parsed) {
         inspectRepo(parsed, token);
       }
@@ -1226,7 +1229,8 @@ async function inspectRepo(parsed: ParsedRepo, tokenOverride?: string): Promise<
       parsed.platform,
       parsed.owner,
       parsed.repo,
-      tokenOverride
+      tokenOverride,
+      parsed.customHost
     );
     renderDashboard(repoData);
 
@@ -1316,7 +1320,7 @@ function renderDashboard(repo: RepoData): void {
 
   ownerAvatar.src = repo.avatarUrl;
   ownerAvatar.alt = `${repo.owner} avatar`;
-  ownerLink.href = `${getPlatformBaseUrl(repo.platform)}/${repo.owner}`;
+  ownerLink.href = `${getPlatformBaseUrl(repo.platform, repo.host)}/${repo.owner}`;
   ownerLink.textContent = repo.owner;
 
   repoLink.href = repo.htmlUrl;

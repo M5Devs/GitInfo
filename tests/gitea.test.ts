@@ -148,3 +148,39 @@ describe('GiteaDriver', () => {
     });
   });
 });
+
+describe('GiteaDriver custom host', () => {
+  beforeEach(() => {
+    vi.stubGlobal('fetch', vi.fn());
+    localStorage.clear();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it('builds API, archive, and clone URLs from a self-hosted host', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => repo })
+      .mockResolvedValueOnce({ ok: true, json: async () => languages });
+
+    const result = await new GiteaDriver().fetchRepo(
+      'blender',
+      'blender',
+      undefined,
+      'projects.blender.org'
+    );
+
+    expect(fetch).toHaveBeenNthCalledWith(
+      1,
+      'https://projects.blender.org/api/v1/repos/blender/blender',
+      expect.any(Object)
+    );
+    expect(result).toMatchObject({
+      platform: 'gitea',
+      host: 'projects.blender.org',
+      zipDownloadUrl: 'https://projects.blender.org/gitea/tea/archive/main.zip',
+      shallowCloneUrl: 'https://projects.blender.org/gitea/tea.git',
+    });
+  });
+});

@@ -1,5 +1,10 @@
-import { describe, it, expect } from 'vitest';
-import { parseRepoInput, parseGitHubRepo } from '../src/utils/parser';
+import { describe, it, expect, vi, afterEach } from 'vitest';
+import {
+  parseRepoInput,
+  parseGitHubRepo,
+  resolveRepoInput,
+  clearDetectedHostPlatformCache,
+} from '../src/utils/parser';
 
 describe('Multi-platform URL parser', () => {
   it('detects GitHub URLs and plain owner/repo input', () => {
@@ -125,6 +130,71 @@ describe('Multi-platform URL parser', () => {
     });
   });
 
+  it('detects self-hosted GitLab and Gitea hosts', () => {
+    expect(parseRepoInput('https://projects.blender.org/blender/blender')).toMatchObject({
+      platform: 'gitea',
+      host: 'projects.blender.org',
+      customHost: 'projects.blender.org',
+      owner: 'blender',
+      repo: 'blender',
+      target: 'blender/blender',
+    });
+
+    expect(
+      parseRepoInput('https://gitlab.archlinux.org/archlinux/packaging/packages/linux')
+    ).toMatchObject({
+      platform: 'gitlab',
+      host: 'gitlab.archlinux.org',
+      customHost: 'gitlab.archlinux.org',
+      owner: 'archlinux/packaging/packages',
+      repo: 'linux',
+      target: 'archlinux/packaging/packages/linux',
+    });
+
+    expect(parseRepoInput('https://gitlab.alpinelinux.org/alpine/aports')).toMatchObject({
+      platform: 'gitlab',
+      host: 'gitlab.alpinelinux.org',
+      customHost: 'gitlab.alpinelinux.org',
+      owner: 'alpine',
+      repo: 'aports',
+      target: 'alpine/aports',
+    });
+
+    expect(parseRepoInput('https://gitlab.gnome.org/GNOME/gtk')).toMatchObject({
+      platform: 'gitlab',
+      host: 'gitlab.gnome.org',
+      target: 'GNOME/gtk',
+    });
+
+    expect(parseRepoInput('https://salsa.debian.org/debian/apt')).toMatchObject({
+      platform: 'gitlab',
+      host: 'salsa.debian.org',
+      target: 'debian/apt',
+    });
+
+    expect(parseRepoInput('https://invent.kde.org/kde/krita')).toMatchObject({
+      platform: 'gitlab',
+      host: 'invent.kde.org',
+      target: 'kde/krita',
+    });
+  });
+
+  it('applies explicit platform prefixes on custom hosts', () => {
+    expect(
+      parseRepoInput('gl:https://gitlab.archlinux.org/archlinux/packaging/packages/linux')
+    ).toMatchObject({
+      platform: 'gitlab',
+      host: 'gitlab.archlinux.org',
+      target: 'archlinux/packaging/packages/linux',
+    });
+
+    expect(parseRepoInput('gt:https://projects.blender.org/blender/blender')).toMatchObject({
+      platform: 'gitea',
+      host: 'projects.blender.org',
+      target: 'blender/blender',
+    });
+  });
+
   it('rejects unsupported hosts and malformed paths', () => {
     expect(parseRepoInput('https://otherdomain.com/owner/repo')).toBeNull();
     expect(parseRepoInput('gitlab.com/group')).toBeNull();
@@ -137,5 +207,46 @@ describe('Multi-platform URL parser', () => {
     expect(parseGitHubRepo('facebook/react')).toEqual({ owner: 'facebook', repo: 'react' });
     expect(parseGitHubRepo('https://gitlab.com/group/project')).toBeNull();
     expect(parseGitHubRepo('https://codeberg.org/owner/repo')).toBeNull();
+  });
+});
+
+describe('Custom host probing', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    clearDetectedHostPlatformCache();
+  });
+
+  it('probes and caches a custom GitLab instance', async () => {
+    const fetchMock = vi.fn(async (url: string | URL | Request) => ({
+      ok: String(url).includes('/api/v4/version'),
+    }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const first = await resolveRepoInput('https://git.example.com/group/project');
+    expect(first).toMatchObject({
+      platform: 'gitlab',
+      host: 'git.example.com',
+      customHost: 'git.example.com',
+      target: 'group/project',
+    });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+
+    const second = await resolveRepoInput('https://git.example.com/group/other');
+    expect(second).toMatchObject({ platform: 'gitlab', target: 'group/other' });
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('probes and detects a custom Gitea instance', async () => {
+    const fetchMock = vi.fn(async (url: string | URL | Request) => ({
+      ok: String(url).includes('/api/v1/version'),
+    }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const parsed = await resolveRepoInput('https://forge.example.com/owner/repo');
+    expect(parsed).toMatchObject({
+      platform: 'gitea',
+      host: 'forge.example.com',
+      target: 'owner/repo',
+    });
   });
 });

@@ -24,11 +24,22 @@ interface CodebergRepo {
   };
 }
 
+function normalizeHost(customHost?: string, fallback = 'codeberg.org'): string {
+  const value = customHost?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '');
+  return value || fallback;
+}
+
 export class CodebergDriver implements PlatformDriver {
   readonly platform = 'codeberg' as const;
 
-  async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
+  async fetchRepo(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string
+  ): Promise<RepoData> {
     const token = tokenOverride !== undefined ? tokenOverride : getEffectiveCodebergToken();
+    const host = normalizeHost(customHost);
     const headers: Record<string, string> = {
       Accept: 'application/json',
     };
@@ -37,7 +48,7 @@ export class CodebergDriver implements PlatformDriver {
       headers.Authorization = `token ${token.trim()}`;
     }
 
-    const baseUrl = `https://codeberg.org/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
+    const baseUrl = `https://${host}/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
 
     try {
       const repoRes = await fetch(baseUrl, { headers });
@@ -93,7 +104,7 @@ export class CodebergDriver implements PlatformDriver {
         languages = {};
       }
 
-      return normalizeCodebergRepo(repoData, languages, owner, repo);
+      return normalizeCodebergRepo(repoData, languages, owner, repo, host);
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
@@ -118,7 +129,8 @@ function normalizeCodebergRepo(
   repoData: CodebergRepo,
   languages: Record<string, number>,
   fallbackOwner: string,
-  fallbackRepo: string
+  fallbackRepo: string,
+  host: string
 ): RepoData {
   const owner = repoData.owner?.login || repoData.owner?.username || fallbackOwner;
   const repo = repoData.name || fallbackRepo;
@@ -126,6 +138,7 @@ function normalizeCodebergRepo(
 
   return {
     platform: 'codeberg',
+    host,
     owner,
     repo,
     name: repoData.name || repo,
@@ -140,9 +153,9 @@ function normalizeCodebergRepo(
     defaultBranch: branch,
     lastPushed: repoData.updated_at || '',
     languages,
-    zipDownloadUrl: `https://codeberg.org/${owner}/${repo}/archive/${branch}.zip`,
-    shallowCloneUrl: `https://codeberg.org/${owner}/${repo}.git`,
-    htmlUrl: repoData.html_url || `https://codeberg.org/${owner}/${repo}`,
+    zipDownloadUrl: `https://${host}/${owner}/${repo}/archive/${branch}.zip`,
+    shallowCloneUrl: `https://${host}/${owner}/${repo}.git`,
+    htmlUrl: repoData.html_url || `https://${host}/${owner}/${repo}`,
     avatarUrl: repoData.owner?.avatar_url || '',
     homepage: repoData.website || null,
   };

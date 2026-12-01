@@ -19,12 +19,17 @@ export function fetchPlatformRepo(
   platform: Platform,
   owner: string,
   repo: string,
-  tokenOverride?: string
+  tokenOverride?: string,
+  customHost?: string
 ): Promise<RepoData> {
-  return drivers[platform].fetchRepo(owner, repo, tokenOverride);
+  return drivers[platform].fetchRepo(owner, repo, tokenOverride, customHost);
 }
 
-export function getPlatformBaseUrl(platform: Platform): string {
+export function getPlatformBaseUrl(platform: Platform, customHost?: string): string {
+  if (customHost) {
+    return `https://${customHost}`;
+  }
+
   switch (platform) {
     case 'github':
       return 'https://github.com';

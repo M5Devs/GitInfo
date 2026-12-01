@@ -1,4 +1,4 @@
-import { parseRepoInput } from './utils/parser';
+import { resolveRepoInput } from './utils/parser';
 import { formatRepoSize, formatNumber, formatRelativeTime } from './utils/formatters';
 import { calculateLanguageBreakdown } from './utils/languages';
 import { fetchPlatformRepo } from './api/platform';
@@ -189,21 +189,22 @@ export async function executeComparison(repoAStr: string, repoBStr: string): Pro
   compareLoading.classList.remove('hidden');
   compareLoading.classList.add('flex');
 
-  const parsedA = parseRepoInput(repoAStr);
-  const parsedB = parseRepoInput(repoBStr);
+  const parsedA = await resolveRepoInput(repoAStr);
+  const parsedB = await resolveRepoInput(repoBStr);
 
   if (!parsedA || !parsedB) {
     compareLoading.classList.add('hidden');
     compareLoading.classList.remove('flex');
-    compareError.textContent = 'Invalid repository input. Use owner/repo or a GitHub, GitLab, or Codeberg URL.';
+    compareError.textContent =
+      'Invalid repository input. Use owner/repo or a GitHub, GitLab, Codeberg, Gitea, or self-hosted Git URL.';
     compareError.classList.remove('hidden');
     return;
   }
 
   try {
     const [dataA, dataB] = await Promise.all([
-      fetchPlatformRepo(parsedA.platform, parsedA.owner, parsedA.repo),
-      fetchPlatformRepo(parsedB.platform, parsedB.owner, parsedB.repo),
+      fetchPlatformRepo(parsedA.platform, parsedA.owner, parsedA.repo, undefined, parsedA.customHost),
+      fetchPlatformRepo(parsedB.platform, parsedB.owner, parsedB.repo, undefined, parsedB.customHost),
     ]);
 
     renderCompareResults(dataA, dataB);

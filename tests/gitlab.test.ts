@@ -246,3 +246,49 @@ describe('GitLabDriver', () => {
     });
   });
 });
+
+describe('GitLabDriver custom host', () => {
+  beforeEach(() => {
+    vi.stubGlobal('fetch', vi.fn());
+    localStorage.clear();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it('builds API, archive, and clone URLs from a self-hosted host', async () => {
+    const customProject = {
+      ...project,
+      path: 'linux',
+      path_with_namespace: 'archlinux/packaging/packages/linux',
+      web_url: 'https://gitlab.archlinux.org/archlinux/packaging/packages/linux',
+    };
+
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => customProject })
+      .mockResolvedValueOnce({ ok: true, json: async () => ({ C: 100000 }) });
+
+    const result = await new GitLabDriver().fetchRepo(
+      'archlinux/packaging/packages',
+      'linux',
+      undefined,
+      'gitlab.archlinux.org'
+    );
+
+    expect(fetch).toHaveBeenNthCalledWith(
+      1,
+      'https://gitlab.archlinux.org/api/v4/projects/archlinux%2Fpackaging%2Fpackages%2Flinux?statistics=true',
+      expect.any(Object)
+    );
+    expect(result).toMatchObject({
+      platform: 'gitlab',
+      host: 'gitlab.archlinux.org',
+      owner: 'gitlab-org',
+      repo: 'linux',
+      zipDownloadUrl:
+        'https://gitlab.archlinux.org/archlinux/packaging/packages/linux/-/archive/master/linux-master.zip',
+      shallowCloneUrl: 'https://gitlab.archlinux.org/archlinux/packaging/packages/linux.git',
+    });
+  });
+});

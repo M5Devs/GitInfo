@@ -59,12 +59,18 @@ function getGitLabHeaders(token?: string | null): Record<string, string> {
   return headers;
 }
 
+function normalizeHost(customHost?: string, fallback = 'gitlab.com'): string {
+  const value = customHost?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '');
+  return value || fallback;
+}
+
 function buildGitLabArchiveUrl(
+  host: string,
   pathWithNamespace: string,
   branch: string,
   repo: string
 ): string {
-  return `https://gitlab.com/${pathWithNamespace}/-/archive/${branch}/${repo}-${branch}.zip`;
+  return `https://${host}/${pathWithNamespace}/-/archive/${branch}/${repo}-${branch}.zip`;
 }
 
 function looksLikeLanguagePercentages(
@@ -104,13 +110,19 @@ async function fetchArchiveSizeKb(
 export class GitLabDriver implements PlatformDriver {
   readonly platform = 'gitlab' as const;
 
-  async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
+  async fetchRepo(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string
+  ): Promise<RepoData> {
     const token = tokenOverride !== undefined ? tokenOverride : getEffectiveGitLabToken();
     const headers = getGitLabHeaders(token);
+    const host = normalizeHost(customHost);
 
     const target = `${owner}/${repo}`;
     const encodedPath = encodeURIComponent(target);
-    const baseUrl = `https://gitlab.com/api/v4/projects/${encodedPath}`;
+    const baseUrl = `https://${host}/api/v4/projects/${encodedPath}`;
 
     try {
       const projectRes = await fetch(`${baseUrl}?statistics=true`, { headers });
@@ -191,7 +203,7 @@ export class GitLabDriver implements PlatformDriver {
       const archiveSizeKb =
         officialSizeBytes <= 0 && totalLanguageBytes <= 0
           ? await fetchArchiveSizeKb(
-              buildGitLabArchiveUrl(pathWithNamespace, branch, repoName),
+              buildGitLabArchiveUrl(host, pathWithNamespace, branch, repoName),
               headers
             )
           : null;
@@ -202,6 +214,7 @@ export class GitLabDriver implements PlatformDriver {
         openIssues,
         owner,
         repo,
+        host,
         archiveSizeKb
       );
     } catch (error) {
@@ -224,6 +237,7 @@ function normalizeGitLabProject(
   openIssues: number,
   fallbackOwner: string,
   fallbackRepo: string,
+  host: string,
   archiveSizeKb: number | null
 ): RepoData {
   const pathWithNamespace = project.path_with_namespace || `${fallbackOwner}/${fallbackRepo}`;
@@ -261,6 +275,7 @@ function normalizeGitLabProject(
 
   return {
     platform: 'gitlab',
+    host,
     owner,
     repo,
     name: project.name || repo,
@@ -281,9 +296,9 @@ function normalizeGitLabProject(
     defaultBranch: branch,
     lastPushed: project.last_activity_at || '',
     languages,
-    zipDownloadUrl: buildGitLabArchiveUrl(pathWithNamespace, branch, repo),
-    shallowCloneUrl: `https://gitlab.com/${pathWithNamespace}.git`,
-    htmlUrl: project.web_url || `https://gitlab.com/${pathWithNamespace}`,
+    zipDownloadUrl: buildGitLabArchiveUrl(host, pathWithNamespace, branch, repo),
+    shallowCloneUrl: `https://${host}/${pathWithNamespace}.git`,
+    htmlUrl: project.web_url || `https://${host}/${pathWithNamespace}`,
     avatarUrl: project.avatar_url || project.namespace?.avatar_url || '',
     homepage: null,
   };

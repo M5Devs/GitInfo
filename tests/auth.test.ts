@@ -19,9 +19,12 @@ import {
   setPrivateRepoAccessEnabled,
   buildGitHubOAuthUrl,
   initiatePrivateOAuth,
+  initiateGitLabOAuth,
+  initiateCodebergOAuth,
   OAUTH_SCOPE_STANDARD,
   OAUTH_SCOPE_PRIVATE,
   OAUTH_RETURN_URL_KEY,
+  PENDING_OAUTH_PROVIDER_KEY,
   USER_SESSION_KEY,
   OAUTH_TOKEN_KEY,
   PAT_STORAGE_KEY,
@@ -212,6 +215,7 @@ describe('Auth Utility Module', () => {
     const standard = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', false));
     expect(standard.searchParams.get('scope')).toBe(OAUTH_SCOPE_STANDARD);
     expect(standard.searchParams.get('scope')).toBe('read:user');
+    expect(standard.searchParams.get('state')).toBe('github');
 
     const withPrivate = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', true));
     expect(withPrivate.searchParams.get('scope')).toBe(OAUTH_SCOPE_PRIVATE);
@@ -232,7 +236,29 @@ describe('Auth Utility Module', () => {
 
     expect((window as any).location.href).toContain('scope=read%3Auser%2Crepo');
     expect(getPrivateRepoAccessEnabled()).toBe(true);
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBe('github');
     expect(sessionStorage.getItem(OAUTH_RETURN_URL_KEY)).toBe('/?repo=EpicGames/UnrealEngine');
+
+    (window as any).location = originalLocation;
+  });
+
+  it('stores pending provider and state for GitLab and Codeberg OAuth', () => {
+    const originalLocation = window.location;
+    delete (window as any).location;
+    (window as any).location = {
+      origin: 'http://localhost',
+      pathname: '/',
+      search: '',
+      href: '',
+    };
+
+    expect(initiateGitLabOAuth('gitlab-client')).toBe(true);
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBe('gitlab');
+    expect((window as any).location.href).toContain('state=gitlab');
+
+    expect(initiateCodebergOAuth('codeberg-client')).toBe(true);
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBe('codeberg');
+    expect((window as any).location.href).toContain('state=codeberg');
 
     (window as any).location = originalLocation;
   });
@@ -383,6 +409,55 @@ describe('Auth Utility Module', () => {
       '/?repo=EpicGames/UnrealEngine'
     );
     expect(sessionStorage.getItem(OAUTH_RETURN_URL_KEY)).toBeNull();
+  });
+
+  it('routes a GitLab OAuth callback to /api/auth/gitlab and stores the vault token', async () => {
+    sessionStorage.setItem(PENDING_OAUTH_PROVIDER_KEY, 'gitlab');
+
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=gl_code&state=gitlab');
+
+    (fetch as any).mockResolvedValueOnce({
+      ok: true,
+      json: async () => ({ access_token: 'glpat_oauth_token' }),
+    });
+
+    const result = await handleOAuthCallback();
+
+    expect(fetch).toHaveBeenCalledWith(
+      '/api/auth/gitlab',
+      expect.objectContaining({
+        method: 'POST',
+        body: JSON.stringify({ code: 'gl_code', redirect_uri: 'http://localhost/' }),
+      })
+    );
+    expect(result).toMatchObject({ provider: 'gitlab', token: 'glpat_oauth_token' });
+    expect(getEffectiveGitLabToken()).toBe('glpat_oauth_token');
+    expect(getUserSession()?.vault.gitlabToken).toBe('glpat_oauth_token');
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBeNull();
+  });
+
+  it('uses pending_oauth_provider when the callback has no state parameter', async () => {
+    sessionStorage.setItem(PENDING_OAUTH_PROVIDER_KEY, 'codeberg');
+
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=cb_code');
+
+    (fetch as any).mockResolvedValueOnce({
+      ok: true,
+      json: async () => ({ access_token: 'codeberg_oauth_token' }),
+    });
+
+    const result = await handleOAuthCallback();
+
+    expect(fetch).toHaveBeenCalledWith(
+      '/api/auth/codeberg',
+      expect.objectContaining({ method: 'POST' })
+    );
+    expect(result).toMatchObject({ provider: 'codeberg', token: 'codeberg_oauth_token' });
+    expect(getUserSession()?.vault.codebergToken).toBe('codeberg_oauth_token');
+    expect(getEffectiveCodebergToken()).toBe('codeberg_oauth_token');
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBeNull();
   });
 
   it('invokes signOut on 401 response in fetchGitHubUserProfile', async () => {
