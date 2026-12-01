@@ -10,6 +10,7 @@ const PLATFORM_LABELS: Record<Platform, string> = {
   github: 'GitHub',
   gitlab: 'GitLab',
   codeberg: 'Codeberg',
+  gitea: 'Gitea',
 };
 
 export interface PlatformBadge {
@@ -29,6 +30,13 @@ export function getPlatformBadge(platform: Platform): PlatformBadge {
     return {
       label: '🏔️ Codeberg',
       className: `${PLATFORM_BADGE_BASE} font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30`,
+    };
+  }
+
+  if (platform === 'gitea') {
+    return {
+      label: '🍵 Gitea',
+      className: `${PLATFORM_BADGE_BASE} font-semibold bg-teal-500/15 text-teal-300 border border-teal-500/30`,
     };
   }
 

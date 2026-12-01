@@ -2,7 +2,7 @@
 
 # ⚖️ GitInfo 🚀
 
-**Inspect any GitHub, GitLab, or Codeberg repository size, health metrics, and language breakdowns before you clone!**
+**Inspect any GitHub, GitLab, Codeberg, or Gitea repository size, health metrics, and language breakdowns before you clone!**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-gitinfo.pages.dev-2563EB?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://gitinfo.pages.dev)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
@@ -17,15 +17,15 @@
 
 ---
 
-GitInfo is a modern, lightweight, and responsive web application designed to inspect and display detailed metrics for public GitHub, GitLab, and Codeberg repositories, with a primary focus on calculating and formatting repository size.
+GitInfo is a modern, lightweight, and responsive web application designed to inspect and display detailed metrics for public GitHub, GitLab, Codeberg, and Gitea repositories, with a primary focus on calculating and formatting repository size.
 
 ## ✨ Features
 
-- **Multi-Platform Inspection:** Paste a GitHub, GitLab, or Codeberg URL (or plain `owner/repo`) and get size, stars, forks, issues, license, and language metrics from the right API.
+- **Multi-Platform Inspection:** Paste a GitHub, GitLab, Codeberg, or Gitea URL (or use a prefix like `gl:owner/repo`) and get size, stars, forks, issues, license, and language metrics from the right API.
 - **Dynamic Size Calculation:** Displays repository weight dynamically in KB, MB, or GB with high precision and an interactive gauge bar.
-- **Instant Search & Regex Parsing:** Parses platform URLs (`https://github.com/owner/repo`, `https://gitlab.com/group/project`, `https://codeberg.org/owner/repo`) and plain `owner/repo` formats with instant validation.
+- **Instant Search & Regex Parsing:** Parses platform URLs (`https://github.com/owner/repo`, `https://gitlab.com/group/project`, `https://codeberg.org/owner/repo`, `https://gitea.com/owner/repo`) plus shorthand prefixes (`gh:`, `gl:`, `cb:`, `gt:`) and plain `owner/repo` formats with instant validation.
 - **Language Breakdown:** Color-coded proportional visualization of repository languages and percentages.
-- **Token Vault:** Optional GitHub PAT, GitLab token, and Codeberg token storage in `localStorage` for private repositories and higher rate limits.
+- **Token Vault:** Optional GitHub PAT, GitLab token, Codeberg token, and Gitea token storage in `localStorage` for private repositories and higher rate limits.
 - **Hero Repository Dashboard:** Displays key stats (Stars ⭐, Forks 🍴, Open Issues ⚠️, Watchers 👀), license type, default branch, description, homepage, and relative time of last push.
 - **Dark-Mode-First Aesthetic:** Clean, modern developer-focused UI inspired by Vercel and GitHub styling.
 - **Cloudflare Pages Ready:** Builds clean static output to `dist/`.

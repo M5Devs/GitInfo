@@ -1,4 +1,5 @@
 import { CodebergDriver } from './codeberg';
+import { GiteaDriver } from './gitea';
 import { GitHubDriver } from './github';
 import { GitLabDriver } from './gitlab';
 import type { Platform, PlatformDriver, RepoData } from './types';
@@ -7,6 +8,7 @@ const drivers: Record<Platform, PlatformDriver> = {
   github: new GitHubDriver(),
   gitlab: new GitLabDriver(),
   codeberg: new CodebergDriver(),
+  gitea: new GiteaDriver(),
 };
 
 export function getPlatformDriver(platform: Platform): PlatformDriver {
@@ -30,6 +32,8 @@ export function getPlatformBaseUrl(platform: Platform): string {
       return 'https://gitlab.com';
     case 'codeberg':
       return 'https://codeberg.org';
+    case 'gitea':
+      return 'https://gitea.com';
   }
 }
 
@@ -41,6 +45,8 @@ export function getPlatformLabel(platform: Platform): string {
       return 'GitLab';
     case 'codeberg':
       return 'Codeberg';
+    case 'gitea':
+      return 'Gitea';
   }
 }
 

@@ -31,24 +31,40 @@ interface GitLabProject {
   } | null;
 }
 
+function getGitLabHeaders(token?: string | null): Record<string, string> {
+  const headers: Record<string, string> = {
+    Accept: 'application/json',
+  };
+
+  const value = token?.trim();
+  if (!value) {
+    return headers;
+  }
+
+  // OAuth access tokens are 64 hex characters. PATs (glpat-*) and custom
+  // access tokens must use the PRIVATE-TOKEN header instead.
+  if (/^[a-f0-9]{64}$/i.test(value)) {
+    headers.Authorization = `Bearer ${value}`;
+  } else {
+    headers['PRIVATE-TOKEN'] = value;
+  }
+
+  return headers;
+}
+
 export class GitLabDriver implements PlatformDriver {
   readonly platform = 'gitlab' as const;
 
   async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
     const token = tokenOverride !== undefined ? tokenOverride : getEffectiveGitLabToken();
-    const headers: Record<string, string> = {
-      Accept: 'application/json',
-    };
+    const headers = getGitLabHeaders(token);
 
-    if (token) {
-      headers['PRIVATE-TOKEN'] = token.trim();
-    }
-
-    const projectPath = encodeURIComponent(`${owner}/${repo}`);
-    const baseUrl = `https://gitlab.com/api/v4/projects/${projectPath}`;
+    const target = `${owner}/${repo}`;
+    const encodedPath = encodeURIComponent(target);
+    const baseUrl = `https://gitlab.com/api/v4/projects/${encodedPath}`;
 
     try {
-      const projectRes = await fetch(`${baseUrl}?statistics=true&license=true`, { headers });
+      const projectRes = await fetch(`${baseUrl}?statistics=true`, { headers });
 
       if (!projectRes.ok) {
         if (projectRes.status === 401) {
@@ -94,7 +110,7 @@ export class GitLabDriver implements PlatformDriver {
       let openIssues = project.open_issues_count || 0;
 
       try {
-        const languagesRes = await fetch(`${baseUrl}/${project.id}/languages`, { headers });
+        const languagesRes = await fetch(`${baseUrl}/languages`, { headers });
         if (languagesRes.ok) {
           languages = await languagesRes.json();
         }

@@ -35,6 +35,8 @@ import {
   setStoredGitLabToken,
   getStoredCodebergToken,
   setStoredCodebergToken,
+  getStoredGiteaToken,
+  setStoredGiteaToken,
   signOut,
   initiateGitHubOAuth,
   initiatePrivateOAuth,
@@ -118,6 +120,13 @@ const vaultCodebergManualBtn = document.getElementById('vault-codeberg-manual-bt
 const vaultCodebergDisconnectBtn = document.getElementById('vault-codeberg-disconnect-btn') as HTMLButtonElement;
 const vaultCodebergForm = document.getElementById('vault-codeberg-form') as HTMLFormElement;
 const vaultCodebergInput = document.getElementById('vault-codeberg-input') as HTMLInputElement;
+
+const vaultGiteaBadge = document.getElementById('vault-gitea-badge') as HTMLElement;
+const vaultGiteaMasked = document.getElementById('vault-gitea-masked') as HTMLElement;
+const vaultGiteaManualBtn = document.getElementById('vault-gitea-manual-btn') as HTMLButtonElement;
+const vaultGiteaDisconnectBtn = document.getElementById('vault-gitea-disconnect-btn') as HTMLButtonElement;
+const vaultGiteaForm = document.getElementById('vault-gitea-form') as HTMLFormElement;
+const vaultGiteaInput = document.getElementById('vault-gitea-input') as HTMLInputElement;
 
 // View Containers
 const inspectView = document.getElementById('inspect-view') as HTMLElement;
@@ -470,6 +479,8 @@ function openVaultForPlatform(platform: Platform): void {
     showVaultTokenForm(vaultGitlabForm, vaultGitlabInput);
   } else if (platform === 'codeberg') {
     showVaultTokenForm(vaultCodebergForm, vaultCodebergInput);
+  } else if (platform === 'gitea') {
+    showVaultTokenForm(vaultGiteaForm, vaultGiteaInput);
   } else {
     patModal.classList.remove('hidden');
     patInput.focus();
@@ -521,6 +532,12 @@ function updatePatUI(): void {
     vaultCodebergMasked,
     vaultCodebergDisconnectBtn,
     getStoredCodebergToken()
+  );
+  applyVaultProviderStatus(
+    vaultGiteaBadge,
+    vaultGiteaMasked,
+    vaultGiteaDisconnectBtn,
+    getStoredGiteaToken()
   );
 }
 
@@ -1082,6 +1099,39 @@ function setupEventListeners(): void {
     updateUserHeaderUI();
     showToast('Codeberg token saved in the Vault. 🏔️');
     if (currentInspection?.platform === 'codeberg') {
+      inspectRepo(currentInspection, token);
+    }
+  });
+
+  vaultGiteaManualBtn?.addEventListener('click', () => {
+    toggleVaultTokenForm(vaultGiteaForm, vaultGiteaInput);
+  });
+
+  vaultGiteaDisconnectBtn?.addEventListener('click', () => {
+    setStoredGiteaToken(null);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('Gitea token removed from the Vault.');
+    if (currentInspection?.platform === 'gitea') {
+      inspectRepo(currentInspection);
+    }
+  });
+
+  vaultGiteaForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const token = vaultGiteaInput.value.trim();
+    if (!token) {
+      vaultGiteaInput.focus();
+      return;
+    }
+
+    setStoredGiteaToken(token);
+    vaultGiteaInput.value = '';
+    hideVaultTokenForm(vaultGiteaForm);
+    updatePatUI();
+    updateUserHeaderUI();
+    showToast('Gitea token saved in the Vault. 🍵');
+    if (currentInspection?.platform === 'gitea') {
       inspectRepo(currentInspection, token);
     }
   });

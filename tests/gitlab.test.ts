@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { GitLabDriver } from '../src/api/gitlab';
 import { getEffectiveGitLabToken } from '../src/api/tokens';
 import { setStoredGitLabToken } from '../src/utils/auth';
+import { formatRepoSize } from '../src/utils/formatters';
 
 const project = {
   id: 42,
@@ -46,12 +47,12 @@ describe('GitLabDriver', () => {
 
     expect(fetch).toHaveBeenNthCalledWith(
       1,
-      'https://gitlab.com/api/v4/projects/gitlab-org%2Fgitlab?statistics=true&license=true',
+      'https://gitlab.com/api/v4/projects/gitlab-org%2Fgitlab?statistics=true',
       expect.objectContaining({ headers: { Accept: 'application/json' } })
     );
     expect(fetch).toHaveBeenNthCalledWith(
       2,
-      'https://gitlab.com/api/v4/projects/gitlab-org%2Fgitlab/42/languages',
+      'https://gitlab.com/api/v4/projects/gitlab-org%2Fgitlab/languages',
       expect.any(Object)
     );
 
@@ -75,6 +76,56 @@ describe('GitLabDriver', () => {
       htmlUrl: 'https://gitlab.com/gitlab-org/gitlab',
       avatarUrl: project.avatar_url,
     });
+  });
+
+  it('URL-encodes nested GitLab project paths', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => project })
+      .mockResolvedValueOnce({ ok: true, json: async () => languages });
+
+    await new GitLabDriver().fetchRepo('group/subgroup', 'project');
+
+    expect(fetch).toHaveBeenNthCalledWith(
+      1,
+      'https://gitlab.com/api/v4/projects/group%2Fsubgroup%2Fproject?statistics=true',
+      expect.any(Object)
+    );
+    expect(fetch).toHaveBeenNthCalledWith(
+      2,
+      'https://gitlab.com/api/v4/projects/group%2Fsubgroup%2Fproject/languages',
+      expect.any(Object)
+    );
+  });
+
+  it('uses a Bearer header for 64-character OAuth access tokens', async () => {
+    const oauthToken = 'a'.repeat(64);
+    (fetch as any)
+      .mockResolvedValueOnce({ ok: true, json: async () => project })
+      .mockResolvedValueOnce({ ok: true, json: async () => languages });
+
+    await new GitLabDriver().fetchRepo('gitlab-org', 'gitlab', oauthToken);
+
+    expect(fetch).toHaveBeenNthCalledWith(
+      1,
+      expect.any(String),
+      expect.objectContaining({
+        headers: expect.objectContaining({ Authorization: `Bearer ${oauthToken}` }),
+      })
+    );
+  });
+
+  it('converts repository_size bytes to KB before formatting', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ ...project, statistics: { repository_size: 5242880 } }),
+      })
+      .mockResolvedValueOnce({ ok: true, json: async () => languages });
+
+    const result = await new GitLabDriver().fetchRepo('gitlab-org', 'gitlab');
+
+    expect(result.sizeRawKb).toBe(5120);
+    expect(formatRepoSize(result.sizeRawKb).formattedString).toBe('5.00 MB');
   });
 
   it('uses issues statistics for an accurate open issue count', async () => {

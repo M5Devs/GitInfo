@@ -17,12 +17,25 @@ const HOST_PLATFORMS: Record<string, Platform> = {
   'github.com': 'github',
   'gitlab.com': 'gitlab',
   'codeberg.org': 'codeberg',
+  'gitea.com': 'gitea',
+};
+
+const PREFIX_PLATFORMS: Record<string, Platform> = {
+  gh: 'github',
+  github: 'github',
+  gl: 'gitlab',
+  gitlab: 'gitlab',
+  cb: 'codeberg',
+  codeberg: 'codeberg',
+  gt: 'gitea',
+  gitea: 'gitea',
 };
 
 const PLATFORM_BASE_URLS: Record<Platform, string> = {
   github: 'https://github.com',
   gitlab: 'https://gitlab.com',
   codeberg: 'https://codeberg.org',
+  gitea: 'https://gitea.com',
 };
 
 const GITHUB_OWNER_RE = /^[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/;
@@ -48,6 +61,16 @@ export function parseRepoInput(input: string): ParsedRepo | null {
     return null;
   }
 
+  let forcedPlatform: Platform | null = null;
+  const prefixMatch = cleaned.match(/^(github|gitlab|codeberg|gitea|gh|gl|cb|gt):(.+)$/i);
+  if (prefixMatch) {
+    forcedPlatform = PREFIX_PLATFORMS[prefixMatch[1].toLowerCase()];
+    cleaned = prefixMatch[2].trim();
+    if (!cleaned) {
+      return null;
+    }
+  }
+
   // Support scp-like and ssh URLs in addition to browser URLs.
   cleaned = cleaned.replace(/^git@([^:]+):(.+)$/i, '$1/$2');
   cleaned = cleaned.replace(/^ssh:\/\/git@/i, '');
@@ -71,13 +94,13 @@ export function parseRepoInput(input: string): ParsedRepo | null {
   let pathParts: string[];
 
   if (hostPlatform) {
-    platform = hostPlatform;
+    platform = forcedPlatform ?? hostPlatform;
     pathParts = parts.slice(1);
   } else if (host.includes('.')) {
     // Looks like an unsupported host rather than a plain owner/repo pair.
     return null;
   } else {
-    platform = 'github';
+    platform = forcedPlatform ?? 'github';
     pathParts = parts;
   }
 

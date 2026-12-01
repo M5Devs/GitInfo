@@ -79,6 +79,52 @@ describe('Multi-platform URL parser', () => {
     );
   });
 
+  it('resolves platform prefixes and Gitea URLs', () => {
+    expect(parseRepoInput('gl:gitlab-org/gitlab')).toMatchObject({
+      platform: 'gitlab',
+      owner: 'gitlab-org',
+      repo: 'gitlab',
+      target: 'gitlab-org/gitlab',
+      canonicalUrl: 'https://gitlab.com/gitlab-org/gitlab',
+    });
+
+    expect(parseRepoInput('cb:forgejo/forgejo')).toMatchObject({
+      platform: 'codeberg',
+      owner: 'forgejo',
+      repo: 'forgejo',
+      target: 'forgejo/forgejo',
+      canonicalUrl: 'https://codeberg.org/forgejo/forgejo',
+    });
+
+    expect(parseRepoInput('gh:torvalds/linux')).toMatchObject({
+      platform: 'github',
+      owner: 'torvalds',
+      repo: 'linux',
+      target: 'torvalds/linux',
+      canonicalUrl: 'https://github.com/torvalds/linux',
+    });
+
+    expect(parseRepoInput('gt:gitea/tea')).toMatchObject({
+      platform: 'gitea',
+      owner: 'gitea',
+      repo: 'tea',
+      target: 'gitea/tea',
+      canonicalUrl: 'https://gitea.com/gitea/tea',
+    });
+
+    expect(parseRepoInput('https://gitea.com/gitea/tea')).toMatchObject({
+      platform: 'gitea',
+      target: 'gitea/tea',
+    });
+
+    expect(parseRepoInput('gl:group/subgroup/project')).toMatchObject({
+      platform: 'gitlab',
+      owner: 'group/subgroup',
+      repo: 'project',
+      target: 'group/subgroup/project',
+    });
+  });
+
   it('rejects unsupported hosts and malformed paths', () => {
     expect(parseRepoInput('https://otherdomain.com/owner/repo')).toBeNull();
     expect(parseRepoInput('gitlab.com/group')).toBeNull();

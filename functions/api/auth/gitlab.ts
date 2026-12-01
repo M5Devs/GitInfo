@@ -37,7 +37,10 @@ export async function onRequest(context: EventContext<Env, any, any>): Promise<R
 
   if (!code && context.request.method === 'POST') {
     try {
-      const body = await context.request.json<{ code?: string; redirect_uri?: string }>();
+      const body = (await context.request.json()) as {
+        code?: string;
+        redirect_uri?: string;
+      };
       code = body?.code || null;
       redirectUri = body?.redirect_uri || redirectUri;
     } catch {
@@ -91,14 +94,14 @@ export async function onRequest(context: EventContext<Env, any, any>): Promise<R
       }),
     });
 
-    const tokenData = await tokenResponse.json<{
+    const tokenData = (await tokenResponse.json()) as {
       access_token?: string;
       token_type?: string;
       scope?: string;
       refresh_token?: string;
       error?: string;
       error_description?: string;
-    }>();
+    };
 
     if (tokenData.error || !tokenData.access_token) {
       return new Response(

@@ -1,7 +1,7 @@
 {
   "name": "@m5dev/gitinfo",
   "version": "3.0.0",
-  "description": "Inspect any GitHub repository size, metrics, and health directly from CLI or Web.",
+  "description": "Inspect any GitHub, GitLab, Codeberg, or Gitea repository size, metrics, and health directly from CLI or Web.",
   "type": "module",
   "bin": {
     "gitinfo": "./cli/bin.js"

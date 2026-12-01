@@ -1,4 +1,4 @@
-export type Platform = 'github' | 'gitlab' | 'codeberg';
+export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea';
 
 export interface RepoData {
   platform: Platform;

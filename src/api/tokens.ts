@@ -32,5 +32,7 @@ export function getEffectivePlatformToken(platform: Platform): string | null {
       return getEffectiveGitLabToken();
     case 'codeberg':
       return getEffectiveCodebergToken();
+    case 'gitea':
+      return getEffectiveGiteaToken();
   }
 }
