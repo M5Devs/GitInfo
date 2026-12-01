@@ -33,9 +33,12 @@ export function applyRepoVisibilityBadge(element: HTMLElement | null, isPrivate:
 }
 
 export const PRIVATE_REPO_MESSAGE =
-  'This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).';
+  'Repository not found or private. If this is a restricted repo like EpicGames/UnrealEngine, use the options below.';
 
 export const PRIVATE_REPO_ACTION_LABEL = 'Sign In with Private Access (1-Click)';
+
+export const GITHUB_PAT_PREFILL_URL =
+  'https://github.com/settings/tokens/new?description=GitInfo+Private+Inspector&scopes=repo';
 
 export const SAML_SSO_NOTE =
   "If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.";

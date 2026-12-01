@@ -19,7 +19,7 @@ export const PRIVATE_REPO_ACCESS_KEY = 'gitinfo_private_repo_access';
 export const OAUTH_RETURN_URL_KEY = 'gitinfo_oauth_return_url';
 
 export const OAUTH_SCOPE_STANDARD = 'read:user';
-export const OAUTH_SCOPE_PRIVATE = 'repo,read:user';
+export const OAUTH_SCOPE_PRIVATE = 'read:user,repo';
 
 // Default Client ID for GitHub OAuth app if not set in Vite env
 export const GITHUB_CLIENT_ID = import.meta.env.VITE_GITHUB_CLIENT_ID || 'Ov23liGitInfoDefault';
@@ -82,6 +82,13 @@ export function setStoredPat(pat: string | null): void {
   } catch {
     // Ignore storage errors
   }
+}
+
+/** Makes a PAT the active credential so it is not shadowed by a stored OAuth token. */
+export function activatePat(token: string, enablePrivateAccess = false): void {
+  setStoredPat(token);
+  setStoredOAuthToken(null);
+  if (enablePrivateAccess) setPrivateRepoAccessEnabled(true);
 }
 
 export function getActiveToken(): string | null {

@@ -328,14 +328,48 @@
           </div>
           <div class="space-y-1">
             <h3 id="error-title" class="text-base sm:text-lg font-bold text-slate-100">Private Repository or Not Found</h3>
-            <p id="error-message" class="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).</p>
+            <p id="error-message" class="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">Repository not found or private. If this is a restricted repo like EpicGames/UnrealEngine, use the options below.</p>
           </div>
+
+          <div id="private-access-options" class="hidden w-full max-w-xl flex-col gap-3 text-left">
+            <div class="rounded-2xl border border-indigo-500/25 bg-indigo-500/5 p-4 flex flex-col gap-2.5">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex h-5 w-5 items-center justify-center rounded-md bg-indigo-500/20 text-[10px] font-bold text-indigo-300">A</span>
+                <h4 class="text-sm font-semibold text-slate-100">Personal Private Repositories</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">For personal projects and unrestricted teams.</p>
+              <button id="private-oauth-btn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold transition-colors shadow-lg shadow-indigo-500/20">
+                Sign In with Private Access (1-Click)
+              </button>
+              <p class="text-[11px] text-amber-200/70 leading-relaxed">
+                If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-amber-500/25 bg-amber-500/5 p-4 flex flex-col gap-2.5">
+              <div class="flex items-center gap-2">
+                <span class="inline-flex h-5 w-5 items-center justify-center rounded-md bg-amber-500/20 text-[10px] font-bold text-amber-300">B</span>
+                <h4 class="text-sm font-semibold text-slate-100">Restricted Organization Repositories (e.g. Epic Games, Enterprise SSO)</h4>
+              </div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">
+                Organization repos with strict 3rd-party policies (like EpicGames) block OAuth apps. Use a direct personal token to bypass organization restrictions.
+              </p>
+              <a id="prefill-token-link" href="https://github.com/settings/tokens/new?description=GitInfo+Private+Inspector&scopes=repo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-semibold transition-colors shadow-lg shadow-amber-500/20">
+                ⚡ Pre-Fill Token on GitHub (1-Click Setup)
+              </a>
+              <form id="private-pat-form" class="flex flex-col sm:flex-row gap-2">
+                <input id="private-pat-input" type="password" autocomplete="off" spellcheck="false" placeholder="ghp_... or github_pat_..." class="min-w-0 flex-1 rounded-xl border border-slate-700 bg-slate-950/70 px-3 py-2 text-xs text-slate-100 placeholder:text-slate-500 focus:border-amber-400/60 focus:outline-none" />
+                <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-slate-100 px-3.5 py-2 text-xs font-semibold text-slate-950 transition-colors hover:bg-white">
+                  Save &amp; Inspect
+                </button>
+              </form>
+              <p id="private-pat-error" class="hidden text-[11px] text-rose-300 leading-relaxed"></p>
+            </div>
+          </div>
+
           <button id="error-action-btn" type="button" class="hidden mt-2 px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium rounded-xl transition-colors">
-            Sign In with Private Access (1-Click)
+            Sign In with GitHub (5,000 req/hr)
           </button>
-          <p id="error-saml-note" class="hidden text-[11px] text-amber-200/80 max-w-md mx-auto leading-relaxed">
-            If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.
-          </p>
         </section>
 
         <!-- Main Repository Dashboard Component -->

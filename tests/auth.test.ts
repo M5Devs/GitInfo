@@ -4,6 +4,7 @@ import {
   getStoredOAuthToken,
   setStoredPat,
   getStoredPat,
+  activatePat,
   getActiveToken,
   getAuthType,
   setStoredUserProfile,
@@ -58,6 +59,19 @@ describe('Auth Utility Module', () => {
     setStoredOAuthToken('gho_testoauth');
     expect(getAuthType()).toBe('oauth');
     expect(getActiveToken()).toBe('gho_testoauth');
+  });
+
+  it('activates a PAT over an existing OAuth token', () => {
+    setStoredOAuthToken('gho_testoauth');
+    setStoredPat('ghp_old');
+
+    activatePat('ghp_new', true);
+
+    expect(getStoredOAuthToken()).toBeNull();
+    expect(getStoredPat()).toBe('ghp_new');
+    expect(getActiveToken()).toBe('ghp_new');
+    expect(getAuthType()).toBe('pat');
+    expect(getPrivateRepoAccessEnabled()).toBe(true);
   });
 
   it('manages user profile JSON in localStorage', () => {
@@ -118,7 +132,7 @@ describe('Auth Utility Module', () => {
 
     const withPrivate = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', true));
     expect(withPrivate.searchParams.get('scope')).toBe(OAUTH_SCOPE_PRIVATE);
-    expect(withPrivate.searchParams.get('scope')).toBe('repo,read:user');
+    expect(withPrivate.searchParams.get('scope')).toBe('read:user,repo');
   });
 
   it('initiatePrivateOAuth requests repo scope and preserves the return URL', () => {
@@ -133,7 +147,7 @@ describe('Auth Utility Module', () => {
 
     initiatePrivateOAuth('client123');
 
-    expect((window as any).location.href).toContain('scope=repo%2Cread%3Auser');
+    expect((window as any).location.href).toContain('scope=read%3Auser%2Crepo');
     expect(getPrivateRepoAccessEnabled()).toBe(true);
     expect(sessionStorage.getItem(OAUTH_RETURN_URL_KEY)).toBe('/?repo=EpicGames/UnrealEngine');
 
@@ -205,7 +219,7 @@ describe('Auth Utility Module', () => {
     (fetch as any)
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ access_token: 'gho_private', scope: 'repo,read:user' }),
+        json: async () => ({ access_token: 'gho_private', scope: 'read:user,repo' }),
       })
       .mockResolvedValueOnce({
         ok: true,
@@ -262,7 +276,7 @@ describe('Auth Utility Module', () => {
     (fetch as any)
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ access_token: 'gho_return', scope: 'repo,read:user' }),
+        json: async () => ({ access_token: 'gho_return', scope: 'read:user,repo' }),
       })
       .mockResolvedValueOnce({
         ok: true,

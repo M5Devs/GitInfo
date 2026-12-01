@@ -16,6 +16,7 @@ import {
   getErrorPresentation,
   PRIVATE_REPO_MESSAGE,
   PRIVATE_REPO_ACTION_LABEL,
+  GITHUB_PAT_PREFILL_URL,
   SAML_SSO_NOTE,
 } from '../src/utils/repoVisibility';
 
@@ -80,6 +81,25 @@ describe('GitHub API Module', () => {
     expect(result.languages).toEqual(mockLanguages);
   });
 
+  it('uses an explicit PAT override instead of the stored OAuth token', async () => {
+    setStoredOAuthToken('gho_stored_oauth_token');
+    (fetch as any).mockResolvedValue({
+      ok: true,
+      json: async () => ({ id: 1, full_name: 'EpicGames/UnrealEngine' }),
+    });
+
+    await fetchRepoDetails('EpicGames', 'UnrealEngine', 'ghp_override_token');
+
+    expect(fetch).toHaveBeenCalledWith(
+      'https://api.github.com/repos/EpicGames/UnrealEngine',
+      expect.objectContaining({
+        headers: expect.objectContaining({
+          Authorization: 'Bearer ghp_override_token',
+        }),
+      })
+    );
+  });
+
   it('throws a not-found GitHubApiError when repo is missing or private', async () => {
     (fetch as any).mockResolvedValueOnce({
       ok: false,
@@ -98,13 +118,21 @@ describe('GitHub API Module', () => {
     expect(presentation.title).toBe('Private Repository or Not Found');
     expect(presentation.message).toBe(PRIVATE_REPO_MESSAGE);
     expect(presentation.message).toBe(
-      'This repository is private or requires explicit organization access (e.g. EpicGames/UnrealEngine).'
+      'Repository not found or private. If this is a restricted repo like EpicGames/UnrealEngine, use the options below.'
     );
     expect(presentation.actionLabel).toBe(PRIVATE_REPO_ACTION_LABEL);
     expect(presentation.actionLabel).toBe('Sign In with Private Access (1-Click)');
     expect(presentation.showAction).toBe(true);
     expect(presentation.showSamlNote).toBe(true);
     expect(SAML_SSO_NOTE).toContain("'Grant'");
+  });
+
+  it('exposes the pre-filled GitHub token setup URL', () => {
+    expect(GITHUB_PAT_PREFILL_URL).toBe(
+      'https://github.com/settings/tokens/new?description=GitInfo+Private+Inspector&scopes=repo'
+    );
+    expect(GITHUB_PAT_PREFILL_URL).toContain('description=GitInfo+Private+Inspector');
+    expect(GITHUB_PAT_PREFILL_URL).toContain('scopes=repo');
   });
 
   it('classifies 403 access forbidden as private, not rate limit', async () => {

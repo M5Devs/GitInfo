@@ -14,6 +14,7 @@ import { isVipSponsor } from './utils/sponsors';
 import {
   getStoredPat,
   setStoredPat,
+  activatePat,
   getStoredOAuthToken,
   getStoredUserProfile,
   getStoredPlan,
@@ -34,6 +35,7 @@ import {
 import {
   applyRepoVisibilityBadge,
   getErrorPresentation,
+  GITHUB_PAT_PREFILL_URL,
   type InspectionErrorKind,
 } from './utils/repoVisibility';
 import { getPricingTiers } from './utils/pricing';
@@ -98,7 +100,12 @@ const errorCard = document.getElementById('error-card') as HTMLElement;
 const errorTitle = document.getElementById('error-title') as HTMLElement;
 const errorMessage = document.getElementById('error-message') as HTMLElement;
 const errorActionBtn = document.getElementById('error-action-btn') as HTMLButtonElement;
-const errorSamlNote = document.getElementById('error-saml-note') as HTMLElement;
+const privateAccessOptions = document.getElementById('private-access-options') as HTMLElement;
+const privateOAuthBtn = document.getElementById('private-oauth-btn') as HTMLButtonElement;
+const prefillTokenLink = document.getElementById('prefill-token-link') as HTMLAnchorElement;
+const privatePatForm = document.getElementById('private-pat-form') as HTMLFormElement;
+const privatePatInput = document.getElementById('private-pat-input') as HTMLInputElement;
+const privatePatError = document.getElementById('private-pat-error') as HTMLElement;
 const enablePrivateScopeBtn = document.getElementById('enable-private-scope-btn') as HTMLButtonElement;
 const privateAccessStatus = document.getElementById('private-access-status') as HTMLElement;
 const repoDashboard = document.getElementById('repo-dashboard') as HTMLElement;
@@ -738,19 +745,21 @@ function setupEventListeners(): void {
   });
 
   enablePrivateScopeBtn?.addEventListener('click', () => {
-    initiateGitHubOAuth(undefined, true);
+    initiatePrivateOAuth();
   });
 
   patForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const newToken = patInput.value.trim();
-    setStoredPat(newToken);
     if (newToken) {
+      activatePat(newToken);
       const hasPrivateScope = await detectPrivateRepoScope(newToken);
       if (hasPrivateScope) {
         setPrivateRepoAccessEnabled(true);
       }
       await runVerificationChecks();
+    } else {
+      setStoredPat('');
     }
     updatePatUI();
     updateUserHeaderUI();
@@ -762,7 +771,7 @@ function setupEventListeners(): void {
     if (query) {
       const parsed = parseGitHubRepo(query);
       if (parsed) {
-        inspectRepo(parsed.owner, parsed.repo);
+        inspectRepo(parsed.owner, parsed.repo, newToken || undefined);
       }
     }
   });
@@ -854,12 +863,44 @@ function setupEventListeners(): void {
   errorActionBtn.addEventListener('click', () => {
     if (lastErrorKind === 'rateLimit') {
       initiateGitHubOAuth();
+    }
+  });
+
+  prefillTokenLink?.setAttribute('href', GITHUB_PAT_PREFILL_URL);
+
+  privateOAuthBtn?.addEventListener('click', () => {
+    initiatePrivateOAuth();
+  });
+
+  privatePatForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const token = privatePatInput.value.trim();
+    if (!token) {
+      privatePatError.textContent = 'Enter a GitHub token to continue.';
+      privatePatError.classList.remove('hidden');
+      privatePatInput.focus();
       return;
     }
 
-    if (lastErrorKind === 'notFound' || lastErrorKind === 'forbidden') {
-      initiatePrivateOAuth();
+    privatePatError.classList.add('hidden');
+    activatePat(token, true);
+
+    const query = repoInput.value.trim();
+    const parsed = query ? parseGitHubRepo(query) : null;
+    if (parsed) {
+      inspectRepo(parsed.owner, parsed.repo, token);
     }
+    privatePatInput.value = '';
+
+    const hasPrivateScope = await detectPrivateRepoScope(token);
+    if (hasPrivateScope) {
+      setPrivateRepoAccessEnabled(true);
+    }
+
+    updatePatUI();
+    updateUserHeaderUI();
+    updatePrivateAccessUI();
+    refreshRateLimitData();
   });
 }
 
@@ -873,11 +914,11 @@ function hideInputError(): void {
   inputError.textContent = '';
 }
 
-async function inspectRepo(owner: string, repo: string): Promise<void> {
+async function inspectRepo(owner: string, repo: string, tokenOverride?: string): Promise<void> {
   showLoading();
 
   try {
-    const data = await fetchRepoDetails(owner, repo);
+    const data = await fetchRepoDetails(owner, repo, tokenOverride);
     renderDashboard(data.repo, data.languages);
     refreshRateLimitData();
   } catch (err: any) {
@@ -915,23 +956,27 @@ function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
   errorTitle.textContent = presentation.title;
   errorMessage.textContent = presentation.message;
 
+  const isPrivate = kind === 'notFound' || kind === 'forbidden';
+  if (isPrivate) {
+    privateAccessOptions.classList.remove('hidden');
+    privateAccessOptions.classList.add('flex');
+    privatePatError.classList.add('hidden');
+  } else {
+    privateAccessOptions.classList.add('hidden');
+    privateAccessOptions.classList.remove('flex');
+  }
+
   const base = 'mt-2 px-4 py-2 text-xs rounded-xl transition-colors';
   errorActionBtn.className =
     presentation.actionTone === 'amber'
       ? `${base} bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold shadow-lg shadow-amber-500/20`
       : `${base} bg-indigo-600 hover:bg-indigo-500 text-white font-medium`;
 
-  if (presentation.showAction) {
+  if (presentation.showAction && !isPrivate) {
     errorActionBtn.textContent = presentation.actionLabel;
     errorActionBtn.classList.remove('hidden');
   } else {
     errorActionBtn.classList.add('hidden');
-  }
-
-  if (presentation.showSamlNote) {
-    errorSamlNote.classList.remove('hidden');
-  } else {
-    errorSamlNote.classList.add('hidden');
   }
 
   errorCard.classList.remove('hidden');
