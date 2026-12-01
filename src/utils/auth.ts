@@ -15,9 +15,34 @@ export const USER_PROFILE_KEY = 'gitinfo_user_profile';
 export const USER_PLAN_KEY = 'gitinfo_user_plan';
 export const GIGACHAD_VERIFIED_KEY = 'gitinfo_gigachad_verified';
 export const PATRON_VERIFIED_KEY = 'gitinfo_patron_verified';
+export const PRIVATE_REPO_ACCESS_KEY = 'gitinfo_private_repo_access';
+export const OAUTH_RETURN_URL_KEY = 'gitinfo_oauth_return_url';
+
+export const OAUTH_SCOPE_STANDARD = 'read:user';
+export const OAUTH_SCOPE_PRIVATE = 'read:user,repo';
 
 // Default Client ID for GitHub OAuth app if not set in Vite env
 export const GITHUB_CLIENT_ID = import.meta.env.VITE_GITHUB_CLIENT_ID || 'Ov23liGitInfoDefault';
+
+export function getPrivateRepoAccessEnabled(): boolean {
+  try {
+    return localStorage.getItem(PRIVATE_REPO_ACCESS_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
+
+export function setPrivateRepoAccessEnabled(enabled: boolean): void {
+  try {
+    if (enabled) {
+      localStorage.setItem(PRIVATE_REPO_ACCESS_KEY, 'true');
+    } else {
+      localStorage.removeItem(PRIVATE_REPO_ACCESS_KEY);
+    }
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 export function getStoredOAuthToken(): string | null {
   try {
@@ -149,6 +174,12 @@ export function signOut(): void {
   setStoredPlan('guest');
   setStoredGigachadVerified(false);
   setStoredPatronVerified(false);
+  setPrivateRepoAccessEnabled(false);
+  try {
+    sessionStorage.removeItem(OAUTH_RETURN_URL_KEY);
+  } catch {
+    // Ignore storage errors
+  }
 }
 
 export async function fetchGitHubUserProfile(token: string): Promise<UserProfile> {
@@ -177,7 +208,13 @@ export async function fetchGitHubUserProfile(token: string): Promise<UserProfile
   };
 }
 
-export async function exchangeOAuthCode(code: string): Promise<string> {
+interface OAuthTokenResult {
+  token: string;
+  scope: string;
+  hasRepoScope: boolean;
+}
+
+async function requestOAuthToken(code: string): Promise<OAuthTokenResult> {
   const endpoint = '/api/auth/github';
   const res = await fetch(`${endpoint}?code=${encodeURIComponent(code)}`, {
     method: 'GET',
@@ -202,17 +239,63 @@ export async function exchangeOAuthCode(code: string): Promise<string> {
     throw new Error('No access_token returned from OAuth endpoint');
   }
 
-  return data.access_token;
+  const scope =
+    typeof data.scope === 'string' && data.scope.trim() ? data.scope : OAUTH_SCOPE_STANDARD;
+  const scopes = scope.split(/[,\s]+/).filter(Boolean);
+
+  return {
+    token: data.access_token,
+    scope,
+    hasRepoScope: Boolean(data.has_repo_scope) || scopes.includes('repo'),
+  };
 }
 
-export function initiateGitHubOAuth(clientId = GITHUB_CLIENT_ID): void {
-  const redirectUri = window.location.origin + window.location.pathname;
-  const scope = 'read:user';
-  const authUrl = `https://github.com/login/oauth/authorize?client_id=${encodeURIComponent(
+export async function exchangeOAuthCode(code: string): Promise<string> {
+  return (await requestOAuthToken(code)).token;
+}
+
+export function buildGitHubOAuthUrl(
+  clientId: string,
+  redirectUri: string,
+  privateRepoAccess = false,
+): string {
+  const scope = privateRepoAccess ? OAUTH_SCOPE_PRIVATE : OAUTH_SCOPE_STANDARD;
+  return `https://github.com/login/oauth/authorize?client_id=${encodeURIComponent(
     clientId
   )}&redirect_uri=${encodeURIComponent(redirectUri)}&scope=${encodeURIComponent(scope)}`;
+}
 
-  window.location.href = authUrl;
+export function initiateGitHubOAuth(
+  clientId = GITHUB_CLIENT_ID,
+  privateRepoAccess = getPrivateRepoAccessEnabled(),
+): void {
+  setPrivateRepoAccessEnabled(privateRepoAccess);
+
+  try {
+    sessionStorage.setItem(
+      OAUTH_RETURN_URL_KEY,
+      window.location.pathname + window.location.search
+    );
+  } catch {
+    // Ignore storage errors
+  }
+
+  const redirectUri = window.location.origin + window.location.pathname;
+  window.location.href = buildGitHubOAuthUrl(clientId, redirectUri, privateRepoAccess);
+}
+
+function restoreOAuthReturnUrl(): void {
+  try {
+    const stored = sessionStorage.getItem(OAUTH_RETURN_URL_KEY);
+    if (!stored) return;
+    sessionStorage.removeItem(OAUTH_RETURN_URL_KEY);
+
+    const target = new URL(stored, window.location.origin);
+    if (target.origin !== window.location.origin) return;
+    window.history.replaceState({}, document.title, target.pathname + target.search);
+  } catch {
+    // Ignore storage errors
+  }
 }
 
 export async function handleOAuthCallback(): Promise<{ token: string; profile: UserProfile } | null> {
@@ -232,17 +315,19 @@ export async function handleOAuthCallback(): Promise<{ token: string; profile: U
   window.history.replaceState({}, document.title, cleanPath);
 
   try {
-    const token = await exchangeOAuthCode(code);
+    const { token, hasRepoScope } = await requestOAuthToken(code);
     setStoredOAuthToken(token);
 
     const profile = await fetchGitHubUserProfile(token);
     setStoredUserProfile(profile);
+    setPrivateRepoAccessEnabled(hasRepoScope);
 
     // Default plan for signed in OAuth user is 'pro' unless already patron or gigachad
     if (getStoredPlan() === 'guest') {
       setStoredPlan('pro');
     }
 
+    restoreOAuthReturnUrl();
     return { token, profile };
   } catch (err) {
     console.error('OAuth callback error:', err);

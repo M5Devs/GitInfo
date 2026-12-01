@@ -14,6 +14,12 @@ import {
   setStoredGigachadVerified,
   getStoredPatronVerified,
   setStoredPatronVerified,
+  getPrivateRepoAccessEnabled,
+  setPrivateRepoAccessEnabled,
+  buildGitHubOAuthUrl,
+  OAUTH_SCOPE_STANDARD,
+  OAUTH_SCOPE_PRIVATE,
+  OAUTH_RETURN_URL_KEY,
   signOut,
   handleOAuthCallback,
   fetchGitHubUserProfile,
@@ -22,6 +28,7 @@ import {
 describe('Auth Utility Module', () => {
   beforeEach(() => {
     localStorage.clear();
+    sessionStorage.clear();
     vi.stubGlobal('fetch', vi.fn());
   });
 
@@ -93,6 +100,26 @@ describe('Auth Utility Module', () => {
     expect(getStoredPatronVerified()).toBe(true);
   });
 
+  it('manages private repository access preference', () => {
+    expect(getPrivateRepoAccessEnabled()).toBe(false);
+
+    setPrivateRepoAccessEnabled(true);
+    expect(getPrivateRepoAccessEnabled()).toBe(true);
+
+    setPrivateRepoAccessEnabled(false);
+    expect(getPrivateRepoAccessEnabled()).toBe(false);
+  });
+
+  it('builds OAuth authorize URLs with the requested scope', () => {
+    const standard = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', false));
+    expect(standard.searchParams.get('scope')).toBe(OAUTH_SCOPE_STANDARD);
+    expect(standard.searchParams.get('scope')).toBe('read:user');
+
+    const withPrivate = new URL(buildGitHubOAuthUrl('client123', 'https://example.com/', true));
+    expect(withPrivate.searchParams.get('scope')).toBe(OAUTH_SCOPE_PRIVATE);
+    expect(withPrivate.searchParams.get('scope')).toBe('read:user,repo');
+  });
+
   it('clears all credentials and verifications on signOut', () => {
     setStoredOAuthToken('gho_test');
     setStoredPat('ghp_test');
@@ -107,6 +134,7 @@ describe('Auth Utility Module', () => {
     setStoredPlan('patron');
     setStoredGigachadVerified(true);
     setStoredPatronVerified(true);
+    setPrivateRepoAccessEnabled(true);
 
     signOut();
 
@@ -116,6 +144,7 @@ describe('Auth Utility Module', () => {
     expect(getStoredPlan()).toBe('guest');
     expect(getStoredGigachadVerified()).toBe(false);
     expect(getStoredPatronVerified()).toBe(false);
+    expect(getPrivateRepoAccessEnabled()).toBe(false);
   });
 
   it('cleans OAuth code parameter from URL using replaceState', async () => {
@@ -147,6 +176,94 @@ describe('Auth Utility Module', () => {
     expect(replaceStateSpy).toHaveBeenCalledWith({}, expect.any(String), '/');
     expect(result?.token).toBe('gho_newtoken');
     expect(getStoredOAuthToken()).toBe('gho_newtoken');
+  });
+
+  it('enables private access when OAuth returns repo scope', async () => {
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=abc');
+
+    (fetch as any)
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ access_token: 'gho_private', scope: 'read:user,repo' }),
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({
+          login: 'user',
+          avatar_url: '',
+          html_url: '',
+          name: null,
+          bio: null,
+          public_repos: 1,
+        }),
+      });
+
+    await handleOAuthCallback();
+
+    expect(getPrivateRepoAccessEnabled()).toBe(true);
+  });
+
+  it('keeps private access disabled when OAuth returns only read:user scope', async () => {
+    setPrivateRepoAccessEnabled(true);
+
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=abc');
+
+    (fetch as any)
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ access_token: 'gho_standard', scope: 'read:user' }),
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({
+          login: 'user',
+          avatar_url: '',
+          html_url: '',
+          name: null,
+          bio: null,
+          public_repos: 1,
+        }),
+      });
+
+    await handleOAuthCallback();
+
+    expect(getPrivateRepoAccessEnabled()).toBe(false);
+  });
+
+  it('restores the pre-OAuth URL after a successful callback', async () => {
+    const replaceStateSpy = vi.spyOn(window.history, 'replaceState');
+    sessionStorage.setItem(OAUTH_RETURN_URL_KEY, '/?repo=EpicGames/UnrealEngine');
+
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=abc');
+
+    (fetch as any)
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ access_token: 'gho_return', scope: 'read:user,repo' }),
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({
+          login: 'user',
+          avatar_url: '',
+          html_url: '',
+          name: null,
+          bio: null,
+          public_repos: 1,
+        }),
+      });
+
+    await handleOAuthCallback();
+
+    expect(replaceStateSpy).toHaveBeenCalledWith(
+      {},
+      expect.any(String),
+      '/?repo=EpicGames/UnrealEngine'
+    );
+    expect(sessionStorage.getItem(OAUTH_RETURN_URL_KEY)).toBeNull();
   });
 
   it('invokes signOut on 401 response in fetchGitHubUserProfile', async () => {

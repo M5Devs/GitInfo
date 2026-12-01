@@ -111,11 +111,16 @@ export async function onRequest(context: EventContext<Env, any, any>): Promise<R
       );
     }
 
+    const scope = tokenData.scope || 'read:user';
+    const scopes = scope.split(/[,\s]+/).filter(Boolean);
+
     return new Response(
       JSON.stringify({
         access_token: tokenData.access_token,
         token_type: tokenData.token_type || 'bearer',
-        scope: tokenData.scope || 'read:user',
+        scope,
+        // The `repo` scope is only present when the authorize request asked for it.
+        has_repo_scope: scopes.includes('repo'),
       }),
       {
         status: 200,

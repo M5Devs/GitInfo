@@ -14,6 +14,7 @@ export interface GitHubRepoData {
   html_url: string;
   description: string | null;
   homepage: string | null;
+  private: boolean;
   size: number;
   stargazers_count: number;
   watchers_count: number;
@@ -89,6 +90,36 @@ export async function fetchRateLimit(customToken?: string): Promise<RateLimitSta
     resetUnix: core.reset,
     used: core.used || (core.limit - core.remaining),
   };
+}
+
+/**
+ * Best-effort check for private repository access on a manual token.
+ *
+ * Classic PATs expose granted scopes via X-OAuth-Scopes. Fine-grained tokens
+ * generally do not expose their granted permissions on /user, so a false
+ * result does not necessarily mean the token lacks private access.
+ */
+export async function detectPrivateRepoScope(token: string): Promise<boolean> {
+  if (!token || !token.trim()) return false;
+
+  try {
+    const res = await fetch('https://api.github.com/user', {
+      headers: {
+        Accept: 'application/vnd.github.v3+json',
+        Authorization: `Bearer ${token.trim()}`,
+      },
+    });
+
+    if (!res.ok) return false;
+
+    const classicScopes = res.headers.get('x-oauth-scopes') || '';
+    if (classicScopes.split(/[,\s]+/).includes('repo')) return true;
+
+    const acceptedPermissions = res.headers.get('x-accepted-github-permissions') || '';
+    return /(^|[;\s])contents\s*[=:]\s*(read|write)/i.test(acceptedPermissions);
+  } catch {
+    return false;
+  }
 }
 
 export async function fetchRepoDetails(owner: string, repo: string, customPat?: string): Promise<RepoDetails> {

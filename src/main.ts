@@ -7,6 +7,7 @@ import {
   fetchRateLimit,
   checkUserStarredRepo,
   checkUserSponsoringAccount,
+  detectPrivateRepoScope,
   GitHubApiError,
 } from './api/github';
 import { isVipSponsor } from './utils/sponsors';
@@ -23,10 +24,17 @@ import {
   setStoredPatronVerified,
   getActiveToken,
   getAuthType,
+  getPrivateRepoAccessEnabled,
+  setPrivateRepoAccessEnabled,
   signOut,
   initiateGitHubOAuth,
   handleOAuthCallback,
 } from './utils/auth';
+import {
+  applyRepoVisibilityBadge,
+  getErrorPresentation,
+  type InspectionErrorKind,
+} from './utils/repoVisibility';
 import { getPricingTiers } from './utils/pricing';
 import { calculateFuelGauge } from './utils/rateLimit';
 import { initRouter, navigateTo, RouteState, isExplorePath } from './router';
@@ -89,12 +97,15 @@ const errorCard = document.getElementById('error-card') as HTMLElement;
 const errorTitle = document.getElementById('error-title') as HTMLElement;
 const errorMessage = document.getElementById('error-message') as HTMLElement;
 const errorActionBtn = document.getElementById('error-action-btn') as HTMLButtonElement;
+const enablePrivateScopeBtn = document.getElementById('enable-private-scope-btn') as HTMLButtonElement;
+const privateAccessStatus = document.getElementById('private-access-status') as HTMLElement;
 const repoDashboard = document.getElementById('repo-dashboard') as HTMLElement;
 
 // Repo Hero Card Elements
 const ownerAvatar = document.getElementById('owner-avatar') as HTMLImageElement;
 const ownerLink = document.getElementById('owner-link') as HTMLAnchorElement;
 const repoLink = document.getElementById('repo-link') as HTMLAnchorElement;
+const repoVisibility = document.getElementById('repo-visibility') as HTMLElement;
 const githubUrlBtn = document.getElementById('github-url-btn') as HTMLAnchorElement;
 const shareLinkBtn = document.getElementById('share-link-btn') as HTMLButtonElement;
 const repoDescription = document.getElementById('repo-description') as HTMLParagraphElement;
@@ -149,6 +160,8 @@ function setupAnnouncementBanner(): void {
 }
 
 let currentBillingCycle: 'monthly' | 'annually' = 'monthly';
+let currentRepoIsPrivate = false;
+let lastErrorKind: InspectionErrorKind = 'generic';
 
 // Helper function to show elegant toast messages
 export function showToast(message: string): void {
@@ -196,10 +209,26 @@ async function init(): Promise<void> {
 
   updatePatUI();
   updateUserHeaderUI();
+  updatePrivateAccessUI();
   refreshRateLimitData();
 
   // Initialize Router
   initRouter(handleRouteChanged);
+}
+
+function updatePrivateAccessUI(): void {
+  const enabled = getPrivateRepoAccessEnabled();
+
+  if (privateAccessStatus) {
+    privateAccessStatus.textContent = enabled ? 'Enabled' : 'Off';
+    privateAccessStatus.className = enabled
+      ? 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-amber-500/20 text-amber-200 border border-amber-400/40 w-fit'
+      : 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700 w-fit';
+  }
+
+  if (enablePrivateScopeBtn) {
+    enablePrivateScopeBtn.setAttribute('aria-pressed', String(enabled));
+  }
 }
 
 function handleRouteChanged(route: RouteState): void {
@@ -675,14 +704,15 @@ function setupEventListeners(): void {
 
   shareLinkBtn?.addEventListener('click', () => {
     const url = window.location.href;
+    const message = currentRepoIsPrivate
+      ? 'Private repo link copied. Viewers need repository access to open it. 🔒'
+      : 'Link copied to clipboard! 📋';
+
+    const notify = () => showToast(message);
     if (navigator.clipboard) {
-      navigator.clipboard.writeText(url).then(() => {
-        showToast('Link copied to clipboard! 📋');
-      }).catch(() => {
-        showToast('Link copied to clipboard! 📋');
-      });
+      navigator.clipboard.writeText(url).then(notify).catch(notify);
     } else {
-      showToast('Link copied to clipboard! 📋');
+      notify();
     }
   });
 
@@ -705,15 +735,24 @@ function setupEventListeners(): void {
     patModal.classList.add('hidden');
   });
 
+  enablePrivateScopeBtn?.addEventListener('click', () => {
+    initiateGitHubOAuth(undefined, true);
+  });
+
   patForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const newToken = patInput.value.trim();
     setStoredPat(newToken);
     if (newToken) {
+      const hasPrivateScope = await detectPrivateRepoScope(newToken);
+      if (hasPrivateScope) {
+        setPrivateRepoAccessEnabled(true);
+      }
       await runVerificationChecks();
     }
     updatePatUI();
     updateUserHeaderUI();
+    updatePrivateAccessUI();
     refreshRateLimitData();
     patModal.classList.add('hidden');
 
@@ -804,12 +843,18 @@ function setupEventListeners(): void {
     signOut();
     updatePatUI();
     updateUserHeaderUI();
+    updatePrivateAccessUI();
     refreshRateLimitData();
     rateLimitDropdown.classList.add('hidden');
     rateLimitDropdown.classList.remove('flex');
   });
 
   errorActionBtn.addEventListener('click', () => {
+    if (lastErrorKind === 'notFound' && getAuthType() === 'oauth') {
+      initiateGitHubOAuth(undefined, true);
+      return;
+    }
+
     patModal.classList.remove('hidden');
     patInput.focus();
   });
@@ -834,29 +879,45 @@ async function inspectRepo(owner: string, repo: string): Promise<void> {
     refreshRateLimitData();
   } catch (err: any) {
     if (err instanceof GitHubApiError) {
-      showError(err.message, err.isRateLimit);
+      const kind: InspectionErrorKind = err.isNotFound
+        ? 'notFound'
+        : err.isRateLimit
+          ? 'rateLimit'
+          : 'generic';
+      showError(err.message, kind);
     } else {
-      showError('An unexpected error occurred. Please try again.', false);
+      showError('An unexpected error occurred. Please try again.', 'generic');
     }
   }
 }
 
 function showLoading(): void {
+  currentRepoIsPrivate = false;
   repoDashboard.classList.add('hidden');
   errorCard.classList.add('hidden');
   loadingSkeleton.classList.remove('hidden');
   loadingSkeleton.classList.add('flex');
 }
 
-function showError(msg: string, isRateLimit = false): void {
+function showError(msg: string, kind: InspectionErrorKind = 'generic'): void {
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
   repoDashboard.classList.add('hidden');
+  currentRepoIsPrivate = false;
+  lastErrorKind = kind;
 
-  errorTitle.textContent = isRateLimit ? 'API Rate Limit Exceeded' : 'Inspection Failed';
-  errorMessage.textContent = msg;
+  const presentation = getErrorPresentation(kind, getAuthType(), msg);
+  errorTitle.textContent = presentation.title;
+  errorMessage.textContent = presentation.message;
 
-  if (isRateLimit) {
+  const base = 'mt-2 px-4 py-2 text-xs rounded-xl transition-colors';
+  errorActionBtn.className =
+    presentation.actionTone === 'amber'
+      ? `${base} bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold shadow-lg shadow-amber-500/20`
+      : `${base} bg-indigo-600 hover:bg-indigo-500 text-white font-medium`;
+
+  if (presentation.showAction) {
+    errorActionBtn.textContent = presentation.actionLabel;
     errorActionBtn.classList.remove('hidden');
   } else {
     errorActionBtn.classList.add('hidden');
@@ -869,6 +930,9 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
   errorCard.classList.add('hidden');
+
+  currentRepoIsPrivate = repo.private === true;
+  applyRepoVisibilityBadge(repoVisibility, currentRepoIsPrivate);
 
   ownerAvatar.src = repo.owner.avatar_url;
   ownerAvatar.alt = `${repo.owner.login} avatar`;
@@ -952,8 +1016,16 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
   const downloadZipBtn = document.getElementById("download-zip-btn") as HTMLAnchorElement;
 
   if (zipSizeDisplay) zipSizeDisplay.textContent = zipSnapshot.formattedZipSize;
-  if (zipSavingsBadge) zipSavingsBadge.textContent = `${zipSnapshot.savingsPercentage}% lighter — no Git history`;
-  if (zipComparisonText) zipComparisonText.textContent = zipSnapshot.comparisonText;
+  if (zipSavingsBadge) {
+    zipSavingsBadge.textContent = currentRepoIsPrivate
+      ? 'Private repository — authorized access'
+      : `${zipSnapshot.savingsPercentage}% lighter — no Git history`;
+  }
+  if (zipComparisonText) {
+    zipComparisonText.textContent = currentRepoIsPrivate
+      ? 'Private repository — sign in to GitHub to download this snapshot.'
+      : zipSnapshot.comparisonText;
+  }
 
   const defaultBranch = repo.default_branch || "main";
   const zipUrl = `https://github.com/${repo.owner.login}/${repo.name}/archive/refs/heads/${defaultBranch}.zip`;
@@ -961,22 +1033,24 @@ function renderDashboard(repo: any, rawLanguages: Record<string, number>): void 
     downloadZipBtn.href = zipUrl;
   }
 
-  const codeloadUrl = `https://codeload.github.com/${repo.owner.login}/${repo.name}/zip/refs/heads/${defaultBranch}`;
-  fetch(codeloadUrl, { method: "HEAD" })
-    .then((res) => {
-      const len = res.headers.get("content-length");
-      if (len) {
-        const bytes = parseInt(len, 10);
-        if (!isNaN(bytes) && bytes > 0) {
-          const zipKB = bytes / 1024;
-          const formatted = formatRepoSize(zipKB);
-          if (zipSizeDisplay) zipSizeDisplay.textContent = formatted.formattedString;
-          const savings = Math.min(99, Math.max(0, Math.round((1 - zipKB / repo.size) * 100)));
-          if (zipSavingsBadge) zipSavingsBadge.textContent = `${savings}% lighter — no Git history`;
+  if (!currentRepoIsPrivate) {
+    const codeloadUrl = `https://codeload.github.com/${repo.owner.login}/${repo.name}/zip/refs/heads/${defaultBranch}`;
+    fetch(codeloadUrl, { method: "HEAD" })
+      .then((res) => {
+        const len = res.headers.get("content-length");
+        if (len) {
+          const bytes = parseInt(len, 10);
+          if (!isNaN(bytes) && bytes > 0) {
+            const zipKB = bytes / 1024;
+            const formatted = formatRepoSize(zipKB);
+            if (zipSizeDisplay) zipSizeDisplay.textContent = formatted.formattedString;
+            const savings = Math.min(99, Math.max(0, Math.round((1 - zipKB / repo.size) * 100)));
+            if (zipSavingsBadge) zipSavingsBadge.textContent = `${savings}% lighter — no Git history`;
+          }
         }
-      }
-    })
-    .catch(() => {});
+      })
+      .catch(() => {});
+  }
 
   renderLanguages(rawLanguages);
 

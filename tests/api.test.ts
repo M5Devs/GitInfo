@@ -3,12 +3,19 @@ import {
   fetchRepoDetails,
   checkUserStarredRepo,
   checkUserSponsoringAccount,
+  detectPrivateRepoScope,
   GitHubApiError,
   setStoredPat,
   getStoredPat,
   PAT_STORAGE_KEY,
 } from '../src/api/github';
 import { setStoredOAuthToken, getStoredOAuthToken } from '../src/utils/auth';
+import {
+  getRepoVisibilityBadge,
+  applyRepoVisibilityBadge,
+  getErrorPresentation,
+  REPOSITORY_NOT_FOUND_GUIDANCE,
+} from '../src/utils/repoVisibility';
 
 describe('GitHub API Module', () => {
   beforeEach(() => {
@@ -38,6 +45,7 @@ describe('GitHub API Module', () => {
       html_url: 'https://github.com/facebook/react',
       description: 'The library for web and native user interfaces.',
       homepage: 'https://react.dev',
+      private: false,
       size: 180000,
       stargazers_count: 220000,
       watchers_count: 220000,
@@ -70,7 +78,7 @@ describe('GitHub API Module', () => {
     expect(result.languages).toEqual(mockLanguages);
   });
 
-  it('throws GitHubApiError with 404 status when repo is not found', async () => {
+  it('throws a not-found GitHubApiError when repo is missing or private', async () => {
     (fetch as any).mockResolvedValueOnce({
       ok: false,
       status: 404,
@@ -78,7 +86,117 @@ describe('GitHub API Module', () => {
       headers: new Headers(),
     });
 
-    await expect(fetchRepoDetails('nonexistent', 'repo')).rejects.toThrow(GitHubApiError);
+    await expect(fetchRepoDetails('nonexistent', 'repo')).rejects.toMatchObject({
+      status: 404,
+      isNotFound: true,
+    });
+
+    const presentation = getErrorPresentation('notFound', 'guest');
+    expect(presentation.message).toBe(REPOSITORY_NOT_FOUND_GUIDANCE);
+    expect(presentation.actionLabel).toBe('Add Token with Private Access');
+  });
+
+  it('returns private: true and the private badge for authorized private repos', async () => {
+    const privateRepo = {
+      id: 2,
+      name: 'UnrealEngine',
+      full_name: 'EpicGames/UnrealEngine',
+      owner: { login: 'EpicGames', avatar_url: '', html_url: '' },
+      html_url: 'https://github.com/EpicGames/UnrealEngine',
+      description: 'Game engine',
+      homepage: null,
+      private: true,
+      size: 100,
+      stargazers_count: 1,
+      watchers_count: 1,
+      forks_count: 1,
+      open_issues_count: 0,
+      language: 'C++',
+      license: null,
+      default_branch: 'main',
+      pushed_at: '2025-01-01T00:00:00Z',
+      created_at: '2014-01-01T00:00:00Z',
+      updated_at: '2025-01-01T00:00:00Z',
+    };
+
+    (fetch as any)
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => privateRepo,
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ 'C++': 1000 }),
+      });
+
+    const result = await fetchRepoDetails('EpicGames', 'UnrealEngine');
+
+    expect(result.repo.private).toBe(true);
+
+    const badge = getRepoVisibilityBadge(result.repo.private);
+    expect(badge.label).toBe('🔒 Private Repository (Authorized Access)');
+    expect(badge.className).toContain('amber');
+    expect(badge.className).toContain('shadow-');
+  });
+
+  it('returns the public badge for public repositories', () => {
+    const badge = getRepoVisibilityBadge(false);
+    expect(badge.label).toBe('Public Repository');
+    expect(badge.className).toContain('indigo');
+  });
+
+  it('applies the glowing private badge to the visibility element', () => {
+    const element = document.createElement('span');
+
+    applyRepoVisibilityBadge(element, true);
+
+    expect(element.textContent).toBe('🔒 Private Repository (Authorized Access)');
+    expect(element.className).toContain('amber');
+    expect(element.className).toContain('shadow-');
+  });
+
+  it('uses the re-authorize action for authenticated 404s', () => {
+    const presentation = getErrorPresentation('notFound', 'oauth');
+    expect(presentation.actionLabel).toBe('Re-authorize with Private Scope');
+    expect(presentation.actionTone).toBe('amber');
+    expect(presentation.showAction).toBe(true);
+  });
+
+  describe('detectPrivateRepoScope', () => {
+    it('detects the classic repo scope', async () => {
+      const headers = new Headers();
+      headers.set('x-oauth-scopes', 'repo, read:user');
+
+      (fetch as any).mockResolvedValueOnce({ ok: true, headers });
+
+      await expect(detectPrivateRepoScope('ghp_private')).resolves.toBe(true);
+    });
+
+    it('returns false without the repo scope', async () => {
+      const headers = new Headers();
+      headers.set('x-oauth-scopes', 'read:user');
+
+      (fetch as any).mockResolvedValueOnce({ ok: true, headers });
+
+      await expect(detectPrivateRepoScope('ghp_public')).resolves.toBe(false);
+    });
+
+    it('detects fine-grained contents read permission', async () => {
+      const headers = new Headers();
+      headers.set('x-accepted-github-permissions', 'contents=read; metadata=read');
+
+      (fetch as any).mockResolvedValueOnce({ ok: true, headers });
+
+      await expect(detectPrivateRepoScope('github_pat_private')).resolves.toBe(true);
+    });
+
+    it('returns false on API failure or network error', async () => {
+      (fetch as any).mockResolvedValueOnce({ ok: false, headers: new Headers() });
+      await expect(detectPrivateRepoScope('bad_token')).resolves.toBe(false);
+
+      (fetch as any).mockRejectedValueOnce(new Error('network'));
+      await expect(detectPrivateRepoScope('bad_token')).resolves.toBe(false);
+    });
   });
 
   it('invokes signOut on 401 response in fetchRepoDetails', async () => {
