@@ -1,6 +1,38 @@
-import { getActiveToken, getStoredPat, setStoredPat, PAT_STORAGE_KEY, signOut } from '../utils/auth';
+import {
+  getUserSession,
+  getStoredPat,
+  getStoredOAuthToken,
+  setStoredPat,
+  PAT_STORAGE_KEY,
+  signOut,
+} from '../utils/auth';
 
 export { getStoredPat, setStoredPat, PAT_STORAGE_KEY };
+
+/**
+ * Central token resolver for GitHub requests.
+ * A user-supplied PAT wins over OAuth because orgs like UnrealEngine often
+ * require a personal token even when an OAuth session exists.
+ */
+export function getEffectiveGitHubToken(): string | null {
+  const session = getUserSession();
+  const pat = session?.vault.githubPat || getStoredPat();
+  if (pat) return pat;
+  return session?.oauthToken || getStoredOAuthToken();
+}
+
+/** Vault-backed resolvers for the upcoming multi-platform integrations. */
+export function getEffectiveGitLabToken(): string | null {
+  return getUserSession()?.vault.gitlabToken || null;
+}
+
+export function getEffectiveCodebergToken(): string | null {
+  return getUserSession()?.vault.codebergToken || null;
+}
+
+export function getEffectiveGiteaToken(): string | null {
+  return getUserSession()?.vault.giteaToken || null;
+}
 
 export interface GitHubRepoData {
   id: number;
@@ -65,7 +97,7 @@ export class GitHubApiError extends Error {
 }
 
 export async function fetchRateLimit(customToken?: string): Promise<RateLimitStatus> {
-  const token = customToken !== undefined ? customToken : getActiveToken();
+  const token = customToken !== undefined ? customToken : getEffectiveGitHubToken();
   const headers: Record<string, string> = {
     Accept: 'application/vnd.github.v3+json',
   };
@@ -125,7 +157,7 @@ export async function detectPrivateRepoScope(token: string): Promise<boolean> {
 }
 
 export async function fetchRepoDetails(owner: string, repo: string, customPat?: string): Promise<RepoDetails> {
-  const pat = customPat !== undefined ? customPat : getActiveToken();
+  const pat = customPat !== undefined ? customPat : getEffectiveGitHubToken();
 
   const headers: Record<string, string> = {
     Accept: 'application/vnd.github.v3+json',
@@ -218,7 +250,7 @@ export async function checkUserStarredRepo(
   repo: string,
   customToken?: string
 ): Promise<boolean | null> {
-  const token = customToken !== undefined ? customToken : getActiveToken();
+  const token = customToken !== undefined ? customToken : getEffectiveGitHubToken();
   if (!token) return false;
 
   const headers: Record<string, string> = {
@@ -256,7 +288,7 @@ export async function checkUserSponsoringAccount(
   account: string,
   customToken?: string
 ): Promise<boolean | null> {
-  const token = customToken !== undefined ? customToken : getActiveToken();
+  const token = customToken !== undefined ? customToken : getEffectiveGitHubToken();
   if (!token) return false;
 
   const headers: Record<string, string> = {

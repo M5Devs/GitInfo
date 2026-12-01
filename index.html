@@ -96,7 +96,7 @@
             </button>
 
             <!-- Rate Limit / Account Dropdown Menu -->
-            <div id="rate-limit-dropdown" class="hidden absolute right-0 mt-2 w-72 sm:w-80 bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-4 z-50 flex-col gap-3.5 backdrop-blur-xl max-w-[calc(100vw-1.5rem)]">
+            <div id="rate-limit-dropdown" class="hidden absolute right-0 mt-2 w-72 sm:w-80 max-h-[calc(100vh-5rem)] overflow-y-auto bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-4 z-50 flex-col gap-3.5 backdrop-blur-xl max-w-[calc(100vw-1.5rem)]">
               <div class="flex items-center justify-between pb-2 border-b border-slate-800">
                 <div class="flex items-center gap-2 min-w-0">
                   <span class="text-xs font-bold text-slate-200 shrink-0">Rate Limit</span>
@@ -141,6 +141,29 @@
                 <div class="flex items-center justify-between text-xs">
                   <span class="text-slate-300 flex items-center gap-1">💖 Patron Sponsor</span>
                   <span id="dropdown-patron-status" class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700">🔒 Locked</span>
+                </div>
+              </div>
+
+              <!-- Connected Platform Tokens & Vault -->
+              <div class="pt-2 border-t border-slate-800 flex flex-col gap-2">
+                <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Connected Platform Tokens &amp; Vault 🔑</div>
+
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs text-slate-300">GitHub PAT</span>
+                  <span id="vault-github-badge" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700">Not connected</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <code id="vault-github-masked" class="font-mono text-[11px] text-slate-500">—</code>
+                  <button id="vault-github-edit-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">Add Token</button>
+                </div>
+
+                <div class="flex items-center justify-between gap-2 text-xs pt-1">
+                  <span class="text-slate-300">🦊 GitLab Token</span>
+                  <button id="vault-gitlab-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">+ Connect Token</button>
+                </div>
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <span class="text-slate-300">🏔️ Codeberg / Gitea Token</span>
+                  <button id="vault-gitea-connect-btn" type="button" class="text-[11px] font-semibold text-indigo-400 hover:underline shrink-0">+ Connect Token</button>
                 </div>
               </div>
 
@@ -189,7 +212,7 @@
               GitHub Personal Access Token (PAT)
             </h2>
             <p class="text-xs text-slate-400 mt-1 leading-relaxed">
-              Unauthenticated GitHub requests are capped at 60/hr. Adding a PAT increases your limit to 5,000/hr. Tokens are stored strictly in your local browser's <code class="bg-slate-800 px-1 py-0.5 rounded text-indigo-300 font-mono">localStorage</code> and never transmitted to third-party servers.
+              Unauthenticated GitHub requests are capped at 60/hr. Adding a PAT increases your limit to 5,000/hr. Tokens are stored strictly in your local browser's <code class="bg-slate-800 px-1 py-0.5 rounded text-indigo-300 font-mono">localStorage</code> session vault and never transmitted to third-party servers.
             </p>
           </div>
           <button id="close-pat-modal" type="button" class="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800 shrink-0">

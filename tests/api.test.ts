@@ -9,7 +9,7 @@ import {
   getStoredPat,
   PAT_STORAGE_KEY,
 } from '../src/api/github';
-import { setStoredOAuthToken, getStoredOAuthToken } from '../src/utils/auth';
+import { setStoredOAuthToken, getStoredOAuthToken, getUserSession } from '../src/utils/auth';
 import {
   getRepoVisibilityBadge,
   applyRepoVisibilityBadge,
@@ -30,10 +30,11 @@ describe('GitHub API Module', () => {
     vi.restoreAllMocks();
   });
 
-  it('manages PAT in localStorage', () => {
+  it('stores PAT in the unified user session vault', () => {
     setStoredPat('ghp_test123');
     expect(getStoredPat()).toBe('ghp_test123');
-    expect(localStorage.getItem(PAT_STORAGE_KEY)).toBe('ghp_test123');
+    expect(getUserSession()?.vault.githubPat).toBe('ghp_test123');
+    expect(localStorage.getItem(PAT_STORAGE_KEY)).toBeNull();
 
     setStoredPat('');
     expect(getStoredPat()).toBeNull();

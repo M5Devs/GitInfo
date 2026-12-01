@@ -8,6 +8,7 @@ import {
   checkUserStarredRepo,
   checkUserSponsoringAccount,
   detectPrivateRepoScope,
+  getEffectiveGitHubToken,
   GitHubApiError,
 } from './api/github';
 import { isVipSponsor } from './utils/sponsors';
@@ -23,7 +24,6 @@ import {
   setStoredGigachadVerified,
   getStoredPatronVerified,
   setStoredPatronVerified,
-  getActiveToken,
   getAuthType,
   getPrivateRepoAccessEnabled,
   setPrivateRepoAccessEnabled,
@@ -87,6 +87,11 @@ const refreshRateLimitBtn = document.getElementById('refresh-rate-limit-btn') as
 const dropdownChangeTokenBtn = document.getElementById('dropdown-change-token-btn') as HTMLButtonElement;
 const dropdownSigninGithubBtn = document.getElementById('dropdown-signin-github-btn') as HTMLButtonElement;
 const dropdownLogoutBtn = document.getElementById('dropdown-logout-btn') as HTMLButtonElement;
+const vaultGithubBadge = document.getElementById('vault-github-badge') as HTMLElement;
+const vaultGithubMasked = document.getElementById('vault-github-masked') as HTMLElement;
+const vaultGithubEditBtn = document.getElementById('vault-github-edit-btn') as HTMLButtonElement;
+const vaultGitlabConnectBtn = document.getElementById('vault-gitlab-connect-btn') as HTMLButtonElement;
+const vaultGiteaConnectBtn = document.getElementById('vault-gitea-connect-btn') as HTMLButtonElement;
 
 // View Containers
 const inspectView = document.getElementById('inspect-view') as HTMLElement;
@@ -212,7 +217,7 @@ async function init(): Promise<void> {
     console.error('Failed to exchange OAuth code:', err);
   }
 
-  if (getActiveToken()) {
+  if (getEffectiveGitHubToken()) {
     await runVerificationChecks();
   }
 
@@ -322,7 +327,7 @@ function setupCompareEvents(): void {
 }
 
 async function runVerificationChecks(): Promise<{ isGigachad: boolean; isPatron: boolean }> {
-  const token = getActiveToken();
+  const token = getEffectiveGitHubToken();
   const profile = getStoredUserProfile();
   const username = profile?.login;
 
@@ -365,6 +370,13 @@ async function runVerificationChecks(): Promise<{ isGigachad: boolean; isPatron:
   return { isGigachad, isPatron };
 }
 
+function maskVaultToken(token: string): string {
+  if (token.startsWith('github_pat_')) return 'github_pat_••••••••';
+  if (token.startsWith('ghp_')) return 'ghp_••••••••';
+  if (token.startsWith('gho_')) return 'gho_••••••••';
+  return '••••••••';
+}
+
 function updatePatUI(): void {
   const currentPat = getStoredPat();
   if (currentPat) {
@@ -377,6 +389,26 @@ function updatePatUI(): void {
     if (patIndicator) {
       patIndicator.className = 'w-1.5 h-1.5 rounded-full bg-slate-500';
     }
+  }
+
+  if (vaultGithubBadge) {
+    if (currentPat) {
+      vaultGithubBadge.textContent = 'Active (Private Org Access Enabled)';
+      vaultGithubBadge.className =
+        'px-2 py-0.5 rounded-md text-[9px] font-bold bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 text-right leading-tight whitespace-nowrap';
+    } else {
+      vaultGithubBadge.textContent = 'Not connected';
+      vaultGithubBadge.className =
+        'px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-slate-400 border border-slate-700';
+    }
+  }
+
+  if (vaultGithubMasked) {
+    vaultGithubMasked.textContent = currentPat ? maskVaultToken(currentPat) : '—';
+  }
+
+  if (vaultGithubEditBtn) {
+    vaultGithubEditBtn.textContent = currentPat ? 'Remove / Edit' : 'Add Token';
   }
 }
 
@@ -785,7 +817,7 @@ function setupEventListeners(): void {
   });
 
   openPricingBtn.addEventListener('click', async () => {
-    if (getActiveToken()) {
+    if (getEffectiveGitHubToken()) {
       await runVerificationChecks();
       updateUserHeaderUI();
     }
@@ -830,7 +862,7 @@ function setupEventListeners(): void {
   });
 
   refreshRateLimitBtn.addEventListener('click', async () => {
-    if (getActiveToken()) {
+    if (getEffectiveGitHubToken()) {
       await runVerificationChecks();
       updateUserHeaderUI();
     }
@@ -842,6 +874,21 @@ function setupEventListeners(): void {
     rateLimitDropdown.classList.remove('flex');
     patModal.classList.remove('hidden');
     patInput.focus();
+  });
+
+  vaultGithubEditBtn?.addEventListener('click', () => {
+    rateLimitDropdown.classList.add('hidden');
+    rateLimitDropdown.classList.remove('flex');
+    patModal.classList.remove('hidden');
+    patInput.focus();
+  });
+
+  vaultGitlabConnectBtn?.addEventListener('click', () => {
+    showToast('GitLab token vault is coming soon. 🦊');
+  });
+
+  vaultGiteaConnectBtn?.addEventListener('click', () => {
+    showToast('Codeberg / Gitea token vault is coming soon. 🏔️');
   });
 
   dropdownSigninGithubBtn.addEventListener('click', () => {

@@ -22,10 +22,23 @@ import {
   OAUTH_SCOPE_STANDARD,
   OAUTH_SCOPE_PRIVATE,
   OAUTH_RETURN_URL_KEY,
+  USER_SESSION_KEY,
+  OAUTH_TOKEN_KEY,
+  PAT_STORAGE_KEY,
+  USER_PROFILE_KEY,
+  USER_PLAN_KEY,
+  getUserSession,
+  setUserSession,
   signOut,
   handleOAuthCallback,
   fetchGitHubUserProfile,
 } from '../src/utils/auth';
+import {
+  getEffectiveGitHubToken,
+  getEffectiveGitLabToken,
+  getEffectiveCodebergToken,
+  getEffectiveGiteaToken,
+} from '../src/api/github';
 
 describe('Auth Utility Module', () => {
   beforeEach(() => {
@@ -47,7 +60,7 @@ describe('Auth Utility Module', () => {
     expect(getStoredOAuthToken()).toBeNull();
   });
 
-  it('determines active token and auth type priority', () => {
+  it('determines active token and auth type with PAT priority', () => {
     expect(getAuthType()).toBe('guest');
     expect(getActiveToken()).toBeNull();
 
@@ -55,23 +68,93 @@ describe('Auth Utility Module', () => {
     expect(getAuthType()).toBe('pat');
     expect(getActiveToken()).toBe('ghp_testpat');
 
-    // OAuth token takes precedence over PAT
+    // PAT wins over OAuth for private-org access, but the OAuth session remains intact
     setStoredOAuthToken('gho_testoauth');
-    expect(getAuthType()).toBe('oauth');
-    expect(getActiveToken()).toBe('gho_testoauth');
+    expect(getAuthType()).toBe('pat');
+    expect(getActiveToken()).toBe('ghp_testpat');
+    expect(getStoredOAuthToken()).toBe('gho_testoauth');
+    expect(getStoredPat()).toBe('ghp_testpat');
   });
 
-  it('activates a PAT over an existing OAuth token', () => {
+  it('attaches a PAT to the session vault without wiping OAuth', () => {
     setStoredOAuthToken('gho_testoauth');
     setStoredPat('ghp_old');
 
     activatePat('ghp_new', true);
 
-    expect(getStoredOAuthToken()).toBeNull();
+    expect(getStoredOAuthToken()).toBe('gho_testoauth');
     expect(getStoredPat()).toBe('ghp_new');
     expect(getActiveToken()).toBe('ghp_new');
     expect(getAuthType()).toBe('pat');
     expect(getPrivateRepoAccessEnabled()).toBe(true);
+
+    const session = getUserSession();
+    expect(session?.oauthToken).toBe('gho_testoauth');
+    expect(session?.vault.githubPat).toBe('ghp_new');
+  });
+
+  it('getEffectiveGitHubToken prioritizes the vault PAT, then OAuth, then guest', () => {
+    expect(getEffectiveGitHubToken()).toBeNull();
+
+    setStoredOAuthToken('gho_effective');
+    expect(getEffectiveGitHubToken()).toBe('gho_effective');
+
+    setStoredPat('ghp_effective');
+    expect(getEffectiveGitHubToken()).toBe('ghp_effective');
+    expect(getStoredOAuthToken()).toBe('gho_effective');
+
+    setStoredPat('');
+    expect(getEffectiveGitHubToken()).toBe('gho_effective');
+
+    setStoredOAuthToken('');
+    expect(getEffectiveGitHubToken()).toBeNull();
+  });
+
+  it('resolves future platform tokens from the session vault', () => {
+    setUserSession({
+      username: 'vault-user',
+      avatarUrl: '',
+      plan: 'pro',
+      vault: {
+        gitlabToken: 'glpat_test',
+        codebergToken: 'codeberg_test',
+        giteaToken: 'gitea_test',
+      },
+    });
+
+    expect(getEffectiveGitLabToken()).toBe('glpat_test');
+    expect(getEffectiveCodebergToken()).toBe('codeberg_test');
+    expect(getEffectiveGiteaToken()).toBe('gitea_test');
+  });
+
+  it('migrates legacy per-key credentials into a single session vault', () => {
+    const profile = {
+      login: 'legacyuser',
+      avatar_url: 'https://example.com/avatar.png',
+      html_url: 'https://github.com/legacyuser',
+      name: 'Legacy User',
+      bio: null,
+      public_repos: 3,
+    };
+    localStorage.setItem(OAUTH_TOKEN_KEY, 'gho_legacy');
+    localStorage.setItem(PAT_STORAGE_KEY, 'ghp_legacy');
+    localStorage.setItem(USER_PROFILE_KEY, JSON.stringify(profile));
+    localStorage.setItem(USER_PLAN_KEY, 'gigachad');
+
+    const session = getUserSession();
+
+    expect(session).toMatchObject({
+      username: 'legacyuser',
+      avatarUrl: 'https://example.com/avatar.png',
+      plan: 'gigachad',
+      oauthToken: 'gho_legacy',
+      vault: { githubPat: 'ghp_legacy' },
+    });
+    expect(localStorage.getItem(USER_SESSION_KEY)).toBeTruthy();
+    expect(localStorage.getItem(OAUTH_TOKEN_KEY)).toBeNull();
+    expect(localStorage.getItem(PAT_STORAGE_KEY)).toBeNull();
+    expect(localStorage.getItem(USER_PROFILE_KEY)).toBeNull();
+    expect(localStorage.getItem(USER_PLAN_KEY)).toBeNull();
   });
 
   it('manages user profile JSON in localStorage', () => {
@@ -175,6 +258,8 @@ describe('Auth Utility Module', () => {
     expect(getStoredOAuthToken()).toBeNull();
     expect(getStoredPat()).toBeNull();
     expect(getStoredUserProfile()).toBeNull();
+    expect(getUserSession()).toBeNull();
+    expect(localStorage.getItem(USER_SESSION_KEY)).toBeNull();
     expect(getStoredPlan()).toBe('guest');
     expect(getStoredGigachadVerified()).toBe(false);
     expect(getStoredPatronVerified()).toBe(false);
