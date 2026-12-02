@@ -13,6 +13,8 @@ export interface RankingRepo {
   forks: number;
   language: string | null;
   description: string;
+  sizeFormatted?: string;
+  weightTier?: string;
 }
 
 export interface CategoryRankings {
@@ -150,6 +152,8 @@ function normalizeRepo(raw: Record<string, unknown>, index: number): RankingRepo
     forks: Number(raw.forks ?? raw.forks_count ?? 0),
     language: raw.language ? String(raw.language) : null,
     description: String(raw.description || ''),
+    sizeFormatted: raw.sizeFormatted ? String(raw.sizeFormatted) : undefined,
+    weightTier: raw.weightTier ? String(raw.weightTier) : undefined,
   };
 }
 
@@ -161,7 +165,6 @@ function emptyCatalogPayload(
     category: slug,
     label: meta.label,
     title: meta.title,
-    note: `No Top 100 ${meta.label} dataset is available from EvanLi/Github-Ranking yet.`,
     repos: [],
   };
 }
@@ -267,7 +270,7 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
           🏆 ${escapeHtml(meta.title)}
         </h1>
         <p class="text-xs sm:text-base text-slate-400">
-          Ranked by GitHub stars from the EvanLi/Github-Ranking dataset. Inspect any repository's size and health with one click.
+          Ranked by GitHub stars from live repository data. Inspect any repository's size and health with one click.
         </p>
       </div>
 
@@ -423,7 +426,10 @@ function renderEmptyRow(message: string, hint = ''): string {
 
 export function renderRankingRows(repos: RankingRepo[]): string {
   if (repos.length === 0) {
-    return renderEmptyRow('No repositories found for this category.');
+    return renderEmptyRow(
+      'No repositories indexed yet',
+      'The rankings for this category are currently being compiled. Check back shortly or try another language.'
+    );
   }
 
   return repos
@@ -646,7 +652,6 @@ export async function initExploreEvents(
   }
 
   const allRepos = data.repos;
-  const emptyHint = data.note || '';
   let filteredRepos = [...allRepos];
   let currentPage = 1;
 
@@ -664,7 +669,10 @@ export async function initExploreEvents(
             'No repositories match your filter.',
             'Try a different repository name or description.'
           )
-        : renderEmptyRow('No repositories found for this category.', emptyHint);
+        : renderEmptyRow(
+            'No repositories indexed yet',
+            'The rankings for this category are currently being compiled. Check back shortly or try another language.'
+          );
     } else {
       tableBody.innerHTML = renderRankingRows(pageRepos);
       bindInspectButtons(tableBody);
@@ -728,7 +736,7 @@ export async function initExploreEvents(
   if (updatedLabel) {
     const updated = formatLastUpdated(data.lastUpdated);
     updatedLabel.textContent = updated
-      ? `Updated ${updated} • Source: EvanLi/Github-Ranking`
-      : 'Source: EvanLi/Github-Ranking';
+      ? `Updated ${updated} • Source: GitHub`
+      : 'Source: GitHub';
   }
 }

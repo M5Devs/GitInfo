@@ -1,5 +1,14 @@
-import { describe, it, expect } from 'vitest';
-import { CATEGORIES, PLACEHOLDER_CATEGORIES, parseRankingMarkdown, SOURCE_BASE } from '../scripts/sync-rankings.js';
+import { describe, it, expect, vi } from 'vitest';
+import {
+  CATEGORIES,
+  GITHUB_SEARCH_CATEGORIES,
+  PLACEHOLDER_CATEGORIES,
+  fetchGitHubSearch,
+  formatSizeTier,
+  mapGitHubSearchItems,
+  parseRankingMarkdown,
+  SOURCE_BASE,
+} from '../scripts/sync-rankings.js';
 
 const SAMPLE = `[Github Ranking](../README.md)
 ==========
@@ -35,13 +44,86 @@ describe('sync-rankings parser', () => {
     expect(SOURCE_BASE).toContain('EvanLi/Github-Ranking');
   });
 
-  it('registers placeholders for catalog languages missing upstream data', () => {
-    const slugs = PLACEHOLDER_CATEGORIES.map((entry) => entry.slug);
-    expect(PLACEHOLDER_CATEGORIES).toHaveLength(14);
+  it('registers GitHub Search fallbacks for catalog languages missing upstream data', () => {
+    const slugs = GITHUB_SEARCH_CATEGORIES.map((entry) => entry.slug);
+    expect(PLACEHOLDER_CATEGORIES).toBe(GITHUB_SEARCH_CATEGORIES);
+    expect(GITHUB_SEARCH_CATEGORIES).toHaveLength(14);
     expect(slugs).toContain('zig');
     expect(slugs).toContain('nim');
     expect(slugs).toContain('solidity');
     expect(slugs).toContain('makefile');
+    expect(GITHUB_SEARCH_CATEGORIES.find((entry) => entry.slug === 'fsharp')?.query).toBe('F#');
+  });
+
+  it('formats repository size and weight tiers for GitHub Search results', () => {
+    expect(formatSizeTier(0)).toEqual({ formattedString: '0 KB', weightTier: 'feather' });
+    expect(formatSizeTier(512)).toEqual({ formattedString: '512 KB', weightTier: 'feather' });
+    expect(formatSizeTier(2048)).toEqual({ formattedString: '2.00 MB', weightTier: 'light' });
+    expect(formatSizeTier(20480)).toEqual({ formattedString: '20.00 MB', weightTier: 'medium' });
+    expect(formatSizeTier(1048576)).toEqual({ formattedString: '1.00 GB', weightTier: 'titan' });
+  });
+
+  it('maps GitHub Search items into the GitInfo ranking structure', () => {
+    const repos = mapGitHubSearchItems(
+      [
+        {
+          name: 'zig',
+          full_name: 'ziglang/zig',
+          owner: { login: 'ziglang', avatar_url: 'https://github.com/ziglang.png' },
+          html_url: 'https://github.com/ziglang/zig',
+          stargazers_count: 12345,
+          forks_count: 678,
+          language: 'Zig',
+          description: 'General-purpose programming language',
+          size: 2048,
+        },
+      ],
+      { slug: 'zig', label: 'Zig', title: 'Top 100 Zig Repositories' },
+    );
+
+    expect(repos[0]).toMatchObject({
+      rank: 1,
+      name: 'zig',
+      full_name: 'ziglang/zig',
+      owner: 'ziglang',
+      stars: 12345,
+      forks: 678,
+      language: 'Zig',
+      description: 'General-purpose programming language',
+      sizeFormatted: '2.00 MB',
+      weightTier: 'light',
+    });
+  });
+
+  it('queries GitHub Search with a token and the language qualifier', async () => {
+    const fetchImpl = vi.fn().mockResolvedValue({
+      ok: true,
+      json: async () => ({
+        items: [
+          {
+            name: 'zig',
+            full_name: 'ziglang/zig',
+            owner: { login: 'ziglang' },
+            stargazers_count: 12345,
+            forks_count: 678,
+            language: 'Zig',
+            description: 'General-purpose programming language',
+            size: 2048,
+          },
+        ],
+      }),
+    });
+    const category = GITHUB_SEARCH_CATEGORIES.find((entry) => entry.slug === 'zig');
+
+    const repos = await fetchGitHubSearch(category, { token: 'test-token', fetchImpl });
+
+    const [url, options] = fetchImpl.mock.calls[0];
+    expect(url).toContain('q=language%3AZig');
+    expect(url).toContain('sort=stars');
+    expect(url).toContain('order=desc');
+    expect(url).toContain('per_page=100');
+    expect(options.headers.Authorization).toBe('Bearer test-token');
+    expect(repos[0].full_name).toBe('ziglang/zig');
   });
 
   it('parses rank, repo, stars, forks, language and description', () => {

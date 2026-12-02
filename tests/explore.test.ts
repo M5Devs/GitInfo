@@ -186,7 +186,7 @@ describe('Explore Rankings Engine - Data loading', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
     const missing = await fetchCategoryRankings('zig');
     expect(missing?.repos).toEqual([]);
-    expect(missing?.note).toContain('No Top 100 Zig dataset is available from EvanLi/Github-Ranking yet');
+    expect(missing?.label).toBe('Zig');
 
     vi.stubGlobal(
       'fetch',
@@ -199,7 +199,7 @@ describe('Explore Rankings Engine - Data loading', () => {
     );
     const rewritten = await fetchCategoryRankings('zig');
     expect(rewritten?.repos).toEqual([]);
-    expect(rewritten?.note).toContain('No Top 100 Zig dataset is available from EvanLi/Github-Ranking yet');
+    expect(rewritten?.label).toBe('Zig');
   });
 
   it('returns null when the category file is missing or the request fails', async () => {
@@ -412,14 +412,17 @@ describe('Explore Rankings Engine - Interaction', () => {
     expect(container.textContent).toContain('node scripts/sync-rankings.js');
   });
 
-  it('shows a graceful empty state for catalog languages without a dataset yet', async () => {
+  it('shows a clean empty state for catalog languages without data yet', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
 
     await initExploreEvents(container, 'actionscript');
 
     expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
-    expect(container.textContent).toContain('No repositories found for this category.');
-    expect(container.textContent).toContain('No Top 100 ActionScript dataset is available from EvanLi/Github-Ranking yet.');
+    expect(container.textContent).toContain('No repositories indexed yet');
+    expect(container.textContent).toContain(
+      'The rankings for this category are currently being compiled. Check back shortly or try another language.',
+    );
+    expect(container.textContent).not.toContain('EvanLi');
     expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 1 of 1');
   });
 });

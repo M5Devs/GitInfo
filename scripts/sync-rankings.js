@@ -61,28 +61,33 @@ export const CATEGORIES = [
   language('powershell', 'PowerShell.md', 'PowerShell'),
 ];
 
-// Languages in GitInfo's catalog that EvanLi/Github-Ranking does not publish yet.
-// The sync still writes a valid, empty dataset so every route works offline.
-export const PLACEHOLDER_CATEGORIES = [
-  ['zig', 'Zig'],
-  ['nim', 'Nim'],
-  ['solidity', 'Solidity'],
-  ['nix', 'Nix'],
-  ['assembly', 'Assembly'],
-  ['vue', 'Vue'],
-  ['svelte', 'Svelte'],
-  ['erlang', 'Erlang'],
-  ['fsharp', 'F#'],
-  ['ocaml', 'OCaml'],
-  ['crystal', 'Crystal'],
-  ['fortran', 'Fortran'],
-  ['dockerfile', 'Dockerfile'],
-  ['makefile', 'Makefile'],
-].map(([slug, label]) => ({
+// Languages in GitInfo's catalog that upstream Markdown files do not cover.
+// These are populated from the GitHub Search API instead of a placeholder.
+const searchCategory = (slug, label, query = label) => ({
   slug,
   label,
+  query,
   title: `Top 100 ${label} Repositories`,
-}));
+});
+
+export const GITHUB_SEARCH_CATEGORIES = [
+  searchCategory('zig', 'Zig'),
+  searchCategory('nim', 'Nim'),
+  searchCategory('solidity', 'Solidity'),
+  searchCategory('nix', 'Nix'),
+  searchCategory('assembly', 'Assembly'),
+  searchCategory('vue', 'Vue'),
+  searchCategory('svelte', 'Svelte'),
+  searchCategory('erlang', 'Erlang'),
+  searchCategory('fsharp', 'F#'),
+  searchCategory('ocaml', 'OCaml'),
+  searchCategory('crystal', 'Crystal'),
+  searchCategory('fortran', 'Fortran'),
+  searchCategory('dockerfile', 'Dockerfile'),
+  searchCategory('makefile', 'Makefile'),
+];
+
+export const PLACEHOLDER_CATEGORIES = GITHUB_SEARCH_CATEGORIES;
 
 const PROJECT_LINK_RE =
   /\[[^\]]*\]\((https?:\/\/github\.com\/([^/\s)]+)\/([^/\s)#?]+))/;
@@ -108,6 +113,108 @@ function normalizeLanguage(value) {
   const trimmed = (value || '').trim();
   if (!trimmed || trimmed.toLowerCase() === 'none') return null;
   return trimmed;
+}
+
+export function formatSizeTier(sizeInKB) {
+  const safeSize = Number.isFinite(sizeInKB) && sizeInKB > 0 ? sizeInKB : 0;
+  let formattedString;
+
+  if (safeSize < 1024) {
+    formattedString = `${Math.round(safeSize)} KB`;
+  } else if (safeSize < 1048576) {
+    formattedString = `${(safeSize / 1024).toFixed(2)} MB`;
+  } else {
+    formattedString = `${(safeSize / 1048576).toFixed(2)} GB`;
+  }
+
+  let weightTier;
+  if (safeSize < 1024) {
+    weightTier = 'feather';
+  } else if (safeSize < 20480) {
+    weightTier = 'light';
+  } else if (safeSize < 102400) {
+    weightTier = 'medium';
+  } else if (safeSize < 1048576) {
+    weightTier = 'heavy';
+  } else if (safeSize < 10485760) {
+    weightTier = 'titan';
+  } else {
+    weightTier = 'blackHole';
+  }
+
+  return { formattedString, weightTier };
+}
+
+export function mapGitHubSearchItems(items, category) {
+  return items.map((item, index) => {
+    const owner = item.owner?.login || String(item.full_name || '').split('/')[0] || 'unknown';
+    const repoName = item.name || String(item.full_name || '').split('/')[1] || 'repository';
+    const formatted = formatSizeTier(Number(item.size || 0));
+
+    return {
+      rank: index + 1,
+      name: repoName,
+      full_name: item.full_name || `${owner}/${repoName}`,
+      owner,
+      avatar_url: item.owner?.avatar_url || `https://github.com/${owner}.png?size=80`,
+      html_url: item.html_url || `https://github.com/${owner}/${repoName}`,
+      stars: Number(item.stargazers_count || 0),
+      forks: Number(item.forks_count || 0),
+      language: item.language || category.label,
+      description: item.description || '',
+      sizeFormatted: formatted.formattedString,
+      weightTier: formatted.weightTier,
+    };
+  });
+}
+
+function getGitHubToken() {
+  return process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+export async function fetchGitHubSearch(category, { token = getGitHubToken(), fetchImpl = fetch } = {}) {
+  const query = category.query || category.label;
+  const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(
+    `language:${query}`,
+  )}&sort=stars&order=desc&per_page=100`;
+  const headers = {
+    'User-Agent': 'GitInfo-Rankings-Bot',
+    Accept: 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28',
+  };
+
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    const response = await fetchImpl(url, { headers });
+
+    if (response.ok) {
+      const data = await response.json();
+      const items = Array.isArray(data.items) ? data.items : [];
+      if (!items.length) {
+        throw new Error(`No repositories returned for language:${query}`);
+      }
+      return mapGitHubSearchItems(items, category);
+    }
+
+    if ((response.status === 403 || response.status === 429) && attempt === 0) {
+      const resetAt = Number(response.headers.get('x-ratelimit-reset') || 0) * 1000;
+      const waitMs = Math.min(60000, Math.max(1000, resetAt - Date.now() + 1000));
+      console.warn(`Rate limited for ${category.slug}; retrying in ${Math.round(waitMs / 1000)}s`);
+      await sleep(waitMs);
+      continue;
+    }
+
+    throw new Error(`${response.status} ${response.statusText} (${url})`);
+  }
+
+  throw new Error(`GitHub Search API failed for ${category.slug}`);
 }
 
 /**
@@ -186,12 +293,34 @@ export async function syncCategory(category, outputDir) {
   return payload;
 }
 
+export async function syncGitHubCategory(category, outputDir, options = {}) {
+  const repos = await fetchGitHubSearch(category, options);
+  const payload = {
+    category: category.slug,
+    label: category.label,
+    title: category.title,
+    source: `https://api.github.com/search/repositories?q=${encodeURIComponent(
+      `language:${category.query || category.label}`,
+    )}&sort=stars&order=desc&per_page=100`,
+    lastUpdated: new Date().toISOString(),
+    repos,
+  };
+
+  fs.mkdirSync(outputDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(outputDir, `${category.slug}.json`),
+    `${JSON.stringify(payload, null, 2)}\n`,
+    'utf-8',
+  );
+
+  return payload;
+}
+
 export function writePlaceholder(category, outputDir) {
   const payload = {
     category: category.slug,
     label: category.label,
     title: category.title,
-    note: `No Top 100 ${category.label} dataset is available from EvanLi/Github-Ranking yet.`,
     lastUpdated: new Date().toISOString(),
     repos: [],
   };
@@ -209,6 +338,7 @@ export function writePlaceholder(category, outputDir) {
 export async function main() {
   const outputDir = path.resolve(process.cwd(), 'public/data/rankings');
   let saved = 0;
+  let searchSaved = 0;
   const failed = [];
 
   for (const category of CATEGORIES) {
@@ -223,23 +353,30 @@ export async function main() {
   }
 
   let placeholders = 0;
-  for (const category of PLACEHOLDER_CATEGORIES) {
-    writePlaceholder(category, outputDir);
-    placeholders += 1;
-    console.log(`○ ${category.slug}: no upstream dataset, wrote empty placeholder`);
+  for (const category of GITHUB_SEARCH_CATEGORIES) {
+    try {
+      const payload = await syncGitHubCategory(category, outputDir);
+      searchSaved += 1;
+      console.log(`✓ ${category.slug}: ${payload.repos.length} repositories (GitHub Search)`);
+    } catch (error) {
+      failed.push(category.slug);
+      placeholders += 1;
+      writePlaceholder(category, outputDir);
+      console.error(`✗ ${category.slug}: ${error.message}; wrote empty placeholder`);
+    }
   }
 
   console.log(
-    `\nSaved ${saved}/${CATEGORIES.length} categories and ${placeholders} placeholders to ${outputDir}`,
+    `\nSaved ${saved}/${CATEGORIES.length} Markdown categories, ${searchSaved}/${GITHUB_SEARCH_CATEGORIES.length} GitHub Search categories, and ${placeholders} placeholders to ${outputDir}`,
   );
   if (failed.length) {
     console.warn(`Failed categories: ${failed.join(', ')}`);
   }
-  if (saved === 0) {
+  if (saved === 0 && searchSaved === 0) {
     process.exitCode = 1;
   }
 
-  return { saved, failed, placeholders };
+  return { saved, searchSaved, failed, placeholders };
 }
 
 const isDirectRun =
