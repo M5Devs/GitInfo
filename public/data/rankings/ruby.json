@@ -3,7 +3,7 @@
   "label": "Ruby",
   "title": "Top 100 Ruby Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Ruby.md",
-  "lastUpdated": "2026-12-01T14:58:54.974Z",
+  "lastUpdated": "2026-12-02T20:42:16.974Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "rails",
       "avatar_url": "https://github.com/rails.png?size=80",
       "html_url": "https://github.com/rails/rails",
-      "stars": 59125,
-      "forks": 22957,
+      "stars": 59161,
+      "forks": 22955,
       "language": "Ruby",
       "description": "Ruby on Rails"
     },
@@ -24,8 +24,8 @@
       "owner": "maybe-finance",
       "avatar_url": "https://github.com/maybe-finance.png?size=80",
       "html_url": "https://github.com/maybe-finance/maybe",
-      "stars": 54176,
-      "forks": 5658,
+      "stars": 54180,
+      "forks": 5660,
       "language": "Ruby",
       "description": "The personal finance app for everyone"
     },
@@ -36,8 +36,8 @@
       "owner": "jekyll",
       "avatar_url": "https://github.com/jekyll.png?size=80",
       "html_url": "https://github.com/jekyll/jekyll",
-      "stars": 51806,
-      "forks": 10302,
+      "stars": 51807,
+      "forks": 10303,
       "language": "Ruby",
       "description": ":globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby"
     },
@@ -48,8 +48,8 @@
       "owner": "huginn",
       "avatar_url": "https://github.com/huginn.png?size=80",
       "html_url": "https://github.com/huginn/huginn",
-      "stars": 50679,
-      "forks": 4370,
+      "stars": 50683,
+      "forks": 4371,
       "language": "Ruby",
       "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!"
     },
@@ -60,8 +60,8 @@
       "owner": "mastodon",
       "avatar_url": "https://github.com/mastodon.png?size=80",
       "html_url": "https://github.com/mastodon/mastodon",
-      "stars": 50614,
-      "forks": 7549,
+      "stars": 50639,
+      "forks": 7550,
       "language": "Ruby",
       "description": "Your self-hosted, globally interconnected microblogging community"
     },
@@ -72,7 +72,7 @@
       "owner": "Homebrew",
       "avatar_url": "https://github.com/Homebrew.png?size=80",
       "html_url": "https://github.com/Homebrew/brew",
-      "stars": 50488,
+      "stars": 50501,
       "forks": 11459,
       "language": "Ruby",
       "description": "🍺 The Package Manager for Everywhere"
@@ -84,8 +84,8 @@
       "owner": "discourse",
       "avatar_url": "https://github.com/discourse.png?size=80",
       "html_url": "https://github.com/discourse/discourse",
-      "stars": 48142,
-      "forks": 9058,
+      "stars": 48147,
+      "forks": 9059,
       "language": "Ruby",
       "description": "A platform for community discussion. Free, open, simple."
     },
@@ -96,8 +96,8 @@
       "owner": "fastlane",
       "avatar_url": "https://github.com/fastlane.png?size=80",
       "html_url": "https://github.com/fastlane/fastlane",
-      "stars": 42542,
-      "forks": 6063,
+      "stars": 42553,
+      "forks": 6067,
       "language": "Ruby",
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps"
     },
@@ -108,8 +108,8 @@
       "owner": "chatwoot",
       "avatar_url": "https://github.com/chatwoot.png?size=80",
       "html_url": "https://github.com/chatwoot/chatwoot",
-      "stars": 40848,
-      "forks": 9953,
+      "stars": 40890,
+      "forks": 9973,
       "language": "Ruby",
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬"
     },
@@ -120,8 +120,8 @@
       "owner": "rapid7",
       "avatar_url": "https://github.com/rapid7.png?size=80",
       "html_url": "https://github.com/rapid7/metasploit-framework",
-      "stars": 39722,
-      "forks": 15064,
+      "stars": 39729,
+      "forks": 15072,
       "language": "Ruby",
       "description": "Metasploit Framework"
     },
@@ -132,8 +132,8 @@
       "owner": "freeCodeCamp",
       "avatar_url": "https://github.com/freeCodeCamp.png?size=80",
       "html_url": "https://github.com/freeCodeCamp/devdocs",
-      "stars": 39680,
-      "forks": 2656,
+      "stars": 39683,
+      "forks": 2658,
       "language": "Ruby",
       "description": "API Documentation Browser"
     },
@@ -144,7 +144,7 @@
       "owner": "kilimchoi",
       "avatar_url": "https://github.com/kilimchoi.png?size=80",
       "html_url": "https://github.com/kilimchoi/engineering-blogs",
-      "stars": 39067,
+      "stars": 39072,
       "forks": 2079,
       "language": "Ruby",
       "description": "A curated list of engineering blogs"
@@ -156,7 +156,7 @@
       "owner": "bayandin",
       "avatar_url": "https://github.com/bayandin.png?size=80",
       "html_url": "https://github.com/bayandin/awesome-awesomeness",
-      "stars": 33818,
+      "stars": 33819,
       "forks": 3596,
       "language": "Ruby",
       "description": "A curated list of awesome awesomeness"
@@ -168,8 +168,8 @@
       "owner": "hashicorp",
       "avatar_url": "https://github.com/hashicorp.png?size=80",
       "html_url": "https://github.com/hashicorp/vagrant",
-      "stars": 27243,
-      "forks": 4420,
+      "stars": 27244,
+      "forks": 4422,
       "language": "Ruby",
       "description": "Vagrant is a tool for building and distributing development environments."
     },
@@ -180,8 +180,8 @@
       "owner": "matteocrippa",
       "avatar_url": "https://github.com/matteocrippa.png?size=80",
       "html_url": "https://github.com/matteocrippa/awesome-swift",
-      "stars": 26407,
-      "forks": 3160,
+      "stars": 26408,
+      "forks": 3162,
       "language": "Ruby",
       "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!"
     },
@@ -192,8 +192,8 @@
       "owner": "gitlabhq",
       "avatar_url": "https://github.com/gitlabhq.png?size=80",
       "html_url": "https://github.com/gitlabhq/gitlabhq",
-      "stars": 24573,
-      "forks": 5923,
+      "stars": 24574,
+      "forks": 5921,
       "language": "Ruby",
       "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com"
     },
@@ -216,8 +216,8 @@
       "owner": "ruby",
       "avatar_url": "https://github.com/ruby.png?size=80",
       "html_url": "https://github.com/ruby/ruby",
-      "stars": 23881,
-      "forks": 5714,
+      "stars": 23887,
+      "forks": 5716,
       "language": "Ruby",
       "description": "The Ruby Programming Language"
     },
@@ -228,8 +228,8 @@
       "owner": "forem",
       "avatar_url": "https://github.com/forem.png?size=80",
       "html_url": "https://github.com/forem/forem",
-      "stars": 22838,
-      "forks": 4248,
+      "stars": 22839,
+      "forks": 4246,
       "language": "Ruby",
       "description": "For empowering community 🌱"
     },
@@ -240,8 +240,8 @@
       "owner": "Homebrew",
       "avatar_url": "https://github.com/Homebrew.png?size=80",
       "html_url": "https://github.com/Homebrew/homebrew-cask",
-      "stars": 22330,
-      "forks": 12169,
+      "stars": 22335,
+      "forks": 12168,
       "language": "Ruby",
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere"
     },
@@ -252,7 +252,7 @@
       "owner": "lewagon",
       "avatar_url": "https://github.com/lewagon.png?size=80",
       "html_url": "https://github.com/lewagon/setup",
-      "stars": 19680,
+      "stars": 19679,
       "forks": 1561,
       "language": "Ruby",
       "description": "Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp"
@@ -264,8 +264,8 @@
       "owner": "docusealco",
       "avatar_url": "https://github.com/docusealco.png?size=80",
       "html_url": "https://github.com/docusealco/docuseal",
-      "stars": 19207,
-      "forks": 1990,
+      "stars": 19210,
+      "forks": 1991,
       "language": "Ruby",
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️"
     },
@@ -276,8 +276,8 @@
       "owner": "we-promise",
       "avatar_url": "https://github.com/we-promise.png?size=80",
       "html_url": "https://github.com/we-promise/sure",
-      "stars": 18613,
-      "forks": 1589,
+      "stars": 18738,
+      "forks": 1608,
       "language": "Ruby",
       "description": "The personal finance app for everyone (by everyone)"
     },
@@ -288,8 +288,8 @@
       "owner": "opf",
       "avatar_url": "https://github.com/opf.png?size=80",
       "html_url": "https://github.com/opf/openproject",
-      "stars": 17886,
-      "forks": 3861,
+      "stars": 17913,
+      "forks": 3870,
       "language": "Ruby",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub"
     },
@@ -300,8 +300,8 @@
       "owner": "postalserver",
       "avatar_url": "https://github.com/postalserver.png?size=80",
       "html_url": "https://github.com/postalserver/postal",
-      "stars": 16992,
-      "forks": 1329,
+      "stars": 16993,
+      "forks": 1328,
       "language": "Ruby",
       "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail"
     },
@@ -312,8 +312,8 @@
       "owner": "spree",
       "avatar_url": "https://github.com/spree.png?size=80",
       "html_url": "https://github.com/spree/spree",
-      "stars": 15861,
-      "forks": 5325,
+      "stars": 15865,
+      "forks": 5326,
       "language": "Ruby",
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees."
     },
@@ -324,8 +324,8 @@
       "owner": "Homebrew",
       "avatar_url": "https://github.com/Homebrew.png?size=80",
       "html_url": "https://github.com/Homebrew/homebrew-core",
-      "stars": 15703,
-      "forks": 13993,
+      "stars": 15707,
+      "forks": 13997,
       "language": "Ruby",
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere"
     },
@@ -336,7 +336,7 @@
       "owner": "neutraltone",
       "avatar_url": "https://github.com/neutraltone.png?size=80",
       "html_url": "https://github.com/neutraltone/awesome-stock-resources",
-      "stars": 14895,
+      "stars": 14897,
       "forks": 844,
       "language": "Ruby",
       "description": ":city_sunrise: A collection of links for free stock photography, video and Illustration websites"
@@ -348,8 +348,8 @@
       "owner": "CocoaPods",
       "avatar_url": "https://github.com/CocoaPods.png?size=80",
       "html_url": "https://github.com/CocoaPods/CocoaPods",
-      "stars": 14831,
-      "forks": 2683,
+      "stars": 14832,
+      "forks": 2684,
       "language": "Ruby",
       "description": "The Cocoa Dependency Manager."
     },
@@ -360,7 +360,7 @@
       "owner": "basecamp",
       "avatar_url": "https://github.com/basecamp.png?size=80",
       "html_url": "https://github.com/basecamp/kamal",
-      "stars": 14775,
+      "stars": 14779,
       "forks": 775,
       "language": "Ruby",
       "description": "Deploy web apps anywhere."
@@ -372,8 +372,8 @@
       "owner": "mame",
       "avatar_url": "https://github.com/mame.png?size=80",
       "html_url": "https://github.com/mame/quine-relay",
-      "stars": 14631,
-      "forks": 567,
+      "stars": 14632,
+      "forks": 566,
       "language": "Ruby",
       "description": "An uroboros program with 100+ programming languages"
     },
@@ -384,7 +384,7 @@
       "owner": "gollum",
       "avatar_url": "https://github.com/gollum.png?size=80",
       "html_url": "https://github.com/gollum/gollum",
-      "stars": 14355,
+      "stars": 14356,
       "forks": 1557,
       "language": "Ruby",
       "description": "A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content."
@@ -396,8 +396,8 @@
       "owner": "github-linguist",
       "avatar_url": "https://github.com/github-linguist.png?size=80",
       "html_url": "https://github.com/github-linguist/linguist",
-      "stars": 13818,
-      "forks": 5549,
+      "stars": 13819,
+      "forks": 5553,
       "language": "Ruby",
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!"
     },
@@ -408,7 +408,7 @@
       "owner": "tmuxinator",
       "avatar_url": "https://github.com/tmuxinator.png?size=80",
       "html_url": "https://github.com/tmuxinator/tmuxinator",
-      "stars": 13744,
+      "stars": 13742,
       "forks": 628,
       "language": "Ruby",
       "description": "Manage complex tmux sessions easily"
@@ -433,7 +433,7 @@
       "avatar_url": "https://github.com/fluent.png?size=80",
       "html_url": "https://github.com/fluent/fluentd",
       "stars": 13631,
-      "forks": 1418,
+      "forks": 1423,
       "language": "Ruby",
       "description": "Fluentd: Unified Logging Layer (project under CNCF)"
     },
@@ -457,7 +457,7 @@
       "avatar_url": "https://github.com/capistrano.png?size=80",
       "html_url": "https://github.com/capistrano/capistrano",
       "stars": 13011,
-      "forks": 1736,
+      "forks": 1737,
       "language": "Ruby",
       "description": "A deployment automation tool built on Ruby, Rake, and SSH."
     },
@@ -468,8 +468,8 @@
       "owner": "rubocop",
       "avatar_url": "https://github.com/rubocop.png?size=80",
       "html_url": "https://github.com/rubocop/rubocop",
-      "stars": 12926,
-      "forks": 3164,
+      "stars": 12927,
+      "forks": 3165,
       "language": "Ruby",
       "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide."
     },
@@ -480,7 +480,7 @@
       "owner": "sinatra",
       "avatar_url": "https://github.com/sinatra.png?size=80",
       "html_url": "https://github.com/sinatra/sinatra",
-      "stars": 12456,
+      "stars": 12457,
       "forks": 2078,
       "language": "Ruby",
       "description": "Classy web-development dressed in a DSL (official / canonical repo)"
@@ -492,7 +492,7 @@
       "owner": "ubicloud",
       "avatar_url": "https://github.com/ubicloud.png?size=80",
       "html_url": "https://github.com/ubicloud/ubicloud",
-      "stars": 12437,
+      "stars": 12441,
       "forks": 600,
       "language": "Ruby",
       "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services."
@@ -516,7 +516,7 @@
       "owner": "Shopify",
       "avatar_url": "https://github.com/Shopify.png?size=80",
       "html_url": "https://github.com/Shopify/liquid",
-      "stars": 11926,
+      "stars": 11925,
       "forks": 1555,
       "language": "Ruby",
       "description": "Liquid markup language. Safe, customer facing template language for flexible web apps."
@@ -529,7 +529,7 @@
       "avatar_url": "https://github.com/greatghoul.png?size=80",
       "html_url": "https://github.com/greatghoul/remote-working",
       "stars": 11833,
-      "forks": 899,
+      "forks": 898,
       "language": "Ruby",
       "description": "收集整理远程工作相关的资料"
     },
@@ -541,7 +541,7 @@
       "avatar_url": "https://github.com/jordansissel.png?size=80",
       "html_url": "https://github.com/jordansissel/fpm",
       "stars": 11523,
-      "forks": 1066,
+      "forks": 1065,
       "language": "Ruby",
       "description": "Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity."
     },
@@ -564,8 +564,8 @@
       "owner": "Freika",
       "avatar_url": "https://github.com/Freika.png?size=80",
       "html_url": "https://github.com/Freika/dawarich",
-      "stars": 11060,
-      "forks": 427,
+      "stars": 11063,
+      "forks": 429,
       "language": "Ruby",
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)"
     },
@@ -576,7 +576,7 @@
       "owner": "antiwork",
       "avatar_url": "https://github.com/antiwork.png?size=80",
       "html_url": "https://github.com/antiwork/gumroad",
-      "stars": 10242,
+      "stars": 10249,
       "forks": 2141,
       "language": "Ruby",
       "description": "See what sticks"
@@ -601,7 +601,7 @@
       "avatar_url": "https://github.com/ruby-grape.png?size=80",
       "html_url": "https://github.com/ruby-grape/grape",
       "stars": 10009,
-      "forks": 1233,
+      "forks": 1232,
       "language": "Ruby",
       "description": "An opinionated framework for creating REST-like APIs in Ruby."
     },
@@ -612,7 +612,7 @@
       "owner": "wpscanteam",
       "avatar_url": "https://github.com/wpscanteam.png?size=80",
       "html_url": "https://github.com/wpscanteam/wpscan",
-      "stars": 9875,
+      "stars": 9876,
       "forks": 1353,
       "language": "Ruby",
       "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com"
@@ -624,7 +624,7 @@
       "owner": "activeadmin",
       "avatar_url": "https://github.com/activeadmin.png?size=80",
       "html_url": "https://github.com/activeadmin/activeadmin",
-      "stars": 9711,
+      "stars": 9712,
       "forks": 3312,
       "language": "Ruby",
       "description": "The administration framework for Ruby on Rails applications."
@@ -636,7 +636,7 @@
       "owner": "thoughtbot",
       "avatar_url": "https://github.com/thoughtbot.png?size=80",
       "html_url": "https://github.com/thoughtbot/guides",
-      "stars": 9566,
+      "stars": 9565,
       "forks": 1344,
       "language": "Ruby",
       "description": "A guide for programming in style."
@@ -696,8 +696,8 @@
       "owner": "community",
       "avatar_url": "https://github.com/community.png?size=80",
       "html_url": "https://github.com/community/community",
-      "stars": 8986,
-      "forks": 4865,
+      "stars": 8989,
+      "forks": 4869,
       "language": "Ruby",
       "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!"
     },
@@ -720,7 +720,7 @@
       "owner": "ankane",
       "avatar_url": "https://github.com/ankane.png?size=80",
       "html_url": "https://github.com/ankane/pghero",
-      "stars": 8959,
+      "stars": 8961,
       "forks": 484,
       "language": "Ruby",
       "description": "A performance dashboard for Postgres"
@@ -780,8 +780,8 @@
       "owner": "basecamp",
       "avatar_url": "https://github.com/basecamp.png?size=80",
       "html_url": "https://github.com/basecamp/fizzy",
-      "stars": 8323,
-      "forks": 1209,
+      "stars": 8325,
+      "forks": 1210,
       "language": "Ruby",
       "description": "Kanban as it should be. Not as it has been."
     },
@@ -792,8 +792,8 @@
       "owner": "chef",
       "avatar_url": "https://github.com/chef.png?size=80",
       "html_url": "https://github.com/chef/chef",
-      "stars": 8275,
-      "forks": 2517,
+      "stars": 8276,
+      "forks": 2518,
       "language": "Ruby",
       "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale"
     },
@@ -840,8 +840,8 @@
       "owner": "puppetlabs",
       "avatar_url": "https://github.com/puppetlabs.png?size=80",
       "html_url": "https://github.com/puppetlabs/puppet",
-      "stars": 7987,
-      "forks": 2200,
+      "stars": 7988,
+      "forks": 2201,
       "language": "Ruby",
       "description": "Server automation framework and application"
     },
@@ -853,7 +853,7 @@
       "avatar_url": "https://github.com/railsadminteam.png?size=80",
       "html_url": "https://github.com/railsadminteam/rails_admin",
       "stars": 7954,
-      "forks": 2216,
+      "forks": 2217,
       "language": "Ruby",
       "description": "RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data"
     },
@@ -865,7 +865,7 @@
       "avatar_url": "https://github.com/puma.png?size=80",
       "html_url": "https://github.com/puma/puma",
       "stars": 7934,
-      "forks": 1531,
+      "forks": 1532,
       "language": "Ruby",
       "description": "A Ruby/Rack web server built for parallelism"
     },
@@ -936,7 +936,7 @@
       "owner": "middleman",
       "avatar_url": "https://github.com/middleman.png?size=80",
       "html_url": "https://github.com/middleman/middleman",
-      "stars": 7111,
+      "stars": 7112,
       "forks": 751,
       "language": "Ruby",
       "description": "Hand-crafted frontend development"
@@ -948,7 +948,7 @@
       "owner": "urbanadventurer",
       "avatar_url": "https://github.com/urbanadventurer.png?size=80",
       "html_url": "https://github.com/urbanadventurer/WhatWeb",
-      "stars": 7042,
+      "stars": 7043,
       "forks": 1027,
       "language": "Ruby",
       "description": "Next generation web scanner"
@@ -972,7 +972,7 @@
       "owner": "midudev",
       "avatar_url": "https://github.com/midudev.png?size=80",
       "html_url": "https://github.com/midudev/autoskills",
-      "stars": 7018,
+      "stars": 7023,
       "forks": 634,
       "language": "Ruby",
       "description": "One command. Your entire AI skill stack. Installed."
@@ -996,8 +996,8 @@
       "owner": "instructure",
       "avatar_url": "https://github.com/instructure.png?size=80",
       "html_url": "https://github.com/instructure/canvas-lms",
-      "stars": 6932,
-      "forks": 3066,
+      "stars": 6934,
+      "forks": 3068,
       "language": "Ruby",
       "description": "The open LMS by Instructure, Inc."
     },
@@ -1068,7 +1068,7 @@
       "owner": "ankane",
       "avatar_url": "https://github.com/ankane.png?size=80",
       "html_url": "https://github.com/ankane/searchkick",
-      "stars": 6717,
+      "stars": 6718,
       "forks": 759,
       "language": "Ruby",
       "description": "Intelligent search made easy"
@@ -1104,7 +1104,7 @@
       "owner": "ankane",
       "avatar_url": "https://github.com/ankane.png?size=80",
       "html_url": "https://github.com/ankane/chartkick",
-      "stars": 6525,
+      "stars": 6526,
       "forks": 560,
       "language": "Ruby",
       "description": "Create beautiful JavaScript charts with one line of Ruby"
@@ -1117,7 +1117,7 @@
       "avatar_url": "https://github.com/alexreisner.png?size=80",
       "html_url": "https://github.com/alexreisner/geocoder",
       "stars": 6449,
-      "forks": 1197,
+      "forks": 1198,
       "language": "Ruby",
       "description": "Complete Ruby geocoding solution."
     },
@@ -1129,7 +1129,7 @@
       "avatar_url": "https://github.com/hanami.png?size=80",
       "html_url": "https://github.com/hanami/hanami",
       "stars": 6431,
-      "forks": 555,
+      "forks": 554,
       "language": "Ruby",
       "description": "A flexible framework for maintainable Ruby apps"
     },
@@ -1140,7 +1140,7 @@
       "owner": "guard",
       "avatar_url": "https://github.com/guard.png?size=80",
       "html_url": "https://github.com/guard/guard",
-      "stars": 6423,
+      "stars": 6424,
       "forks": 496,
       "language": "Ruby",
       "description": "Guard is a command line tool to easily handle events on file system modifications."
@@ -1200,7 +1200,7 @@
       "owner": "felixonmars",
       "avatar_url": "https://github.com/felixonmars.png?size=80",
       "html_url": "https://github.com/felixonmars/dnsmasq-china-list",
-      "stars": 6153,
+      "stars": 6154,
       "forks": 953,
       "language": "Ruby",
       "description": "Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes."
