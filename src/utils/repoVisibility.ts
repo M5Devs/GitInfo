@@ -87,8 +87,7 @@ export const PRIVATE_REPO_MESSAGE =
 
 export const PRIVATE_REPO_ACTION_LABEL = 'Sign In with Private Access (1-Click)';
 
-export const GITHUB_PAT_PREFILL_URL =
-  'https://github.com/settings/tokens/new?description=GitInfo+Private+Inspector&scopes=repo';
+export { GITHUB_PAT_PREFILL_URL } from './tokenLinks';
 
 export const SAML_SSO_NOTE =
   "If inspecting an organization repo (like Epic Games), make sure you hit 'Grant' next to the organization on GitHub's authorization screen.";

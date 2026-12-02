@@ -43,7 +43,18 @@ import {
   initiateGitLabOAuth,
   initiateCodebergOAuth,
   handleOAuthCallback,
+  getOAuthCallbackProvider,
 } from './utils/auth';
+import {
+  oauthConnectingMessage,
+  oauthFailureMessage,
+  oauthSuccessMessage,
+} from './utils/oauthFeedback';
+import {
+  CODEBERG_PAT_PREFILL_URL,
+  GITLAB_PAT_PREFILL_URL,
+  getGiteaPatPrefillUrl,
+} from './utils/tokenLinks';
 import {
   applyRepoVisibilityBadge,
   applyPlatformBadge,
@@ -127,6 +138,19 @@ const vaultGiteaManualBtn = document.getElementById('vault-gitea-manual-btn') as
 const vaultGiteaDisconnectBtn = document.getElementById('vault-gitea-disconnect-btn') as HTMLButtonElement;
 const vaultGiteaForm = document.getElementById('vault-gitea-form') as HTMLFormElement;
 const vaultGiteaInput = document.getElementById('vault-gitea-input') as HTMLInputElement;
+const vaultGiteaHostInput = document.getElementById('vault-gitea-host-input') as HTMLInputElement;
+const vaultGiteaPrefillBtn = document.getElementById(
+  'vault-gitea-prefill-btn'
+) as HTMLAnchorElement;
+const vaultGithubPrefillBtn = document.getElementById(
+  'vault-github-prefill-btn'
+) as HTMLAnchorElement;
+const vaultGitlabPrefillBtn = document.getElementById(
+  'vault-gitlab-prefill-btn'
+) as HTMLAnchorElement;
+const vaultCodebergPrefillBtn = document.getElementById(
+  'vault-codeberg-prefill-btn'
+) as HTMLAnchorElement;
 
 // View Containers
 const inspectView = document.getElementById('inspect-view') as HTMLElement;
@@ -146,6 +170,11 @@ const prefillTokenLink = document.getElementById('prefill-token-link') as HTMLAn
 const privatePatForm = document.getElementById('private-pat-form') as HTMLFormElement;
 const privatePatInput = document.getElementById('private-pat-input') as HTMLInputElement;
 const privatePatError = document.getElementById('private-pat-error') as HTMLElement;
+const cliFallbackCard = document.getElementById('cli-fallback-card') as HTMLElement;
+const cliFallbackCommand = document.getElementById('cli-fallback-command') as HTMLElement;
+const copyCliFallbackBtn = document.getElementById(
+  'copy-cli-fallback-btn'
+) as HTMLButtonElement;
 const enablePrivateScopeBtn = document.getElementById('enable-private-scope-btn') as HTMLButtonElement;
 const privateAccessStatus = document.getElementById('private-access-status') as HTMLElement;
 const repoDashboard = document.getElementById('repo-dashboard') as HTMLElement;
@@ -206,8 +235,12 @@ function setupAnnouncementBanner(): void {
 
   dismissAnnouncementBtn?.addEventListener("click", () => {
     localStorage.setItem("gitinfo_announcement_dismissed", "true");
-    announcementBanner.classList.add("hidden");
-    announcementBanner.classList.remove("flex");
+    announcementBanner.classList.add("max-h-0", "opacity-0", "py-0");
+    announcementBanner.classList.remove("max-h-24");
+    setTimeout(() => {
+      announcementBanner.classList.add("hidden");
+      announcementBanner.classList.remove("flex");
+    }, 300);
   });
 }
 
@@ -218,12 +251,14 @@ let lastErrorKind: InspectionErrorKind = 'generic';
 let lastErrorPlatform: Platform = 'github';
 
 // Helper function to show elegant toast messages
-export function showToast(message: string): void {
+export function showToast(message: string, durationMs = 3000): void {
   if (!toastContainer) return;
   const toast = document.createElement('div');
   toast.className =
     'bg-slate-900/90 text-white border border-indigo-500/40 rounded-xl px-4 py-2.5 text-xs font-semibold shadow-2xl backdrop-blur-md transition-all duration-300 transform translate-y-2 opacity-0 flex items-center gap-2 pointer-events-auto';
-  toast.innerHTML = `<span>${message}</span>`;
+  const label = document.createElement('span');
+  label.textContent = message;
+  toast.appendChild(label);
   toastContainer.appendChild(toast);
 
   requestAnimationFrame(() => {
@@ -235,7 +270,7 @@ export function showToast(message: string): void {
     setTimeout(() => {
       toast.remove();
     }, 300);
-  }, 3000);
+  }, durationMs);
 }
 
 // Initial state setup
@@ -245,22 +280,31 @@ async function init(): Promise<void> {
 
   updatePatUI();
   updateUserHeaderUI();
+  vaultGithubPrefillBtn?.setAttribute('href', GITHUB_PAT_PREFILL_URL);
+  vaultGitlabPrefillBtn?.setAttribute('href', GITLAB_PAT_PREFILL_URL);
+  vaultCodebergPrefillBtn?.setAttribute('href', CODEBERG_PAT_PREFILL_URL);
+  updateGiteaPrefillLink();
+
+  const oauthProvider = getOAuthCallbackProvider();
+  if (oauthProvider) {
+    showToast(oauthConnectingMessage(oauthProvider));
+  }
 
   try {
     const authResult = await handleOAuthCallback();
     if (authResult) {
       updatePatUI();
       updateUserHeaderUI();
+      showToast(oauthSuccessMessage(authResult.provider));
 
       if (authResult.provider === 'github') {
         await runVerificationChecks();
         refreshRateLimitData();
-      } else {
-        showToast(`${getPlatformLabel(authResult.provider)} connected. 🎉`);
       }
     }
   } catch (err) {
     console.error('Failed to exchange OAuth code:', err);
+    showToast(oauthFailureMessage(oauthProvider ?? 'github', err), 8000);
   }
 
   if (getEffectiveGitHubToken()) {
@@ -473,6 +517,16 @@ function toggleVaultTokenForm(form: HTMLFormElement, input: HTMLInputElement): v
   }
 }
 
+function updateGiteaPrefillLink(): void {
+  if (!vaultGiteaPrefillBtn) return;
+
+  const inspectedHost =
+    currentInspection?.platform === 'gitea' ? currentInspection.customHost : undefined;
+  const host = vaultGiteaHostInput?.value.trim() || inspectedHost || 'gitea.com';
+
+  vaultGiteaPrefillBtn.href = getGiteaPatPrefillUrl(host);
+}
+
 function openVaultForPlatform(platform: Platform): void {
   rateLimitDropdown.classList.remove('hidden');
   rateLimitDropdown.classList.add('flex');
@@ -482,6 +536,10 @@ function openVaultForPlatform(platform: Platform): void {
   } else if (platform === 'codeberg') {
     showVaultTokenForm(vaultCodebergForm, vaultCodebergInput);
   } else if (platform === 'gitea') {
+    if (currentInspection?.platform === 'gitea' && currentInspection.customHost) {
+      vaultGiteaHostInput.value = currentInspection.customHost;
+    }
+    updateGiteaPrefillLink();
     showVaultTokenForm(vaultGiteaForm, vaultGiteaInput);
   } else {
     patModal.classList.remove('hidden');
@@ -1108,8 +1166,11 @@ function setupEventListeners(): void {
   });
 
   vaultGiteaManualBtn?.addEventListener('click', () => {
+    updateGiteaPrefillLink();
     toggleVaultTokenForm(vaultGiteaForm, vaultGiteaInput);
   });
+
+  vaultGiteaHostInput?.addEventListener('input', updateGiteaPrefillLink);
 
   vaultGiteaDisconnectBtn?.addEventListener('click', () => {
     setStoredGiteaToken(null);
@@ -1154,6 +1215,15 @@ function setupEventListeners(): void {
     refreshRateLimitData();
     rateLimitDropdown.classList.add('hidden');
     rateLimitDropdown.classList.remove('flex');
+  });
+
+  copyCliFallbackBtn?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(cliFallbackCommand.textContent || '');
+      showToast('CLI command copied! 📋');
+    } catch {
+      showToast('Could not copy the CLI command. Please copy it manually.');
+    }
   });
 
   errorActionBtn.addEventListener('click', (e) => {
@@ -1250,7 +1320,7 @@ async function inspectRepo(parsed: ParsedRepo, tokenOverride?: string): Promise<
         updatePatUI();
         updateUserHeaderUI();
       }
-      showError(err.message, kind, err.platform);
+      showError(err.message, kind, err.platform, err.isCorsBlocked);
     } else {
       showError('An unexpected error occurred. Please try again.', 'generic', parsed.platform);
     }
@@ -1268,7 +1338,8 @@ function showLoading(): void {
 function showError(
   msg: string,
   kind: InspectionErrorKind = 'generic',
-  platform: Platform = currentInspection?.platform ?? 'github'
+  platform: Platform = currentInspection?.platform ?? 'github',
+  showCliFallback = false
 ): void {
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
@@ -1280,6 +1351,17 @@ function showError(
   const presentation = getErrorPresentation(kind, getAuthType(), msg, platform);
   errorTitle.textContent = presentation.title;
   errorMessage.textContent = presentation.message;
+
+  cliFallbackCard.classList.add('hidden');
+  cliFallbackCard.classList.remove('flex');
+  if (showCliFallback) {
+    const repoUrl = currentInspection
+      ? `${getPlatformBaseUrl(platform, currentInspection.customHost)}/${currentInspection.owner}/${currentInspection.repo}`
+      : '<repo-url>';
+    cliFallbackCommand.textContent = `npx @m5dev/gitinfo ${repoUrl}`;
+    cliFallbackCard.classList.remove('hidden');
+    cliFallbackCard.classList.add('flex');
+  }
 
   const isPrivate = kind === 'notFound' || kind === 'forbidden';
   const showPrivateOptions = isPrivate && platform === 'github';

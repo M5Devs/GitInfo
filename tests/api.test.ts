@@ -132,9 +132,9 @@ describe('GitHub API Module', () => {
 
   it('exposes the pre-filled GitHub token setup URL', () => {
     expect(GITHUB_PAT_PREFILL_URL).toBe(
-      'https://github.com/settings/tokens/new?description=GitInfo+Private+Inspector&scopes=repo'
+      'https://github.com/settings/tokens/new?description=GitInfo+Token&scopes=repo'
     );
-    expect(GITHUB_PAT_PREFILL_URL).toContain('description=GitInfo+Private+Inspector');
+    expect(GITHUB_PAT_PREFILL_URL).toContain('description=GitInfo+Token');
     expect(GITHUB_PAT_PREFILL_URL).toContain('scopes=repo');
   });
 

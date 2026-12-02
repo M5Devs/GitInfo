@@ -1,6 +1,6 @@
 export function renderAppsHTML(): string {
   return `
-    <div class="flex flex-col gap-8 max-w-full">
+    <div class="flex flex-col gap-6 sm:gap-8 max-w-full">
       <!-- Hero Header -->
       <div class="text-center space-y-3 max-w-2xl mx-auto pt-2">
         <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 text-xs font-semibold">
@@ -15,7 +15,7 @@ export function renderAppsHTML(): string {
       </div>
 
       <!-- SECTION A: TERMINAL CLI -->
-      <section class="bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-slate-800 rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col gap-6 backdrop-blur-xl max-w-full">
+      <section class="bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xl flex flex-col gap-6 backdrop-blur-xl max-w-full">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center text-xl shrink-0">
             💻
@@ -27,7 +27,7 @@ export function renderAppsHTML(): string {
         </div>
 
         <!-- NPX Quick Run -->
-        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col gap-3">
+        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col gap-3">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-indigo-300 uppercase font-mono tracking-wider">Zero Install (npx)</span>
             <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Node.js 18+</span>
@@ -42,7 +42,7 @@ export function renderAppsHTML(): string {
         </div>
 
         <!-- Android Termux Quickstart Guide -->
-        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col gap-3">
+        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col gap-3">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-amber-300 uppercase font-mono tracking-wider">Android (Termux) Quickstart Guide</span>
             <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20">Mobile Terminal</span>
@@ -60,7 +60,7 @@ export function renderAppsHTML(): string {
         </div>
 
         <!-- Standalone Binary / Global Install -->
-        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col gap-3">
+        <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4 flex flex-col gap-3">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-sky-300 uppercase font-mono tracking-wider">Global Standalone Binary Option</span>
           </div>
@@ -75,7 +75,7 @@ export function renderAppsHTML(): string {
       </section>
 
       <!-- SECTION B: NATIVE DESKTOP EDITION -->
-      <section class="bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-slate-800 rounded-3xl p-5 sm:p-8 shadow-xl flex flex-col gap-6 backdrop-blur-xl max-w-full">
+      <section class="bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xl flex flex-col gap-6 backdrop-blur-xl max-w-full">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-2xl bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-400 flex items-center justify-center text-xl shrink-0">
             🖥️

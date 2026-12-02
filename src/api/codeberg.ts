@@ -1,4 +1,5 @@
 import { setStoredCodebergToken } from '../utils/auth';
+import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
 import { getEffectiveCodebergToken } from './tokens';
 import { PlatformApiError, type PlatformDriver, type RepoData } from './types';
 
@@ -51,7 +52,7 @@ export class CodebergDriver implements PlatformDriver {
     const baseUrl = `https://${host}/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
 
     try {
-      const repoRes = await fetch(baseUrl, { headers });
+      const repoRes = await fetchWithCorsFallback(baseUrl, { headers });
 
       if (!repoRes.ok) {
         if (repoRes.status === 401) {
@@ -96,7 +97,7 @@ export class CodebergDriver implements PlatformDriver {
       let languages: Record<string, number> = {};
 
       try {
-        const languagesRes = await fetch(`${baseUrl}/languages`, { headers });
+        const languagesRes = await fetchWithCorsFallback(`${baseUrl}/languages`, { headers });
         if (languagesRes.ok) {
           languages = await languagesRes.json();
         }
@@ -108,6 +109,12 @@ export class CodebergDriver implements PlatformDriver {
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
+      }
+
+      if (error instanceof CorsProxyError) {
+        throw new PlatformApiError('codeberg', CORS_PROXY_FALLBACK_MESSAGE, 0, {
+          isCorsBlocked: true,
+        });
       }
 
       throw new PlatformApiError(

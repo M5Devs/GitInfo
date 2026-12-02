@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { CATEGORIES, parseRankingMarkdown, SOURCE_BASE } from '../scripts/sync-rankings.js';
+import { CATEGORIES, PLACEHOLDER_CATEGORIES, parseRankingMarkdown, SOURCE_BASE } from '../scripts/sync-rankings.js';
 
 const SAMPLE = `[Github Ranking](../README.md)
 ==========
@@ -22,12 +22,26 @@ const category = {
 describe('sync-rankings parser', () => {
   it('registers the full modular category set', () => {
     const slugs = CATEGORIES.map((entry) => entry.slug);
-    expect(CATEGORIES).toHaveLength(19);
+    expect(CATEGORIES).toHaveLength(35);
     expect(slugs).toContain('top-100-stars');
     expect(slugs).toContain('top-100-forks');
     expect(slugs).toContain('actionscript');
     expect(slugs).toContain('csharp');
+    expect(slugs).toContain('java');
+    expect(slugs).toContain('vim-script');
+    expect(slugs).toContain('tex');
+    expect(slugs).toContain('objective-c');
+    expect(slugs).toContain('powershell');
     expect(SOURCE_BASE).toContain('EvanLi/Github-Ranking');
+  });
+
+  it('registers placeholders for catalog languages missing upstream data', () => {
+    const slugs = PLACEHOLDER_CATEGORIES.map((entry) => entry.slug);
+    expect(PLACEHOLDER_CATEGORIES).toHaveLength(14);
+    expect(slugs).toContain('zig');
+    expect(slugs).toContain('nim');
+    expect(slugs).toContain('solidity');
+    expect(slugs).toContain('makefile');
   });
 
   it('parses rank, repo, stars, forks, language and description', () => {

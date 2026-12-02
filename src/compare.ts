@@ -33,7 +33,7 @@ export function calculateWeightComparison(sizeA: number, sizeB: number, nameA: s
 
 export function renderCompareHTML(): string {
   return `
-    <div class="flex flex-col gap-6 max-w-full">
+    <div class="flex flex-col gap-6 sm:gap-8 max-w-full">
       <!-- Title & Hero -->
       <div class="text-center space-y-2 max-w-2xl mx-auto">
         <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-white via-indigo-100 to-slate-400 bg-clip-text text-transparent">
@@ -92,7 +92,7 @@ export function renderCompareHTML(): string {
       <div id="compare-dashboard" class="hidden flex-col gap-6">
 
         <!-- Weight Battle Banner -->
-        <div class="bg-slate-950/90 border border-indigo-500/30 rounded-3xl p-5 sm:p-6 shadow-2xl flex flex-col items-center text-center gap-3 relative overflow-hidden">
+        <div class="bg-slate-950/90 border border-indigo-500/30 rounded-3xl p-4 sm:p-6 shadow-2xl flex flex-col items-center text-center gap-3 relative overflow-hidden">
           <span class="text-xs font-bold tracking-wider uppercase text-indigo-400">🥊 Weight Battle Outcome</span>
           <div id="weight-ratio-badge" class="text-base sm:text-xl font-extrabold text-white bg-indigo-500/20 border border-indigo-500/40 rounded-2xl px-5 py-2">
             Loading...
@@ -115,7 +115,7 @@ export function renderCompareHTML(): string {
         </div>
 
         <!-- Side-By-Side Metrics Face-off Table -->
-        <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl overflow-x-auto">
+        <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xl overflow-x-auto">
           <h2 class="text-sm font-bold text-slate-100 mb-4 flex items-center gap-2">
             <span>📊 Metrics Face-off</span>
           </h2>
@@ -159,13 +159,13 @@ export function renderCompareHTML(): string {
 
         <!-- Side-By-Side Language Breakdowns -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 shadow-xl flex flex-col gap-3">
+          <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xl flex flex-col gap-3">
             <h3 id="lang-title-a" class="text-xs font-bold text-indigo-400 truncate">Repo A Languages</h3>
             <div id="lang-bar-a" class="w-full h-3 bg-slate-950 rounded-full overflow-hidden flex p-0.5 gap-0.5 border border-slate-800"></div>
             <div id="lang-legend-a" class="grid grid-cols-2 gap-2 text-xs pt-1"></div>
           </div>
 
-          <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 shadow-xl flex flex-col gap-3">
+          <div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-xl flex flex-col gap-3">
             <h3 id="lang-title-b" class="text-xs font-bold text-purple-400 truncate">Repo B Languages</h3>
             <div id="lang-bar-b" class="w-full h-3 bg-slate-950 rounded-full overflow-hidden flex p-0.5 gap-0.5 border border-slate-800"></div>
             <div id="lang-legend-b" class="grid grid-cols-2 gap-2 text-xs pt-1"></div>

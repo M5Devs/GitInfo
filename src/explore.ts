@@ -1,5 +1,6 @@
 import { navigateTo } from './router';
 import { formatNumber } from './utils/formatters';
+import { LANGUAGE_CATALOG, getLanguageColor } from './utils/languages';
 
 export interface RankingRepo {
   rank: number;
@@ -20,6 +21,7 @@ export interface CategoryRankings {
   title: string;
   source?: string;
   lastUpdated?: string;
+  note?: string;
   repos: RankingRepo[];
 }
 
@@ -37,6 +39,16 @@ const category = (slug: string, label: string): RankingCategory => ({
 
 export const DEFAULT_CATEGORY = 'top-100-stars';
 
+export const QUICK_PICK_SLUGS = [
+  DEFAULT_CATEGORY,
+  'typescript',
+  'python',
+  'rust',
+  'go',
+  'cpp',
+  'zig',
+];
+
 export const RANKING_CATEGORIES: RankingCategory[] = [
   {
     slug: DEFAULT_CATEGORY,
@@ -48,35 +60,18 @@ export const RANKING_CATEGORIES: RankingCategory[] = [
     label: 'Top 100 Forks',
     title: 'Top 100 Forked Repositories',
   },
-  category('typescript', 'TypeScript'),
-  category('javascript', 'JavaScript'),
-  category('python', 'Python'),
-  category('rust', 'Rust'),
-  category('go', 'Go'),
-  category('c', 'C'),
-  category('cpp', 'C++'),
-  category('csharp', 'C#'),
-  category('dart', 'Dart'),
-  category('actionscript', 'ActionScript'),
-  category('html', 'HTML'),
-  category('css', 'CSS'),
-  category('php', 'PHP'),
-  category('swift', 'Swift'),
-  category('kotlin', 'Kotlin'),
-  category('ruby', 'Ruby'),
-  category('shell', 'Shell'),
+  ...LANGUAGE_CATALOG.map((entry) => category(entry.slug, entry.name)),
 ];
 
-const SLUG_LABELS: Record<string, string> = {
-  cpp: 'C++',
-  csharp: 'C#',
-  html: 'HTML',
-  css: 'CSS',
-  php: 'PHP',
-  javascript: 'JavaScript',
-  typescript: 'TypeScript',
-  actionscript: 'ActionScript',
-};
+const LANGUAGE_SLUGS = new Set(LANGUAGE_CATALOG.map((entry) => entry.slug));
+
+const SLUG_LABELS: Record<string, string> = Object.fromEntries(
+  LANGUAGE_CATALOG.map((entry) => [entry.slug, entry.name]),
+);
+
+export function isLanguageCategory(slug?: string | null): boolean {
+  return LANGUAGE_SLUGS.has(resolveCategorySlug(slug));
+}
 
 export function resolveCategorySlug(slug?: string | null): string {
   const normalized = (slug || '').trim().toLowerCase();
@@ -158,17 +153,43 @@ function normalizeRepo(raw: Record<string, unknown>, index: number): RankingRepo
   };
 }
 
+function emptyCatalogPayload(
+  slug: string,
+  meta: RankingCategory,
+): CategoryRankings {
+  return {
+    category: slug,
+    label: meta.label,
+    title: meta.title,
+    note: `No Top 100 ${meta.label} dataset is available from EvanLi/Github-Ranking yet.`,
+    repos: [],
+  };
+}
+
 export async function fetchCategoryRankings(slug: string): Promise<CategoryRankings | null> {
   const normalized = resolveCategorySlug(slug);
   const meta = getCategoryMeta(normalized);
 
   try {
     const response = await fetch(getRankingsUrl(normalized));
-    if (!response.ok) return null;
+    if (!response.ok) {
+      if (response.status === 404 && isLanguageCategory(normalized)) {
+        return emptyCatalogPayload(normalized, meta);
+      }
+      return null;
+    }
 
-    const data = await response.json();
+    let data: any;
+    try {
+      data = await response.json();
+    } catch {
+      return isLanguageCategory(normalized) ? emptyCatalogPayload(normalized, meta) : null;
+    }
+
     const rawRepos = Array.isArray(data) ? data : data?.repos;
-    if (!Array.isArray(rawRepos)) return null;
+    if (!Array.isArray(rawRepos)) {
+      return isLanguageCategory(normalized) ? emptyCatalogPayload(normalized, meta) : null;
+    }
 
     return {
       category: (!Array.isArray(data) && data?.category) || normalized,
@@ -176,6 +197,7 @@ export async function fetchCategoryRankings(slug: string): Promise<CategoryRanki
       title: (!Array.isArray(data) && data?.title) || meta.title,
       source: !Array.isArray(data) ? data?.source : undefined,
       lastUpdated: !Array.isArray(data) ? data?.lastUpdated : undefined,
+      note: !Array.isArray(data) ? data?.note : undefined,
       repos: rawRepos.map((repo: Record<string, unknown>, index: number) =>
         normalizeRepo(repo, index),
       ),
@@ -185,15 +207,23 @@ export async function fetchCategoryRankings(slug: string): Promise<CategoryRanki
   }
 }
 
-function renderCategoryChip(entry: RankingCategory, activeSlug: string): string {
+function getQuickPicks(): RankingCategory[] {
+  return QUICK_PICK_SLUGS.map((slug) => {
+    const entry = getCategoryMeta(slug);
+    return slug === DEFAULT_CATEGORY ? { ...entry, label: 'All' } : entry;
+  });
+}
+
+function renderQuickPickChip(entry: RankingCategory, activeSlug: string): string {
   const isActive = entry.slug === activeSlug;
   const classes = isActive
     ? 'bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-600/30'
-    : 'bg-slate-800 text-slate-400 border-slate-700 hover:text-white hover:bg-slate-700';
+    : 'bg-slate-800/80 text-slate-400 border-slate-700/80 hover:text-white hover:bg-slate-700';
+  const href = entry.slug === DEFAULT_CATEGORY ? '/explore' : `/explore/${entry.slug}`;
 
   return `
     <a
-      href="/explore/${entry.slug}"
+      href="${href}"
       data-link
       data-category="${entry.slug}"
       class="category-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${classes}"
@@ -202,12 +232,36 @@ function renderCategoryChip(entry: RankingCategory, activeSlug: string): string 
   `;
 }
 
+function renderLanguageOption(entry: (typeof LANGUAGE_CATALOG)[number], activeSlug: string): string {
+  const isActive = entry.slug === activeSlug;
+  const classes = isActive
+    ? 'bg-indigo-500/15 text-white border-indigo-500/30'
+    : 'text-slate-300 border-transparent hover:bg-slate-800/70 hover:text-white';
+
+  return `
+    <a
+      href="/explore/${entry.slug}"
+      data-link
+      data-language="${entry.slug}"
+      data-search="${escapeHtml(`${entry.name} ${entry.slug}`.toLowerCase())}"
+      class="language-option flex items-center gap-2 rounded-lg border px-2.5 py-2 text-xs font-medium transition-colors ${classes}"
+      role="option"
+      aria-selected="${isActive}"
+    >
+      <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background-color: ${entry.color}"></span>
+      <span class="truncate">${escapeHtml(entry.name)}</span>
+      ${isActive ? '<span class="ml-auto text-indigo-300">✓</span>' : ''}
+    </a>
+  `;
+}
+
 export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
   const activeSlug = resolveCategorySlug(slug);
   const meta = getCategoryMeta(activeSlug);
+  const quickPicks = getQuickPicks();
 
   return `
-    <div class="flex flex-col gap-6 sm:gap-8 max-w-full">
+    <div class="flex flex-col gap-5 sm:gap-7 max-w-full">
       <div class="text-center space-y-2 max-w-2xl mx-auto">
         <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-white via-indigo-100 to-slate-400 bg-clip-text text-transparent">
           🏆 ${escapeHtml(meta.title)}
@@ -217,13 +271,75 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
         </p>
       </div>
 
-      <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-3 sm:p-4 shadow-xl">
-        <div
-          id="category-chips"
-          class="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:thin]"
-          aria-label="Ranking categories"
-        >
-          ${RANKING_CATEGORIES.map((entry) => renderCategoryChip(entry, activeSlug)).join('')}
+      <div class="bg-slate-900/70 border border-slate-800/80 rounded-2xl p-3 sm:p-4 shadow-xl">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-3">
+          <div
+            id="category-chips"
+            class="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:thin]"
+            aria-label="Quick language picks"
+          >
+            ${quickPicks.map((entry) => renderQuickPickChip(entry, activeSlug)).join('')}
+          </div>
+
+          <div id="language-menu-wrap" class="relative shrink-0 lg:ml-auto">
+            <button
+              id="language-menu-btn"
+              type="button"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-slate-700 hover:text-white lg:w-auto"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="language-menu"
+            >
+              <span aria-hidden="true">🌐</span>
+              <span>All Languages (${LANGUAGE_CATALOG.length})</span>
+              <span aria-hidden="true" class="text-slate-400">▾</span>
+            </button>
+
+            <div
+              id="language-menu"
+              class="hidden absolute left-0 right-0 top-full z-30 mt-2 w-full max-w-[calc(100vw-1.5rem)] flex-col gap-2 rounded-2xl border border-slate-700 bg-slate-900 p-3 shadow-2xl sm:left-auto sm:right-0 sm:w-96"
+            >
+              <label class="relative block">
+                <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-xs text-slate-500" aria-hidden="true">🔍</span>
+                <input
+                  id="language-search-input"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Search languages..."
+                  aria-label="Search languages"
+                  class="w-full rounded-xl border border-slate-700 bg-slate-950/80 py-2 pl-8 pr-3 text-xs text-slate-100 placeholder:text-slate-500 focus:border-indigo-400/60 focus:outline-none"
+                />
+              </label>
+              <div
+                id="language-grid"
+                class="grid max-h-72 grid-cols-1 gap-1 overflow-y-auto sm:grid-cols-2"
+                role="listbox"
+                aria-label="All languages"
+              >
+                ${LANGUAGE_CATALOG.map((entry) => renderLanguageOption(entry, activeSlug)).join('')}
+              </div>
+              <p id="language-empty" class="hidden py-3 text-center text-xs text-slate-500">
+                No languages match your search.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/70 border border-slate-800/80 rounded-2xl p-3 sm:p-4 shadow-xl">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-3">
+          <label class="relative block flex-1">
+            <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-sm text-slate-500" aria-hidden="true">🔍</span>
+            <input
+              id="rankings-filter-input"
+              type="search"
+              autocomplete="off"
+              placeholder="Filter repositories in this list..."
+              aria-label="Filter repositories in this list"
+              class="w-full rounded-xl border border-slate-700 bg-slate-950/70 py-2 pl-9 pr-3 text-xs text-slate-100 placeholder:text-slate-500 focus:border-indigo-400/60 focus:outline-none sm:text-sm"
+            />
+          </label>
+          <span id="rankings-filter-count" class="text-[11px] font-mono text-slate-500 sm:whitespace-nowrap"></span>
         </div>
       </div>
 
@@ -250,6 +366,24 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
               </tr>
             </tbody>
           </table>
+        </div>
+
+        <div class="flex flex-col items-center justify-between gap-3 border-t border-slate-800/80 px-4 py-3 sm:flex-row">
+          <span id="rankings-page-label" class="text-[11px] font-mono text-slate-500">Page 1 of 1</span>
+          <div class="flex items-center gap-2">
+            <button
+              id="rankings-prev-btn"
+              type="button"
+              disabled
+              class="rounded-xl border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-40"
+            >← Prev</button>
+            <button
+              id="rankings-next-btn"
+              type="button"
+              disabled
+              class="rounded-xl border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-40"
+            >Next →</button>
+          </div>
         </div>
       </div>
 
@@ -297,15 +431,15 @@ export function renderRankingRows(repos: RankingRepo[]): string {
       const repoHref = escapeHtml(repo.html_url);
       const inspectHref = `/?repo=${encodeURIComponent(repo.full_name)}`;
       const languageBadge = repo.language
-        ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-indigo-300 border border-slate-700">${escapeHtml(repo.language)}</span>`
+        ? `<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-800 text-indigo-300 border border-slate-700"><span class="h-1.5 w-1.5 rounded-full" style="background-color: ${getLanguageColor(repo.language)}"></span>${escapeHtml(repo.language)}</span>`
         : '';
 
       return `
-        <tr class="ranking-row hover:bg-slate-900/80 transition-colors">
-          <td class="px-4 py-3 align-middle">
+        <tr class="ranking-row odd:bg-slate-900/20 even:bg-slate-900/5 hover:bg-indigo-500/10 transition-colors">
+          <td class="px-4 py-3.5 sm:py-4 align-middle">
             <span class="font-mono text-sm font-extrabold text-indigo-400/90">#${repo.rank}</span>
           </td>
-          <td class="px-4 py-3 align-middle">
+          <td class="px-4 py-3.5 sm:py-4 align-middle">
             <div class="flex items-center gap-3 min-w-0">
               <img
                 src="${escapeHtml(repo.avatar_url)}"
@@ -331,13 +465,13 @@ export function renderRankingRows(repos: RankingRepo[]): string {
               </div>
             </div>
           </td>
-          <td class="px-4 py-3 align-middle text-right font-mono text-xs text-slate-300 whitespace-nowrap">
+          <td class="px-4 py-3.5 sm:py-4 align-middle text-right font-mono text-xs text-slate-300 whitespace-nowrap">
             ⭐ ${formatNumber(repo.stars)}
           </td>
-          <td class="px-4 py-3 align-middle text-right font-mono text-xs text-slate-400 whitespace-nowrap">
+          <td class="px-4 py-3.5 sm:py-4 align-middle text-right font-mono text-xs text-slate-400 whitespace-nowrap">
             🍴 ${formatNumber(repo.forks)}
           </td>
-          <td class="px-4 py-3 align-middle text-right">
+          <td class="px-4 py-3.5 sm:py-4 align-middle text-right">
             <a
               href="${inspectHref}"
               data-link
@@ -372,12 +506,96 @@ function bindCategoryChips(root: HTMLElement): void {
   });
 }
 
+let cleanupLanguageMenu: (() => void) | null = null;
+
+function bindLanguageMenu(container: HTMLElement): void {
+  cleanupLanguageMenu?.();
+
+  const wrap = container.querySelector('#language-menu-wrap') as HTMLElement | null;
+  const button = container.querySelector('#language-menu-btn') as HTMLButtonElement | null;
+  const menu = container.querySelector('#language-menu') as HTMLElement | null;
+  const search = container.querySelector('#language-search-input') as HTMLInputElement | null;
+  const grid = container.querySelector('#language-grid') as HTMLElement | null;
+  const empty = container.querySelector('#language-empty') as HTMLElement | null;
+
+  if (!wrap || !button || !menu || !search || !grid || !empty) return;
+
+  const options = Array.from(grid.querySelectorAll<HTMLAnchorElement>('.language-option'));
+
+  const openMenu = () => {
+    menu.classList.remove('hidden');
+    menu.classList.add('flex');
+    button.setAttribute('aria-expanded', 'true');
+    search.focus();
+  };
+
+  const closeMenu = () => {
+    menu.classList.add('hidden');
+    menu.classList.remove('flex');
+    button.setAttribute('aria-expanded', 'false');
+  };
+
+  const filterOptions = () => {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+
+    options.forEach((option) => {
+      const matches = !query || (option.dataset.search || '').includes(query);
+      option.classList.toggle('hidden', !matches);
+      if (matches) visible += 1;
+    });
+
+    empty.classList.toggle('hidden', visible > 0);
+  };
+
+  button.addEventListener('click', (event) => {
+    event.stopPropagation();
+    if (menu.classList.contains('hidden')) {
+      openMenu();
+    } else {
+      closeMenu();
+    }
+  });
+
+  search.addEventListener('input', filterOptions);
+
+  options.forEach((option) => {
+    option.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const href = option.getAttribute('href');
+      closeMenu();
+      if (href) navigateTo(href);
+    });
+  });
+
+  const onDocumentClick = (event: MouseEvent) => {
+    if (!wrap.contains(event.target as Node)) closeMenu();
+  };
+  const onKeyDown = (event: KeyboardEvent) => {
+    if (event.key === 'Escape') closeMenu();
+  };
+
+  document.addEventListener('click', onDocumentClick);
+  document.addEventListener('keydown', onKeyDown);
+
+  cleanupLanguageMenu = () => {
+    document.removeEventListener('click', onDocumentClick);
+    document.removeEventListener('keydown', onKeyDown);
+    cleanupLanguageMenu = null;
+  };
+
+  filterOptions();
+}
+
 function formatLastUpdated(value?: string): string {
   if (!value) return '';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
   return date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 }
+
+const PAGE_SIZE = 25;
 
 let activeRequest = 0;
 
@@ -392,16 +610,26 @@ export async function initExploreEvents(
   container.dataset.category = activeSlug;
   updateDocumentTitle(activeSlug);
   bindCategoryChips(container);
+  bindLanguageMenu(container);
 
   const tableBody = container.querySelector('#rankings-table-body') as HTMLElement | null;
   const countLabel = container.querySelector('#rankings-count-label') as HTMLElement | null;
   const updatedLabel = container.querySelector('#rankings-updated') as HTMLElement | null;
+  const filterInput = container.querySelector('#rankings-filter-input') as HTMLInputElement | null;
+  const filterCount = container.querySelector('#rankings-filter-count') as HTMLElement | null;
+  const pageLabel = container.querySelector('#rankings-page-label') as HTMLElement | null;
+  const prevBtn = container.querySelector('#rankings-prev-btn') as HTMLButtonElement | null;
+  const nextBtn = container.querySelector('#rankings-next-btn') as HTMLButtonElement | null;
 
   if (!tableBody) return;
 
   tableBody.innerHTML = renderLoadingRow(meta.label);
   if (countLabel) countLabel.textContent = `Loading ${meta.label}…`;
   if (updatedLabel) updatedLabel.textContent = '';
+  if (filterCount) filterCount.textContent = '';
+  if (pageLabel) pageLabel.textContent = 'Page 1 of 1';
+  if (prevBtn) prevBtn.disabled = true;
+  if (nextBtn) nextBtn.disabled = true;
 
   const data = await fetchCategoryRankings(activeSlug);
 
@@ -417,14 +645,86 @@ export async function initExploreEvents(
     return;
   }
 
-  tableBody.innerHTML = renderRankingRows(data.repos);
-  bindInspectButtons(tableBody);
+  const allRepos = data.repos;
+  const emptyHint = data.note || '';
+  let filteredRepos = [...allRepos];
+  let currentPage = 1;
 
-  if (countLabel) {
-    countLabel.textContent = `Showing ${data.repos.length} ${
-      data.repos.length === 1 ? 'repository' : 'repositories'
-    }`;
-  }
+  const renderPage = () => {
+    const query = (filterInput?.value || '').trim().toLowerCase();
+    const totalPages = Math.max(1, Math.ceil(filteredRepos.length / PAGE_SIZE));
+    currentPage = Math.min(Math.max(1, currentPage), totalPages);
+
+    const start = (currentPage - 1) * PAGE_SIZE;
+    const pageRepos = filteredRepos.slice(start, start + PAGE_SIZE);
+
+    if (filteredRepos.length === 0) {
+      tableBody.innerHTML = query
+        ? renderEmptyRow(
+            'No repositories match your filter.',
+            'Try a different repository name or description.'
+          )
+        : renderEmptyRow('No repositories found for this category.', emptyHint);
+    } else {
+      tableBody.innerHTML = renderRankingRows(pageRepos);
+      bindInspectButtons(tableBody);
+    }
+
+    if (pageLabel) pageLabel.textContent = `Page ${currentPage} of ${totalPages}`;
+    if (prevBtn) prevBtn.disabled = currentPage <= 1;
+    if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+
+    if (filterCount) {
+      filterCount.textContent =
+        filteredRepos.length === allRepos.length
+          ? `${allRepos.length} total`
+          : `${filteredRepos.length} of ${allRepos.length} match`;
+    }
+
+    if (countLabel) {
+      if (filteredRepos.length === 0) {
+        countLabel.textContent = query ? 'No matching repositories' : 'No repositories available';
+      } else if (!query && allRepos.length <= PAGE_SIZE) {
+        countLabel.textContent = `Showing ${allRepos.length} ${
+          allRepos.length === 1 ? 'repository' : 'repositories'
+        }`;
+      } else {
+        const end = Math.min(start + PAGE_SIZE, filteredRepos.length);
+        const filterSuffix =
+          filteredRepos.length === allRepos.length
+            ? ''
+            : ` (filtered from ${allRepos.length})`;
+        countLabel.textContent = `Showing ${start + 1}–${end} of ${filteredRepos.length} ${
+          filteredRepos.length === 1 ? 'repository' : 'repositories'
+        }${filterSuffix}`;
+      }
+    }
+  };
+
+  const applyFilter = () => {
+    const query = (filterInput?.value || '').trim().toLowerCase();
+    filteredRepos = query
+      ? allRepos.filter((repo) => {
+          const haystack = `${repo.full_name} ${repo.name} ${repo.description}`.toLowerCase();
+          return haystack.includes(query);
+        })
+      : [...allRepos];
+    currentPage = 1;
+    renderPage();
+  };
+
+  filterInput?.addEventListener('input', applyFilter);
+  prevBtn?.addEventListener('click', () => {
+    currentPage -= 1;
+    renderPage();
+  });
+  nextBtn?.addEventListener('click', () => {
+    currentPage += 1;
+    renderPage();
+  });
+
+  renderPage();
+
   if (updatedLabel) {
     const updated = formatLastUpdated(data.lastUpdated);
     updatedLabel.textContent = updated

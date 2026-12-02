@@ -43,7 +43,46 @@ export const CATEGORIES = [
   language('kotlin', 'Kotlin.md', 'Kotlin'),
   language('ruby', 'Ruby.md', 'Ruby'),
   language('shell', 'Shell.md', 'Shell'),
+  language('java', 'Java.md', 'Java'),
+  language('lua', 'Lua.md', 'Lua'),
+  language('haskell', 'Haskell.md', 'Haskell'),
+  language('elixir', 'Elixir.md', 'Elixir'),
+  language('clojure', 'Clojure.md', 'Clojure'),
+  language('scala', 'Scala.md', 'Scala'),
+  language('julia', 'Julia.md', 'Julia'),
+  language('r', 'R.md', 'R'),
+  language('matlab', 'MATLAB.md', 'MATLAB'),
+  language('perl', 'Perl.md', 'Perl'),
+  language('groovy', 'Groovy.md', 'Groovy'),
+  language('coffeescript', 'CoffeeScript.md', 'CoffeeScript'),
+  language('vim-script', 'Vim-script.md', 'Vim-script'),
+  language('tex', 'TeX.md', 'TeX'),
+  language('objective-c', 'Objective-C.md', 'Objective-C'),
+  language('powershell', 'PowerShell.md', 'PowerShell'),
 ];
+
+// Languages in GitInfo's catalog that EvanLi/Github-Ranking does not publish yet.
+// The sync still writes a valid, empty dataset so every route works offline.
+export const PLACEHOLDER_CATEGORIES = [
+  ['zig', 'Zig'],
+  ['nim', 'Nim'],
+  ['solidity', 'Solidity'],
+  ['nix', 'Nix'],
+  ['assembly', 'Assembly'],
+  ['vue', 'Vue'],
+  ['svelte', 'Svelte'],
+  ['erlang', 'Erlang'],
+  ['fsharp', 'F#'],
+  ['ocaml', 'OCaml'],
+  ['crystal', 'Crystal'],
+  ['fortran', 'Fortran'],
+  ['dockerfile', 'Dockerfile'],
+  ['makefile', 'Makefile'],
+].map(([slug, label]) => ({
+  slug,
+  label,
+  title: `Top 100 ${label} Repositories`,
+}));
 
 const PROJECT_LINK_RE =
   /\[[^\]]*\]\((https?:\/\/github\.com\/([^/\s)]+)\/([^/\s)#?]+))/;
@@ -147,6 +186,26 @@ export async function syncCategory(category, outputDir) {
   return payload;
 }
 
+export function writePlaceholder(category, outputDir) {
+  const payload = {
+    category: category.slug,
+    label: category.label,
+    title: category.title,
+    note: `No Top 100 ${category.label} dataset is available from EvanLi/Github-Ranking yet.`,
+    lastUpdated: new Date().toISOString(),
+    repos: [],
+  };
+
+  fs.mkdirSync(outputDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(outputDir, `${category.slug}.json`),
+    `${JSON.stringify(payload, null, 2)}\n`,
+    'utf-8',
+  );
+
+  return payload;
+}
+
 export async function main() {
   const outputDir = path.resolve(process.cwd(), 'public/data/rankings');
   let saved = 0;
@@ -163,7 +222,16 @@ export async function main() {
     }
   }
 
-  console.log(`\nSaved ${saved}/${CATEGORIES.length} categories to ${outputDir}`);
+  let placeholders = 0;
+  for (const category of PLACEHOLDER_CATEGORIES) {
+    writePlaceholder(category, outputDir);
+    placeholders += 1;
+    console.log(`○ ${category.slug}: no upstream dataset, wrote empty placeholder`);
+  }
+
+  console.log(
+    `\nSaved ${saved}/${CATEGORIES.length} categories and ${placeholders} placeholders to ${outputDir}`,
+  );
   if (failed.length) {
     console.warn(`Failed categories: ${failed.join(', ')}`);
   }
@@ -171,7 +239,7 @@ export async function main() {
     process.exitCode = 1;
   }
 
-  return { saved, failed };
+  return { saved, failed, placeholders };
 }
 
 const isDirectRun =

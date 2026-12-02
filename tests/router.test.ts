@@ -45,6 +45,8 @@ describe("SPA Router Module", () => {
     expect(normalizePath("/explore/TypeScript")).toBe("/explore/typescript");
     expect(normalizePath("/explore/actionscript/")).toBe("/explore/actionscript");
     expect(normalizePath("/explore/top-100-forks")).toBe("/explore/top-100-forks");
+    expect(normalizePath("/explore/vim-script")).toBe("/explore/vim-script");
+    expect(normalizePath("/explore/objective-c")).toBe("/explore/objective-c");
     expect(normalizePath("/explore/not_a_slug")).toBe("/");
   });
 

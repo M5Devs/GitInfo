@@ -1,4 +1,5 @@
 import { setStoredGitLabToken } from '../utils/auth';
+import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
 import { getEffectiveGitLabToken } from './tokens';
 import {
   PlatformApiError,
@@ -90,7 +91,7 @@ async function fetchArchiveSizeKb(
   headers: Record<string, string>
 ): Promise<number | null> {
   try {
-    const response = await fetch(archiveUrl, { method: 'HEAD', headers });
+    const response = await fetchWithCorsFallback(archiveUrl, { method: 'HEAD', headers });
     if (!response.ok) {
       return null;
     }
@@ -125,7 +126,7 @@ export class GitLabDriver implements PlatformDriver {
     const baseUrl = `https://${host}/api/v4/projects/${encodedPath}`;
 
     try {
-      const projectRes = await fetch(`${baseUrl}?statistics=true`, { headers });
+      const projectRes = await fetchWithCorsFallback(`${baseUrl}?statistics=true`, { headers });
 
       if (!projectRes.ok) {
         if (projectRes.status === 401) {
@@ -171,7 +172,7 @@ export class GitLabDriver implements PlatformDriver {
       let openIssues = project.open_issues_count || 0;
 
       try {
-        const languagesRes = await fetch(`${baseUrl}/languages`, { headers });
+        const languagesRes = await fetchWithCorsFallback(`${baseUrl}/languages`, { headers });
         if (languagesRes.ok) {
           languages = await languagesRes.json();
         }
@@ -180,7 +181,7 @@ export class GitLabDriver implements PlatformDriver {
       }
 
       try {
-        const issuesRes = await fetch(`${baseUrl}/issues_statistics?scope=all`, { headers });
+        const issuesRes = await fetchWithCorsFallback(`${baseUrl}/issues_statistics?scope=all`, { headers });
         if (issuesRes.ok) {
           const issueStats = await issuesRes.json();
           const opened = issueStats?.statistics?.counts?.opened;
@@ -220,6 +221,12 @@ export class GitLabDriver implements PlatformDriver {
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
+      }
+
+      if (error instanceof CorsProxyError) {
+        throw new PlatformApiError('gitlab', CORS_PROXY_FALLBACK_MESSAGE, 0, {
+          isCorsBlocked: true,
+        });
       }
 
       throw new PlatformApiError(

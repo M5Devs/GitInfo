@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import {
   DEFAULT_CATEGORY,
+  QUICK_PICK_SLUGS,
   RANKING_CATEGORIES,
   resolveCategorySlug,
   getCategoryMeta,
@@ -11,6 +12,7 @@ import {
   renderRankingRows,
   initExploreEvents,
 } from '../src/explore';
+import { LANGUAGE_CATALOG } from '../src/utils/languages';
 
 const samplePayload = {
   category: 'actionscript',
@@ -56,6 +58,8 @@ describe('Explore Rankings Engine - Categories', () => {
   it('registers every required category with a unique slug', () => {
     const slugs = RANKING_CATEGORIES.map((entry) => entry.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
+    expect(RANKING_CATEGORIES).toHaveLength(2 + LANGUAGE_CATALOG.length);
+    expect(LANGUAGE_CATALOG.length).toBeGreaterThanOrEqual(40);
 
     [
       'top-100-stars',
@@ -68,16 +72,50 @@ describe('Explore Rankings Engine - Categories', () => {
       'c',
       'cpp',
       'csharp',
+      'zig',
+      'nim',
       'dart',
-      'actionscript',
-      'html',
-      'css',
-      'php',
       'swift',
       'kotlin',
+      'java',
+      'php',
       'ruby',
+      'lua',
       'shell',
+      'html',
+      'css',
+      'solidity',
+      'nix',
+      'assembly',
+      'actionscript',
+      'haskell',
+      'elixir',
+      'clojure',
+      'scala',
+      'julia',
+      'r',
+      'matlab',
+      'perl',
+      'groovy',
+      'coffeescript',
+      'vim-script',
+      'tex',
     ].forEach((slug) => expect(slugs).toContain(slug));
+  });
+
+  it('keeps a focused quick-pick set and a comprehensive language catalog', () => {
+    expect(QUICK_PICK_SLUGS).toEqual([
+      DEFAULT_CATEGORY,
+      'typescript',
+      'python',
+      'rust',
+      'go',
+      'cpp',
+      'zig',
+    ]);
+    expect(LANGUAGE_CATALOG.some((entry) => entry.name === 'Zig')).toBe(true);
+    expect(LANGUAGE_CATALOG.some((entry) => entry.name === 'Vim-script')).toBe(true);
+    expect(LANGUAGE_CATALOG.some((entry) => entry.name === 'TeX')).toBe(true);
   });
 
   it('defaults to the top-100-stars category', () => {
@@ -144,6 +182,26 @@ describe('Explore Rankings Engine - Data loading', () => {
     });
   });
 
+  it('returns a graceful empty payload when a catalog file is missing or rewritten', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
+    const missing = await fetchCategoryRankings('zig');
+    expect(missing?.repos).toEqual([]);
+    expect(missing?.note).toContain('No Top 100 Zig dataset is available from EvanLi/Github-Ranking yet');
+
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => {
+          throw new SyntaxError('Unexpected token <');
+        },
+      }),
+    );
+    const rewritten = await fetchCategoryRankings('zig');
+    expect(rewritten?.repos).toEqual([]);
+    expect(rewritten?.note).toContain('No Top 100 Zig dataset is available from EvanLi/Github-Ranking yet');
+  });
+
   it('returns null when the category file is missing or the request fails', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
     expect(await fetchCategoryRankings('missing')).toBeNull();
@@ -164,18 +222,32 @@ describe('Explore Rankings Engine - Rendering', () => {
 
     updateDocumentTitle('top-100-forks');
     expect(document.title).toBe('Top 100 Forked Repositories — GitInfo');
+
+    updateDocumentTitle('zig');
+    expect(document.title).toBe('Top 100 Zig Repositories — GitInfo');
   });
 
-  it('renders a chip for every category and marks the active one', () => {
+  it('renders quick picks plus a searchable all-languages menu', () => {
     const container = document.createElement('div');
     container.innerHTML = renderExploreHTML('rust');
 
     const chips = container.querySelectorAll('.category-chip');
-    expect(chips).toHaveLength(RANKING_CATEGORIES.length);
+    expect(chips).toHaveLength(QUICK_PICK_SLUGS.length);
 
     const active = container.querySelector('[data-category="rust"]');
     expect(active?.getAttribute('aria-current')).toBe('page');
     expect(active?.getAttribute('href')).toBe('/explore/rust');
+
+    const allChip = container.querySelector('[data-category="top-100-stars"]');
+    expect(allChip?.getAttribute('href')).toBe('/explore');
+
+    const options = container.querySelectorAll('.language-option');
+    expect(options).toHaveLength(LANGUAGE_CATALOG.length);
+    expect(container.querySelector('#language-menu-btn')?.textContent).toContain(
+      `All Languages (${LANGUAGE_CATALOG.length})`,
+    );
+    expect(container.querySelector('#language-search-input')).not.toBeNull();
+    expect(container.querySelector('[data-language="zig"]')).not.toBeNull();
     expect(container.textContent).toContain('Top 100 Rust Repositories');
   });
 
@@ -251,13 +323,103 @@ describe('Explore Rankings Engine - Interaction', () => {
     expect(window.location.search).toBe('?repo=TerryCavanagh%2FVVVVVV');
   });
 
-  it('shows an empty state when the category file cannot be loaded', async () => {
+  it('paginates 25 repositories per page without reloading', async () => {
+    const manyRepos = Array.from({ length: 60 }, (_, index) => ({
+      ...samplePayload.repos[0],
+      rank: index + 1,
+      name: `repo-${index + 1}`,
+      full_name: `owner/repo-${index + 1}`,
+      description: `Repository number ${index + 1}`,
+    }));
+    mockFetchSuccess({ ...samplePayload, repos: manyRepos });
+
+    await initExploreEvents(container, 'actionscript');
+
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(25);
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 1 of 3');
+    expect(container.querySelector('#rankings-count-label')?.textContent).toContain(
+      'Showing 1–25 of 60 repositories',
+    );
+
+    (container.querySelector('#rankings-next-btn') as HTMLButtonElement).click();
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 2 of 3');
+    expect(container.querySelector('.ranking-row')?.textContent).toContain('#26');
+
+    (container.querySelector('#rankings-next-btn') as HTMLButtonElement).click();
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 3 of 3');
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(10);
+
+    (container.querySelector('#rankings-prev-btn') as HTMLButtonElement).click();
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 2 of 3');
+    expect(window.location.pathname).toBe('/explore/actionscript');
+  });
+
+  it('filters repositories live by name or description', async () => {
+    mockFetchSuccess();
+    await initExploreEvents(container, 'actionscript');
+
+    const filter = container.querySelector('#rankings-filter-input') as HTMLInputElement;
+    filter.value = 'flashlib';
+    filter.dispatchEvent(new Event('input'));
+
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(1);
+    expect(container.textContent).toContain('flashlib/flashlib');
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 1 of 1');
+    expect(container.querySelector('#rankings-count-label')?.textContent).toContain(
+      'filtered from 2',
+    );
+
+    filter.value = 'no-such-repo';
+    filter.dispatchEvent(new Event('input'));
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
+    expect(container.textContent).toContain('No repositories match your filter.');
+  });
+
+  it('opens, searches, and navigates the all-languages menu', async () => {
+    mockFetchSuccess();
+    await initExploreEvents(container, 'actionscript');
+
+    const button = container.querySelector('#language-menu-btn') as HTMLButtonElement;
+    const menu = container.querySelector('#language-menu') as HTMLElement;
+    const search = container.querySelector('#language-search-input') as HTMLInputElement;
+
+    expect(menu.classList.contains('hidden')).toBe(true);
+    button.click();
+    expect(menu.classList.contains('hidden')).toBe(false);
+    expect(button.getAttribute('aria-expanded')).toBe('true');
+
+    search.value = 'zig';
+    search.dispatchEvent(new Event('input'));
+    const visibleOptions = Array.from(
+      container.querySelectorAll<HTMLAnchorElement>('.language-option'),
+    ).filter((option) => !option.classList.contains('hidden'));
+    expect(visibleOptions).toHaveLength(1);
+    expect(visibleOptions[0].dataset.language).toBe('zig');
+
+    visibleOptions[0].click();
+    expect(window.location.pathname).toBe('/explore/zig');
+  });
+
+  it('shows an empty state when an unknown category file cannot be loaded', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
+    container.innerHTML = renderExploreHTML('elm');
+    window.history.replaceState({}, '', '/explore/elm');
+
+    await initExploreEvents(container, 'elm');
+
+    expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
+    expect(container.textContent).toContain('Unable to load Elm rankings.');
+    expect(container.textContent).toContain('node scripts/sync-rankings.js');
+  });
+
+  it('shows a graceful empty state for catalog languages without a dataset yet', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: false, status: 404 }));
 
     await initExploreEvents(container, 'actionscript');
 
     expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
-    expect(container.textContent).toContain('Unable to load ActionScript rankings.');
-    expect(container.textContent).toContain('node scripts/sync-rankings.js');
+    expect(container.textContent).toContain('No repositories found for this category.');
+    expect(container.textContent).toContain('No Top 100 ActionScript dataset is available from EvanLi/Github-Ranking yet.');
+    expect(container.querySelector('#rankings-page-label')?.textContent).toBe('Page 1 of 1');
   });
 });

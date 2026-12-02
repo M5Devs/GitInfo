@@ -45,12 +45,13 @@ export class PlatformApiError extends Error {
   isRateLimit: boolean;
   isNotFound: boolean;
   isForbidden: boolean;
+  isCorsBlocked: boolean;
 
   constructor(
     platform: Platform,
     message: string,
     status: number,
-    options: { isRateLimit?: boolean } = {}
+    options: { isRateLimit?: boolean; isCorsBlocked?: boolean } = {}
   ) {
     super(message);
     this.name = 'PlatformApiError';
@@ -59,5 +60,6 @@ export class PlatformApiError extends Error {
     this.isRateLimit = options.isRateLimit === true;
     this.isNotFound = status === 404;
     this.isForbidden = status === 403;
+    this.isCorsBlocked = options.isCorsBlocked === true;
   }
 }

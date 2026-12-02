@@ -87,6 +87,15 @@ function storePendingOAuthProvider(provider: OAuthProvider): void {
   }
 }
 
+export function getOAuthCallbackProvider(): OAuthProvider | null {
+  const params = new URLSearchParams(window.location.search);
+  if (!params.get('code')) {
+    return null;
+  }
+
+  return parseOAuthProvider(params.get('state')) ?? getPendingOAuthProvider() ?? 'github';
+}
+
 function readStorage(key: string): string | null {
   try {
     return localStorage.getItem(key);
@@ -592,12 +601,20 @@ async function requestProviderToken(
 
   if (!res.ok) {
     let errorMsg = 'OAuth exchange failed';
+    let errorPayload: unknown = null;
     try {
-      const errData = await res.json();
+      errorPayload = await res.json();
+      const errData = errorPayload as OAuthTokenPayload;
       errorMsg = errData.error_description || errData.error || errorMsg;
     } catch {
       // JSON parse failed
     }
+    console.error('OAuth token exchange failed:', {
+      endpoint,
+      status: res.status,
+      statusText: res.statusText,
+      response: errorPayload,
+    });
     throw new Error(errorMsg);
   }
 
@@ -751,11 +768,9 @@ export interface OAuthCallbackResult {
 export async function handleOAuthCallback(): Promise<OAuthCallbackResult | null> {
   const urlParams = new URLSearchParams(window.location.search);
   const code = urlParams.get('code');
-  const state = urlParams.get('state');
-  const provider: OAuthProvider =
-    parseOAuthProvider(state) ?? getPendingOAuthProvider() ?? 'github';
+  const provider = getOAuthCallbackProvider();
 
-  if (!code) {
+  if (!code || !provider) {
     clearPendingOAuthProvider();
     return null;
   }

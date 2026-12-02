@@ -34,6 +34,7 @@ import {
   setUserSession,
   signOut,
   handleOAuthCallback,
+  getOAuthCallbackProvider,
   fetchGitHubUserProfile,
 } from '../src/utils/auth';
 import {
@@ -457,6 +458,47 @@ describe('Auth Utility Module', () => {
     expect(result).toMatchObject({ provider: 'codeberg', token: 'codeberg_oauth_token' });
     expect(getUserSession()?.vault.codebergToken).toBe('codeberg_oauth_token');
     expect(getEffectiveCodebergToken()).toBe('codeberg_oauth_token');
+    expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBeNull();
+  });
+
+  it('detects the OAuth callback provider from state or pending storage', () => {
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=abc&state=gitlab');
+    expect(getOAuthCallbackProvider()).toBe('gitlab');
+
+    (window as any).location = new URL('http://localhost/?code=abc');
+    expect(getOAuthCallbackProvider()).toBe('github');
+
+    sessionStorage.setItem(PENDING_OAUTH_PROVIDER_KEY, 'codeberg');
+    expect(getOAuthCallbackProvider()).toBe('codeberg');
+
+    (window as any).location = new URL('http://localhost/');
+    expect(getOAuthCallbackProvider()).toBeNull();
+  });
+
+  it('surfaces backend OAuth errors without wiping the existing session', async () => {
+    setStoredOAuthToken('gho_existing');
+    sessionStorage.setItem(PENDING_OAUTH_PROVIDER_KEY, 'gitlab');
+
+    delete (window as any).location;
+    (window as any).location = new URL('http://localhost/?code=bad_code&state=gitlab');
+
+    const consoleSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    (fetch as any).mockResolvedValueOnce({
+      ok: false,
+      status: 400,
+      statusText: 'Bad Request',
+      json: async () => ({
+        error: 'invalid_grant',
+        error_description: 'The provided authorization grant is invalid',
+      }),
+    });
+
+    await expect(handleOAuthCallback()).rejects.toThrow(
+      'The provided authorization grant is invalid'
+    );
+    expect(consoleSpy).toHaveBeenCalled();
+    expect(getStoredOAuthToken()).toBe('gho_existing');
     expect(sessionStorage.getItem(PENDING_OAUTH_PROVIDER_KEY)).toBeNull();
   });
 
