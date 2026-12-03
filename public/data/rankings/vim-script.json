@@ -3,7 +3,7 @@
   "label": "Vim-script",
   "title": "Top 100 Vim-script Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Vim-script.md",
-  "lastUpdated": "2026-12-02T23:22:39.666Z",
+  "lastUpdated": "2026-12-02T23:42:57.457Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 104131,
       "forks": 7351,
       "language": "Vim Script",
-      "description": "Vim-fork focused on extensibility and usability"
+      "description": "Vim-fork focused on extensibility and usability",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 41375,
       "forks": 6244,
       "language": "Vim Script",
-      "description": "The official Vim repository"
+      "description": "The official Vim repository",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 35794,
       "forks": 1928,
       "language": "Vim Script",
-      "description": ":hibiscus: Minimalist Vim Plugin Manager"
+      "description": ":hibiscus: Minimalist Vim Plugin Manager",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 31804,
       "forks": 7189,
       "language": "Vim Script",
-      "description": "The ultimate Vim configuration (vimrc)"
+      "description": "The ultimate Vim configuration (vimrc)",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 23902,
       "forks": 2527,
       "language": "Vim Script",
-      "description": "Vundle, the plug-in manager for Vim"
+      "description": "Vundle, the plug-in manager for Vim",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 21833,
       "forks": 1084,
       "language": "Vim Script",
-      "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal"
+      "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 20156,
       "forks": 1394,
       "language": "Vim Script",
-      "description": "A modular configuration of Vim and Neovim"
+      "description": "A modular configuration of Vim and Neovim",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 20088,
       "forks": 1433,
       "language": "Vim Script",
-      "description": "A tree explorer plugin for vim."
+      "description": "A tree explorer plugin for vim.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 18071,
       "forks": 623,
       "language": "Vim Script",
-      "description": ":mortar_board: All things Vim!"
+      "description": ":mortar_board: All things Vim!",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 17961,
       "forks": 1098,
       "language": "Vim Script",
-      "description": "lean & mean status/tabline for vim that's light as air"
+      "description": "lean & mean status/tabline for vim that's light as air",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 16219,
       "forks": 1422,
       "language": "Vim Script",
-      "description": "Go development plugin for Vim"
+      "description": "Go development plugin for Vim",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 16018,
       "forks": 3415,
       "language": "Vim Script",
-      "description": "precision color scheme for multiple applications (terminal, vim, etc.) with both dark/light modes"
+      "description": "precision color scheme for multiple applications (terminal, vim, etc.) with both dark/light modes",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 15850,
       "forks": 1121,
       "language": "Vim Script",
-      "description": "Retro groove color scheme for Vim"
+      "description": "Retro groove color scheme for Vim",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 15462,
       "forks": 3513,
       "language": "Vim Script",
-      "description": "The ultimate vim distribution"
+      "description": "The ultimate vim distribution",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 14170,
       "forks": 748,
       "language": "Vim Script",
-      "description": ":memo: Today I Learned"
+      "description": ":memo: Today I Learned",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 14108,
       "forks": 450,
       "language": "Vim Script",
-      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease"
+      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 14029,
       "forks": 1489,
       "language": "Vim Script",
-      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support"
+      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 12103,
       "forks": 1139,
       "language": "Vim Script",
-      "description": "pathogen.vim: manage your runtimepath"
+      "description": "pathogen.vim: manage your runtimepath",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 11729,
       "forks": 850,
       "language": "Vim Script",
-      "description": "Neovim plugin for GitHub Copilot"
+      "description": "Neovim plugin for GitHub Copilot",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 11200,
       "forks": 1113,
       "language": "Vim Script",
-      "description": "Syntax checking hacks for vim"
+      "description": "Syntax checking hacks for vim",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 10568,
       "forks": 1364,
       "language": "Vim Script",
-      "description": "Vim 从入门到精通"
+      "description": "Vim 从入门到精通",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 10285,
       "forks": 605,
       "language": "Vim Script",
-      "description": "fzf :heart: vim"
+      "description": "fzf :heart: vim",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 9525,
       "forks": 649,
       "language": "Vim Script",
-      "description": "Personal Wiki for Vim"
+      "description": "Personal Wiki for Vim",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 9139,
       "forks": 2295,
       "language": "Vim Script",
-      "description": "use vim as IDE"
+      "description": "use vim as IDE",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 8517,
       "forks": 300,
       "language": "Vim Script",
-      "description": "A Vim plugin which shows git diff markers in the sign column and stages/previews/undoes hunks and partial hunks."
+      "description": "A Vim plugin which shows git diff markers in the sign column and stages/previews/undoes hunks and partial hunks.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 7941,
       "forks": 241,
       "language": "Vim Script",
-      "description": "True Sublime Text style multiple selections for Vim"
+      "description": "True Sublime Text style multiple selections for Vim",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 7899,
       "forks": 691,
       "language": "Vim Script",
-      "description": "Vim - the text editor - for macOS"
+      "description": "Vim - the text editor - for macOS",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 7834,
       "forks": 794,
       "language": "Vim Script",
-      "description": "Vim distribution"
+      "description": "Vim distribution",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 7740,
       "forks": 362,
       "language": "Vim Script",
-      "description": "Vim motions on speed!"
+      "description": "Vim motions on speed!",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 7223,
       "forks": 656,
       "language": "Vim Script",
-      "description": "Fuzzy file, buffer, mru, tag, etc finder."
+      "description": "Fuzzy file, buffer, mru, tag, etc finder.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 6873,
       "forks": 315,
       "language": "Vim Script",
-      "description": "A light and configurable statusline/tabline plugin for Vim"
+      "description": "A light and configurable statusline/tabline plugin for Vim",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 6585,
       "forks": 1704,
       "language": "Vim Script",
-      "description": "precision colorscheme for the vim text editor"
+      "description": "precision colorscheme for the vim text editor",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 6463,
       "forks": 414,
       "language": "Vim Script",
-      "description": "emmet for vim: http://emmet.io/"
+      "description": "emmet for vim: http://emmet.io/",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 6212,
       "forks": 475,
       "language": "Vim Script",
-      "description": "Vim plugin that displays tags in a window, ordered by scope"
+      "description": "Vim plugin that displays tags in a window, ordered by scope",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 6171,
       "forks": 211,
       "language": "Vim Script",
-      "description": "commentary.vim: comment stuff out"
+      "description": "commentary.vim: comment stuff out",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 5803,
       "forks": 275,
       "language": "Vim Script",
-      "description": "Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite, Denite, lightline, vim-startify and many more"
+      "description": "Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite, Denite, lightline, vim-startify and many more",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 5708,
       "forks": 306,
       "language": "Vim Script",
-      "description": "A solid language pack for Vim."
+      "description": "A solid language pack for Vim.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 5654,
       "forks": 149,
       "language": "Vim Script",
-      "description": "Vim editor ported to WebAssembly"
+      "description": "Vim editor ported to WebAssembly",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 5463,
       "forks": 753,
       "language": "Vim Script",
-      "description": "Vim python-mode. PyLint, Rope, Pydoc, breakpoints from box."
+      "description": "Vim python-mode. PyLint, Rope, Pydoc, breakpoints from box.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 5377,
       "forks": 181,
       "language": "Vim Script",
-      "description": ":link: The fancy start screen for Vim."
+      "description": ":link: The fancy start screen for Vim.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 5314,
       "forks": 271,
       "language": "Vim Script",
-      "description": "sensible.vim: Defaults everyone can agree on"
+      "description": "sensible.vim: Defaults everyone can agree on",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 5125,
       "forks": 197,
       "language": "Vim Script",
-      "description": "Free, ultrafast Copilot alternative for Vim and Neovim"
+      "description": "Free, ultrafast Copilot alternative for Vim and Neovim",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 5001,
       "forks": 439,
       "language": "Vim Script",
-      "description": "Vim plugin for intensely nerdy commenting powers"
+      "description": "Vim plugin for intensely nerdy commenting powers",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 4896,
       "forks": 99,
       "language": "Vim Script",
-      "description": "Multiple cursors plugin for vim/neovim"
+      "description": "Multiple cursors plugin for vim/neovim",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 4840,
       "forks": 1746,
       "language": "Vim Script",
-      "description": "vim配置"
+      "description": "vim配置",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 4818,
       "forks": 518,
       "language": "Vim Script",
-      "description": "Markdown Vim Mode"
+      "description": "Markdown Vim Mode",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 4690,
       "forks": 118,
       "language": "Vim Script",
-      "description": ":tulip: Distraction-free writing in Vim"
+      "description": ":tulip: Distraction-free writing in Vim",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 4557,
       "forks": 121,
       "language": "Vim Script",
-      "description": "The undo history visualizer for VIM"
+      "description": "The undo history visualizer for VIM",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 4469,
       "forks": 167,
       "language": "Vim Script",
-      "description": "dadbod.vim: Modern database interface for Vim"
+      "description": "dadbod.vim: Modern database interface for Vim",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 4322,
       "forks": 179,
       "language": "Vim Script",
-      "description": "vimspector - A multi-language debugging system for Vim"
+      "description": "vimspector - A multi-language debugging system for Vim",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 4293,
       "forks": 142,
       "language": "Vim Script",
-      "description": "🌲 Comfortable & Pleasant Color Scheme for Vim"
+      "description": "🌲 Comfortable & Pleasant Color Scheme for Vim",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 4238,
       "forks": 121,
       "language": "Vim Script",
-      "description": ":sunflower: A Vim alignment plugin"
+      "description": ":sunflower: A Vim alignment plugin",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 4222,
       "forks": 2802,
       "language": "Vim Script",
-      "description": "vim配置文件和插件(不再维护)"
+      "description": "vim配置文件和插件(不再维护)",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 4218,
       "forks": 327,
       "language": "Vim Script",
-      "description": "Vim configuration for Rust."
+      "description": "Vim configuration for Rust.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 4191,
       "forks": 362,
       "language": "Vim Script",
-      "description": "Vim plugin, insert or delete brackets, parens, quotes in pair"
+      "description": "Vim plugin, insert or delete brackets, parens, quotes in pair",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 4147,
       "forks": 373,
       "language": "Vim Script",
-      "description": "rails.vim: Ruby on Rails power tools"
+      "description": "rails.vim: Ruby on Rails power tools",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 4107,
       "forks": 229,
       "language": "Vim Script",
-      "description": "A vim plugin to display the indention levels with thin vertical lines"
+      "description": "A vim plugin to display the indention levels with thin vertical lines",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 4006,
       "forks": 504,
       "language": "Vim Script",
-      "description": "A dark Vim/Neovim color scheme inspired by Atom's One Dark syntax theme."
+      "description": "A dark Vim/Neovim color scheme inspired by Atom's One Dark syntax theme.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 3935,
       "forks": 1107,
       "language": "Vim Script",
-      "description": ":rocket:An automatic configuration program for vim"
+      "description": ":rocket:An automatic configuration program for vim",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 3786,
       "forks": 348,
       "language": "Vim Script",
-      "description": "Vastly improved Javascript indentation and syntax support in Vim."
+      "description": "Vastly improved Javascript indentation and syntax support in Vim.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 3618,
       "forks": 1629,
       "language": "Vim Script",
-      "description": "Molokai color scheme for Vim"
+      "description": "Molokai color scheme for Vim",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 3545,
       "forks": 91,
       "language": "Vim Script",
-      "description": "The missing motion for Vim :athletic_shoe:"
+      "description": "The missing motion for Vim :athletic_shoe:",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 3461,
       "forks": 205,
       "language": "Vim Script",
-      "description": "unimpaired.vim: Pairs of handy bracket mappings"
+      "description": "unimpaired.vim: Pairs of handy bracket mappings",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 3445,
       "forks": 623,
       "language": "Vim Script",
-      "description": "one colorscheme pack to rule them all!"
+      "description": "one colorscheme pack to rule them all!",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 3426,
       "forks": 327,
       "language": "Vim Script",
-      "description": "async language server protocol plugin for vim and neovim"
+      "description": "async language server protocol plugin for vim and neovim",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 3418,
       "forks": 191,
       "language": "Vim Script",
-      "description": ":zap: Dark powered Vim/Neovim plugin manager"
+      "description": ":zap: Dark powered Vim/Neovim plugin manager",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 3191,
       "forks": 215,
       "language": "Vim Script",
-      "description": "Perform all your vim insert mode completions with Tab"
+      "description": "Perform all your vim insert mode completions with Tab",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 3166,
       "forks": 409,
       "language": "Vim Script",
-      "description": "Run your tests at the speed of thought"
+      "description": "Run your tests at the speed of thought",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 3164,
       "forks": 142,
       "language": "Vim Script",
-      "description": "EditorConfig plugin for Vim"
+      "description": "EditorConfig plugin for Vim",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 3072,
       "forks": 385,
       "language": "Vim Script",
-      "description": "Vim plugin for the Perl module / CLI script 'ack'"
+      "description": "Vim plugin for the Perl module / CLI script 'ack'",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 3053,
       "forks": 83,
       "language": "Vim Script",
-      "description": ":notebook_with_decorative_cover: The interactive scratchpad for hackers."
+      "description": ":notebook_with_decorative_cover: The interactive scratchpad for hackers.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 2964,
       "forks": 97,
       "language": "Vim Script",
-      "description": "abolish.vim: Work with several variants of a word at once"
+      "description": "abolish.vim: Work with several variants of a word at once",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 2920,
       "forks": 88,
       "language": "Vim Script",
-      "description": "Collaborative Editing for Vim"
+      "description": "Collaborative Editing for Vim",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 2911,
       "forks": 180,
       "language": "Vim Script",
-      "description": "Collection of awesome color schemes for Neo/vim, merged for quick use."
+      "description": "Collection of awesome color schemes for Neo/vim, merged for quick use.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 2849,
       "forks": 240,
       "language": "Vim Script",
-      "description": ":four_leaf_clover: Lean & mean spacemacs-ish Vim distribution"
+      "description": ":four_leaf_clover: Lean & mean spacemacs-ish Vim distribution",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 2845,
       "forks": 246,
       "language": "Vim Script",
-      "description": ":art: Light & Dark Vim color schemes inspired by Google's Material Design"
+      "description": ":art: Light & Dark Vim color schemes inspired by Google's Material Design",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 2844,
       "forks": 364,
       "language": "Vim Script",
-      "description": "Moved to powerline/powerline."
+      "description": "Moved to powerline/powerline.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 2824,
       "forks": 219,
       "language": "Vim Script",
-      "description": ":dragon: Unite and create user interfaces"
+      "description": ":dragon: Unite and create user interfaces",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 2753,
       "forks": 244,
       "language": "Vim Script",
-      "description": "Instant Markdown previews from Vim"
+      "description": "Instant Markdown previews from Vim",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 2735,
       "forks": 140,
       "language": "Vim Script",
-      "description": "dispatch.vim: Asynchronous build and test dispatcher"
+      "description": "dispatch.vim: Asynchronous build and test dispatcher",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 2726,
       "forks": 113,
       "language": "Vim Script",
-      "description": ":heavy_plus_sign: Show a diff using Vim its sign column."
+      "description": ":heavy_plus_sign: Show a diff using Vim its sign column.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 2718,
       "forks": 203,
       "language": "Vim Script",
-      "description": "Next generation completion framework after neocomplcache"
+      "description": "Next generation completion framework after neocomplcache",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 2717,
       "forks": 85,
       "language": "Vim Script",
-      "description": "repeat.vim: enable repeating supported plugin maps with \".\""
+      "description": "repeat.vim: enable repeating supported plugin maps with \".\"",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 2674,
       "forks": 191,
       "language": "Vim Script",
-      "description": "Gruvbox with Material Palette"
+      "description": "Gruvbox with Material Palette",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 2664,
       "forks": 356,
       "language": "Vim Script",
-      "description": "Asynchronous linting and make framework for Neovim/Vim"
+      "description": "Asynchronous linting and make framework for Neovim/Vim",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 2663,
       "forks": 96,
       "language": "Vim Script",
-      "description": ":computer: Terminal manager for (neo)vim"
+      "description": ":computer: Terminal manager for (neo)vim",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 2653,
       "forks": 160,
       "language": "Vim Script",
-      "description": "Vim script for text filtering and alignment"
+      "description": "Vim script for text filtering and alignment",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 2652,
       "forks": 166,
       "language": "Vim Script",
-      "description": "A Vim plugin for visually displaying indent levels in code"
+      "description": "A Vim plugin for visually displaying indent levels in code",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 2648,
       "forks": 171,
       "language": "Vim Script",
-      "description": "Flatland is a simple theme and accompanying color scheme for Sublime Text 2."
+      "description": "Flatland is a simple theme and accompanying color scheme for Sublime Text 2.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 2642,
       "forks": 56,
       "language": "Vim Script",
-      "description": "Vim plugin that provides additional text objects"
+      "description": "Vim plugin that provides additional text objects",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 2582,
       "forks": 278,
       "language": "Vim Script",
-      "description": "An arctic, north-bluish clean and elegant Vim theme."
+      "description": "An arctic, north-bluish clean and elegant Vim theme.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 2456,
       "forks": 58,
       "language": "Vim Script",
-      "description": ":flashlight: All the world's indeed a stage and we are merely players"
+      "description": ":flashlight: All the world's indeed a stage and we are merely players",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 2401,
       "forks": 761,
       "language": "Vim Script",
-      "description": "config files for zsh, bash, completions, gem, git, irb, rails"
+      "description": "config files for zsh, bash, completions, gem, git, irb, rails",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 2387,
       "forks": 135,
       "language": "Vim Script",
-      "description": ":antarctica: Bluish color scheme for Vim and Neovim"
+      "description": ":antarctica: Bluish color scheme for Vim and Neovim",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 2351,
       "forks": 93,
       "language": "Vim Script",
-      "description": "vinegar.vim: Combine with netrw to create a delicious salad dressing"
+      "description": "vinegar.vim: Combine with netrw to create a delicious salad dressing",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 2342,
       "forks": 177,
       "language": "Vim Script",
-      "description": "A Vim plugin that manages your tag files"
+      "description": "A Vim plugin that manages your tag files",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 2277,
       "forks": 167,
       "language": "Vim Script",
-      "description": "Next generation Vim package manager"
+      "description": "Next generation Vim package manager",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 2275,
       "forks": 164,
       "language": "Vim Script",
-      "description": "easily interact with tmux from vim"
+      "description": "easily interact with tmux from vim",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 2264,
       "forks": 177,
       "language": "Vim Script",
-      "description": "Provide easy code formatting in Vim by integrating existing code formatters."
+      "description": "Provide easy code formatting in Vim by integrating existing code formatters.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 2248,
       "forks": 100,
       "language": "Vim Script",
-      "description": "VIM Table Mode for instant table creation."
+      "description": "VIM Table Mode for instant table creation.",
+      "size": 0
     }
   ]
 }

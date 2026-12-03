@@ -3,7 +3,7 @@
   "label": "Crystal",
   "title": "Top 100 Crystal Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ACrystal&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:24:14.389Z",
+  "lastUpdated": "2026-12-02T23:44:28.127Z",
   "repos": [
     {
       "rank": 1,
@@ -12,10 +12,11 @@
       "owner": "iv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/68407447?v=4",
       "html_url": "https://github.com/iv-org/invidious",
-      "stars": 26212,
+      "stars": 26213,
       "forks": 2927,
       "language": "Crystal",
       "description": "Invidious is an alternative front-end to YouTube",
+      "size": 26711,
       "sizeFormatted": "26.08 MB",
       "weightTier": "medium"
     },
@@ -30,6 +31,7 @@
       "forks": 1787,
       "language": "Crystal",
       "description": "The Crystal Programming Language",
+      "size": 64834,
       "sizeFormatted": "63.31 MB",
       "weightTier": "medium"
     },
@@ -44,6 +46,7 @@
       "forks": 152,
       "language": "Crystal",
       "description": "🍃 A refreshing programming language for the front-end web.",
+      "size": 9355,
       "sizeFormatted": "9.14 MB",
       "weightTier": "light"
     },
@@ -58,6 +61,7 @@
       "forks": 207,
       "language": "Crystal",
       "description": "Fast, Effective, Simple Web Framework",
+      "size": 1178,
       "sizeFormatted": "1.15 MB",
       "weightTier": "light"
     },
@@ -72,6 +76,7 @@
       "forks": 231,
       "language": "Crystal",
       "description": "The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud",
+      "size": 15338,
       "sizeFormatted": "14.98 MB",
       "weightTier": "light"
     },
@@ -86,6 +91,7 @@
       "forks": 332,
       "language": "Crystal",
       "description": ":gem: A collection of awesome Crystal libraries, tools, frameworks and software",
+      "size": 975,
       "sizeFormatted": "975 KB",
       "weightTier": "feather"
     },
@@ -100,6 +106,7 @@
       "forks": 175,
       "language": "Crystal",
       "description": "A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that lasts.",
+      "size": 18223,
       "sizeFormatted": "17.80 MB",
       "weightTier": "light"
     },
@@ -114,6 +121,7 @@
       "forks": 205,
       "language": "Crystal",
       "description": "A Crystal web framework that makes building applications fast, simple, and enjoyable. Get started with quick prototyping, less bugs, and blazing fast performance.",
+      "size": 8878,
       "sizeFormatted": "8.67 MB",
       "weightTier": "light"
     },
@@ -128,6 +136,7 @@
       "forks": 129,
       "language": "Crystal",
       "description": "Mango is a self-hosted manga server and web reader",
+      "size": 8260,
       "sizeFormatted": "8.07 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 202,
       "language": "Crystal",
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
+      "size": 189491,
       "sizeFormatted": "185.05 MB",
       "weightTier": "heavy"
     },
@@ -156,6 +166,7 @@
       "forks": 362,
       "language": "Crystal",
       "description": "List of All Programming Telegram Group",
+      "size": 378,
       "sizeFormatted": "378 KB",
       "weightTier": "feather"
     },
@@ -170,6 +181,7 @@
       "forks": 78,
       "language": "Crystal",
       "description": "copy pasting in terminal with vimium/vimperator like hints.",
+      "size": 2260,
       "sizeFormatted": "2.21 MB",
       "weightTier": "light"
     },
@@ -184,6 +196,7 @@
       "forks": 26,
       "language": "Crystal",
       "description": "x86-64 os made in crystal",
+      "size": 10651,
       "sizeFormatted": "10.40 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 68,
       "language": "Crystal",
       "description": "Ultra quick message queue and streaming server",
+      "size": 23238,
       "sizeFormatted": "22.69 MB",
       "weightTier": "medium"
     },
@@ -212,6 +226,7 @@
       "forks": 42,
       "language": "Crystal",
       "description": "Downloads the latest \"nightly\" build/artifact from a continuous testing workflow",
+      "size": 237,
       "sizeFormatted": "237 KB",
       "weightTier": "feather"
     },
@@ -226,6 +241,7 @@
       "forks": 29,
       "language": "Crystal",
       "description": "AutoHotkey for Linux (X11-based systems)",
+      "size": 2332,
       "sizeFormatted": "2.28 MB",
       "weightTier": "light"
     },
@@ -240,6 +256,7 @@
       "forks": 115,
       "language": "Crystal",
       "description": "Dependency manager for the Crystal language",
+      "size": 1006,
       "sizeFormatted": "1006 KB",
       "weightTier": "feather"
     },
@@ -254,6 +271,7 @@
       "forks": 75,
       "language": "Crystal",
       "description": "Simple, efficient job processing for Crystal",
+      "size": 624,
       "sizeFormatted": "624 KB",
       "weightTier": "feather"
     },
@@ -268,6 +286,7 @@
       "forks": 42,
       "language": "Crystal",
       "description": "Amethyst is a Rails inspired web-framework for Crystal language",
+      "size": 1013,
       "sizeFormatted": "1013 KB",
       "weightTier": "feather"
     },
@@ -282,6 +301,7 @@
       "forks": 47,
       "language": "Crystal",
       "description": "A static code analysis tool for Crystal",
+      "size": 46344,
       "sizeFormatted": "45.26 MB",
       "weightTier": "medium"
     },
@@ -296,6 +316,7 @@
       "forks": 37,
       "language": "Crystal",
       "description": "Crystal By Example",
+      "size": 39,
       "sizeFormatted": "39 KB",
       "weightTier": "feather"
     },
@@ -310,6 +331,7 @@
       "forks": 39,
       "language": "Crystal",
       "description": "A Language Server Protocol implementation for Crystal. 🔮",
+      "size": 10451,
       "sizeFormatted": "10.21 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 41,
       "language": "Crystal",
       "description": "Interactive console for Crystal programming language",
+      "size": 757,
       "sizeFormatted": "757 KB",
       "weightTier": "feather"
     },
@@ -338,6 +361,7 @@
       "forks": 35,
       "language": "Crystal",
       "description": "The batteries-included web framework for Crystal.",
+      "size": 15012,
       "sizeFormatted": "14.66 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 88,
       "language": "Crystal",
       "description": "a postgres driver for crystal",
+      "size": 516,
       "sizeFormatted": "516 KB",
       "weightTier": "feather"
     },
@@ -366,6 +391,7 @@
       "forks": 22,
       "language": "Crystal",
       "description": "ActivityPub (https://www.w3.org/TR/activitypub/) server for individual users and small groups.",
+      "size": 27660,
       "sizeFormatted": "27.01 MB",
       "weightTier": "medium"
     },
@@ -380,6 +406,7 @@
       "forks": 57,
       "language": "Crystal",
       "description": "Crystal ORM using ActiveRecord pattern with flexible query DSL",
+      "size": 2160,
       "sizeFormatted": "2.11 MB",
       "weightTier": "light"
     },
@@ -394,6 +421,7 @@
       "forks": 50,
       "language": "Crystal",
       "description": "An intelligent AMQP proxy, with connection and channel pooling/reusing",
+      "size": 553,
       "sizeFormatted": "553 KB",
       "weightTier": "feather"
     },
@@ -408,6 +436,7 @@
       "forks": 25,
       "language": "Crystal",
       "description": ":guitar: :notes: A music downloader that understands your metadata needs.",
+      "size": 6733,
       "sizeFormatted": "6.58 MB",
       "weightTier": "light"
     },
@@ -422,6 +451,7 @@
       "forks": 63,
       "language": "Crystal",
       "description": "Full featured Redis client for Crystal",
+      "size": 826,
       "sizeFormatted": "826 KB",
       "weightTier": "feather"
     },
@@ -436,6 +466,7 @@
       "forks": 15,
       "language": "Crystal",
       "description": "Crystal bindings to SFML multimedia/game library",
+      "size": 3701,
       "sizeFormatted": "3.61 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 44,
       "language": "Crystal",
       "description": "Database wrapper and ORM for Crystal, inspired by Ecto",
+      "size": 8484,
       "sizeFormatted": "8.29 MB",
       "weightTier": "light"
     },
@@ -464,6 +496,7 @@
       "forks": 9,
       "language": "Crystal",
       "description": "A speculative new protocol 🌸",
+      "size": 4380,
       "sizeFormatted": "4.28 MB",
       "weightTier": "light"
     },
@@ -478,6 +511,7 @@
       "forks": 31,
       "language": "Crystal",
       "description": "Scry is a code analysis server for https://crystal-lang.org",
+      "size": 343,
       "sizeFormatted": "343 KB",
       "weightTier": "feather"
     },
@@ -492,6 +526,7 @@
       "forks": 62,
       "language": "Crystal",
       "description": "Common db api for crystal",
+      "size": 1434,
       "sizeFormatted": "1.40 MB",
       "weightTier": "light"
     },
@@ -506,6 +541,7 @@
       "forks": 88,
       "language": "Crystal",
       "description": "ORM Model with Adapters for mysql, pg, sqlite in the Crystal Language.",
+      "size": 1171,
       "sizeFormatted": "1.14 MB",
       "weightTier": "light"
     },
@@ -520,6 +556,7 @@
       "forks": 14,
       "language": "Crystal",
       "description": ":book: Examples of GOF patterns written in Crystal",
+      "size": 56,
       "sizeFormatted": "56 KB",
       "weightTier": "feather"
     },
@@ -534,6 +571,7 @@
       "forks": 49,
       "language": "Crystal",
       "description": "已弃用，请转向 Policr Mini",
+      "size": 3170,
       "sizeFormatted": "3.10 MB",
       "weightTier": "light"
     },
@@ -548,6 +586,7 @@
       "forks": 18,
       "language": "Crystal",
       "description": "The microframework for writing powerful web applications.",
+      "size": 1233,
       "sizeFormatted": "1.20 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 33,
       "language": "Crystal",
       "description": "Decrypt CIA/3DS roms in UNIX environments (Linux and macOS)",
+      "size": 61,
       "sizeFormatted": "61 KB",
       "weightTier": "feather"
     },
@@ -576,6 +616,7 @@
       "forks": 29,
       "language": "Crystal",
       "description": "Build/Runs your crystal application, watches files, and rebuilds/restarts app on file changes",
+      "size": 56,
       "sizeFormatted": "56 KB",
       "weightTier": "feather"
     },
@@ -590,6 +631,7 @@
       "forks": 32,
       "language": "Crystal",
       "description": "Advanced ORM between postgreSQL and Crystal",
+      "size": 3052,
       "sizeFormatted": "2.98 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 25,
       "language": "Crystal",
       "description": "Guardian watches over your files and run assigned tasks.",
+      "size": 844,
       "sizeFormatted": "844 KB",
       "weightTier": "feather"
     },
@@ -618,6 +661,7 @@
       "forks": 14,
       "language": "Crystal",
       "description": "Minimum High Performance Middleware for Crystal Web Server.",
+      "size": 66,
       "sizeFormatted": "66 KB",
       "weightTier": "feather"
     },
@@ -632,6 +676,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "HTTP and REST client for Crystal",
+      "size": 1000,
       "sizeFormatted": "1000 KB",
       "weightTier": "feather"
     },
@@ -646,6 +691,7 @@
       "forks": 26,
       "language": "Crystal",
       "description": "A background task runner for crystal applications supporting periodic (CRON) and manually queued jobs",
+      "size": 1950,
       "sizeFormatted": "1.90 MB",
       "weightTier": "light"
     },
@@ -660,6 +706,7 @@
       "forks": 20,
       "language": "Crystal",
       "description": "An ecosystem of reusable, independent components",
+      "size": 5071,
       "sizeFormatted": "4.95 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 30,
       "language": "Crystal",
       "description": "Slim-inspired templating language for Crystal",
+      "size": 102,
       "sizeFormatted": "102 KB",
       "weightTier": "feather"
     },
@@ -688,6 +736,7 @@
       "forks": 8,
       "language": "Crystal",
       "description": "[MIRROR] 🦈🏳️‍⚧️🏳️‍🌈 Gay sharks at your local terminal - lolcat-like CLI tool",
+      "size": 76,
       "sizeFormatted": "76 KB",
       "weightTier": "feather"
     },
@@ -702,6 +751,7 @@
       "forks": 18,
       "language": "Crystal",
       "description": "HTTP load testing for CI/CD — honest latency, CI thresholds, single binary, JSON output",
+      "size": 3701,
       "sizeFormatted": "3.61 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 19,
       "language": "Crystal",
       "description": "Crystal bindings for Qt 5",
+      "size": 7148,
       "sizeFormatted": "6.98 MB",
       "weightTier": "light"
     },
@@ -730,6 +781,7 @@
       "forks": 28,
       "language": "Crystal",
       "description": "Automatically skip sponsor segments and ads in YouTube videos playing on Chromecast.",
+      "size": 88,
       "sizeFormatted": "88 KB",
       "weightTier": "feather"
     },
@@ -744,6 +796,7 @@
       "forks": 25,
       "language": "Crystal",
       "description": "JWT implementation in Crystal",
+      "size": 186,
       "sizeFormatted": "186 KB",
       "weightTier": "feather"
     },
@@ -758,6 +811,7 @@
       "forks": 15,
       "language": "Crystal",
       "description": "a graphql implementation for crystal",
+      "size": 688,
       "sizeFormatted": "688 KB",
       "weightTier": "feather"
     },
@@ -772,6 +826,7 @@
       "forks": 14,
       "language": "Crystal",
       "description": "A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using jq filters to transform the data.",
+      "size": 179,
       "sizeFormatted": "179 KB",
       "weightTier": "feather"
     },
@@ -786,6 +841,7 @@
       "forks": 7,
       "language": "Crystal",
       "description": " A modern command line job processor, similar with make command",
+      "size": 6191,
       "sizeFormatted": "6.05 MB",
       "weightTier": "light"
     },
@@ -800,6 +856,7 @@
       "forks": 11,
       "language": "Crystal",
       "description": "Thread-safe, persistent, immutable collections for the Crystal language",
+      "size": 379,
       "sizeFormatted": "379 KB",
       "weightTier": "feather"
     },
@@ -814,6 +871,7 @@
       "forks": 10,
       "language": "Crystal",
       "description": "🐈 The Charly Programming Language | Written by @KCreate",
+      "size": 2737,
       "sizeFormatted": "2.67 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 19,
       "language": "Crystal",
       "description": "[MIRROR] Check hashes for your files - A GUI tool to generate, compare and verify MD5, SHA-1, SHA-256, SHA-512, Blake3, CRC32 & Adler32 hashes.",
+      "size": 1277,
       "sizeFormatted": "1.25 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 10,
       "language": "Crystal",
       "description": "Read Rust allows you to keep up with articles about the Rust programming language.",
+      "size": 9582,
       "sizeFormatted": "9.36 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 21,
       "language": "Crystal",
       "description": "SHAInet - a pure Crystal machine learning library",
+      "size": 31583,
       "sizeFormatted": "30.84 MB",
       "weightTier": "medium"
     },
@@ -870,6 +931,7 @@
       "forks": 9,
       "language": "Crystal",
       "description": "Building native OSX apps.",
+      "size": 615,
       "sizeFormatted": "615 KB",
       "weightTier": "feather"
     },
@@ -884,6 +946,7 @@
       "forks": 9,
       "language": "Crystal",
       "description": "A Rails esque web framework with a focus on speed and extensibility for crystal lang",
+      "size": 127,
       "sizeFormatted": "127 KB",
       "weightTier": "feather"
     },
@@ -898,6 +961,7 @@
       "forks": 17,
       "language": "Crystal",
       "description": "Binding and wrapper generator for C/C++ libraries",
+      "size": 2757,
       "sizeFormatted": "2.69 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "To be the go to platform for building dApps quickly and cheaply for business and gaming",
+      "size": 4208,
       "sizeFormatted": "4.11 MB",
       "weightTier": "light"
     },
@@ -926,6 +991,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "Active Record pattern implementation for Crystal.",
+      "size": 142,
       "sizeFormatted": "142 KB",
       "weightTier": "feather"
     },
@@ -940,6 +1006,7 @@
       "forks": 22,
       "language": "Crystal",
       "description": "Virtual File System for Crystal language. Embedding your assets into final binary.",
+      "size": 1417,
       "sizeFormatted": "1.38 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 76,
       "language": "Crystal",
       "description": "📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8s + cloud native best practices in networking applications and platforms",
+      "size": 41191,
       "sizeFormatted": "40.23 MB",
       "weightTier": "medium"
     },
@@ -968,6 +1036,7 @@
       "forks": 13,
       "language": "Crystal",
       "description": "🏴‍☠️ Find dead-links (broken links)",
+      "size": 24547,
       "sizeFormatted": "23.97 MB",
       "weightTier": "medium"
     },
@@ -982,6 +1051,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "Selenium alternative for Crystal. Browser manipulation without the Java overhead.",
+      "size": 1497,
       "sizeFormatted": "1.46 MB",
       "weightTier": "light"
     },
@@ -996,6 +1066,7 @@
       "forks": 67,
       "language": "Crystal",
       "description": "A Crystal database wrapper for reading, writing, and migrating Postgres databases.",
+      "size": 34393,
       "sizeFormatted": "33.59 MB",
       "weightTier": "medium"
     },
@@ -1010,6 +1081,7 @@
       "forks": 15,
       "language": "Crystal",
       "description": "Crystal-lang bindings for libui",
+      "size": 278,
       "sizeFormatted": "278 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 10,
       "language": "Crystal",
       "description": "Embedded mruby/Ruby for Crystal",
+      "size": 1624,
       "sizeFormatted": "1.59 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 17,
       "language": "Crystal",
       "description": "A rails like framework based on kemal",
+      "size": 1347,
       "sizeFormatted": "1.32 MB",
       "weightTier": "light"
     },
@@ -1052,6 +1126,7 @@
       "forks": 8,
       "language": "Crystal",
       "description": "💨 Writing Fast Crystal 😍 -- Collect Common Crystal idioms. ",
+      "size": 63,
       "sizeFormatted": "63 KB",
       "weightTier": "feather"
     },
@@ -1066,6 +1141,7 @@
       "forks": 6,
       "language": "Crystal",
       "description": "Modular, light web framework for Crystal",
+      "size": 3958,
       "sizeFormatted": "3.87 MB",
       "weightTier": "light"
     },
@@ -1080,6 +1156,7 @@
       "forks": 9,
       "language": "Crystal",
       "description": "Static site server (basically blogs) with Crystal Language",
+      "size": 296,
       "sizeFormatted": "296 KB",
       "weightTier": "feather"
     },
@@ -1094,6 +1171,7 @@
       "forks": 13,
       "language": "Crystal",
       "description": "💎HTTP Requests Client with a chainable REST API, built-in sessions and middlewares.",
+      "size": 6495,
       "sizeFormatted": "6.34 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 10,
       "language": "Crystal",
       "description": "Super fast, zero configuration command line HTTP Server.",
+      "size": 1152,
       "sizeFormatted": "1.13 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 32,
       "language": "Crystal",
       "description": "Database migration tool written in Crystal",
+      "size": 169,
       "sizeFormatted": "169 KB",
       "weightTier": "feather"
     },
@@ -1136,6 +1216,7 @@
       "forks": 36,
       "language": "Crystal",
       "description": "Simple Telegram bot library for Crystal",
+      "size": 31511,
       "sizeFormatted": "30.77 MB",
       "weightTier": "medium"
     },
@@ -1150,6 +1231,7 @@
       "forks": 14,
       "language": "Crystal",
       "description": "Scientific computing in pure Crystal",
+      "size": 5413,
       "sizeFormatted": "5.29 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 33,
       "language": "Crystal",
       "description": "SQLite3 bindings for Crystal",
+      "size": 132,
       "sizeFormatted": "132 KB",
       "weightTier": "feather"
     },
@@ -1178,6 +1261,7 @@
       "forks": 11,
       "language": "Crystal",
       "description": "A fast language for programmers who are passionate about their craft.",
+      "size": 6994,
       "sizeFormatted": "6.83 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 12,
       "language": "Crystal",
       "description": "Fast HTML5 Parser with css selectors for Crystal language",
+      "size": 448,
       "sizeFormatted": "448 KB",
       "weightTier": "feather"
     },
@@ -1206,6 +1291,7 @@
       "forks": 17,
       "language": "Crystal",
       "description": "Tool to test if you're in a Docker container and attempt simple breakouts",
+      "size": 111,
       "sizeFormatted": "111 KB",
       "weightTier": "feather"
     },
@@ -1220,6 +1306,7 @@
       "forks": 19,
       "language": "Crystal",
       "description": "Faker is a Crystal library that generates fake data for you",
+      "size": 155,
       "sizeFormatted": "155 KB",
       "weightTier": "feather"
     },
@@ -1234,6 +1321,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "Test Unit for the Crystal programming language",
+      "size": 147,
       "sizeFormatted": "147 KB",
       "weightTier": "feather"
     },
@@ -1248,6 +1336,7 @@
       "forks": 11,
       "language": "Crystal",
       "description": "Console / terminal GUI toolkit for Crystal.",
+      "size": 88173,
       "sizeFormatted": "86.11 MB",
       "weightTier": "medium"
     },
@@ -1262,6 +1351,7 @@
       "forks": 18,
       "language": "Crystal",
       "description": "Rack proxy server for development (Crystal port)",
+      "size": 216,
       "sizeFormatted": "216 KB",
       "weightTier": "feather"
     },
@@ -1276,6 +1366,7 @@
       "forks": 12,
       "language": "Crystal",
       "description": "Generic template interface for Crystal",
+      "size": 31,
       "sizeFormatted": "31 KB",
       "weightTier": "feather"
     },
@@ -1290,6 +1381,7 @@
       "forks": 20,
       "language": "Crystal",
       "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
+      "size": 101125,
       "sizeFormatted": "98.75 MB",
       "weightTier": "medium"
     },
@@ -1304,6 +1396,7 @@
       "forks": 48,
       "language": "Crystal",
       "description": "Git versioning used in Codacy",
+      "size": 185,
       "sizeFormatted": "185 KB",
       "weightTier": "feather"
     },
@@ -1318,6 +1411,7 @@
       "forks": 16,
       "language": "Crystal",
       "description": "Implementation of Jinja2 template language in Crystal",
+      "size": 9487,
       "sizeFormatted": "9.26 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 4,
       "language": "Crystal",
       "description": "Tree oriented routing",
+      "size": 40,
       "sizeFormatted": "40 KB",
       "weightTier": "feather"
     },
@@ -1346,6 +1441,7 @@
       "forks": 9,
       "language": "Crystal",
       "description": "Simple and fast keyboard focused IDE written in Crystal and GTK.",
+      "size": 6799,
       "sizeFormatted": "6.64 MB",
       "weightTier": "light"
     },
@@ -1360,6 +1456,7 @@
       "forks": 18,
       "language": "Crystal",
       "description": "MessagePack implementation in Crystal msgpack.org[Crystal]",
+      "size": 452,
       "sizeFormatted": "452 KB",
       "weightTier": "feather"
     },
@@ -1374,6 +1471,7 @@
       "forks": 17,
       "language": "Crystal",
       "description": "A robust DSL for writing command line interfaces written in Crystal.",
+      "size": 283,
       "sizeFormatted": "283 KB",
       "weightTier": "feather"
     },
@@ -1388,6 +1486,7 @@
       "forks": 7,
       "language": "Crystal",
       "description": "A friendly, fast programming language for people and their agents.",
+      "size": 134214,
       "sizeFormatted": "131.07 MB",
       "weightTier": "heavy"
     },
@@ -1402,6 +1501,7 @@
       "forks": 31,
       "language": "Crystal",
       "description": "Automatic binding generator for native libraries in Crystal",
+      "size": 144,
       "sizeFormatted": "144 KB",
       "weightTier": "feather"
     }

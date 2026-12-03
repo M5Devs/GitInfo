@@ -3,7 +3,7 @@
   "label": "Java",
   "title": "Top 100 Java Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Java.md",
-  "lastUpdated": "2026-12-02T23:22:38.775Z",
+  "lastUpdated": "2026-12-02T23:42:57.279Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 101916,
       "forks": 11607,
       "language": "Java",
-      "description": "Ghidra is a software reverse engineering (SRE) framework"
+      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 94912,
       "forks": 27305,
       "language": "Java",
-      "description": "Design patterns implemented in Java"
+      "description": "Design patterns implemented in Java",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 85091,
       "forks": 29804,
       "language": "Java",
-      "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。"
+      "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 81952,
       "forks": 42590,
       "language": "Java",
-      "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss."
+      "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 79205,
       "forks": 19077,
       "language": "Java",
-      "description": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识"
+      "description": "😮 Core Interview Questions & Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 78916,
       "forks": 26132,
       "language": "Java",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine"
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 76711,
       "forks": 13829,
       "language": "Java",
-      "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）"
+      "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com）",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 67369,
       "forks": 21550,
       "language": "Java",
-      "description": "All Algorithms implemented in Java"
+      "description": "All Algorithms implemented in Java",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 66149,
       "forks": 8551,
       "language": "Java",
-      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages."
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 65581,
       "forks": 12903,
       "language": "Java",
-      "description": "Everything you need to know to get the job."
+      "description": "Everything you need to know to get the job.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 60346,
       "forks": 38919,
       "language": "Java",
-      "description": "Spring Framework"
+      "description": "Spring Framework",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 52597,
       "forks": 4478,
       "language": "Java",
-      "description": "Free universal database tool and SQL client"
+      "description": "Free universal database tool and SQL client",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 52142,
       "forks": 5982,
       "language": "Java",
-      "description": "Dex to Java decompiler"
+      "description": "Dex to Java decompiler",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 51930,
       "forks": 11257,
       "language": "Java",
-      "description": "Google core libraries for Java"
+      "description": "Google core libraries for Java",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 48694,
       "forks": 16223,
       "language": "Java",
-      "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型"
+      "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 48149,
       "forks": 7573,
       "language": "Java",
-      "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM."
+      "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 43947,
       "forks": 7315,
       "language": "Java",
-      "description": "A type-safe HTTP client for Android and the JVM"
+      "description": "A type-safe HTTP client for Android and the JVM",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 43690,
       "forks": 8999,
       "language": "Java",
-      "description": "Learn System Design concepts and prepare for interviews using free resources."
+      "description": "Learn System Design concepts and prepare for interviews using free resources.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 41568,
       "forks": 26293,
       "language": "Java",
-      "description": "The java implementation of Apache Dubbo. An RPC and microservice framework."
+      "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 41066,
       "forks": 4053,
       "language": "Java",
-      "description": "A libre lightweight streaming front-end for Android."
+      "description": "A libre lightweight streaming front-end for Android.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 40744,
       "forks": 8737,
       "language": "Java",
-      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！"
+      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 40458,
       "forks": 10310,
       "language": "Java",
-      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。"
+      "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 38174,
       "forks": 9275,
       "language": "Java",
-      "description": "Open Source Identity and Access Management For Modern Applications and Services"
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 37650,
       "forks": 7642,
       "language": "Java",
-      "description": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas"
+      "description": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 37306,
       "forks": 52994,
       "language": "Java",
-      "description": "Getting Started with Spring Boot 3:"
+      "description": "Getting Started with Spring Boot 3:",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 36834,
       "forks": 2389,
       "language": "Java",
-      "description": "Browse media content with your own rules on Android TV"
+      "description": "Browse media content with your own rules on Android TV",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 36787,
       "forks": 9483,
       "language": "Java",
-      "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解"
+      "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 36109,
       "forks": 6372,
       "language": "Java",
-      "description": "🌍 针对小白的算法训练 | 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站"
+      "description": "🌍 针对小白的算法训练 | 包括四部分：①.大厂面经 ②.力扣图解  ③.千本开源电子书 ④.百张技术思维导图（项目花了上百小时，希望可以点 star 支持，🌹感谢~）推荐免费ChatGPT使用网站",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 35790,
       "forks": 5426,
       "language": "Java",
-      "description": "Render After Effects animations natively on Android and iOS, Web, and React Native"
+      "description": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 35074,
       "forks": 16399,
       "language": "Java",
-      "description": "Netty project - an event-driven asynchronous network application framework"
+      "description": "Netty project - an event-driven asynchronous network application framework",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 34996,
       "forks": 6158,
       "language": "Java",
-      "description": "An image loading and caching library for Android focused on smooth scrolling"
+      "description": "An image loading and caching library for Android focused on smooth scrolling",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 34618,
       "forks": 8737,
       "language": "Java",
-      "description": "A browser automation framework and ecosystem."
+      "description": "A browser automation framework and ecosystem.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 34400,
       "forks": 16535,
       "language": "Java",
-      "description": "Apache Kafka - A distributed event streaming platform"
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 34375,
       "forks": 9445,
       "language": "Java",
-      "description": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android"
+      "description": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 34023,
       "forks": 10804,
       "language": "Java",
-      "description": "🚀一个用来深入学习并实战 Spring Boot 的项目。"
+      "description": "🚀一个用来深入学习并实战 Spring Boot 的项目。",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 33590,
       "forks": 10547,
       "language": "Java",
-      "description": ":fire: Android developers should collect the following utils(updating)."
+      "description": ":fire: Android developers should collect the following utils(updating).",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 33554,
       "forks": 13281,
       "language": "Java",
-      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications."
+      "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 33517,
       "forks": 7511,
       "language": "Java",
-      "description": "快速、简洁、解决大文件内存溢出的java处理Excel工具"
+      "description": "快速、简洁、解决大文件内存溢出的java处理Excel工具",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 33224,
       "forks": 9035,
       "language": "Java",
-      "description": "微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发"
+      "description": "微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 32533,
       "forks": 1091,
       "language": "Java",
-      "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents"
+      "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 32271,
       "forks": 3607,
       "language": "Java",
-      "description": "Light, fluffy, and always free - The AWS Local Emulator alternative"
+      "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 30694,
       "forks": 11491,
       "language": "Java",
-      "description": "A distributed task scheduling framework.（分布式任务调度平台XXL-JOB）"
+      "description": "A distributed task scheduling framework.（分布式任务调度平台XXL-JOB）",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 30486,
       "forks": 10816,
       "language": "Java",
-      "description": "Telegram for Android source"
+      "description": "Telegram for Android source",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 30420,
       "forks": 3569,
       "language": "Java",
-      "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions."
+      "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 30412,
       "forks": 12086,
       "language": "Java",
-      "description": "about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。"
+      "description": "about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代码，快速简单上手教程。",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 30382,
       "forks": 2899,
       "language": "Java",
-      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source."
+      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 30225,
       "forks": 7537,
       "language": "Java",
-      "description": "🍬A set of tools that keep Java sweet."
+      "description": "🍬A set of tools that keep Java sweet.",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 30029,
       "forks": 3889,
       "language": "Java",
-      "description": "The automation tower defense RTS"
+      "description": "The automation tower defense RTS",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 29826,
       "forks": 10122,
       "language": "Java",
-      "description": "Apollo is a reliable configuration management system suitable for microservice configuration management scenarios."
+      "description": "Apollo is a reliable configuration management system suitable for microservice configuration management scenarios.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 29757,
       "forks": 7608,
       "language": "Java",
-      "description": "阿里巴巴 MySQL binlog 增量订阅&消费组件"
+      "description": "阿里巴巴 MySQL binlog 增量订阅&消费组件",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 29159,
       "forks": 8460,
       "language": "Java",
-      "description": "Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibaba middleware."
+      "description": "Spring Cloud Alibaba provides a one-stop solution for application development for the distributed solutions of Alibaba middleware.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 28901,
       "forks": 8035,
       "language": "Java",
-      "description": "循序渐进，学习Spring Boot、Spring Boot & Shiro、Spring Batch、Spring Cloud、Spring Cloud Alibaba、Spring Security & Spring Security OAuth2，博客Spring系列源码：https://mrbird.cc"
+      "description": "循序渐进，学习Spring Boot、Spring Boot & Shiro、Spring Batch、Spring Cloud、Spring Cloud Alibaba、Spring Security & Spring Security OAuth2，博客Spring系列源码：https://mrbird.cc",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 28381,
       "forks": 3045,
       "language": "Java",
-      "description": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, manage data, edit and run SQL, and use your own AI model to generate, explain, and optimize queries. Available on desktop, web, Docker, and CLI, with MCP support."
+      "description": "Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, manage data, edit and run SQL, and use your own AI model to generate, explain, and optimize queries. Available on desktop, web, Docker, and CLI, with MCP support.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 28335,
       "forks": 6747,
       "language": "Java",
-      "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources."
+      "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 28133,
       "forks": 8538,
       "language": "Java",
-      "description": "阿里云计算平台DataWorks(https://help.aliyun.com/document_detail/137663.html) 团队出品，为监控而生的数据库连接池"
+      "description": "阿里云计算平台DataWorks(https://help.aliyun.com/document_detail/137663.html) 团队出品，为监控而生的数据库连接池",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 28006,
       "forks": 10094,
       "language": "Java",
-      "description": "微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。"
+      "description": "微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 27440,
       "forks": 4284,
       "language": "Java",
-      "description": "A tool for reverse engineering Android apk files"
+      "description": "A tool for reverse engineering Android apk files",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 26890,
       "forks": 7783,
       "language": "Java",
-      "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)"
+      "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 26842,
       "forks": 9874,
       "language": "Java",
-      "description": "Jenkins automation server"
+      "description": "Jenkins automation server",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 26777,
       "forks": 6913,
       "language": "Java",
-      "description": "👨‍🎓 Java Core Sprout : basic, concurrent, algorithm"
+      "description": "👨‍🎓 Java Core Sprout : basic, concurrent, algorithm",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 26551,
       "forks": 6536,
       "language": "Java",
-      "description": "⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓"
+      "description": "⭐⭐⭐⭐秒杀系统设计与实现.互联网工程师进阶与分析🙋🐓",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 26512,
       "forks": 14134,
       "language": "Java",
-      "description": "Apache Flink"
+      "description": "Apache Flink",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 26164,
       "forks": 4708,
       "language": "Java",
-      "description": "a fast, scalable, multi-language and extensible build system"
+      "description": "a fast, scalable, multi-language and extensible build system",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 26009,
       "forks": 8832,
       "language": "Java",
-      "description": ":fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution."
+      "description": ":fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 25758,
       "forks": 3592,
       "language": "Java",
-      "description": "LSPosed Framework"
+      "description": "LSPosed Framework",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 25584,
       "forks": 6526,
       "language": "Java",
-      "description": "Desktop/Android/HTML5/iOS Java game development framework"
+      "description": "Desktop/Android/HTML5/iOS Java game development framework",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 25544,
       "forks": 6374,
       "language": "Java",
-      "description": "FASTJSON 2.0.x has been released, faster and more secure, recommend you upgrade."
+      "description": "FASTJSON 2.0.x has been released, faster and more secure, recommend you upgrade.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 25302,
       "forks": 4523,
       "language": "Java",
-      "description": "Bind Android views and callbacks to fields and methods."
+      "description": "Bind Android views and callbacks to fields and methods.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 25262,
       "forks": 5327,
       "language": "Java",
-      "description": "To Be Top Javaer - Java工程师成神之路"
+      "description": "To Be Top Javaer - Java工程师成神之路",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 25076,
       "forks": 4948,
       "language": "Java",
-      "description": "🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。"
+      "description": "🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 25040,
       "forks": 6631,
       "language": "Java",
-      "description": "APM, Application Performance Monitoring System"
+      "description": "APM, Application Performance Monitoring System",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 24762,
       "forks": 4259,
       "language": "Java",
-      "description": "🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau."
+      "description": "🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 24670,
       "forks": 4621,
       "language": "Java",
-      "description": "Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc. Less code, better quality."
+      "description": "Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc. Less code, better quality.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 24584,
       "forks": 4316,
       "language": "Java",
-      "description": "http下载工具，基于http代理，支持多连接分块下载"
+      "description": "http下载工具，基于http代理，支持多连接分块下载",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 24474,
       "forks": 4664,
       "language": "Java",
-      "description": "Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable."
+      "description": "Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, stop cascading failure and enable resilience in complex distributed systems where failure is inevitable.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 24440,
       "forks": 5490,
       "language": "Java",
-      "description": "Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Map Reduce, Bloom filter, Spring, Tomcat, Scheduler, JCache API, Hibernate, RPC, local cache.."
+      "description": "Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 objects and services: Set, Multimap, SortedSet, Map, List, Queue, Deque, Semaphore, Lock, AtomicLong, Map Reduce, Bloom filter, Spring, Tomcat, Scheduler, JCache API, Hibernate, RPC, local cache..",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 24241,
       "forks": 4553,
       "language": "Java",
-      "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back"
+      "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 24228,
       "forks": 13620,
       "language": "Java",
-      "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs."
+      "description": "This repository consists of the code samples, assignments, and notes for the Java data structures & algorithms + interview preparation bootcamp of WeMakeDevs.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 23953,
       "forks": 806,
       "language": "Java",
-      "description": "FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes."
+      "description": "FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 23601,
       "forks": 6562,
       "language": "Java",
-      "description": "JDK main-line development https://openjdk.org/projects/jdk"
+      "description": "JDK main-line development https://openjdk.org/projects/jdk",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 23538,
       "forks": 1998,
       "language": "Java",
-      "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards."
+      "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 23144,
       "forks": 8116,
       "language": "Java",
-      "description": "A powerful flow control component enabling reliability, resilience and monitoring for microservices. (面向云原生微服务的高可用流控防护组件)"
+      "description": "A powerful flow control component enabling reliability, resilience and monitoring for microservices. (面向云原生微服务的高可用流控防护组件)",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 23124,
       "forks": 4203,
       "language": "Java",
-      "description": "😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 “提升技术深度” 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等"
+      "description": "😱 从源码层面，剖析挖掘互联网行业主流技术的底层实现原理，为广大开发者 “提升技术深度” 提供便利。目前开放 Spring 全家桶，Mybatis、Netty、Dubbo 框架，及 Redis、Tomcat 中间件等",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 22750,
       "forks": 6581,
       "language": "Java",
-      "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization."
+      "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 22672,
       "forks": 12054,
       "language": "Java",
-      "description": "Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications."
+      "description": "Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build event-driven applications.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 21934,
       "forks": 5971,
       "language": "Java",
-      "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
+      "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 21889,
       "forks": 7313,
       "language": "Java",
-      "description": "eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security、Redis、Vue的前后端分离的后台管理系统，项目采用分模块开发方式， 权限控制采用 RBAC，支持数据字典与数据权限管理，支持一键生成前后端代码，支持动态路由"
+      "description": "eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security、Redis、Vue的前后端分离的后台管理系统，项目采用分模块开发方式， 权限控制采用 RBAC，支持数据字典与数据权限管理，支持一键生成前后端代码，支持动态路由",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 21771,
       "forks": 1850,
       "language": "Java",
-      "description": "GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀"
+      "description": "GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 21537,
       "forks": 4312,
       "language": "Java",
-      "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support"
+      "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 21266,
       "forks": 3019,
       "language": "Java",
-      "description": "光 HikariCP・A solid, high-performance, JDBC connection pool at last."
+      "description": "光 HikariCP・A solid, high-performance, JDBC connection pool at last.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 20846,
       "forks": 6913,
       "language": "Java",
-      "description": "Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases."
+      "description": "Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and Security Across All Databases.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 20776,
       "forks": 6171,
       "language": "Java",
-      "description": "IntelliJ IDEA & IntelliJ Platform"
+      "description": "IntelliJ IDEA & IntelliJ Platform",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 20432,
       "forks": 12817,
       "language": "Java",
-      "description": "MyBatis SQL mapper framework for Java"
+      "description": "MyBatis SQL mapper framework for Java",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 20423,
       "forks": 7307,
       "language": "Java",
-      "description": "又一个小商城。litemall = Spring Boot后端 + Vue管理员前端 + 微信小程序用户前端 + Vue用户移动端"
+      "description": "又一个小商城。litemall = Spring Boot后端 + Vue管理员前端 + 微信小程序用户前端 + Vue用户移动端",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 20415,
       "forks": 3177,
       "language": "Java",
-      "description": "一款面向泛前端产品研发全生命周期的效率平台。"
+      "description": "一款面向泛前端产品研发全生命周期的效率平台。",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 20103,
       "forks": 6101,
       "language": "Java",
-      "description": "一个涵盖六个专栏：Spring Boot 2.X、Spring Cloud、Spring Cloud Alibaba、Dubbo、分布式消息队列、分布式事务的仓库。希望胖友小手一抖，右上角来个 Star，感恩 1024"
+      "description": "一个涵盖六个专栏：Spring Boot 2.X、Spring Cloud、Spring Cloud Alibaba、Dubbo、分布式消息队列、分布式事务的仓库。希望胖友小手一抖，右上角来个 Star，感恩 1024",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 19945,
       "forks": 5908,
       "language": "Java",
-      "description": "Open source agentic operating system"
+      "description": "Open source agentic operating system",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 19891,
       "forks": 2926,
       "language": "Java",
-      "description": "RxJava bindings for Android"
+      "description": "RxJava bindings for Android",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 19863,
       "forks": 4941,
       "language": "Java",
-      "description": "ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动态权限、多租户、数据权限、工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！"
+      "description": "ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Cloud Alibaba + MyBatis Plus + Vue & Element 实现的后台管理系统 + 用户小程序，支持 RBAC 动态权限、多租户、数据权限、工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 19145,
       "forks": 2916,
       "language": "Java",
-      "description": "✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API 参数签名"
+      "description": "✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API 参数签名",
+      "size": 0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "label": "JavaScript",
   "title": "Top 100 JavaScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/JavaScript.md",
-  "lastUpdated": "2026-12-02T23:22:37.561Z",
+  "lastUpdated": "2026-12-02T23:42:57.025Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 314650,
       "forks": 46151,
       "language": "JavaScript",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 253025,
       "forks": 51921,
       "language": "JavaScript",
-      "description": "The library for web and native user interfaces."
+      "description": "The library for web and native user interfaces.",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 203054,
       "forks": 11624,
       "language": "JavaScript",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 196777,
       "forks": 30956,
       "language": "JavaScript",
-      "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings"
+      "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 186633,
       "forks": 50571,
       "language": "JavaScript",
-      "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
+      "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 175128,
       "forks": 78922,
       "language": "JavaScript",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 159759,
       "forks": 46084,
       "language": "JavaScript",
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发"
+      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 148020,
       "forks": 26464,
       "language": "JavaScript",
-      "description": "JavaScript Style Guide"
+      "description": "JavaScript Style Guide",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 143903,
       "forks": 32666,
       "language": "JavaScript",
-      "description": "The React Framework"
+      "description": "The React Framework",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 129654,
       "forks": 12506,
       "language": "JavaScript",
-      "description": "Coding articles to level up your development skills"
+      "description": "Coding articles to level up your development skills",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 124230,
       "forks": 8410,
       "language": "JavaScript",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 124147,
       "forks": 37938,
       "language": "JavaScript",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨"
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 121895,
       "forks": 12682,
       "language": "JavaScript",
-      "description": "Production-grade engineering skills for AI coding agents."
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 120018,
       "forks": 37121,
       "language": "JavaScript",
-      "description": "JavaScript 3D Library."
+      "description": "JavaScript 3D Library.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 109494,
       "forks": 12158,
       "language": "JavaScript",
-      "description": "Promise based HTTP client for the browser and node.js"
+      "description": "Promise based HTTP client for the browser and node.js",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 103209,
       "forks": 26806,
       "language": "JavaScript",
-      "description": "Set up a modern web app by running one command."
+      "description": "Set up a modern web app by running one command.",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 102213,
       "forks": 6993,
       "language": "JavaScript",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 99439,
       "forks": 32446,
       "language": "JavaScript",
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever."
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 97215,
       "forks": 16199,
       "language": "JavaScript",
-      "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
+      "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 95110,
       "forks": 8896,
       "language": "JavaScript",
-      "description": "A fancy self-hosted monitoring tool"
+      "description": "A fancy self-hosted monitoring tool",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 94683,
       "forks": 12484,
       "language": "JavaScript",
-      "description": "Clean Code concepts adapted for JavaScript"
+      "description": "Clean Code concepts adapted for JavaScript",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 92336,
       "forks": 2624,
       "language": "JavaScript",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap."
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 90115,
       "forks": 5994,
       "language": "JavaScript",
-      "description": "web development for the rest of us"
+      "description": "web development for the rest of us",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 85982,
       "forks": 15696,
       "language": "JavaScript",
-      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin."
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 81278,
       "forks": 5542,
       "language": "JavaScript",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 79845,
       "forks": 38296,
       "language": "JavaScript",
-      "description": ":zap: Dynamically generated stats for your github readmes"
+      "description": ":zap: Dynamically generated stats for your github readmes",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 77071,
       "forks": 12139,
       "language": "JavaScript",
-      "description": "The iconic SVG, font, and CSS toolkit"
+      "description": "The iconic SVG, font, and CSS toolkit",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 75745,
       "forks": 7248,
       "language": "JavaScript",
-      "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)"
+      "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 75363,
       "forks": 5138,
       "language": "JavaScript",
-      "description": "JavaScript animation engine"
+      "description": "JavaScript animation engine",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 72655,
       "forks": 17009,
       "language": "JavaScript",
-      "description": "The HTML Presentation Framework"
+      "description": "The HTML Presentation Framework",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 71165,
       "forks": 7062,
       "language": "JavaScript",
-      "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI"
+      "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 69895,
       "forks": 4468,
       "language": "JavaScript",
-      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean."
+      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 69789,
       "forks": 25825,
       "language": "JavaScript",
-      "description": "Fast, unopinionated, minimalist web framework for node."
+      "description": "Fast, unopinionated, minimalist web framework for node.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 68840,
       "forks": 7799,
       "language": "JavaScript",
-      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience"
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 67848,
       "forks": 11975,
       "language": "JavaScript",
-      "description": "Simple HTML5 Charts using the <canvas> tag"
+      "description": "Simple HTML5 Charts using the <canvas> tag",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 67772,
       "forks": 13458,
       "language": "JavaScript",
-      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai"
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 66531,
       "forks": 9110,
       "language": "JavaScript",
-      "description": "📜 33 JavaScript concepts every developer should know."
+      "description": "📜 33 JavaScript concepts every developer should know.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 66024,
       "forks": 9681,
       "language": "JavaScript",
-      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff."
+      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 64238,
       "forks": 5819,
       "language": "JavaScript",
-      "description": "Official electron build of draw.io"
+      "description": "Official electron build of draw.io",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 64097,
       "forks": 5443,
       "language": "JavaScript",
-      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES."
+      "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 63841,
       "forks": 9313,
       "language": "JavaScript",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 62908,
       "forks": 1376,
       "language": "JavaScript",
-      "description": "Resumes generated using the GitHub informations"
+      "description": "Resumes generated using the GitHub informations",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 61362,
       "forks": 7368,
       "language": "JavaScript",
-      "description": "A modern JavaScript utility library delivering modularity, performance, & extras."
+      "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 60667,
       "forks": 17143,
       "language": "JavaScript",
-      "description": ":atom: The hackable text editor"
+      "description": ":atom: The hackable text editor",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 60243,
       "forks": 10958,
       "language": "JavaScript",
-      "description": "Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending."
+      "description": "Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 60135,
       "forks": 20632,
       "language": "JavaScript",
-      "description": "jQuery JavaScript Library"
+      "description": "jQuery JavaScript Library",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 58411,
       "forks": 26884,
       "language": "JavaScript",
-      "description": "AngularJS - HTML enhanced for web apps!"
+      "description": "AngularJS - HTML enhanced for web apps!",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 57738,
       "forks": 15792,
       "language": "JavaScript",
-      "description": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系scutjy2015@163.com                     版权所有，违权必究       Tan 2018.06"
+      "description": "深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系scutjy2015@163.com                     版权所有，违权必究       Tan 2018.06",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 57713,
       "forks": 12215,
       "language": "JavaScript",
-      "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites."
+      "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 55919,
       "forks": 10060,
       "language": "JavaScript",
-      "description": "React-based framework with performance, scalability, and security built in."
+      "description": "React-based framework with performance, scalability, and security built in.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 55699,
       "forks": 9322,
       "language": "JavaScript",
-      "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)"
+      "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 54636,
       "forks": 11021,
       "language": "JavaScript",
-      "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。"
+      "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 54215,
       "forks": 10752,
       "language": "JavaScript",
-      "description": "PDF Reader in JavaScript"
+      "description": "PDF Reader in JavaScript",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 53799,
       "forks": 4005,
       "language": "JavaScript",
-      "description": "⭐️  Companies that don't have a broken hiring process"
+      "description": "⭐️  Companies that don't have a broken hiring process",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 53206,
       "forks": 2700,
       "language": "JavaScript",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 52483,
       "forks": 5069,
       "language": "JavaScript",
-      "description": "Prettier is an opinionated code formatter."
+      "description": "Prettier is an opinionated code formatter.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 51641,
       "forks": 3560,
       "language": "JavaScript",
-      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps"
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 50988,
       "forks": 4823,
       "language": "JavaScript",
-      "description": "Semantic is a UI component framework based around useful principles from natural language."
+      "description": "Semantic is a UI component framework based around useful principles from natural language.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 49877,
       "forks": 6612,
       "language": "JavaScript",
-      "description": "Based on a true story"
+      "description": "Based on a true story",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 49665,
       "forks": 1911,
       "language": "JavaScript",
-      "description": "</> htmx - high power tools for HTML"
+      "description": "</> htmx - high power tools for HTML",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 49598,
       "forks": 7667,
       "language": "JavaScript",
-      "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code"
+      "description": ":fireworks:Interactive Online Platform that Visualizes Algorithms from Code",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 48694,
       "forks": 3191,
       "language": "JavaScript",
-      "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)"
+      "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 48635,
       "forks": 3165,
       "language": "JavaScript",
-      "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API"
+      "description": "⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 47866,
       "forks": 7102,
       "language": "JavaScript",
-      "description": "Parse, validate, manipulate, and display dates in javascript."
+      "description": "Parse, validate, manipulate, and display dates in javascript.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 47032,
       "forks": 4180,
       "language": "JavaScript",
-      "description": "A browser based code editor"
+      "description": "A browser based code editor",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 47029,
       "forks": 10457,
       "language": "JavaScript",
-      "description": "30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw"
+      "description": "30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge may take more than 100 days,  please just follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 46934,
       "forks": 5704,
       "language": "JavaScript",
-      "description": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services."
+      "description": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 46730,
       "forks": 6678,
       "language": "JavaScript",
-      "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file."
+      "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 46016,
       "forks": 6321,
       "language": "JavaScript",
-      "description": "🍃 number one JavaScript library for interactive maps 🇺🇦"
+      "description": "🍃 number one JavaScript library for interactive maps 🇺🇦",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 45876,
       "forks": 1340,
       "language": "JavaScript",
-      "description": "A tool for writing better scripts"
+      "description": "A tool for writing better scripts",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 45037,
       "forks": 3237,
       "language": "JavaScript",
-      "description": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support."
+      "description": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 44921,
       "forks": 10374,
       "language": "JavaScript",
-      "description": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!"
+      "description": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 44816,
       "forks": 5392,
       "language": "JavaScript",
-      "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。"
+      "description": "A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智能化服务封装系统。",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 44785,
       "forks": 5285,
       "language": "JavaScript",
-      "description": "Meteor, the JavaScript App Platform"
+      "description": "Meteor, the JavaScript App Platform",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 43998,
       "forks": 5913,
       "language": "JavaScript",
-      "description": "Front End interview preparation materials for busy engineers (updated for 2026)"
+      "description": "Front End interview preparation materials for busy engineers (updated for 2026)",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 43342,
       "forks": 2734,
       "language": "JavaScript",
-      "description": "Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer."
+      "description": "Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 43071,
       "forks": 1736,
       "language": "JavaScript",
-      "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library"
+      "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 42090,
       "forks": 2450,
       "language": "JavaScript",
-      "description": "The best design tools and plugins for everything 👉"
+      "description": "The best design tools and plugins for everything 👉",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 42040,
       "forks": 3008,
       "language": "JavaScript",
-      "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘"
+      "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 41750,
       "forks": 5478,
       "language": "JavaScript",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 41701,
       "forks": 3715,
       "language": "JavaScript",
-      "description": "A cross-platform framework using Vue.js"
+      "description": "A cross-platform framework using Vue.js",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 41459,
       "forks": 2694,
       "language": "JavaScript",
-      "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry"
+      "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 41235,
       "forks": 3980,
       "language": "JavaScript",
-      "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies"
+      "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 41208,
       "forks": 3565,
       "language": "JavaScript",
-      "description": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors"
+      "description": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 41137,
       "forks": 3845,
       "language": "JavaScript",
-      "description": "Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies."
+      "description": "Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 40844,
       "forks": 7207,
       "language": "JavaScript",
-      "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering."
+      "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 40466,
       "forks": 3391,
       "language": "JavaScript",
-      "description": "Free, simple, and intuitive online database diagram editor and SQL generator."
+      "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 39759,
       "forks": 2191,
       "language": "JavaScript",
-      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)"
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 39034,
       "forks": 2504,
       "language": "JavaScript",
-      "description": "⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM."
+      "description": "⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 38882,
       "forks": 2409,
       "language": "JavaScript",
-      "description": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥"
+      "description": "Pure Javascript OCR for more than 100 Languages 📖🎉🖥",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 38764,
       "forks": 4569,
       "language": "JavaScript",
-      "description": "Materialize, a CSS Framework based on Material Design"
+      "description": "Materialize, a CSS Framework based on Material Design",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 38154,
       "forks": 6551,
       "language": "JavaScript",
-      "description": "It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com."
+      "description": "It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 37687,
       "forks": 2669,
       "language": "JavaScript",
-      "description": "🤪 A list of funny and tricky JavaScript examples"
+      "description": "🤪 A list of funny and tricky JavaScript examples",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 37504,
       "forks": 6895,
       "language": "JavaScript",
-      "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI."
+      "description": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 37487,
       "forks": 3237,
       "language": "JavaScript",
-      "description": "Fast and low overhead web framework, for Node.js"
+      "description": "Fast and low overhead web framework, for Node.js",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 37299,
       "forks": 7141,
       "language": "JavaScript",
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed."
+      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 36642,
       "forks": 4236,
       "language": "JavaScript",
-      "description": "The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis"
+      "description": "The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 36344,
       "forks": 3436,
       "language": "JavaScript",
-      "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。"
+      "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 36290,
       "forks": 6799,
       "language": "JavaScript",
-      "description": "LLM Frontend for Power Users."
+      "description": "LLM Frontend for Power Users.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 36168,
       "forks": 5813,
       "language": "JavaScript",
-      "description": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。"
+      "description": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。",
+      "size": 0
     }
   ]
 }

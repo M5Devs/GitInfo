@@ -3,7 +3,7 @@
   "label": "Objective-C",
   "title": "Top 100 Objective-C Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Objective-C.md",
-  "lastUpdated": "2026-12-02T23:22:39.806Z",
+  "lastUpdated": "2026-12-02T23:42:57.492Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 33311,
       "forks": 10580,
       "language": "Objective-C",
-      "description": "A delightful networking framework for iOS, macOS, watchOS, and tvOS."
+      "description": "A delightful networking framework for iOS, macOS, watchOS, and tvOS.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 25611,
       "forks": 5947,
       "language": "Objective-C",
-      "description": "Asynchronous image downloader with cache support as a UIImageView category"
+      "description": "Asynchronous image downloader with cache support as a UIImageView category",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 22781,
       "forks": 1736,
       "language": "Objective-C",
-      "description": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple"
+      "description": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 22489,
       "forks": 3522,
       "language": "Objective-C",
-      "description": "A plugin for Mac WeChat"
+      "description": "A plugin for Mac WeChat",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 20274,
       "forks": 4540,
       "language": "Objective-C",
-      "description": "An open source iOS framework for GPU-based image and video processing"
+      "description": "An open source iOS framework for GPU-based image and video processing",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 18109,
       "forks": 3139,
       "language": "Objective-C",
-      "description": "Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable and expressive syntax. Supports iOS and OSX Auto Layout"
+      "description": "Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable and expressive syntax. Supports iOS and OSX Auto Layout",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 17126,
       "forks": 3159,
       "language": "Objective-C",
-      "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)"
+      "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 16605,
       "forks": 2231,
       "language": "Objective-C",
-      "description": "Realm is a mobile database: a replacement for Core Data & SQLite"
+      "description": "Realm is a mobile database: a replacement for Core Data & SQLite",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 16514,
       "forks": 742,
       "language": "Objective-C",
-      "description": "Staggeringly powerful macOS desktop automation with Lua"
+      "description": "Staggeringly powerful macOS desktop automation with Lua",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 15887,
       "forks": 3552,
       "language": "Objective-C",
-      "description": "MBProgressHUD + Customizations"
+      "description": "MBProgressHUD + Customizations",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 15219,
       "forks": 586,
       "language": "Objective-C",
-      "description": "KeyCastr, an open-source keystroke visualizer"
+      "description": "KeyCastr, an open-source keystroke visualizer",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 14652,
       "forks": 1791,
       "language": "Objective-C",
-      "description": "An in-app debugging and exploration tool for iOS"
+      "description": "An in-app debugging and exploration tool for iOS",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 14287,
       "forks": 2941,
       "language": "Objective-C",
-      "description": "An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebViews/WebViews"
+      "description": "An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebViews/WebViews",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 14282,
       "forks": 2431,
       "language": "Objective-C",
-      "description": "微信小助手"
+      "description": "微信小助手",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 13952,
       "forks": 3699,
       "language": "Objective-C",
-      "description": "A collection of iOS components."
+      "description": "A collection of iOS components.",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 13876,
       "forks": 584,
       "language": "Objective-C",
-      "description": "Darwin/macOS emulation layer for Linux"
+      "description": "Darwin/macOS emulation layer for Linux",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 13814,
       "forks": 2733,
       "language": "Objective-C",
-      "description": "A Cocoa / Objective-C wrapper around SQLite"
+      "description": "A Cocoa / Objective-C wrapper around SQLite",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 13799,
       "forks": 3512,
       "language": "Objective-C",
-      "description": "An easy way to use pull-to-refresh."
+      "description": "An easy way to use pull-to-refresh.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 13750,
       "forks": 639,
       "language": "Objective-C",
-      "description": "LuLu is the free open-source macOS firewall"
+      "description": "LuLu is the free open-source macOS firewall",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 13614,
       "forks": 869,
       "language": "Objective-C",
-      "description": "Spectacle allows you to organize your windows without using a mouse."
+      "description": "Spectacle allows you to organize your windows without using a mouse.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 13334,
       "forks": 2268,
       "language": "Objective-C",
-      "description": "A fast & simple, yet powerful & flexible logging framework for macOS, iOS, tvOS, watchOS and visionOS"
+      "description": "A fast & simple, yet powerful & flexible logging framework for macOS, iOS, tvOS, watchOS and visionOS",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 13094,
       "forks": 1541,
       "language": "Objective-C",
-      "description": "A data-driven UICollectionView framework for building fast and flexible lists."
+      "description": "A data-driven UICollectionView framework for building fast and flexible lists.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 12436,
       "forks": 2981,
       "language": "Objective-C",
-      "description": "Asynchronous socket networking library for Mac and iOS"
+      "description": "Asynchronous socket networking library for Mac and iOS",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 12433,
       "forks": 2666,
       "language": "Objective-C",
-      "description": "A clean and lightweight progress HUD for your iOS and tvOS app."
+      "description": "A clean and lightweight progress HUD for your iOS and tvOS app.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 12284,
       "forks": 1277,
       "language": "Objective-C",
-      "description": "Color framework for Swift & Objective-C (Gradient colors, hexcode support, colors from images & more)."
+      "description": "Color framework for Swift & Objective-C (Gradient colors, hexcode support, colors from images & more).",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 12181,
       "forks": 1516,
       "language": "Objective-C",
-      "description": "The Git interface you've been missing all your life has finally arrived."
+      "description": "The Git interface you've been missing all your life has finally arrived.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 12081,
       "forks": 2516,
       "language": "Objective-C",
-      "description": "A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS"
+      "description": "A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 11990,
       "forks": 1699,
       "language": "Objective-C",
-      "description": "A drop-in UITableView/UICollectionView superclass category for showing empty datasets whenever the view has no content to display"
+      "description": "A drop-in UITableView/UICollectionView superclass category for showing empty datasets whenever the view has no content to display",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 11312,
       "forks": 484,
       "language": "Objective-C",
-      "description": "Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!"
+      "description": "Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 11308,
       "forks": 2206,
       "language": "Objective-C",
-      "description": "JSPatch bridge Objective-C and Javascript using the Objective-C runtime. You can call any Objective-C class and method in JavaScript by just including a small engine. JSPatch is generally used to hotfix iOS App."
+      "description": "JSPatch bridge Objective-C and Javascript using the Objective-C runtime. You can call any Objective-C class and method in JavaScript by just including a small engine. JSPatch is generally used to hotfix iOS App.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 11232,
       "forks": 1464,
       "language": "Objective-C",
-      "description": "Model framework for Cocoa and Cocoa Touch"
+      "description": "Model framework for Cocoa and Cocoa Touch",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 11052,
       "forks": 2744,
       "language": "Objective-C",
-      "description": "An elegant messages UI library for iOS"
+      "description": "An elegant messages UI library for iOS",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 10688,
       "forks": 1756,
       "language": "Objective-C",
-      "description": "Super Awesome Easy Fetching for Core Data!"
+      "description": "Super Awesome Easy Fetching for Core Data!",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 10625,
       "forks": 1939,
       "language": "Objective-C",
-      "description": "A fully customizable iOS calendar library, compatible with Objective-C and Swift"
+      "description": "A fully customizable iOS calendar library, compatible with Objective-C and Swift",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 10066,
       "forks": 2056,
       "language": "Objective-C",
-      "description": "RestKit is a framework for consuming and modeling RESTful web resources on iOS and OS X"
+      "description": "RestKit is a framework for consuming and modeling RESTful web resources on iOS and OS X",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 10007,
       "forks": 1161,
       "language": "Objective-C",
-      "description": "A software update framework for macOS"
+      "description": "A software update framework for macOS",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 9847,
       "forks": 1982,
       "language": "Objective-C",
-      "description": "Template auto layout cell for automatically UITableViewCell height calculating"
+      "description": "Template auto layout cell for automatically UITableViewCell height calculating",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 9771,
       "forks": 1117,
       "language": "Objective-C",
-      "description": "Package manager for Xcode"
+      "description": "Package manager for Xcode",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 9624,
       "forks": 1732,
       "language": "Objective-C",
-      "description": "A simple and beautiful chart lib used in Piner and CoinsMan for iOS"
+      "description": "A simple and beautiful chart lib used in Piner and CoinsMan for iOS",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 9597,
       "forks": 2005,
       "language": "Objective-C",
-      "description": "A conforming Objective-C WebSocket client library."
+      "description": "A conforming Objective-C WebSocket client library.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 9308,
       "forks": 1112,
       "language": "Objective-C",
-      "description": "An easy way to add a simple, shimmering effect to any view in an iOS app."
+      "description": "An easy way to add a simple, shimmering effect to any view in an iOS app.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 9186,
       "forks": 840,
       "language": "Objective-C",
-      "description": "MySQL/MariaDB database management for macOS"
+      "description": "MySQL/MariaDB database management for macOS",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 9008,
       "forks": 177,
       "language": "Objective-C",
-      "description": "Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof."
+      "description": "Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 8898,
       "forks": 1739,
       "language": "Objective-C",
-      "description": "For macOS.百度网盘 破解SVIP、下载速度限制~"
+      "description": "For macOS.百度网盘 破解SVIP、下载速度限制~",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 8857,
       "forks": 1848,
       "language": "Objective-C",
-      "description": "Powerful text framework for iOS to display and edit rich text."
+      "description": "Powerful text framework for iOS to display and edit rich text.",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 8691,
       "forks": 1688,
       "language": "Objective-C",
-      "description": "A drop-in replacement for UILabel that supports attributes, data detectors, links, and more"
+      "description": "A drop-in replacement for UILabel that supports attributes, data detectors, links, and more",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 8686,
       "forks": 2636,
       "language": "Objective-C",
-      "description": "A simple iOS photo and video browser with grid view, captions and selections."
+      "description": "A simple iOS photo and video browser with grid view, captions and selections.",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 8480,
       "forks": 2127,
       "language": "Objective-C",
-      "description": "A fast, convenient and nonintrusive conversion framework between JSON and model. Your model class doesn't need to extend any base class. You don't need to modify any model file."
+      "description": "A fast, convenient and nonintrusive conversion framework between JSON and model. Your model class doesn't need to extend any base class. You don't need to modify any model file.",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 8405,
       "forks": 1260,
       "language": "Objective-C",
-      "description": "Delightful, simple library for aspect oriented programming in Objective-C and Swift."
+      "description": "Delightful, simple library for aspect oriented programming in Objective-C and Swift.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 8240,
       "forks": 1062,
       "language": "Objective-C",
-      "description": "⛔️**DEPRECATED** ⛔️ A drop-in UIViewController subclass with a growing text input view and other useful messaging features"
+      "description": "⛔️**DEPRECATED** ⛔️ A drop-in UIViewController subclass with a growing text input view and other useful messaging features",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 8227,
       "forks": 1508,
       "language": "Objective-C",
-      "description": "Xcode plug-in which helps you write documentation comment easier, for both Objective-C and Swift."
+      "description": "Xcode plug-in which helps you write documentation comment easier, for both Objective-C and Swift.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 8138,
       "forks": 1883,
       "language": "Objective-C",
-      "description": "一个支持多选、选原图和视频的图片选择器，同时有预览、裁剪功能，支持iOS6+。  A clone of UIImagePickerController, support picking multiple photos、original photo、video, also allow preview photo and video, support iOS6+"
+      "description": "一个支持多选、选原图和视频的图片选择器，同时有预览、裁剪功能，支持iOS6+。  A clone of UIImagePickerController, support picking multiple photos、original photo、video, also allow preview photo and video, support iOS6+",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 8106,
       "forks": 3356,
       "language": "Objective-C",
-      "description": "Removed according to regulations."
+      "description": "Removed according to regulations.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 8066,
       "forks": 1930,
       "language": "Objective-C",
-      "description": "Draven's Blog"
+      "description": "Draven's Blog",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 8043,
       "forks": 915,
       "language": "Objective-C",
-      "description": "iOS library for quickly displaying images while scrolling"
+      "description": "iOS library for quickly displaying images while scrolling",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 7970,
       "forks": 1587,
       "language": "Objective-C",
-      "description": "iOS Objective-C headers as derived from runtime introspection"
+      "description": "iOS Objective-C headers as derived from runtime introspection",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 7939,
       "forks": 1203,
       "language": "Objective-C",
-      "description": "Performant animated GIF engine for iOS"
+      "description": "Performant animated GIF engine for iOS",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 7863,
       "forks": 2192,
       "language": "Objective-C",
-      "description": "A curated list of delightful iOS resources."
+      "description": "A curated list of delightful iOS resources.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 7831,
       "forks": 514,
       "language": "Objective-C",
-      "description": "A window management application (replacement for Divvy/SizeUp/ShiftIt)"
+      "description": "A window management application (replacement for Divvy/SizeUp/ShiftIt)",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 7710,
       "forks": 921,
       "language": "Objective-C",
-      "description": "A collection of awesome flat UI components for iOS."
+      "description": "A collection of awesome flat UI components for iOS.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 7602,
       "forks": 1110,
       "language": "Objective-C",
-      "description": "GUI for v2ray-core on macOS"
+      "description": "GUI for v2ray-core on macOS",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 7571,
       "forks": 726,
       "language": "Objective-C",
-      "description": "The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely powerful. Objective-C and Swift compatible."
+      "description": "The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely powerful. Objective-C and Swift compatible.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 7567,
       "forks": 347,
       "language": "Objective-C",
-      "description": "MySQL/MariaDB database management for macOS"
+      "description": "MySQL/MariaDB database management for macOS",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 7388,
       "forks": 361,
       "language": "Objective-C",
-      "description": "Send User Notifications on macOS from the command-line."
+      "description": "Send User Notifications on macOS from the command-line.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 7325,
       "forks": 960,
       "language": "Objective-C",
-      "description": "Training neural networks on Apple Neural Engine via reverse-engineered private APIs"
+      "description": "Training neural networks on Apple Neural Engine via reverse-engineered private APIs",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 7272,
       "forks": 914,
       "language": "Objective-C",
-      "description": "Simple, modern, thread-safe key-value observing for iOS and OS X."
+      "description": "Simple, modern, thread-safe key-value observing for iOS and OS X.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 7193,
       "forks": 1444,
       "language": "Objective-C",
-      "description": "QMUI iOS——致力于提高项目 UI 开发效率的解决方案"
+      "description": "QMUI iOS——致力于提高项目 UI 开发效率的解决方案",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 7164,
       "forks": 932,
       "language": "Objective-C",
-      "description": "Dates and times made easy in iOS"
+      "description": "Dates and times made easy in iOS",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 7150,
       "forks": 1450,
       "language": "Objective-C",
-      "description": "Three20 is an Objective-C library for iPhone developers"
+      "description": "Three20 is an Objective-C library for iPhone developers",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 7126,
       "forks": 718,
       "language": "Objective-C",
-      "description": "UITextField subclass with floating labels - inspired by Matt D. Smith's design: http://dribbble.com/shots/1254439--GIF-Mobile-Form-Interaction?list=users"
+      "description": "UITextField subclass with floating labels - inspired by Matt D. Smith's design: http://dribbble.com/shots/1254439--GIF-Mobile-Form-Interaction?list=users",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 7125,
       "forks": 1766,
       "language": "Objective-C",
-      "description": "Support customization of any player SDK and control layer(支持定制任何播放器SDK和控制层)"
+      "description": "Support customization of any player SDK and control layer(支持定制任何播放器SDK和控制层)",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 7086,
       "forks": 904,
       "language": "Objective-C",
-      "description": "Dash for iOS was discontinued. Please check out Dash for macOS instead."
+      "description": "Dash for iOS was discontinued. Please check out Dash for macOS instead.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 7076,
       "forks": 286,
       "language": "Objective-C",
-      "description": "Prevents your Mac from going to sleep."
+      "description": "Prevents your Mac from going to sleep.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 7049,
       "forks": 1237,
       "language": "Objective-C",
-      "description": "An easy-to-use UITableViewCell subclass that implements a swippable content view which exposes utility buttons (similar to iOS 7 Mail Application)"
+      "description": "An easy-to-use UITableViewCell subclass that implements a swippable content view which exposes utility buttons (similar to iOS 7 Mail Application)",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 7029,
       "forks": 1308,
       "language": "Objective-C",
-      "description": "iOS 7/8 style side menu with parallax effect."
+      "description": "iOS 7/8 style side menu with parallax effect.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 6940,
       "forks": 1245,
       "language": "Objective-C",
-      "description": "ARC and GCD Compatible Reachability Class for iOS and MacOS. Drop in replacement for Apple Reachability"
+      "description": "ARC and GCD Compatible Reachability Class for iOS and MacOS. Drop in replacement for Apple Reachability",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 6905,
       "forks": 473,
       "language": "Objective-C",
-      "description": "A native macOS KeePass client"
+      "description": "A native macOS KeePass client",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 6903,
       "forks": 1055,
       "language": "Objective-C",
-      "description": "An easy to use UITableViewCell subclass that allows to display swippable buttons with a variety of transitions."
+      "description": "An easy to use UITableViewCell subclass that allows to display swippable buttons with a variety of transitions.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 6842,
       "forks": 719,
       "language": "Objective-C",
-      "description": "An extension for Apple's xcodebuild that makes it easier to test iOS and macOS apps."
+      "description": "An extension for Apple's xcodebuild that makes it easier to test iOS and macOS apps.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 6805,
       "forks": 1241,
       "language": "Objective-C",
-      "description": "The Objective-C block utilities you always wish you had."
+      "description": "The Objective-C block utilities you always wish you had.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 6796,
       "forks": 1044,
       "language": "Objective-C",
-      "description": "Magical Data Modeling Framework for JSON - allows rapid creation of smart data models. You can use it in your iOS, macOS, watchOS and tvOS apps."
+      "description": "Magical Data Modeling Framework for JSON - allows rapid creation of smart data models. You can use it in your iOS, macOS, watchOS and tvOS apps.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 6688,
       "forks": 1345,
       "language": "Objective-C",
-      "description": "A lightweight, easy to use, Side Drawer Navigation Controller"
+      "description": "A lightweight, easy to use, Side Drawer Navigation Controller",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 6611,
       "forks": 1320,
       "language": "Objective-C",
-      "description": "The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & WebDAV server)"
+      "description": "The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & WebDAV server)",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 6544,
       "forks": 749,
       "language": "Objective-C",
-      "description": "An iOS framework to easily create a beautiful and engaging onboarding experience with only a few lines of code."
+      "description": "An iOS framework to easily create a beautiful and engaging onboarding experience with only a few lines of code.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 6526,
       "forks": 562,
       "language": "Objective-C",
-      "description": "Runtime Code Injection for Objective-C & Swift"
+      "description": "Runtime Code Injection for Objective-C & Swift",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 6521,
       "forks": 1625,
       "language": "Objective-C",
-      "description": "YTKNetwork is a high level request util based on AFNetworking."
+      "description": "YTKNetwork is a high level request util based on AFNetworking.",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 6397,
       "forks": 1268,
       "language": "Objective-C",
-      "description": "The iOS framework that grows only as fast as its documentation"
+      "description": "The iOS framework that grows only as fast as its documentation",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 6379,
       "forks": 798,
       "language": "Objective-C",
-      "description": "腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。"
+      "description": "腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 6350,
       "forks": 1154,
       "language": "Objective-C",
-      "description": "This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device."
+      "description": "This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 6349,
       "forks": 659,
       "language": "Objective-C",
-      "description": "A simple keyframe-based animation framework for UIKit. Perfect for scrolling app intros."
+      "description": "A simple keyframe-based animation framework for UIKit. Perfect for scrolling app intros.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 6345,
       "forks": 1608,
       "language": "Objective-C",
-      "description": "iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping"
+      "description": "iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 6315,
       "forks": 726,
       "language": "Objective-C",
-      "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等"
+      "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 6288,
       "forks": 660,
       "language": "Objective-C",
-      "description": "OS X and iOS application and framework to play with the Apple Push Notification service (APNs)"
+      "description": "OS X and iOS application and framework to play with the Apple Push Notification service (APNs)",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 6247,
       "forks": 916,
       "language": "Objective-C",
-      "description": "Keep It Functional - An iOS Functional Testing Framework"
+      "description": "Keep It Functional - An iOS Functional Testing Framework",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 6174,
       "forks": 1488,
       "language": "Objective-C",
-      "description": "Autoscroll Banner.   无限循环图片、文字轮播器。"
+      "description": "Autoscroll Banner.   无限循环图片、文字轮播器。",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 6166,
       "forks": 1616,
       "language": "Objective-C",
-      "description": "Objective-C JSON"
+      "description": "Objective-C JSON",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 6150,
       "forks": 1143,
       "language": "Objective-C",
-      "description": "A powerful and easy to use category view (segmentedcontrol, segmentview, pagingview, pagerview, pagecontrol) (腾讯新闻、今日头条、QQ音乐、网易云音乐、京东、爱奇艺、腾讯视频、淘宝、天猫、简书、微博等所有主流APP分类切换滚动视图)"
+      "description": "A powerful and easy to use category view (segmentedcontrol, segmentview, pagingview, pagerview, pagecontrol) (腾讯新闻、今日头条、QQ音乐、网易云音乐、京东、爱奇艺、腾讯视频、淘宝、天猫、简书、微博等所有主流APP分类切换滚动视图)",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 6103,
       "forks": 1383,
       "language": "Objective-C",
-      "description": "原创全平台IM通信层框架，轻量级、高度提炼，历经10年、久经考验。可能是市面上唯一同时支持UDP+TCP+WebSocket三种协议的同类开源框架，支持 iOS、Android、Java、H5、小程序、Uniapp、鸿蒙Next，服务端基于Netty。"
+      "description": "原创全平台IM通信层框架，轻量级、高度提炼，历经10年、久经考验。可能是市面上唯一同时支持UDP+TCP+WebSocket三种协议的同类开源框架，支持 iOS、Android、Java、H5、小程序、Uniapp、鸿蒙Next，服务端基于Netty。",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 6036,
       "forks": 157,
       "language": "Objective-C",
-      "description": "OS X menubar status indicator"
+      "description": "OS X menubar status indicator",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 5916,
       "forks": 452,
       "language": "Objective-C",
-      "description": "A fast and clever hex editor for macOS"
+      "description": "A fast and clever hex editor for macOS",
+      "size": 0
     }
   ]
 }

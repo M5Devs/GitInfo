@@ -3,7 +3,7 @@
   "label": "TeX",
   "title": "Top 100 TeX Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/TeX.md",
-  "lastUpdated": "2026-12-02T23:22:39.734Z",
+  "lastUpdated": "2026-12-02T23:42:57.472Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 38118,
       "forks": 9162,
       "language": "TeX",
-      "description": "Deep Learning Book Chinese Translation"
+      "description": "Deep Learning Book Chinese Translation",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 34194,
       "forks": 8159,
       "language": "TeX",
-      "description": "贵校课程资料民间整理"
+      "description": "贵校课程资料民间整理",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 29059,
       "forks": 5282,
       "language": "TeX",
-      "description": ":page_facing_up: Awesome CV is LaTeX template for your outstanding job application"
+      "description": ":page_facing_up: Awesome CV is LaTeX template for your outstanding job application",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 26207,
       "forks": 4390,
       "language": "TeX",
-      "description": "The most cited deep learning papers"
+      "description": "The most cited deep learning papers",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 25124,
       "forks": 3056,
       "language": "TeX",
-      "description": "Latex code for making neural networks diagrams"
+      "description": "Latex code for making neural networks diagrams",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 20147,
       "forks": 623,
       "language": "TeX",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 14964,
       "forks": 1032,
       "language": "TeX",
-      "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research."
+      "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 14671,
       "forks": 2309,
       "language": "TeX",
-      "description": "A technical report on convolution arithmetic in the context of deep learning"
+      "description": "A technical report on convolution arithmetic in the context of deep learning",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 13789,
       "forks": 796,
       "language": "TeX",
-      "description": "Bootstrap yourself to write an OS from scratch. A book for self-learner."
+      "description": "Bootstrap yourself to write an OS from scratch. A book for self-learner.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 12535,
       "forks": 2337,
       "language": "TeX",
-      "description": "研究生数学建模，本科生数学建模、数学建模竞赛优秀论文，数学建模算法，LaTeX论文模板，算法思维导图，参考书籍，Matlab软件教程，PPT"
+      "description": "研究生数学建模，本科生数学建模、数学建模竞赛优秀论文，数学建模算法，LaTeX论文模板，算法思维导图，参考书籍，Matlab软件教程，PPT",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 12339,
       "forks": 4089,
       "language": "TeX",
-      "description": "谷歌全新开源人工智能系统TensorFlow官方文档中文版"
+      "description": "谷歌全新开源人工智能系统TensorFlow官方文档中文版",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 12243,
       "forks": 1282,
       "language": "TeX",
-      "description": "An Open-source book with Modern CUDA learning Notes for Beginners - BF16/FP8/FP4, HGEMM, CuTe, Flash-Attention, etc."
+      "description": "An Open-source book with Modern CUDA learning Notes for Beginners - BF16/FP8/FP4, HGEMM, CuTe, Flash-Attention, etc.",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 11724,
       "forks": 646,
       "language": "TeX",
-      "description": "Bartosz Milewski's 'Category Theory for Programmers' unofficial PDF and LaTeX source"
+      "description": "Bartosz Milewski's 'Category Theory for Programmers' unofficial PDF and LaTeX source",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 11592,
       "forks": 2870,
       "language": "TeX",
-      "description": "An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git"
+      "description": "An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 11316,
       "forks": 3343,
       "language": "TeX",
-      "description": "LeetCode题解，151道题完整版。"
+      "description": "LeetCode题解，151道题完整版。",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 8661,
       "forks": 629,
       "language": "TeX",
-      "description": "The Linux Kernel Module Programming Guide (updated for 5.0+ kernels)"
+      "description": "The Linux Kernel Module Programming Guide (updated for 5.0+ kernels)",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 8044,
       "forks": 1327,
       "language": "TeX",
-      "description": "Classical equations and diagrams in machine learning"
+      "description": "Classical equations and diagrams in machine learning",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 7087,
       "forks": 1888,
       "language": "TeX",
-      "description": "Software developer resume in Latex"
+      "description": "Software developer resume in Latex",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 6930,
       "forks": 858,
       "language": "TeX",
-      "description": "A modern LaTeX Beamer theme"
+      "description": "A modern LaTeX Beamer theme",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 6774,
       "forks": 597,
       "language": "TeX",
-      "description": "A curated list of awesome neural radiance fields papers"
+      "description": "A curated list of awesome neural radiance fields papers",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 6474,
       "forks": 467,
       "language": "TeX",
-      "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission."
+      "description": "🤖📐专为数学建模设计的 Agent & skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 6451,
       "forks": 1942,
       "language": "TeX",
-      "description": "Posit Cheat Sheets - Can also be found at https://posit.co/resources/cheatsheets/."
+      "description": "Posit Cheat Sheets - Can also be found at https://posit.co/resources/cheatsheets/.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 6417,
       "forks": 422,
       "language": "TeX",
-      "description": "VimTeX: A modern Vim and neovim filetype plugin for LaTeX files."
+      "description": "VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 6329,
       "forks": 760,
       "language": "TeX",
-      "description": "Book of Elementary Functional Algorithms and Data structures"
+      "description": "Book of Elementary Functional Algorithms and Data structures",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 5500,
       "forks": 1170,
       "language": "TeX",
-      "description": "LaTeX Thesis Template for Tsinghua University"
+      "description": "LaTeX Thesis Template for Tsinghua University",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 5466,
       "forks": 759,
       "language": "TeX",
-      "description": "A helpful 5-page machine learning cheatsheet to assist with exam reviews, interview prep, and anything in-between."
+      "description": "A helpful 5-page machine learning cheatsheet to assist with exam reviews, interview prep, and anything in-between.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 5085,
       "forks": 1093,
       "language": "TeX",
-      "description": "Course materials for Georgia Tech CS 4650 and 7650, \"Natural Language\""
+      "description": "Course materials for Georgia Tech CS 4650 and 7650, \"Natural Language\"",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 5070,
       "forks": 1288,
       "language": "TeX",
-      "description": "A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student"
+      "description": "A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 4906,
       "forks": 880,
       "language": "TeX",
-      "description": "RISC-V Instruction Set Manual"
+      "description": "RISC-V Instruction Set Manual",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 4882,
       "forks": 475,
       "language": "TeX",
-      "description": "《Machine Learning Systems: Design and Implementation》 (V2 is launching soon）"
+      "description": "《Machine Learning Systems: Design and Implementation》 (V2 is launching soon）",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 4702,
       "forks": 304,
       "language": "TeX",
-      "description": "Release repo for our SLAM Handbook"
+      "description": "Release repo for our SLAM Handbook",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 4539,
       "forks": 186,
       "language": "TeX",
-      "description": "A skill family for shaping the research storyline of CCF-A papers."
+      "description": "A skill family for shaping the research storyline of CCF-A papers.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 4227,
       "forks": 892,
       "language": "TeX",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 4143,
       "forks": 607,
       "language": "TeX",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 4037,
       "forks": 355,
       "language": "TeX",
-      "description": "Open Source Introductory Systems Programming Textbook for the University of Illinois"
+      "description": "Open Source Introductory Systems Programming Textbook for the University of Illinois",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 3930,
       "forks": 941,
       "language": "TeX",
-      "description": "LaTeX Thesis Template for the University of Chinese Academy of Sciences"
+      "description": "LaTeX Thesis Template for the University of Chinese Academy of Sciences",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 3914,
       "forks": 791,
       "language": "TeX",
-      "description": "上海交通大学 LaTeX 论文模板 | Shanghai Jiao Tong University LaTeX Thesis Template"
+      "description": "上海交通大学 LaTeX 论文模板 | Shanghai Jiao Tong University LaTeX Thesis Template",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 3901,
       "forks": 209,
       "language": "TeX",
-      "description": "Examples of how to create colorful, annotated equations in Latex using Tikz."
+      "description": "Examples of how to create colorful, annotated equations in Latex using Tikz.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 3852,
       "forks": 412,
       "language": "TeX",
-      "description": "Tips for Writing a Research Paper using LaTeX"
+      "description": "Tips for Writing a Research Paper using LaTeX",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 3849,
       "forks": 756,
       "language": "TeX",
-      "description": "Zhejiang University Graduation Thesis LaTeX Template"
+      "description": "Zhejiang University Graduation Thesis LaTeX Template",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 3795,
       "forks": 453,
       "language": "TeX",
-      "description": "A Chi­nese edi­tion of the Not So Short Introduction to LaTeX2ε"
+      "description": "A Chi­nese edi­tion of the Not So Short Introduction to LaTeX2ε",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 3786,
       "forks": 747,
       "language": "TeX",
-      "description": "个人中文简历 Latex 源码 https://hijiangtao.github.io/"
+      "description": "个人中文简历 Latex 源码 https://hijiangtao.github.io/",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 3709,
       "forks": 262,
       "language": "TeX",
-      "description": "The book \"Performance Analysis and Tuning on Modern CPU\""
+      "description": "The book \"Performance Analysis and Tuning on Modern CPU\"",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 3649,
       "forks": 193,
       "language": "TeX",
-      "description": "Open source book dedicated to helping you to make the best possible sourdough bread at home."
+      "description": "Open source book dedicated to helping you to make the best possible sourdough bread at home.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 3540,
       "forks": 411,
       "language": "TeX",
-      "description": "Competitive Programmer's Handbook"
+      "description": "Competitive Programmer's Handbook",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 3540,
       "forks": 789,
       "language": "TeX",
-      "description": "Introduction to Autonomous Robots"
+      "description": "Introduction to Autonomous Robots",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 3375,
       "forks": 319,
       "language": "TeX",
-      "description": "教科书《计算机体系结构基础》（胡伟武等，第三版）的开源版本"
+      "description": "教科书《计算机体系结构基础》（胡伟武等，第三版）的开源版本",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 3369,
       "forks": 635,
       "language": "TeX",
-      "description": ":necktie: A collection of cv and resume templates written in LaTeX. Leave an issue if your language is not supported!"
+      "description": ":necktie: A collection of cv and resume templates written in LaTeX. Leave an issue if your language is not supported!",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 3211,
       "forks": 334,
       "language": "TeX",
-      "description": "Project overview, general documentation, and white papers. The CWA development ends on May 31, 2023. You still can warn other users until April 30, 2023. More information:"
+      "description": "Project overview, general documentation, and white papers. The CWA development ends on May 31, 2023. You still can warn other users until April 30, 2023. More information:",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 3171,
       "forks": 693,
       "language": "TeX",
-      "description": "A comprehensive 10-page probability cheatsheet that covers a semester's worth of introduction to probability."
+      "description": "A comprehensive 10-page probability cheatsheet that covers a semester's worth of introduction to probability.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 3005,
       "forks": 347,
       "language": "TeX",
-      "description": "List of articles related to deep learning applied to music"
+      "description": "List of articles related to deep learning applied to music",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 2941,
       "forks": 238,
       "language": "TeX",
-      "description": "Design of the Dart language"
+      "description": "Design of the Dart language",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 2886,
       "forks": 569,
       "language": "TeX",
-      "description": "It is open source ebook about TensorFlow kernel and implementation mechanism."
+      "description": "It is open source ebook about TensorFlow kernel and implementation mechanism.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 2827,
       "forks": 742,
       "language": "TeX",
-      "description": "LaTeX template for my personal resume"
+      "description": "LaTeX template for my personal resume",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 2792,
       "forks": 747,
       "language": "TeX",
-      "description": "《机器翻译：基础与模型》肖桐 朱靖波 著 - Machine Translation: Foundations and Models"
+      "description": "《机器翻译：基础与模型》肖桐 朱靖波 著 - Machine Translation: Foundations and Models",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 2719,
       "forks": 849,
       "language": "TeX",
-      "description": "A Nice-looking CV template made into LaTeX"
+      "description": "A Nice-looking CV template made into LaTeX",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 2694,
       "forks": 239,
       "language": "TeX",
-      "description": "Pen and paper exercises in machine learning"
+      "description": "Pen and paper exercises in machine learning",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 2658,
       "forks": 1666,
       "language": "TeX",
-      "description": "LaTeX source and supporting code for Think Python, 2nd edition, by Allen Downey."
+      "description": "LaTeX source and supporting code for Think Python, 2nd edition, by Allen Downey.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 2654,
       "forks": 469,
       "language": "TeX",
-      "description": "Elegant LaTeX Template for Books"
+      "description": "Elegant LaTeX Template for Books",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 2571,
       "forks": 605,
       "language": "TeX",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 2553,
       "forks": 490,
       "language": "TeX",
-      "description": "《迁移学习简明手册》LaTex源码"
+      "description": "《迁移学习简明手册》LaTex源码",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 2527,
       "forks": 332,
       "language": "TeX",
-      "description": "The LaTeX2e kernel"
+      "description": "The LaTeX2e kernel",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 2510,
       "forks": 628,
       "language": "TeX",
-      "description": "Must-read papers on network representation learning (NRL) / network embedding (NE)"
+      "description": "Must-read papers on network representation learning (NRL) / network embedding (NE)",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 2502,
       "forks": 141,
       "language": "TeX",
-      "description": "A Survey of Reinforcement Learning for Large Reasoning Models"
+      "description": "A Survey of Reinforcement Learning for Large Reasoning Models",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 2486,
       "forks": 408,
       "language": "TeX",
-      "description": "嗨！thesis！哈尔滨工业大学毕业论文LaTeX模板"
+      "description": "嗨！thesis！哈尔滨工业大学毕业论文LaTeX模板",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 2463,
       "forks": 1682,
       "language": "TeX",
-      "description": "Advanced R: a book"
+      "description": "Advanced R: a book",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 2432,
       "forks": 441,
       "language": "TeX",
-      "description": "A machine translation reading list maintained by Tsinghua Natural Language Processing Group"
+      "description": "A machine translation reading list maintained by Tsinghua Natural Language Processing Group",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 2351,
       "forks": 272,
       "language": "TeX",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 2325,
       "forks": 346,
       "language": "TeX",
-      "description": ":orange_book: The probability and statistics cookbook"
+      "description": ":orange_book: The probability and statistics cookbook",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 2324,
       "forks": 474,
       "language": "TeX",
-      "description": "A middle-to-high level open source algorithm book designed with coding interview at heart!"
+      "description": "A middle-to-high level open source algorithm book designed with coding interview at heart!",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 2293,
       "forks": 563,
       "language": "TeX",
-      "description": "Bayesian Data Analysis course at Aalto"
+      "description": "Bayesian Data Analysis course at Aalto",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 2273,
       "forks": 687,
       "language": "TeX",
-      "description": "Repo for Yale Applied Empirical Methods PHD Course"
+      "description": "Repo for Yale Applied Empirical Methods PHD Course",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 2209,
       "forks": 794,
       "language": "TeX",
-      "description": "Book repository for The Turing Way: a how to guide for reproducible, ethical and collaborative data science"
+      "description": "Book repository for The Turing Way: a how to guide for reproducible, ethical and collaborative data science",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 2186,
       "forks": 54,
       "language": "TeX",
-      "description": "A high-speed network driver written in C, Rust, C++, Go, C#, Java, OCaml, Haskell, Swift, Javascript, and Python"
+      "description": "A high-speed network driver written in C, Rust, C++, Go, C#, Java, OCaml, Haskell, Swift, Javascript, and Python",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 2178,
       "forks": 381,
       "language": "TeX",
-      "description": "A textbook on informal homotopy type theory"
+      "description": "A textbook on informal homotopy type theory",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 2139,
       "forks": 221,
       "language": "TeX",
-      "description": "The expl3 (LaTeX3) Development Repository"
+      "description": "The expl3 (LaTeX3) Development Repository",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 2137,
       "forks": 453,
       "language": "TeX",
-      "description": "LaTeX template for USTC thesis"
+      "description": "LaTeX template for USTC thesis",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 2131,
       "forks": 206,
       "language": "TeX",
-      "description": "ML algorithms implemented and derived from first-principles in Jupyter Notebooks and NumPy"
+      "description": "ML algorithms implemented and derived from first-principles in Jupyter Notebooks and NumPy",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 2122,
       "forks": 342,
       "language": "TeX",
-      "description": "Clever Algorithms: Nature-Inspired Programming Recipes"
+      "description": "Clever Algorithms: Nature-Inspired Programming Recipes",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 2068,
       "forks": 192,
       "language": "TeX",
-      "description": "Drawing Bayesian networks, graphical models, tensors, technical frameworks, and illustrations in LaTeX."
+      "description": "Drawing Bayesian networks, graphical models, tensors, technical frameworks, and illustrations in LaTeX.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 2036,
       "forks": 38,
       "language": "TeX",
-      "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP."
+      "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 2013,
       "forks": 191,
       "language": "TeX",
-      "description": "An Infinitely Large Napkin"
+      "description": "An Infinitely Large Napkin",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1951,
       "forks": 78,
       "language": "TeX",
-      "description": "“Debian 小药盒”，一个用来包装 Debian 安装介质的盒子设计和介绍用的说明书。"
+      "description": "“Debian 小药盒”，一个用来包装 Debian 安装介质的盒子设计和介绍用的说明书。",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1947,
       "forks": 319,
       "language": "TeX",
-      "description": "The English version of 14 lectures on visual SLAM."
+      "description": "The English version of 14 lectures on visual SLAM.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1944,
       "forks": 610,
       "language": "TeX",
-      "description": "A modern curriculum vitae class for LaTeX"
+      "description": "A modern curriculum vitae class for LaTeX",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1928,
       "forks": 385,
       "language": "TeX",
-      "description": "LaTeX files for the Deep Learning book notation"
+      "description": "LaTeX files for the Deep Learning book notation",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1901,
       "forks": 322,
       "language": "TeX",
-      "description": "A Tufte-inspired LaTeX class for producing handouts, papers, and books"
+      "description": "A Tufte-inspired LaTeX class for producing handouts, papers, and books",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1872,
       "forks": 517,
       "language": "TeX",
-      "description": "Exploratory analysis of Bayesian models with Python"
+      "description": "Exploratory analysis of Bayesian models with Python",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1869,
       "forks": 132,
       "language": "TeX",
-      "description": "minted is a LaTeX package that provides syntax highlighting using the Pygments library. Highlighted source code can be customized using fancyvrb."
+      "description": "minted is a LaTeX package that provides syntax highlighting using the Pygments library. Highlighted source code can be customized using fancyvrb.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1777,
       "forks": 753,
       "language": "TeX",
-      "description": "The Markdown Resume"
+      "description": "The Markdown Resume",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 1776,
       "forks": 149,
       "language": "TeX",
-      "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes."
+      "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 1767,
       "forks": 477,
       "language": "TeX",
-      "description": "A complete alternative for Overleaf with VSCode + Web + Git Integration + Copilot + Grammar & Spell Checker + Live Collaboration Support. Based on GitHub Codespace and Dev container."
+      "description": "A complete alternative for Overleaf with VSCode + Web + Git Integration + Copilot + Grammar & Spell Checker + Live Collaboration Support. Based on GitHub Codespace and Dev container.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 1748,
       "forks": 274,
       "language": "TeX",
-      "description": "本书为《C++17 the complete guide》的个人中文翻译，仅供学习和交流使用，侵删"
+      "description": "本书为《C++17 the complete guide》的个人中文翻译，仅供学习和交流使用，侵删",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 1747,
       "forks": 169,
       "language": "TeX",
-      "description": "A LaTeX class for producing presentations and slides"
+      "description": "A LaTeX class for producing presentations and slides",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 1726,
       "forks": 176,
       "language": "TeX",
-      "description": "A compilation of the best multi-agent papers"
+      "description": "A compilation of the best multi-agent papers",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 1717,
       "forks": 528,
       "language": "TeX",
-      "description": "The \"Yellow Paper\": Ethereum's formal specification"
+      "description": "The \"Yellow Paper\": Ethereum's formal specification",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 1715,
       "forks": 531,
       "language": "TeX",
-      "description": "Acm Cheat Sheet"
+      "description": "Acm Cheat Sheet",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 1711,
       "forks": 58,
       "language": "TeX",
-      "description": "Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX."
+      "description": "Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 1706,
       "forks": 353,
       "language": "TeX",
-      "description": "ThesisUESTC-电子科技大学毕业论文模板"
+      "description": "ThesisUESTC-电子科技大学毕业论文模板",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 1701,
       "forks": 1898,
       "language": "TeX",
-      "description": "Code repository for Think Bayes."
+      "description": "Code repository for Think Bayes.",
+      "size": 0
     }
   ]
 }

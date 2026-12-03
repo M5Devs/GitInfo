@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:56.664Z",
+  "lastUpdated": "2026-12-02T23:44:10.985Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 887,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
+      "size": 591364,
       "sizeFormatted": "577.50 MB",
       "weightTier": "heavy"
     },
@@ -30,6 +31,7 @@
       "forks": 81,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
+      "size": 10417,
       "sizeFormatted": "10.17 MB",
       "weightTier": "light"
     },
@@ -44,6 +46,7 @@
       "forks": 334,
       "language": "F#",
       "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
+      "size": 462163,
       "sizeFormatted": "451.33 MB",
       "weightTier": "heavy"
     },
@@ -58,6 +61,7 @@
       "forks": 269,
       "language": "F#",
       "description": "A native functional ASP.NET Core web framework for F# developers.",
+      "size": 2347,
       "sizeFormatted": "2.29 MB",
       "weightTier": "light"
     },
@@ -72,7 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "sizeFormatted": "81.94 MB",
+      "size": 83971,
+      "sizeFormatted": "82.00 MB",
       "weightTier": "medium"
     },
     {
@@ -86,6 +91,7 @@
       "forks": 309,
       "language": "F#",
       "description": "Please file issues or pull requests here: https://github.com/dotnet/fsharp",
+      "size": 260022,
       "sizeFormatted": "253.93 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 529,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
+      "size": 252125,
       "sizeFormatted": "246.22 MB",
       "weightTier": "heavy"
     },
@@ -114,6 +121,7 @@
       "forks": 85,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
+      "size": 38922,
       "sizeFormatted": "38.01 MB",
       "weightTier": "medium"
     },
@@ -128,6 +136,7 @@
       "forks": 104,
       "language": "F#",
       "description": "A curated list of awesome F# frameworks, libraries, software and resources.",
+      "size": 289,
       "sizeFormatted": "289 KB",
       "weightTier": "feather"
     },
@@ -142,6 +151,7 @@
       "forks": 37,
       "language": "F#",
       "description": "Cross platform Neovim front-end UI, built with F# + Avalonia",
+      "size": 36552,
       "sizeFormatted": "35.70 MB",
       "weightTier": "medium"
     },
@@ -156,6 +166,7 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
+      "size": 737136,
       "sizeFormatted": "719.86 MB",
       "weightTier": "heavy"
     },
@@ -170,6 +181,7 @@
       "forks": 201,
       "language": "F#",
       "description": "Suave is a simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition.",
+      "size": 24909,
       "sizeFormatted": "24.33 MB",
       "weightTier": "medium"
     },
@@ -184,6 +196,7 @@
       "forks": 572,
       "language": "F#",
       "description": "FAKE - F# Make",
+      "size": 291876,
       "sizeFormatted": "285.04 MB",
       "weightTier": "heavy"
     },
@@ -198,6 +211,7 @@
       "forks": 656,
       "language": "F#",
       "description": "A simple, fun, and interactive way to learn the F# language through testing.",
+      "size": 494,
       "sizeFormatted": "494 KB",
       "weightTier": "feather"
     },
@@ -212,6 +226,7 @@
       "forks": 122,
       "language": "F#",
       "description": "Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F#",
+      "size": 65204,
       "sizeFormatted": "63.68 MB",
       "weightTier": "medium"
     },
@@ -226,6 +241,7 @@
       "forks": 83,
       "language": "F#",
       "description": "Develop cross-plattform GUI Applications using F# and Avalonia!",
+      "size": 21729,
       "sizeFormatted": "21.22 MB",
       "weightTier": "medium"
     },
@@ -240,6 +256,7 @@
       "forks": 167,
       "language": "F#",
       "description": "Random Testing for .NET",
+      "size": 18648,
       "sizeFormatted": "18.21 MB",
       "weightTier": "light"
     },
@@ -254,6 +271,7 @@
       "forks": 58,
       "language": "F#",
       "description": "Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloaded templates, type-safe endpoints, advanced routing and remoting capabilities, and more.",
+      "size": 4307,
       "sizeFormatted": "4.21 MB",
       "weightTier": "light"
     },
@@ -268,6 +286,7 @@
       "forks": 93,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
+      "size": 90608,
       "sizeFormatted": "88.48 MB",
       "weightTier": "medium"
     },
@@ -282,6 +301,7 @@
       "forks": 74,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
+      "size": 3269,
       "sizeFormatted": "3.19 MB",
       "weightTier": "light"
     },
@@ -296,6 +316,7 @@
       "forks": 189,
       "language": "F#",
       "description": "Easy to use .NET library for data and time series manipulation and for scientific programming",
+      "size": 35583,
       "sizeFormatted": "34.75 MB",
       "weightTier": "medium"
     },
@@ -310,6 +331,7 @@
       "forks": 30,
       "language": "F#",
       "description": "The decentralized package manager for C++ and friends 🏝️",
+      "size": 3010,
       "sizeFormatted": "2.94 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 106,
       "language": "F#",
       "description": "Extensions for F#",
+      "size": 16165,
       "sizeFormatted": "15.79 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 83,
       "language": "F#",
       "description": "Elm-like abstractions for F# apps",
+      "size": 5278,
       "sizeFormatted": "5.15 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 298,
       "language": "F#",
       "description": "VS Code plugin for F# development",
+      "size": 33041,
       "sizeFormatted": "32.27 MB",
       "weightTier": "medium"
     },
@@ -366,6 +391,7 @@
       "forks": 281,
       "language": "F#",
       "description": "F# Data: Library for Data Access",
+      "size": 27233,
       "sizeFormatted": "26.59 MB",
       "weightTier": "medium"
     },
@@ -380,6 +406,7 @@
       "forks": 104,
       "language": "F#",
       "description": "Interactive graphing library for .NET programming languages :chart_with_upwards_trend:",
+      "size": 89815,
       "sizeFormatted": "87.71 MB",
       "weightTier": "medium"
     },
@@ -394,6 +421,7 @@
       "forks": 211,
       "language": "F#",
       "description": "FSharp source code formatter",
+      "size": 258747,
       "sizeFormatted": "252.68 MB",
       "weightTier": "heavy"
     },
@@ -408,6 +436,7 @@
       "forks": 307,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
+      "size": 75208,
       "sizeFormatted": "73.45 MB",
       "weightTier": "medium"
     },
@@ -422,6 +451,7 @@
       "forks": 99,
       "language": "F#",
       "description": "A smooth testing lib for F#. APIs made for humans! Strong testing methodologies for everyone!",
+      "size": 40306,
       "sizeFormatted": "39.36 MB",
       "weightTier": "medium"
     },
@@ -436,6 +466,7 @@
       "forks": 107,
       "language": "F#",
       "description": "Opinionated, web development framework for F# which implements the server-side, functional MVC pattern",
+      "size": 5327,
       "sizeFormatted": "5.20 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 147,
       "language": "F#",
       "description": "Functional programming and other utilities from the original \"fsharpx\" project",
+      "size": 63421,
       "sizeFormatted": "61.93 MB",
       "weightTier": "medium"
     },
@@ -464,6 +496,7 @@
       "forks": 23,
       "language": "F#",
       "description": "Statically typechecks a common SQL dialect and translates it to various RDBMS backends",
+      "size": 5304,
       "sizeFormatted": "5.18 MB",
       "weightTier": "light"
     },
@@ -478,6 +511,7 @@
       "forks": 46,
       "language": "F#",
       "description": "A functional-first toolkit for building brilliant ASP.NET Core applications using F#.",
+      "size": 1852,
       "sizeFormatted": "1.81 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 69,
       "language": "F#",
       "description": "This repository contains code that demonstrates the \"Railway Oriented Programming\" concept for error handling in functional programming languages.  ",
+      "size": 680,
       "sizeFormatted": "680 KB",
       "weightTier": "feather"
     },
@@ -506,6 +541,7 @@
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
+      "size": 28620,
       "sizeFormatted": "27.95 MB",
       "weightTier": "medium"
     },
@@ -520,6 +556,7 @@
       "forks": 148,
       "language": "F#",
       "description": "A general F# SQL database erasing type provider, supporting LINQ queries, schema exploration, individuals, CRUD operations and much more besides.",
+      "size": 55459,
       "sizeFormatted": "54.16 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 72,
       "language": "F#",
       "description": "DiffSharp: Differentiable Functional Programming",
+      "size": 169580,
       "sizeFormatted": "165.61 MB",
       "weightTier": "heavy"
     },
@@ -548,6 +586,7 @@
       "forks": 94,
       "language": "F#",
       "description": "A fresh retake of the React API in Fable and a collection of high-quality components to build React applications in F#, optimized for happiness",
+      "size": 14183,
       "sizeFormatted": "13.85 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
+      "size": 18520,
       "sizeFormatted": "18.09 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 149,
       "language": "F#",
       "description": "RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit ideas ",
+      "size": 2407,
       "sizeFormatted": "2.35 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 46,
       "language": "F#",
       "description": "A parser combinator library for F#",
+      "size": 6620,
       "sizeFormatted": "6.46 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 68,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
+      "size": 33467,
       "sizeFormatted": "32.68 MB",
       "weightTier": "medium"
     },
@@ -618,6 +661,7 @@
       "forks": 68,
       "language": "F#",
       "description": "An opinionated F# Library for error handling",
+      "size": 4953,
       "sizeFormatted": "4.84 MB",
       "weightTier": "light"
     },
@@ -632,6 +676,7 @@
       "forks": 92,
       "language": "F#",
       "description": "Rewrap extension for VSCode and Visual Studio",
+      "size": 3421,
       "sizeFormatted": "3.34 MB",
       "weightTier": "light"
     },
@@ -646,6 +691,7 @@
       "forks": 168,
       "language": "F#",
       "description": "Repeatable Azure deployments with ARM templates - made easy!",
+      "size": 43557,
       "sizeFormatted": "42.54 MB",
       "weightTier": "medium"
     },
@@ -660,6 +706,7 @@
       "forks": 62,
       "language": "F#",
       "description": "http://hopac.github.io/Hopac/Hopac.html",
+      "size": 8034,
       "sizeFormatted": "7.85 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 24,
       "language": "F#",
       "description": "Cross-platform coverage gathering and processing tool set for dotnet/.Net Framework and Mono",
+      "size": 20770,
       "sizeFormatted": "20.28 MB",
       "weightTier": "medium"
     },
@@ -688,6 +736,7 @@
       "forks": 94,
       "language": "F#",
       "description": "Extended code samples related to the book \"Domain Modeling Made Functional\". Buy the book here: https://pragprog.com/book/swdddf/domain-modeling-made-functional or here https://fsharpforfunandprofit.com/books/",
+      "size": 285,
       "sizeFormatted": "285 KB",
       "weightTier": "feather"
     },
@@ -702,6 +751,7 @@
       "forks": 67,
       "language": "F#",
       "description": "Logs and metrics are one! Professional logging, metrics and analytics for your apps.",
+      "size": 48452,
       "sizeFormatted": "47.32 MB",
       "weightTier": "medium"
     },
@@ -716,6 +766,7 @@
       "forks": 33,
       "language": "F#",
       "description": "",
+      "size": 160,
       "sizeFormatted": "160 KB",
       "weightTier": "feather"
     },
@@ -730,6 +781,7 @@
       "forks": 150,
       "language": "F#",
       "description": "A prototypical .NET solution (file system layout and tooling), recommended for F# projects",
+      "size": 2013,
       "sizeFormatted": "1.97 MB",
       "weightTier": "light"
     },
@@ -744,6 +796,7 @@
       "forks": 114,
       "language": "F#",
       "description": "f# web automation and testing library, built on top of Selenium (friendly to c# also)",
+      "size": 87402,
       "sizeFormatted": "85.35 MB",
       "weightTier": "medium"
     },
@@ -758,6 +811,7 @@
       "forks": 70,
       "language": "F#",
       "description": ".NET event sourcing library with CosmosDB, DynamoDB, EventStoreDB, message-db, SqlStreamStore and integration test backends. Focused at stream level; see https://github.com/jet/propulsion for cross-stream projections/subscriptions/reactions",
+      "size": 4844,
       "sizeFormatted": "4.73 MB",
       "weightTier": "light"
     },
@@ -772,6 +826,7 @@
       "forks": 40,
       "language": "F#",
       "description": "HTTP library for F#",
+      "size": 3992,
       "sizeFormatted": "3.90 MB",
       "weightTier": "light"
     },
@@ -786,6 +841,7 @@
       "forks": 173,
       "language": "F#",
       "description": "F# language server using Language Server Protocol",
+      "size": 12194,
       "sizeFormatted": "11.91 MB",
       "weightTier": "light"
     },
@@ -800,6 +856,7 @@
       "forks": 161,
       "language": "F#",
       "description": "F# tools for generating documentation (Markdown processor and F# code formatter)",
+      "size": 21915,
       "sizeFormatted": "21.40 MB",
       "weightTier": "medium"
     },
@@ -814,6 +871,7 @@
       "forks": 144,
       "language": "F#",
       "description": "Working sample of a SAFE-Stack project with hot reloading",
+      "size": 17292,
       "sizeFormatted": "16.89 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 76,
       "language": "F#",
       "description": "A declarative CLI argument parser for F#",
+      "size": 5076,
       "sizeFormatted": "4.96 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 43,
       "language": "F#",
       "description": "An automatic query optimizer-compiler for Sequential and Parallel LINQ.",
+      "size": 3984,
       "sizeFormatted": "3.89 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 23,
       "language": "F#",
       "description": "Minimal Elite Dangerous Launcher",
+      "size": 689,
       "sizeFormatted": "689 KB",
       "weightTier": "feather"
     },
@@ -870,6 +931,7 @@
       "forks": 73,
       "language": "F#",
       "description": "Static WPF views for elmish programs",
+      "size": 10429,
       "sizeFormatted": "10.18 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 21,
       "language": "F#",
       "description": "Keep track of you codex sessions per commit",
+      "size": 297,
       "sizeFormatted": "297 KB",
       "weightTier": "feather"
     },
@@ -898,6 +961,7 @@
       "forks": 95,
       "language": "F#",
       "description": "The Language-Integrated Quantum Operations (LIQUi|>) Simulator",
+      "size": 41633,
       "sizeFormatted": "40.66 MB",
       "weightTier": "medium"
     },
@@ -912,6 +976,7 @@
       "forks": 74,
       "language": "F#",
       "description": "FsUnit makes unit-testing with F# more enjoyable. It adds a special syntax to your favorite .NET testing framework.",
+      "size": 75364,
       "sizeFormatted": "73.60 MB",
       "weightTier": "medium"
     },
@@ -926,6 +991,7 @@
       "forks": 78,
       "language": "F#",
       "description": "F# to JavaScript compiler with JQuery etc. mappings through a TypeScript type provider",
+      "size": 55778,
       "sizeFormatted": "54.47 MB",
       "weightTier": "medium"
     },
@@ -940,6 +1006,7 @@
       "forks": 24,
       "language": "F#",
       "description": "Backend and Frontend F# frameworks",
+      "size": 2041,
       "sizeFormatted": "1.99 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 30,
       "language": "F#",
       "description": "Speak to your editor.",
+      "size": 16,
       "sizeFormatted": "16 KB",
       "weightTier": "feather"
     },
@@ -968,6 +1036,7 @@
       "forks": 35,
       "language": "F#",
       "description": "Lightweight F# extension for StackOverflow Dapper with support for MSSQL, MySQL, PostgreSQL, and SQLite",
+      "size": 338,
       "sizeFormatted": "338 KB",
       "weightTier": "feather"
     },
@@ -982,6 +1051,7 @@
       "forks": 74,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
+      "size": 11235,
       "sizeFormatted": "10.97 MB",
       "weightTier": "light"
     },
@@ -996,6 +1066,7 @@
       "forks": 45,
       "language": "F#",
       "description": "Myriad is a code generator for F#",
+      "size": 8936,
       "sizeFormatted": "8.73 MB",
       "weightTier": "light"
     },
@@ -1010,6 +1081,7 @@
       "forks": 46,
       "language": "F#",
       "description": "A lightweight F#/C# library for efficient functional-style pipelines on streams of data.",
+      "size": 1852,
       "sizeFormatted": "1.81 MB",
       "weightTier": "light"
     },
@@ -1024,6 +1096,7 @@
       "forks": 124,
       "language": "F#",
       "description": "An introductory dojo to learn how to develop full stack web applications in F#",
+      "size": 1720,
       "sizeFormatted": "1.68 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 43,
       "language": "F#",
       "description": "This library provides a set of F# helpers for string manipulations, logging, collection data structures, file operations, text processing, security, async, parsing, diagnostics, configuration files and Json serialization.",
+      "size": 500,
       "sizeFormatted": "500 KB",
       "weightTier": "feather"
     },
@@ -1052,6 +1126,7 @@
       "forks": 11,
       "language": "F#",
       "description": "Get on the same page.",
+      "size": 91902,
       "sizeFormatted": "89.75 MB",
       "weightTier": "medium"
     },
@@ -1066,6 +1141,7 @@
       "forks": 71,
       "language": "F#",
       "description": "Math.NET Symbolics",
+      "size": 84202,
       "sizeFormatted": "82.23 MB",
       "weightTier": "medium"
     },
@@ -1080,6 +1156,7 @@
       "forks": 49,
       "language": "F#",
       "description": "System.Text.Json extensions for F# types",
+      "size": 569,
       "sizeFormatted": "569 KB",
       "weightTier": "feather"
     },
@@ -1094,6 +1171,7 @@
       "forks": 25,
       "language": "F#",
       "description": "A cross platform GUI tool for  LiteDB v5+",
+      "size": 5008,
       "sizeFormatted": "4.89 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 60,
       "language": "F#",
       "description": "This cheatsheet aims to succinctly cover the most important aspects of the F# language",
+      "size": 5075,
       "sizeFormatted": "4.96 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 56,
       "language": "F#",
       "description": "F# support in JetBrains Rider",
+      "size": 24438,
       "sizeFormatted": "23.87 MB",
       "weightTier": "medium"
     },
@@ -1136,6 +1216,7 @@
       "forks": 76,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
+      "size": 178962,
       "sizeFormatted": "174.77 MB",
       "weightTier": "heavy"
     },
@@ -1150,6 +1231,7 @@
       "forks": 48,
       "language": "F#",
       "description": "Thin F# wrapper around Npgsql, the PostgreSQL database driver for .NET",
+      "size": 4524,
       "sizeFormatted": "4.42 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 74,
       "language": "F#",
       "description": "Lint tool for F#",
+      "size": 59591,
       "sizeFormatted": "58.19 MB",
       "weightTier": "medium"
     },
@@ -1178,6 +1261,7 @@
       "forks": 49,
       "language": "F#",
       "description": "A fast multi-format message serializer for .NET",
+      "size": 8861,
       "sizeFormatted": "8.65 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 33,
       "language": "F#",
       "description": "Practical generic programming for F#",
+      "size": 1236,
       "sizeFormatted": "1.21 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
+      "size": 2978,
       "sizeFormatted": "2.91 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 25,
       "language": "F#",
       "description": "Verified Assembly Language for Everest",
+      "size": 65125,
       "sizeFormatted": "63.60 MB",
       "weightTier": "medium"
     },
@@ -1234,6 +1321,7 @@
       "forks": 77,
       "language": "F#",
       "description": "[ARCHIVED] Power commands for F# in Visual Studio",
+      "size": 27909,
       "sizeFormatted": "27.25 MB",
       "weightTier": "medium"
     },
@@ -1248,6 +1336,7 @@
       "forks": 91,
       "language": "F#",
       "description": "The SDK for creating F# type providers",
+      "size": 5397,
       "sizeFormatted": "5.27 MB",
       "weightTier": "light"
     },
@@ -1262,6 +1351,7 @@
       "forks": 25,
       "language": "F#",
       "description": "Write F# unit test assertions as quoted expressions, get step-by-step failure messages for free",
+      "size": 2542,
       "sizeFormatted": "2.48 MB",
       "weightTier": "light"
     },
@@ -1276,6 +1366,7 @@
       "forks": 58,
       "language": "F#",
       "description": "Extensions and wrappers for using Reactive Extensions (Rx) with F#.",
+      "size": 40944,
       "sizeFormatted": "39.98 MB",
       "weightTier": "medium"
     },
@@ -1290,6 +1381,7 @@
       "forks": 15,
       "language": "F#",
       "description": "F# RISC-V Instruction Set formal specification",
+      "size": 273,
       "sizeFormatted": "273 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 69,
       "language": "F#",
       "description": "A collection of older plotting libraries for F#. Recommended to use Plotly.NET instead https://plotly.net/",
+      "size": 8600,
       "sizeFormatted": "8.40 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 63,
       "language": "F#",
       "description": "Type-safe communication layer (RPC-style) for F# featuring Fable and .NET Apps",
+      "size": 33005,
       "sizeFormatted": "32.23 MB",
       "weightTier": "medium"
     },
@@ -1332,6 +1426,7 @@
       "forks": 92,
       "language": "F#",
       "description": "dotnet CLI template for SAFE project",
+      "size": 4020,
       "sizeFormatted": "3.93 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 10,
       "language": "F#",
       "description": "1️⃣🐝🏎️ The One Billion Row Challenge - .NET Edition",
+      "size": 74,
       "sizeFormatted": "74 KB",
       "weightTier": "feather"
     },
@@ -1360,6 +1456,7 @@
       "forks": 9,
       "language": "F#",
       "description": "C Compiler which targets Excel (MS Office)",
+      "size": 11307,
       "sizeFormatted": "11.04 MB",
       "weightTier": "light"
     },
@@ -1374,6 +1471,7 @@
       "forks": 16,
       "language": "F#",
       "description": "F# to core erlang compiler experiment",
+      "size": 12444,
       "sizeFormatted": "12.15 MB",
       "weightTier": "light"
     },
@@ -1388,6 +1486,7 @@
       "forks": 33,
       "language": "F#",
       "description": "Release with confidence, state-of-the-art property testing for .NET.",
+      "size": 11325,
       "sizeFormatted": "11.06 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
+      "size": 228538,
       "sizeFormatted": "223.18 MB",
       "weightTier": "heavy"
     }

@@ -3,7 +3,7 @@
   "label": "Svelte",
   "title": "Top 100 Svelte Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ASvelte&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:39.158Z",
+  "lastUpdated": "2026-12-02T23:43:54.960Z",
   "repos": [
     {
       "rank": 1,
@@ -12,10 +12,11 @@
       "owner": "open-webui",
       "avatar_url": "https://avatars.githubusercontent.com/u/158137808?v=4",
       "html_url": "https://github.com/open-webui/open-webui",
-      "stars": 160082,
+      "stars": 160083,
       "forks": 23227,
       "language": "Svelte",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "size": 790760,
       "sizeFormatted": "772.23 MB",
       "weightTier": "heavy"
     },
@@ -30,6 +31,7 @@
       "forks": 4308,
       "language": "Svelte",
       "description": "best way to save what you love",
+      "size": 18177,
       "sizeFormatted": "17.75 MB",
       "weightTier": "light"
     },
@@ -44,6 +46,7 @@
       "forks": 3386,
       "language": "Svelte",
       "description": "Virtual Machine for the Web",
+      "size": 42360,
       "sizeFormatted": "41.37 MB",
       "weightTier": "medium"
     },
@@ -58,6 +61,7 @@
       "forks": 322,
       "language": "Svelte",
       "description": "💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)",
+      "size": 15702,
       "sizeFormatted": "15.33 MB",
       "weightTier": "light"
     },
@@ -72,6 +76,7 @@
       "forks": 385,
       "language": "Svelte",
       "description": "A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, with an easy to use API.",
+      "size": 3166,
       "sizeFormatted": "3.09 MB",
       "weightTier": "light"
     },
@@ -86,6 +91,7 @@
       "forks": 1303,
       "language": "Svelte",
       "description": "Build and ship your app faster  https://fireship.io",
+      "size": 322700,
       "sizeFormatted": "315.14 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 172,
       "language": "Svelte",
       "description": "3D framework for Svelte",
+      "size": 644038,
       "sizeFormatted": "628.94 MB",
       "weightTier": "heavy"
     },
@@ -114,6 +121,7 @@
       "forks": 213,
       "language": "Svelte",
       "description": "Figma is the first interface design tool based in the browser, making it easier for teams to create software. Join us in https://t.me/figma_linux",
+      "size": 12160,
       "sizeFormatted": "11.88 MB",
       "weightTier": "light"
     },
@@ -128,6 +136,7 @@
       "forks": 307,
       "language": "Svelte",
       "description": "Open WebUI Desktop 🌐",
+      "size": 21746,
       "sizeFormatted": "21.24 MB",
       "weightTier": "medium"
     },
@@ -142,6 +151,7 @@
       "forks": 158,
       "language": "Svelte",
       "description": "Isolate vocals, drums, bass, and other instrumental stems from any song",
+      "size": 1613,
       "sizeFormatted": "1.58 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 177,
       "language": "Svelte",
       "description": "A modern, easy-to-use and performant custom Home Assistant dashboard",
+      "size": 6150,
       "sizeFormatted": "6.01 MB",
       "weightTier": "light"
     },
@@ -170,6 +181,7 @@
       "forks": 178,
       "language": "Svelte",
       "description": "🎛 A Svelte library for building dynamic, infinitely customizable node-based user interfaces and flowcharts",
+      "size": 39447,
       "sizeFormatted": "38.52 MB",
       "weightTier": "medium"
     },
@@ -184,6 +196,7 @@
       "forks": 205,
       "language": "Svelte",
       "description": "A web frontend for the headscale Tailscale-compatible coordination server",
+      "size": 2639,
       "sizeFormatted": "2.58 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 239,
       "language": "Svelte",
       "description": "🛜 100+ offline-first networking tools and utilities",
+      "size": 6827,
       "sizeFormatted": "6.67 MB",
       "weightTier": "light"
     },
@@ -212,6 +226,7 @@
       "forks": 352,
       "language": "Svelte",
       "description": "",
+      "size": 83408,
       "sizeFormatted": "81.45 MB",
       "weightTier": "medium"
     },
@@ -226,6 +241,7 @@
       "forks": 143,
       "language": "Svelte",
       "description": "Your next-gen API testing and development tool.",
+      "size": 290355,
       "sizeFormatted": "283.55 MB",
       "weightTier": "heavy"
     },
@@ -240,6 +256,7 @@
       "forks": 469,
       "language": "Svelte",
       "description": "A modern SaaS template/boilerplate built with SvelteKit, Tailwind, and Supabase. Includes marketing page, blog, subscriptions, auth, user dashboard, user settings, pricing page, and more.",
+      "size": 1209,
       "sizeFormatted": "1.18 MB",
       "weightTier": "light"
     },
@@ -254,6 +271,7 @@
       "forks": 458,
       "language": "Svelte",
       "description": "ChatGPT web interface using the OpenAI API",
+      "size": 34610,
       "sizeFormatted": "33.80 MB",
       "weightTier": "medium"
     },
@@ -268,6 +286,7 @@
       "forks": 142,
       "language": "Svelte",
       "description": "Plain text project planning in Obsidian",
+      "size": 2567,
       "sizeFormatted": "2.51 MB",
       "weightTier": "light"
     },
@@ -282,6 +301,7 @@
       "forks": 332,
       "language": "Svelte",
       "description": "Open-source headless SvelteKit storefront for 26 commerce backends — Medusa, Shopify, Saleor, Vendure, WooCommerce, Litekart and more — plus GoCommerce via an early connector.",
+      "size": 88401,
       "sizeFormatted": "86.33 MB",
       "weightTier": "medium"
     },
@@ -296,6 +316,7 @@
       "forks": 41,
       "language": "Svelte",
       "description": "graphics framework for sveltejs",
+      "size": 64029,
       "sizeFormatted": "62.53 MB",
       "weightTier": "medium"
     },
@@ -310,6 +331,7 @@
       "forks": 89,
       "language": "Svelte",
       "description": "Unofficial Svelte port of the Headless UI component library",
+      "size": 1760,
       "sizeFormatted": "1.72 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 47,
       "language": "Svelte",
       "description": "🪄 Create beautiful presentations with Svelte",
+      "size": 1918,
       "sizeFormatted": "1.87 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 54,
       "language": "Svelte",
       "description": "A new local-first, privacy-focused and open-source home for your markdown notes",
+      "size": 4468,
       "sizeFormatted": "4.36 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 102,
       "language": "Svelte",
       "description": "Router for SPAs using Svelte",
+      "size": 2213,
       "sizeFormatted": "2.16 MB",
       "weightTier": "light"
     },
@@ -366,6 +391,7 @@
       "forks": 87,
       "language": "Svelte",
       "description": "Deprecated in favor of https://github.com/sveltejs/vite-devtools-svelte",
+      "size": 1312,
       "sizeFormatted": "1.28 MB",
       "weightTier": "light"
     },
@@ -380,6 +406,7 @@
       "forks": 167,
       "language": "Svelte",
       "description": "cryptgeon is a secure, open source note / file sharing service inspired by PrivNote written in rust & svelte.",
+      "size": 1700,
       "sizeFormatted": "1.66 MB",
       "weightTier": "light"
     },
@@ -394,6 +421,7 @@
       "forks": 112,
       "language": "Svelte",
       "description": "Open CoreUI - A rewritten Open WebUI in Rust, significantly reducing memory and resource usage, requiring no dependency services, no Docker, with both a server version and a Tauri-based desktop client. (formerly Open WebUI Lite)",
+      "size": 16869,
       "sizeFormatted": "16.47 MB",
       "weightTier": "light"
     },
@@ -408,6 +436,7 @@
       "forks": 110,
       "language": "Svelte",
       "description": "UI framework with material components built with Svelte and Tailwind CSS",
+      "size": 2290,
       "sizeFormatted": "2.24 MB",
       "weightTier": "light"
     },
@@ -422,6 +451,7 @@
       "forks": 44,
       "language": "Svelte",
       "description": "Raycast-compatible launcher for Linux",
+      "size": 37595,
       "sizeFormatted": "36.71 MB",
       "weightTier": "medium"
     },
@@ -436,6 +466,7 @@
       "forks": 182,
       "language": "Svelte",
       "description": "OBS-web - the easiest way to control OBS remotely",
+      "size": 4639,
       "sizeFormatted": "4.53 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 68,
       "language": "Svelte",
       "description": "DECK is a powerful and high performant local web development studio, an open source alternative to Docker desktop",
+      "size": 25997,
       "sizeFormatted": "25.39 MB",
       "weightTier": "medium"
     },
@@ -464,6 +496,7 @@
       "forks": 49,
       "language": "Svelte",
       "description": "Recreating Windows 11 with Svelte.",
+      "size": 31818,
       "sizeFormatted": "31.07 MB",
       "weightTier": "medium"
     },
@@ -478,6 +511,7 @@
       "forks": 59,
       "language": "Svelte",
       "description": "Cross platform gRPC client",
+      "size": 3624,
       "sizeFormatted": "3.54 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 113,
       "language": "Svelte",
       "description": "🔥The Web-scale GUI for MongoDB",
+      "size": 1617,
       "sizeFormatted": "1.58 MB",
       "weightTier": "light"
     },
@@ -506,6 +541,7 @@
       "forks": 66,
       "language": "Svelte",
       "description": "SvelteUI Monorepo",
+      "size": 24772,
       "sizeFormatted": "24.19 MB",
       "weightTier": "medium"
     },
@@ -520,6 +556,7 @@
       "forks": 124,
       "language": "Svelte",
       "description": "Simple Tidal frontend. Modified version on tidal.squid.wtf",
+      "size": 648,
       "sizeFormatted": "648 KB",
       "weightTier": "feather"
     },
@@ -534,6 +571,7 @@
       "forks": 46,
       "language": "Svelte",
       "description": "An opinionated toast component for Svelte. A port of @emilkowalski's sonner.",
+      "size": 829,
       "sizeFormatted": "829 KB",
       "weightTier": "feather"
     },
@@ -548,6 +586,7 @@
       "forks": 169,
       "language": "Svelte",
       "description": "Bootstrap 4 & 5 components for Svelte",
+      "size": 31396,
       "sizeFormatted": "30.66 MB",
       "weightTier": "medium"
     },
@@ -562,6 +601,7 @@
       "forks": 81,
       "language": "Svelte",
       "description": "Materialious is a modern material design frontend for YouTube & Invidious, focused on a clean, privacy-friendly YouTube experience. It supports local video fallback when Invidious fails and is available on Web, Desktop, Android, and Android TV.",
+      "size": 147949,
       "sizeFormatted": "144.48 MB",
       "weightTier": "heavy"
     },
@@ -576,6 +616,7 @@
       "forks": 57,
       "language": "Svelte",
       "description": "Svelte Magic UI, Svelte Aceternity UI, Svelte Components build using Tailwind CSS & Framer Motion",
+      "size": 8583,
       "sizeFormatted": "8.38 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 40,
       "language": "Svelte",
       "description": "Find the best Neovim plugins",
+      "size": 3796,
       "sizeFormatted": "3.71 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 89,
       "language": "Svelte",
       "description": "Paper accepted by CIKM 2024. Codes of GongBU, a LLM fine-tuning platform for domain-specific adaptation.",
+      "size": 9682,
       "sizeFormatted": "9.46 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 86,
       "language": "Svelte",
       "description": "Eine Weboberfläche als Alternative zum Java-Client",
+      "size": 20546,
       "sizeFormatted": "20.06 MB",
       "weightTier": "medium"
     },
@@ -632,6 +676,7 @@
       "forks": 72,
       "language": "Svelte",
       "description": "Svelte ❤️ Three",
+      "size": 38568,
       "sizeFormatted": "37.66 MB",
       "weightTier": "medium"
     },
@@ -646,6 +691,7 @@
       "forks": 51,
       "language": "Svelte",
       "description": "📮 Self hosted bookmarking app",
+      "size": 17866,
       "sizeFormatted": "17.45 MB",
       "weightTier": "light"
     },
@@ -660,6 +706,7 @@
       "forks": 229,
       "language": "Svelte",
       "description": "",
+      "size": 14050,
       "sizeFormatted": "13.72 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 63,
       "language": "Svelte",
       "description": "A superfast full-text search application",
+      "size": 32434,
       "sizeFormatted": "31.67 MB",
       "weightTier": "medium"
     },
@@ -688,6 +736,7 @@
       "forks": 105,
       "language": "Svelte",
       "description": "Admin Web Interface for juanfont/headscale",
+      "size": 13210,
       "sizeFormatted": "12.90 MB",
       "weightTier": "light"
     },
@@ -702,6 +751,7 @@
       "forks": 52,
       "language": "Svelte",
       "description": "Collection of Svelte components to build highly interactive applications.",
+      "size": 5296,
       "sizeFormatted": "5.17 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 291,
       "language": "Svelte",
       "description": "Open source repository for Kite, news app by Kagi.",
+      "size": 43877,
       "sizeFormatted": "42.85 MB",
       "weightTier": "medium"
     },
@@ -730,6 +781,7 @@
       "forks": 43,
       "language": "Svelte",
       "description": "🍞🥂 Buttery smooth toast notifications for Svelte",
+      "size": 2205,
       "sizeFormatted": "2.15 MB",
       "weightTier": "light"
     },
@@ -744,6 +796,7 @@
       "forks": 116,
       "language": "Svelte",
       "description": "Online e-book reader that supports Yomichan",
+      "size": 524897,
       "sizeFormatted": "512.59 MB",
       "weightTier": "heavy"
     },
@@ -758,6 +811,7 @@
       "forks": 83,
       "language": "Svelte",
       "description": "Vehicle Tracking Management System",
+      "size": 74307,
       "sizeFormatted": "72.57 MB",
       "weightTier": "medium"
     },
@@ -772,6 +826,7 @@
       "forks": 26,
       "language": "Svelte",
       "description": "Useful svelte stuff to put in your projects",
+      "size": 23656,
       "sizeFormatted": "23.10 MB",
       "weightTier": "medium"
     },
@@ -786,6 +841,7 @@
       "forks": 94,
       "language": "Svelte",
       "description": "Generate LoFi music on the go, offline and locally.",
+      "size": 102976,
       "sizeFormatted": "100.56 MB",
       "weightTier": "heavy"
     },
@@ -800,6 +856,7 @@
       "forks": 112,
       "language": "Svelte",
       "description": "SvelteStorm is an open-source IDE with a built-in Debugging window for viewing and debugging your Svelte project in real-time",
+      "size": 35955,
       "sizeFormatted": "35.11 MB",
       "weightTier": "medium"
     },
@@ -814,6 +871,7 @@
       "forks": 35,
       "language": "Svelte",
       "description": "[DEPRECATED, see readme] A pretty cool UI kit for Svelte",
+      "size": 3832,
       "sizeFormatted": "3.74 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 41,
       "language": "Svelte",
       "description": "A sleek desktop music player and tagger for offline music 🪕. With gapless playback, smart playlists, and a map view! Built with Svelte and Tauri",
+      "size": 79397,
       "sizeFormatted": "77.54 MB",
       "weightTier": "medium"
     },
@@ -842,6 +901,7 @@
       "forks": 68,
       "language": "Svelte",
       "description": "",
+      "size": 569,
       "sizeFormatted": "569 KB",
       "weightTier": "feather"
     },
@@ -856,6 +916,7 @@
       "forks": 35,
       "language": "Svelte",
       "description": "🐙 GitHub & GitLab notifications on your desktop",
+      "size": 10889,
       "sizeFormatted": "10.63 MB",
       "weightTier": "light"
     },
@@ -870,6 +931,7 @@
       "forks": 79,
       "language": "Svelte",
       "description": "💰生财有迹（Wealth Tracker）是一款专注于个人资产分析的应用程序。其核心功能是：全面记录并展示用户的资产状况，帮助用户轻松了解财务现状；运用 AI 能力，结合每种资产的特性和当前环境，提供适宜的财务建议。",
+      "size": 3135,
       "sizeFormatted": "3.06 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 47,
       "language": "Svelte",
       "description": "Simple elegant toast notifications",
+      "size": 1266,
       "sizeFormatted": "1.24 MB",
       "weightTier": "light"
     },
@@ -898,6 +961,7 @@
       "forks": 143,
       "language": "Svelte",
       "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
+      "size": 3035,
       "sizeFormatted": "2.96 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 432,
       "language": "Svelte",
       "description": "Notus Svelte: Free Tailwind CSS UI Kit and Admin",
+      "size": 6566,
       "sizeFormatted": "6.41 MB",
       "weightTier": "light"
     },
@@ -926,6 +991,7 @@
       "forks": 70,
       "language": "Svelte",
       "description": "🌀 What's really in your Discord Data package? ",
+      "size": 14825,
       "sizeFormatted": "14.48 MB",
       "weightTier": "light"
     },
@@ -940,6 +1006,7 @@
       "forks": 39,
       "language": "Svelte",
       "description": "A self-hosted bookmark management tool.",
+      "size": 13427,
       "sizeFormatted": "13.11 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 68,
       "language": "Svelte",
       "description": "🔎 A browser extension to explore npm dependencies on GitHub repos",
+      "size": 6690,
       "sizeFormatted": "6.53 MB",
       "weightTier": "light"
     },
@@ -968,6 +1036,7 @@
       "forks": 57,
       "language": "Svelte",
       "description": "Create seamless patterns in SVG to use as website backgrounds, header images, stationery design and package design",
+      "size": 43508,
       "sizeFormatted": "42.49 MB",
       "weightTier": "medium"
     },
@@ -982,6 +1051,7 @@
       "forks": 191,
       "language": "Svelte",
       "description": "ClassQuiz is a quiz-application like Kahoot!, but open-source.",
+      "size": 10022,
       "sizeFormatted": "9.79 MB",
       "weightTier": "light"
     },
@@ -996,6 +1066,7 @@
       "forks": 31,
       "language": "Svelte",
       "description": "Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device.",
+      "size": 968993,
       "sizeFormatted": "946.28 MB",
       "weightTier": "heavy"
     },
@@ -1010,6 +1081,7 @@
       "forks": 57,
       "language": "Svelte",
       "description": "Nortix Mail - disposable email server with an easy setup",
+      "size": 599,
       "sizeFormatted": "599 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 12,
       "language": "Svelte",
       "description": "A place where you can find all the libraries that suit your Zig lang needs. ⭐️ Please star to support this work!",
+      "size": 18170,
       "sizeFormatted": "17.74 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 33,
       "language": "Svelte",
       "description": "This repository shows how Svelte and SvelteKit work together with TypeScript.",
+      "size": 390,
       "sizeFormatted": "390 KB",
       "weightTier": "feather"
     },
@@ -1052,6 +1126,7 @@
       "forks": 91,
       "language": "Svelte",
       "description": "An opinionated blog starter for SvelteKit + Tailwind + Netlify. Refreshed for SvelteKit 1.0!",
+      "size": 1664,
       "sizeFormatted": "1.63 MB",
       "weightTier": "light"
     },
@@ -1066,6 +1141,7 @@
       "forks": 29,
       "language": "Svelte",
       "description": "🔮 🔈 Visual Sorting (aka \"The Sound Of Sorting\") is a tool that provides a visualization of sorting algorithms, accompanied by an auditory experience. ",
+      "size": 485,
       "sizeFormatted": "485 KB",
       "weightTier": "feather"
     },
@@ -1080,6 +1156,7 @@
       "forks": 81,
       "language": "Svelte",
       "description": "Tinyflow is a lightweight AI agent solution. ",
+      "size": 78911,
       "sizeFormatted": "77.06 MB",
       "weightTier": "medium"
     },
@@ -1094,6 +1171,7 @@
       "forks": 79,
       "language": "Svelte",
       "description": "",
+      "size": 266,
       "sizeFormatted": "266 KB",
       "weightTier": "feather"
     },
@@ -1108,6 +1186,7 @@
       "forks": 31,
       "language": "Svelte",
       "description": "Fully controllable and best rich text editor for Svelte Developers",
+      "size": 2373,
       "sizeFormatted": "2.32 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 74,
       "language": "Svelte",
       "description": "An image/video/workflow browser and manager for ComfyUI.",
+      "size": 849,
       "sizeFormatted": "849 KB",
       "weightTier": "feather"
     },
@@ -1136,6 +1216,7 @@
       "forks": 40,
       "language": "Svelte",
       "description": "Visualize and share your Github profile in seconds!",
+      "size": 6611,
       "sizeFormatted": "6.46 MB",
       "weightTier": "light"
     },
@@ -1150,6 +1231,7 @@
       "forks": 341,
       "language": "Svelte",
       "description": "D1 Manager is a web UI and API for Cloudflare D1, a serverless SQL database. It provides a web interface for managing databases, tables, and records, as well as an AI assistant to help you write query in natural language.",
+      "size": 6385,
       "sizeFormatted": "6.24 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 24,
       "language": "Svelte",
       "description": "A faithful implementation of Microsoft's Fluent Design System in Svelte.",
+      "size": 2761,
       "sizeFormatted": "2.70 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 33,
       "language": "Svelte",
       "description": "📚  A tiny but mighty list virtualization library for Svelte, with zero dependencies 💪 Supports variable heights/widths, sticky items, scrolling to index, and more!",
+      "size": 735,
       "sizeFormatted": "735 KB",
       "weightTier": "feather"
     },
@@ -1192,6 +1276,7 @@
       "forks": 70,
       "language": "Svelte",
       "description": "🌸 Sweet, Powerful, IndieWeb-Compatible SvelteKit Blog Starter. [Polaris]",
+      "size": 1834,
       "sizeFormatted": "1.79 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 30,
       "language": "Svelte",
       "description": "Create and render complex ffmpeg filtergraphs in the browser.",
+      "size": 12243,
       "sizeFormatted": "11.96 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 103,
       "language": "Svelte",
       "description": "Sveltekit starter project created with sveltekit, typescript, tailwindcss, postcss, husky, and storybook. The project has the structure set up for the scaleable web application.",
+      "size": 219322,
       "sizeFormatted": "214.18 MB",
       "weightTier": "heavy"
     },
@@ -1234,6 +1321,7 @@
       "forks": 420,
       "language": "Svelte",
       "description": "Issue-Crawler for GitHub based on Sveltekit",
+      "size": 2761,
       "sizeFormatted": "2.70 MB",
       "weightTier": "light"
     },
@@ -1248,6 +1336,7 @@
       "forks": 44,
       "language": "Svelte",
       "description": "a magical LLM desktop client that makes it easy for *anyone* to use LLMs and MCP",
+      "size": 58589,
       "sizeFormatted": "57.22 MB",
       "weightTier": "medium"
     },
@@ -1262,6 +1351,7 @@
       "forks": 114,
       "language": "Svelte",
       "description": ":calendar: Interactive JavaScript Gantt chart/resource booking component",
+      "size": 3818,
       "sizeFormatted": "3.73 MB",
       "weightTier": "light"
     },
@@ -1276,6 +1366,7 @@
       "forks": 61,
       "language": "Svelte",
       "description": "LiveTL, HyperChat, and YtcFilter — We make free and open source extensions, used and loved by thousands of users around the world.",
+      "size": 70940,
       "sizeFormatted": "69.28 MB",
       "weightTier": "medium"
     },
@@ -1290,6 +1381,7 @@
       "forks": 69,
       "language": "Svelte",
       "description": "Interface and reference implementation of SHARP (Self-Hosted Address Routing Protocol) — a decentralized email system that uses the # symbol for addressing (e.g., user#domain.com). https://twoblade.com",
+      "size": 8543,
       "sizeFormatted": "8.34 MB",
       "weightTier": "light"
     },
@@ -1304,6 +1396,7 @@
       "forks": 84,
       "language": "Svelte",
       "description": "A Material UI Design Component library for Svelte heavily inspired by vuetify.",
+      "size": 5365,
       "sizeFormatted": "5.24 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 34,
       "language": "Svelte",
       "description": "Turn key shadcn-svelte components to help finish your app.",
+      "size": 2709,
       "sizeFormatted": "2.65 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 53,
       "language": "Svelte",
       "description": "A realtime collaborative IDE with code execution, intellisense, mobile support, and built-in USACO submissions.",
+      "size": 7792,
       "sizeFormatted": "7.61 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 46,
       "language": "Svelte",
       "description": "Desktop client for Radicle.",
+      "size": 29895,
       "sizeFormatted": "29.19 MB",
       "weightTier": "medium"
     },
@@ -1360,6 +1456,7 @@
       "forks": 57,
       "language": "Svelte",
       "description": "ChatPilot: Chat Agent Web UI，实现Chat对话前端，支持Google搜索、文件网址对话（RAG）、代码解释器功能，复现了Kimi Chat(文件，拖进来；网址，发出来)。",
+      "size": 10529,
       "sizeFormatted": "10.28 MB",
       "weightTier": "light"
     },
@@ -1374,6 +1471,7 @@
       "forks": 45,
       "language": "Svelte",
       "description": "Rich text editor for Svelte based on lexical",
+      "size": 10227,
       "sizeFormatted": "9.99 MB",
       "weightTier": "light"
     },
@@ -1388,6 +1486,7 @@
       "forks": 104,
       "language": "Svelte",
       "description": "Tidal music integration for Subsonic/Jellyfin/Plexamp.",
+      "size": 473,
       "sizeFormatted": "473 KB",
       "weightTier": "feather"
     },
@@ -1402,6 +1501,7 @@
       "forks": 76,
       "language": "Svelte",
       "description": "A free program designed to help the non-verbal.",
+      "size": 63292,
       "sizeFormatted": "61.81 MB",
       "weightTier": "medium"
     }

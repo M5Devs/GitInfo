@@ -3,7 +3,7 @@
   "label": "CoffeeScript",
   "title": "Top 100 CoffeeScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CoffeeScript.md",
-  "lastUpdated": "2026-12-02T23:22:39.575Z",
+  "lastUpdated": "2026-12-02T23:42:57.442Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 22602,
       "forks": 3654,
       "language": "CoffeeScript",
-      "description": "No longer maintained, see pinned issues"
+      "description": "No longer maintained, see pinned issues",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 18955,
       "forks": 910,
       "language": "CoffeeScript",
-      "description": "The motion graphics toolbelt for the web"
+      "description": "The motion graphics toolbelt for the web",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 16595,
       "forks": 1973,
       "language": "CoffeeScript",
-      "description": "Unfancy JavaScript"
+      "description": "Unfancy JavaScript",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 16097,
       "forks": 1004,
       "language": "CoffeeScript",
-      "description": "Low-Budget Password Strength Estimation"
+      "description": "Low-Budget Password Strength Estimation",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 7531,
       "forks": 398,
       "language": "CoffeeScript",
-      "description": "Javascript library to create physics-based animations"
+      "description": "Javascript library to create physics-based animations",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 6861,
       "forks": 1187,
       "language": "CoffeeScript",
-      "description": "Pretty time-series line graphs"
+      "description": "Pretty time-series line graphs",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 5231,
       "forks": 648,
       "language": "CoffeeScript",
-      "description": "Add Github like mentions autocomplete to your application."
+      "description": "Add Github like mentions autocomplete to your application.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 4955,
       "forks": 605,
       "language": "CoffeeScript",
-      "description": "XML to JavaScript object converter."
+      "description": "XML to JavaScript object converter.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 4739,
       "forks": 471,
       "language": "CoffeeScript",
-      "description": "An API Blueprint renderer with theme support that outputs static HTML"
+      "description": "An API Blueprint renderer with theme support that outputs static HTML",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 4577,
       "forks": 227,
       "language": "CoffeeScript",
-      "description": "Extract prominent colors from an image. JS port of Android's Palette."
+      "description": "Extract prominent colors from an image. JS port of Android's Palette.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 4433,
       "forks": 1074,
       "language": "CoffeeScript",
-      "description": "Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop."
+      "description": "Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 4394,
       "forks": 908,
       "language": "CoffeeScript",
-      "description": "Quick and easy product tours with Twitter Bootstrap Popovers"
+      "description": "Quick and easy product tours with Twitter Bootstrap Popovers",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 3742,
       "forks": 301,
       "language": "CoffeeScript",
-      "description": "Desktop chat client for Google Hangouts"
+      "description": "Desktop chat client for Google Hangouts",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 3727,
       "forks": 196,
       "language": "CoffeeScript",
-      "description": "An activity diagram to describe the resolution of HTTP response status codes, given various headers."
+      "description": "An activity diagram to describe the resolution of HTTP response status codes, given various headers.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 3554,
       "forks": 458,
       "language": "CoffeeScript",
-      "description": "a UI builder for React web apps"
+      "description": "a UI builder for React web apps",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 3554,
       "forks": 410,
       "language": "CoffeeScript",
-      "description": "Atom package - Activate POWER MODE to write your code in style."
+      "description": "Atom package - Activate POWER MODE to write your code in style.",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 3524,
       "forks": 1793,
       "language": "CoffeeScript",
-      "description": "DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in via hubot-scripts.json"
+      "description": "DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in via hubot-scripts.json",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 3515,
       "forks": 416,
       "language": "CoffeeScript",
-      "description": "Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5."
+      "description": "Classic version of Turbolinks. Now deprecated in favor of Turbolinks 5.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 3504,
       "forks": 656,
       "language": "CoffeeScript",
-      "description": "[DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers."
+      "description": "[DEPRECATED] A general purpose library for building credit card forms, validating inputs and formatting numbers.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 3483,
       "forks": 241,
       "language": "CoffeeScript",
-      "description": "Combine internet connections, increase your download speed"
+      "description": "Combine internet connections, increase your download speed",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 3473,
       "forks": 321,
       "language": "CoffeeScript",
-      "description": "A flexible static site generator"
+      "description": "A flexible static site generator",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 3398,
       "forks": 246,
       "language": "CoffeeScript",
-      "description": "Zero-configuration Rack server for Mac OS X"
+      "description": "Zero-configuration Rack server for Mac OS X",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 3147,
       "forks": 307,
       "language": "CoffeeScript",
-      "description": "A keyboard input capturing utility in which any key can be a modifier key."
+      "description": "A keyboard input capturing utility in which any key can be a modifier key.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 3044,
       "forks": 235,
       "language": "CoffeeScript",
-      "description": "Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials, skeletons, file watching, querying, and an amazing plugin system. DocPad will streamline your web development process allowing you to craft powerful static sites quicker than ever before."
+      "description": "Empower your website frontends with layouts, meta-data, pre-processors (markdown, jade, coffeescript, etc.), partials, skeletons, file watching, querying, and an amazing plugin system. DocPad will streamline your web development process allowing you to craft powerful static sites quicker than ever before.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 2901,
       "forks": 311,
       "language": "CoffeeScript",
-      "description": "A web terminal based on websocket and tornado"
+      "description": "A web terminal based on websocket and tornado",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 2869,
       "forks": 494,
       "language": "CoffeeScript",
-      "description": "A jQuery plugin for creating smart sticky elements"
+      "description": "A jQuery plugin for creating smart sticky elements",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 2848,
       "forks": 99,
       "language": "CoffeeScript",
-      "description": "GSS engine"
+      "description": "GSS engine",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 2822,
       "forks": 220,
       "language": "CoffeeScript",
-      "description": "HTML5 application architecture using Backbone.js"
+      "description": "HTML5 application architecture using Backbone.js",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 2690,
       "forks": 773,
       "language": "CoffeeScript",
-      "description": "Open source version of jianliao.com"
+      "description": "Open source version of jianliao.com",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 2506,
       "forks": 228,
       "language": "CoffeeScript",
-      "description": "Web-based music player for the cloud :cloud: :notes: Play music from YouTube, Dropbox, etc."
+      "description": "Web-based music player for the cloud :cloud: :notes: Play music from YouTube, Dropbox, etc.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 2503,
       "forks": 1050,
       "language": "CoffeeScript",
-      "description": "AngularJS directives for the Google Maps Javascript API"
+      "description": "AngularJS directives for the Google Maps Javascript API",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 2434,
       "forks": 303,
       "language": "CoffeeScript",
-      "description": "Simple rich text editor (contentEditable) for jQuery UI"
+      "description": "Simple rich text editor (contentEditable) for jQuery UI",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 2410,
       "forks": 197,
       "language": "CoffeeScript",
-      "description": "🪭 Fold up DOM elements like paper"
+      "description": "🪭 Fold up DOM elements like paper",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 2373,
       "forks": 147,
       "language": "CoffeeScript",
-      "description": "a node internal (in-memory) caching module"
+      "description": "a node internal (in-memory) caching module",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 2315,
       "forks": 633,
       "language": "CoffeeScript",
-      "description": "Slack Developer Kit for Hubot"
+      "description": "Slack Developer Kit for Hubot",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 2079,
       "forks": 195,
       "language": "CoffeeScript",
-      "description": "Compile JavaScript to CoffeeScript"
+      "description": "Compile JavaScript to CoffeeScript",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 2045,
       "forks": 230,
       "language": "CoffeeScript",
-      "description": "Micro #JavaScript Library for Mobile Devices"
+      "description": "Micro #JavaScript Library for Mobile Devices",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 1992,
       "forks": 1120,
       "language": "CoffeeScript",
-      "description": "Shadowsocks GUI client"
+      "description": "Shadowsocks GUI client",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 1880,
       "forks": 413,
       "language": "CoffeeScript",
-      "description": ":lock: an http proxy to route images through SSL"
+      "description": ":lock: an http proxy to route images through SSL",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 1821,
       "forks": 110,
       "language": "CoffeeScript",
-      "description": ":sweat: rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and extensibility"
+      "description": ":sweat: rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and extensibility",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 1774,
       "forks": 224,
       "language": "CoffeeScript",
-      "description": "Token based authentication module for angular.js."
+      "description": "Token based authentication module for angular.js.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 1729,
       "forks": 169,
       "language": "CoffeeScript",
-      "description": "A blockchain-based DNS + HTTP server that fixes HTTPS security, and more!"
+      "description": "A blockchain-based DNS + HTTP server that fixes HTTPS security, and more!",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 1716,
       "forks": 94,
       "language": "CoffeeScript",
-      "description": "Collect performance data from the client"
+      "description": "Collect performance data from the client",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 1704,
       "forks": 248,
       "language": "CoffeeScript",
-      "description": "Next generation vim support for atom"
+      "description": "Next generation vim support for atom",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 1693,
       "forks": 68,
       "language": "CoffeeScript",
-      "description": "Embedded CoffeeScript templates"
+      "description": "Embedded CoffeeScript templates",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 1677,
       "forks": 343,
       "language": "CoffeeScript",
-      "description": "SlidesJS is obsolete and no longer maintained."
+      "description": "SlidesJS is obsolete and no longer maintained.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 1649,
       "forks": 296,
       "language": "CoffeeScript",
-      "description": "A dynamic grid system with drag and drop functionality."
+      "description": "A dynamic grid system with drag and drop functionality.",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 1643,
       "forks": 50,
       "language": "CoffeeScript",
-      "description": "Caniuse command line tool"
+      "description": "Caniuse command line tool",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 1576,
       "forks": 148,
       "language": "CoffeeScript",
-      "description": "A simple library to show your users a beautiful splash page while your application loads."
+      "description": "A simple library to show your users a beautiful splash page while your application loads.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 1538,
       "forks": 109,
       "language": "CoffeeScript",
-      "description": "A web platform for constructing dashboards."
+      "description": "A web platform for constructing dashboards.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 1526,
       "forks": 51,
       "language": "CoffeeScript",
-      "description": "See node.js errors with less clutter"
+      "description": "See node.js errors with less clutter",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 1500,
       "forks": 434,
       "language": "CoffeeScript",
-      "description": ":mega: Help Wanted - Looking for Maintainer: https://github.com/Glavin001/atom-beautify/issues/2572 | :lipstick: Universal beautification package for Atom editor (:warning: Currently migrating to https://github.com/Unibeautify/ and have very limited bandwidth for Atom-Beautify Issues. Thank you for your patience and understanding :heart: )"
+      "description": ":mega: Help Wanted - Looking for Maintainer: https://github.com/Glavin001/atom-beautify/issues/2572 | :lipstick: Universal beautification package for Atom editor (:warning: Currently migrating to https://github.com/Unibeautify/ and have very limited bandwidth for Atom-Beautify Issues. Thank you for your patience and understanding :heart: )",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 1495,
       "forks": 220,
       "language": "CoffeeScript",
-      "description": "UNMAINTAINED Open source JavaScript renderer for Kartograph SVG maps"
+      "description": "UNMAINTAINED Open source JavaScript renderer for Kartograph SVG maps",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 1444,
       "forks": 123,
       "language": "CoffeeScript",
-      "description": "a toolkit for rapid advanced front-end development"
+      "description": "a toolkit for rapid advanced front-end development",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 1439,
       "forks": 381,
       "language": "CoffeeScript",
-      "description": "基于WebQQ协议的QQ机器人。命令行工具，Hubot支持！"
+      "description": "基于WebQQ协议的QQ机器人。命令行工具，Hubot支持！",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 1424,
       "forks": 172,
       "language": "CoffeeScript",
-      "description": "Vim keyboard shortcuts for Firefox"
+      "description": "Vim keyboard shortcuts for Firefox",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 1405,
       "forks": 40,
       "language": "CoffeeScript",
-      "description": "Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Zsh and Fish)"
+      "description": "Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Zsh and Fish)",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 1387,
       "forks": 107,
       "language": "CoffeeScript",
-      "description": "vim-mode improved"
+      "description": "vim-mode improved",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 1360,
       "forks": 80,
       "language": "CoffeeScript",
-      "description": "A cheatsheet for gulp.js"
+      "description": "A cheatsheet for gulp.js",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 1347,
       "forks": 226,
       "language": "CoffeeScript",
-      "description": "https://repl.it/feedback Online REPL for 15+ languages."
+      "description": "https://repl.it/feedback Online REPL for 15+ languages.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 1339,
       "forks": 55,
       "language": "CoffeeScript",
-      "description": "CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects."
+      "description": "CoffeeScript-Object-Notation. Same as JSON but for CoffeeScript objects.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 1321,
       "forks": 134,
       "language": "CoffeeScript",
-      "description": "Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化"
+      "description": "Atom 的简体中文汉化扩展,目前最全的汉化包。包含菜单汉化、右键菜单汉化以及设置汉化",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 1306,
       "forks": 432,
       "language": "CoffeeScript",
-      "description": "community-driven taco repo. stars stars stars."
+      "description": "community-driven taco repo. stars stars stars.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 1273,
       "forks": 143,
       "language": "CoffeeScript",
-      "description": "JavaScript audio decoding framework"
+      "description": "JavaScript audio decoding framework",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 1265,
       "forks": 290,
       "language": "CoffeeScript",
-      "description": "Atom Package Manager"
+      "description": "Atom Package Manager",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 1246,
       "forks": 81,
       "language": "CoffeeScript",
-      "description": "Markup as CoffeeScript."
+      "description": "Markup as CoffeeScript.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 1241,
       "forks": 710,
       "language": "CoffeeScript",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 1235,
       "forks": 100,
       "language": "CoffeeScript",
-      "description": "Web-based vector graphics editor"
+      "description": "Web-based vector graphics editor",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 1217,
       "forks": 94,
       "language": "CoffeeScript",
-      "description": "Simple, flexible tours for your app"
+      "description": "Simple, flexible tours for your app",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 1213,
       "forks": 168,
       "language": "CoffeeScript",
-      "description": "Lint your CoffeeScript."
+      "description": "Lint your CoffeeScript.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 1204,
       "forks": 135,
       "language": "CoffeeScript",
-      "description": "Structural diff for JSON files"
+      "description": "Structural diff for JSON files",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 1200,
       "forks": 722,
       "language": "CoffeeScript",
-      "description": ":flower_playing_cards: Readme Badges – Gotta catch 'em all"
+      "description": ":flower_playing_cards: Readme Badges – Gotta catch 'em all",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 1183,
       "forks": 232,
       "language": "CoffeeScript",
-      "description": "github api v3 in nodejs"
+      "description": "github api v3 in nodejs",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 1169,
       "forks": 160,
       "language": "CoffeeScript",
-      "description": "Adds various features to anonymous imageboards."
+      "description": "Adds various features to anonymous imageboards.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 1166,
       "forks": 78,
       "language": "CoffeeScript",
-      "description": "Lineman helps you build fat-client JavaScript apps. It produces happiness by building assets, mocking servers, running specs on every file change"
+      "description": "Lineman helps you build fat-client JavaScript apps. It produces happiness by building assets, mocking servers, running specs on every file change",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 1153,
       "forks": 216,
       "language": "CoffeeScript",
-      "description": "Blazing fast multi-protocol mobile and web push notification service"
+      "description": "Blazing fast multi-protocol mobile and web push notification service",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 1112,
       "forks": 314,
       "language": "CoffeeScript",
-      "description": "A canvas in your browser. Literally."
+      "description": "A canvas in your browser. Literally.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 1105,
       "forks": 37,
       "language": "CoffeeScript",
-      "description": "Atom package that allows you to travel back in commit history"
+      "description": "Atom package that allows you to travel back in commit history",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 1099,
       "forks": 209,
       "language": "CoffeeScript",
-      "description": "An AngularJS directive for Masonry."
+      "description": "An AngularJS directive for Masonry.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 1097,
       "forks": 279,
       "language": "CoffeeScript",
-      "description": "RTSP/RTMP/HTTP hybrid server"
+      "description": "RTSP/RTMP/HTTP hybrid server",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 1074,
       "forks": 35,
       "language": "CoffeeScript",
-      "description": "A dashboard that displays in the terminal"
+      "description": "A dashboard that displays in the terminal",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 1062,
       "forks": 88,
       "language": "CoffeeScript",
-      "description": "slugifies even utf-8 chars!"
+      "description": "slugifies even utf-8 chars!",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1054,
       "forks": 62,
       "language": "CoffeeScript",
-      "description": "A hybrid graphics editor and programming environment for creating interactive diagrams."
+      "description": "A hybrid graphics editor and programming environment for creating interactive diagrams.",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1047,
       "forks": 83,
       "language": "CoffeeScript",
-      "description": "A simple, lightweight physics engine written in CoffeeScript"
+      "description": "A simple, lightweight physics engine written in CoffeeScript",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1045,
       "forks": 145,
       "language": "CoffeeScript",
-      "description": "[DEPRECATED] Manage content better."
+      "description": "[DEPRECATED] Manage content better.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1038,
       "forks": 80,
       "language": "CoffeeScript",
-      "description": "Stitch your CommonJS modules together for the browser"
+      "description": "Stitch your CommonJS modules together for the browser",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 996,
       "forks": 62,
       "language": "CoffeeScript",
-      "description": "💀 Deprecated ⚠️ jQuery plugin for drop-in fix binded events problem caused by Turbolinks"
+      "description": "💀 Deprecated ⚠️ jQuery plugin for drop-in fix binded events problem caused by Turbolinks",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 971,
       "forks": 80,
       "language": "CoffeeScript",
-      "description": "simple tool to count SLOC (source lines of code)"
+      "description": "simple tool to count SLOC (source lines of code)",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 966,
       "forks": 85,
       "language": "CoffeeScript",
-      "description": "⛔️ currently unmaintained ⛔️"
+      "description": "⛔️ currently unmaintained ⛔️",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 943,
       "forks": 77,
       "language": "CoffeeScript",
-      "description": "Node development for the lazy."
+      "description": "Node development for the lazy.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 930,
       "forks": 222,
       "language": "CoffeeScript",
-      "description": "An open source web audio player from Baidu Music, support HTML5 and Flash engine on different platforms(百度音乐播放内核)"
+      "description": "An open source web audio player from Baidu Music, support HTML5 and Flash engine on different platforms(百度音乐播放内核)",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 929,
       "forks": 106,
       "language": "CoffeeScript",
-      "description": "An XML builder for node.js"
+      "description": "An XML builder for node.js",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 920,
       "forks": 133,
       "language": "CoffeeScript",
-      "description": "[RETIRED] Neo4j graph database driver (REST API client) for Node.js"
+      "description": "[RETIRED] Neo4j graph database driver (REST API client) for Node.js",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 917,
       "forks": 143,
       "language": "CoffeeScript",
-      "description": "A high performance WebGL/JS heatmap display library"
+      "description": "A high performance WebGL/JS heatmap display library",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 909,
       "forks": 63,
       "language": "CoffeeScript",
-      "description": "An experimental library on point, form, and space."
+      "description": "An experimental library on point, form, and space.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 880,
       "forks": 141,
       "language": "CoffeeScript",
-      "description": "Standalone JavaScript YAML 1.2 Parser & Encoder. Works under node.js and all major browsers. Also brings command line YAML/JSON conversion tools."
+      "description": "Standalone JavaScript YAML 1.2 Parser & Encoder. Works under node.js and all major browsers. Also brings command line YAML/JSON conversion tools.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 878,
       "forks": 262,
       "language": "CoffeeScript",
-      "description": "A pure Node.js client for the Android Debug Bridge."
+      "description": "A pure Node.js client for the Android Debug Bridge.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 850,
       "forks": 46,
       "language": "CoffeeScript",
-      "description": "Realtime HTML5 Framework"
+      "description": "Realtime HTML5 Framework",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 846,
       "forks": 253,
       "language": "CoffeeScript",
-      "description": "Gridly is a jQuery plugin to enable dragging and dropping as well as resizing on a grid."
+      "description": "Gridly is a jQuery plugin to enable dragging and dropping as well as resizing on a grid.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 837,
       "forks": 172,
       "language": "CoffeeScript",
-      "description": "Endless/infinite scrolling/pagination."
+      "description": "Endless/infinite scrolling/pagination.",
+      "size": 0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "label": "Elixir",
   "title": "Top 100 Elixir Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Elixir.md",
-  "lastUpdated": "2026-12-02T23:22:38.991Z",
+  "lastUpdated": "2026-12-02T23:42:57.327Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 33511,
       "forks": 4113,
       "language": "Elixir",
-      "description": "Reference implementation of Anoma"
+      "description": "Reference implementation of Anoma",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 29983,
       "forks": 1954,
       "language": "Elixir",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud."
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 28250,
       "forks": 2912,
       "language": "Elixir",
-      "description": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents."
+      "description": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 26816,
       "forks": 3633,
       "language": "Elixir",
-      "description": "Simple from zero to scale"
+      "description": "Simple from zero to scale",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 23285,
       "forks": 3150,
       "language": "Elixir",
-      "description": "Peace of mind from prototype to production"
+      "description": "Peace of mind from prototype to production",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 13163,
       "forks": 1192,
       "language": "Elixir",
-      "description": "A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:"
+      "description": "A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 9346,
       "forks": 1053,
       "language": "Elixir",
-      "description": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]"
+      "description": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 9206,
       "forks": 468,
       "language": "Elixir",
-      "description": "Blazing-fast remote access"
+      "description": "Blazing-fast remote access",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 7698,
       "forks": 494,
       "language": "Elixir",
-      "description": "Broadcast, Presence, and Postgres Changes via WebSockets"
+      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 6841,
       "forks": 1083,
       "language": "Elixir",
-      "description": "Rich, real-time user experiences with server-rendered HTML"
+      "description": "Rich, real-time user experiences with server-rendered HTML",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 6509,
       "forks": 1487,
       "language": "Elixir",
-      "description": "A toolkit for data mapping and language integrated query."
+      "description": "A toolkit for data mapping and language integrated query.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 6119,
       "forks": 579,
       "language": "Elixir",
-      "description": "Open-source live customer chat"
+      "description": "Open-source live customer chat",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 5980,
       "forks": 538,
       "language": "Elixir",
-      "description": "Automate code & data workflows with interactive Elixir notebooks"
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 5871,
       "forks": 782,
       "language": "Elixir",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI."
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 5483,
       "forks": 183,
       "language": "Elixir",
-      "description": "Your next YouTube media manager"
+      "description": "Your next YouTube media manager",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 5236,
       "forks": 461,
       "language": "Elixir",
-      "description": "A static code analysis tool for the Elixir language with a focus on code consistency and teaching."
+      "description": "A static code analysis tool for the Elixir language with a focus on code consistency and teaching.",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 4783,
       "forks": 3238,
       "language": "Elixir",
-      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains."
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 4425,
       "forks": 300,
       "language": "Elixir",
-      "description": "A community driven style guide for Elixir"
+      "description": "A community driven style guide for Elixir",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 4403,
       "forks": 565,
       "language": "Elixir",
-      "description": "The GraphQL toolkit for Elixir"
+      "description": "The GraphQL toolkit for Elixir",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 4003,
       "forks": 381,
       "language": "Elixir",
-      "description": "💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL"
+      "description": "💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 3674,
       "forks": 1076,
       "language": "Elixir",
-      "description": "The content behind Elixir School, the premier destination for people seeking to learn and master the Elixir programming language."
+      "description": "The content behind Elixir School, the premier destination for people seeking to learn and master the Elixir programming language.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 3515,
       "forks": 387,
       "language": "Elixir",
-      "description": "Elixir Authentication"
+      "description": "Elixir Authentication",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 3111,
       "forks": 187,
       "language": "Elixir",
-      "description": "Web application that indexes all popular torrent sites, and saves it to the local database."
+      "description": "Web application that indexes all popular torrent sites, and saves it to the local database.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 3067,
       "forks": 420,
       "language": "Elixir",
-      "description": "A walk through the Elixir language in 30 exercises."
+      "description": "A walk through the Elixir language in 30 exercises.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 3018,
       "forks": 620,
       "language": "Elixir",
-      "description": "Compose web applications with functions"
+      "description": "Compose web applications with functions",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 2955,
       "forks": 397,
       "language": "Elixir",
-      "description": "Simplify deployments in Elixir with OTP releases!"
+      "description": "Simplify deployments in Elixir with OTP releases!",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 2921,
       "forks": 237,
       "language": "Elixir",
-      "description": "Multi-dimensional arrays (tensors) and numerical definitions for Elixir"
+      "description": "Multi-dimensional arrays (tensors) and numerical definitions for Elixir",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 2776,
       "forks": 247,
       "language": "Elixir",
-      "description": "Changelog makes world-class developer pods. This is our open source platform."
+      "description": "Changelog makes world-class developer pods. This is our open source platform.",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 2696,
       "forks": 180,
       "language": "Elixir",
-      "description": "Concurrent and multi-stage data ingestion and data processing with Elixir"
+      "description": "Concurrent and multi-stage data ingestion and data processing with Elixir",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 2576,
       "forks": 475,
       "language": "Elixir",
-      "description": "A declarative, extensible framework for building Elixir applications."
+      "description": "A declarative, extensible framework for building Elixir applications.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 2515,
       "forks": 223,
       "language": "Elixir",
-      "description": "Craft and deploy bulletproof embedded software in Elixir"
+      "description": "Craft and deploy bulletproof embedded software in Elixir",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 2509,
       "forks": 295,
       "language": "Elixir",
-      "description": "Platform for hosting and sharing terminal session recordings"
+      "description": "Platform for hosting and sharing terminal session recordings",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 2417,
       "forks": 156,
       "language": "Elixir",
-      "description": ":watch: Cron-like job scheduler for Elixir"
+      "description": ":watch: Cron-like job scheduler for Elixir",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 2400,
       "forks": 613,
       "language": "Elixir",
-      "description": "Elixir learning exercises"
+      "description": "Elixir learning exercises",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 2294,
       "forks": 131,
       "language": "Elixir",
-      "description": "A cloud-native, multi-tenant Postgres connection pooler."
+      "description": "A cloud-native, multi-tenant Postgres connection pooler.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 2285,
       "forks": 350,
       "language": "Elixir",
-      "description": "Yet Another HTTP client for Elixir powered by hackney"
+      "description": "Yet Another HTTP client for Elixir powered by hackney",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 2273,
       "forks": 192,
       "language": "Elixir",
-      "description": "Open Source Newsletter Tool."
+      "description": "Open Source Newsletter Tool.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 2237,
       "forks": 154,
       "language": "Elixir",
-      "description": "Postgres change data capture to streams, queues, and search indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more"
+      "description": "Postgres change data capture to streams, queues, and search indexes like Kafka, SQS, Elasticsearch, HTTP endpoints, and more",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 2174,
       "forks": 207,
       "language": "Elixir",
-      "description": "Realtime dashboard with metrics, request logging, plus storage, OS and VM insights"
+      "description": "Realtime dashboard with metrics, request logging, plus storage, OS and VM insights",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 2162,
       "forks": 201,
       "language": "Elixir",
-      "description": "Automatic cluster formation/healing for Elixir applications"
+      "description": "Automatic cluster formation/healing for Elixir applications",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 2149,
       "forks": 173,
       "language": "Elixir",
-      "description": "Floki is a simple HTML parser that enables search for nodes using CSS selectors."
+      "description": "Floki is a simple HTML parser that enables search for nodes using CSS selectors.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 2133,
       "forks": 144,
       "language": "Elixir",
-      "description": "A server-side rendering component library for Phoenix"
+      "description": "A server-side rendering component library for Phoenix",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 2076,
       "forks": 383,
       "language": "Elixir",
-      "description": "The flexible HTTP client library for Elixir, with support for middleware and multiple adapters."
+      "description": "The flexible HTTP client library for Elixir, with support for middleware and multiple adapters.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 2071,
       "forks": 124,
       "language": "Elixir",
-      "description": "Official Elixir Language Server Protocol implementation"
+      "description": "Official Elixir Language Server Protocol implementation",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 2064,
       "forks": 141,
       "language": "Elixir",
-      "description": "Create test data for Elixir applications"
+      "description": "Create test data for Elixir applications",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 2061,
       "forks": 139,
       "language": "Elixir",
-      "description": "Core Scenic library"
+      "description": "Core Scenic library",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 2034,
       "forks": 258,
       "language": "Elixir",
-      "description": "Use Commanded to build Elixir CQRS/ES applications"
+      "description": "Use Commanded to build Elixir CQRS/ES applications",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 2029,
       "forks": 216,
       "language": "Elixir",
-      "description": "An incredibly fast, pure Elixir JSON library"
+      "description": "An incredibly fast, pure Elixir JSON library",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 1961,
       "forks": 341,
       "language": "Elixir",
-      "description": "Testable, composable, and adapter based Elixir email library for devs that love piping."
+      "description": "Testable, composable, and adapter based Elixir email library for devs that love piping.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 1939,
       "forks": 144,
       "language": "Elixir",
-      "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications"
+      "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 1931,
       "forks": 123,
       "language": "Elixir",
-      "description": "🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows."
+      "description": "🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 1859,
       "forks": 76,
       "language": "Elixir",
-      "description": "Fast batch message passing between nodes for Erlang/Elixir."
+      "description": "Fast batch message passing between nodes for Erlang/Elixir.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 1816,
       "forks": 65,
       "language": "Elixir",
-      "description": "Building Local-First apps for Windows, MacOS, Linux, iOS and Android using Phoenix LiveView & Elixir!"
+      "description": "Building Local-First apps for Windows, MacOS, Linux, iOS and Android using Phoenix LiveView & Elixir!",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 1805,
       "forks": 408,
       "language": "Elixir",
-      "description": "A complete date/time library for Elixir projects."
+      "description": "A complete date/time library for Elixir projects.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 1803,
       "forks": 210,
       "language": "Elixir",
-      "description": "Concurrent browser tests for your Elixir web apps."
+      "description": "Concurrent browser tests for your Elixir web apps.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 1796,
       "forks": 163,
       "language": "Elixir",
-      "description": "Mix tasks to simplify use of Dialyzer in Elixir projects."
+      "description": "Mix tasks to simplify use of Dialyzer in Elixir projects.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 1794,
       "forks": 130,
       "language": "Elixir",
-      "description": "Security-focused static analysis for the Phoenix Framework"
+      "description": "Security-focused static analysis for the Phoenix Framework",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 1788,
       "forks": 248,
       "language": "Elixir",
-      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\""
+      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 1745,
       "forks": 123,
       "language": "Elixir",
-      "description": "A powerful caching library for Elixir with support for transactions, fallbacks and expirations"
+      "description": "A powerful caching library for Elixir with support for transactions, fallbacks and expirations",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 1714,
       "forks": 121,
       "language": "Elixir",
-      "description": "An Elixir Authentication System for Plug-based Web Applications"
+      "description": "An Elixir Authentication System for Plug-based Web Applications",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 1699,
       "forks": 112,
       "language": "Elixir",
-      "description": ":droplet: Learn the Elixir programming language to build functional, fast, scalable and maintainable web applications!"
+      "description": ":droplet: Learn the Elixir programming language to build functional, fast, scalable and maintainable web applications!",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 1697,
       "forks": 132,
       "language": "Elixir",
-      "description": "Nx-powered Neural Networks"
+      "description": "Nx-powered Neural Networks",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 1680,
       "forks": 182,
       "language": "Elixir",
-      "description": "A blazing fast JSON parser and generator in pure Elixir."
+      "description": "A blazing fast JSON parser and generator in pure Elixir.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 1676,
       "forks": 156,
       "language": "Elixir",
-      "description": "Pre-trained Neural Network models in Axon (+ 🤗 Models integration)"
+      "description": "Pre-trained Neural Network models in Axon (+ 🤗 Models integration)",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 1673,
       "forks": 232,
       "language": "Elixir",
-      "description": "[experimental] An AI-first developer platform that you own."
+      "description": "[experimental] An AI-first developer platform that you own.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 1670,
       "forks": 161,
       "language": "Elixir",
-      "description": "Robust, modular, and extendable user authentication system"
+      "description": "Robust, modular, and extendable user authentication system",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 1660,
       "forks": 85,
       "language": "Elixir",
-      "description": "Svelte inside Phoenix LiveView with seamless end-to-end reactivity"
+      "description": "Svelte inside Phoenix LiveView with seamless end-to-end reactivity",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 1654,
       "forks": 109,
       "language": "Elixir",
-      "description": "All-in-one delivery platform for AI-driven development."
+      "description": "All-in-one delivery platform for AI-driven development.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 1653,
       "forks": 99,
       "language": "Elixir",
-      "description": "Elixir SortedSet backed by a Rust-based NIF"
+      "description": "Elixir SortedSet backed by a Rust-based NIF",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 1625,
       "forks": 89,
       "language": "Elixir",
-      "description": "Computational parallel flows on top of GenStage"
+      "description": "Computational parallel flows on top of GenStage",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 1618,
       "forks": 376,
       "language": "Elixir",
-      "description": "ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects"
+      "description": "ExDoc produces HTML, EPUB, and Markdown documentation for Erlang and Elixir projects",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 1594,
       "forks": 122,
       "language": "Elixir",
-      "description": "Full-stack Elixir web framework that runs your Elixir code in the browser"
+      "description": "Full-stack Elixir web framework that runs your Elixir code in the browser",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 1593,
       "forks": 203,
       "language": "Elixir",
-      "description": "Producer and consumer actors with back-pressure for Elixir"
+      "description": "Producer and consumer actors with back-pressure for Elixir",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 1568,
       "forks": 68,
       "language": "Elixir",
-      "description": "Converts Elixir to JavaScript"
+      "description": "Converts Elixir to JavaScript",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 1551,
       "forks": 162,
       "language": "Elixir",
-      "description": "Hire the top 1% OSS engineers"
+      "description": "Hire the top 1% OSS engineers",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 1531,
       "forks": 181,
       "language": "Elixir",
-      "description": "Job processing library for Elixir  - compatible with Resque / Sidekiq"
+      "description": "Job processing library for Elixir  - compatible with Resque / Sidekiq",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 1530,
       "forks": 274,
       "language": "Elixir",
-      "description": "Compose, deliver and test your emails easily in Elixir"
+      "description": "Compose, deliver and test your emails easily in Elixir",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 1529,
       "forks": 270,
       "language": "Elixir",
-      "description": "An Elixir implementation of gRPC"
+      "description": "An Elixir implementation of gRPC",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 1527,
       "forks": 187,
       "language": "Elixir",
-      "description": "👁 A merge bot for GitHub Pull Requests"
+      "description": "👁 A merge bot for GitHub Pull Requests",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 1524,
       "forks": 48,
       "language": "Elixir",
-      "description": "The core of Membrane Framework, multimedia processing framework written in Elixir"
+      "description": "The core of Membrane Framework, multimedia processing framework written in Elixir",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 1520,
       "forks": 82,
       "language": "Elixir",
-      "description": "Easy and extensible benchmarking in Elixir providing you with lots of statistics!"
+      "description": "Easy and extensible benchmarking in Elixir providing you with lots of statistics!",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 1511,
       "forks": 56,
       "language": "Elixir",
-      "description": "Catalog of Elixir-specific code smells"
+      "description": "Catalog of Elixir-specific code smells",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1510,
       "forks": 202,
       "language": "Elixir",
-      "description": "🏷️   Expose your Discord presence and activities to a RESTful API and WebSocket in less than 10 seconds"
+      "description": "🏷️   Expose your Discord presence and activities to a RESTful API and WebSocket in less than 10 seconds",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1505,
       "forks": 124,
       "language": "Elixir",
-      "description": "Horde is a distributed Supervisor and Registry backed by Postgres"
+      "description": "Horde is a distributed Supervisor and Registry backed by Postgres",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1420,
       "forks": 134,
       "language": "Elixir",
-      "description": "Functional HTTP client for Elixir with support for HTTP/1 and HTTP/2 🌱"
+      "description": "Functional HTTP client for Elixir with support for HTTP/1 and HTTP/2 🌱",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1417,
       "forks": 170,
       "language": "Elixir",
-      "description": "Powerfully simple admin package for phoenix applications"
+      "description": "Powerfully simple admin package for phoenix applications",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1403,
       "forks": 49,
       "language": "Elixir",
-      "description": "🔥Midarr, the minimal lightweight media server."
+      "description": "🔥Midarr, the minimal lightweight media server.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1402,
       "forks": 82,
       "language": "Elixir",
-      "description": "Mocks and explicit contracts in Elixir"
+      "description": "Mocks and explicit contracts in Elixir",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1402,
       "forks": 80,
       "language": "Elixir",
-      "description": "In-memory and distributed caching toolkit for Elixir."
+      "description": "In-memory and distributed caching toolkit for Elixir.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1367,
       "forks": 140,
       "language": "Elixir",
-      "description": "Elixir library for writing integration tests and browser automation"
+      "description": "Elixir library for writing integration tests and browser automation",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 1365,
       "forks": 154,
       "language": "Elixir",
-      "description": "Elixir HTTP client, focused on performance"
+      "description": "Elixir HTTP client, focused on performance",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 1361,
       "forks": 184,
       "language": "Elixir",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 1342,
       "forks": 581,
       "language": "Elixir",
-      "description": "A flexible, easy to use set of clients AWS APIs for Elixir"
+      "description": "A flexible, easy to use set of clients AWS APIs for Elixir",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 1337,
       "forks": 90,
       "language": "Elixir",
-      "description": "Platform for creating interactive courses."
+      "description": "Platform for creating interactive courses.",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 1333,
       "forks": 180,
       "language": "Elixir",
-      "description": "Req is a batteries-included HTTP client for Elixir."
+      "description": "Req is a batteries-included HTTP client for Elixir.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 1317,
       "forks": 77,
       "language": "Elixir",
-      "description": "Password hashing specification for the Elixir programming language"
+      "description": "Password hashing specification for the Elixir programming language",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 1310,
       "forks": 85,
       "language": "Elixir",
-      "description": "Elixir RESTful Framework"
+      "description": "Elixir RESTful Framework",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 1295,
       "forks": 158,
       "language": "Elixir",
-      "description": "Series (one-dimensional) and dataframes (two-dimensional) for fast and elegant data exploration in Elixir"
+      "description": "Series (one-dimensional) and dataframes (two-dimensional) for fast and elegant data exploration in Elixir",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 1289,
       "forks": 43,
       "language": "Elixir",
-      "description": ":dash: Writing Fast Elixir :heart_eyes: -- Collect Common Elixir idioms."
+      "description": ":dash: Writing Fast Elixir :heart_eyes: -- Collect Common Elixir idioms.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 1272,
       "forks": 115,
       "language": "Elixir",
-      "description": "专注于验证的 Telegram 机器人"
+      "description": "专注于验证的 Telegram 机器人",
+      "size": 0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "label": "PHP",
   "title": "Top 100 PHP Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/PHP.md",
-  "lastUpdated": "2026-12-02T23:22:38.370Z",
+  "lastUpdated": "2026-12-02T23:42:57.203Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 75082,
       "forks": 25202,
       "language": "PHP",
-      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more."
+      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 67481,
       "forks": 6172,
       "language": "PHP",
-      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers."
+      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 37696,
       "forks": 5412,
       "language": "PHP",
-      "description": "☁️ Nextcloud server, a safe home for all your data"
+      "description": "☁️ Nextcloud server, a safe home for all your data",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 35309,
       "forks": 12302,
       "language": "PHP",
-      "description": "Laravel is a web application framework with expressive, elegant syntax."
+      "description": "Laravel is a web application framework with expressive, elegant syntax.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 32622,
       "forks": 4263,
       "language": "PHP",
-      "description": "An open-source framework for building polished, maintainable business software with Laravel."
+      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 31508,
       "forks": 9972,
       "language": "PHP",
-      "description": "The Symfony PHP framework"
+      "description": "The Symfony PHP framework",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 30676,
       "forks": 7678,
       "language": "PHP",
-      "description": "File Upload widget with multiple file selection, drag&drop support, progress bar, validation and preview images, audio and video for jQuery. Supports cross-domain, chunked and resumable file uploads. Works with any server-side platform (Google App Engine, PHP, Python, Ruby on Rails, Java, etc.) that supports standard HTML form file uploads."
+      "description": "File Upload widget with multiple file selection, drag&drop support, progress bar, validation and preview images, audio and video for jQuery. Supports cross-domain, chunked and resumable file uploads. Works with any server-side platform (Google App Engine, PHP, Python, Ruby on Rails, Java, etc.) that supports standard HTML form file uploads.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 29601,
       "forks": 4876,
       "language": "PHP",
-      "description": "Dependency Manager for PHP"
+      "description": "Dependency Manager for PHP",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 28440,
       "forks": 3404,
       "language": "PHP",
-      "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs"
+      "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 26603,
       "forks": 3555,
       "language": "PHP",
-      "description": "Faker is a PHP library that generates fake data for you"
+      "description": "Faker is a PHP library that generates fake data for you",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 25878,
       "forks": 2644,
       "language": "PHP",
-      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships."
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 25389,
       "forks": 2423,
       "language": "PHP",
-      "description": "Firefly III: a personal finances manager"
+      "description": "Firefly III: a personal finances manager",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 24243,
       "forks": 1710,
       "language": "PHP",
-      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management."
+      "description": "Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management.",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 23601,
       "forks": 1767,
       "language": "PHP",
-      "description": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs."
+      "description": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 23448,
       "forks": 2401,
       "language": "PHP",
-      "description": "Guzzle, an extensible PHP HTTP client"
+      "description": "Guzzle, an extensible PHP HTTP client",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 22359,
       "forks": 9760,
       "language": "PHP",
-      "description": "The classic email sending library for PHP"
+      "description": "The classic email sending library for PHP",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 22181,
       "forks": 4472,
       "language": "PHP",
-      "description": "Sample code for several design patterns in PHP 8.x"
+      "description": "Sample code for several design patterns in PHP 8.x",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 22083,
       "forks": 2949,
       "language": "PHP",
-      "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome!"
+      "description": "Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome!",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 21572,
       "forks": 12974,
       "language": "PHP",
-      "description": "WordPress, Git-ified. This repository is just a mirror of the WordPress subversion repository. Please do not send pull requests. Submit pull requests to https://github.com/WordPress/wordpress-develop and patches to https://core.trac.wordpress.org/ instead."
+      "description": "WordPress, Git-ified. This repository is just a mirror of the WordPress subversion repository. Please do not send pull requests. Submit pull requests to https://github.com/WordPress/wordpress-develop and patches to https://core.trac.wordpress.org/ instead.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 21408,
       "forks": 1921,
       "language": "PHP",
-      "description": "Sends your logs to files, sockets, inboxes, databases and various web services"
+      "description": "Sends your logs to files, sockets, inboxes, databases and various web services",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 20080,
       "forks": 2211,
       "language": "PHP",
-      "description": "The PHP Unit Testing framework."
+      "description": "The PHP Unit Testing framework.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 19302,
       "forks": 1612,
       "language": "PHP",
-      "description": "Debugbar for Laravel (Integrates PHP Debug Bar)"
+      "description": "Debugbar for Laravel (Integrates PHP Debug Bar)",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 19167,
       "forks": 2434,
       "language": "PHP",
-      "description": "NOW MANAGED ON CODEBERG"
+      "description": "NOW MANAGED ON CODEBERG",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 18765,
       "forks": 1841,
       "language": "PHP",
-      "description": "程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate"
+      "description": "程序员如何优雅的挣零花钱，2.0版，升级为小书了。Most of this not work outside China , so no English translate",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 18149,
       "forks": 7552,
       "language": "PHP",
-      "description": "Open Source PHP Framework (originally from EllisLab)"
+      "description": "Open Source PHP Framework (originally from EllisLab)",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 17492,
       "forks": 1149,
       "language": "PHP",
-      "description": "A PHP parser written in PHP"
+      "description": "A PHP parser written in PHP",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 17364,
       "forks": 2124,
       "language": "PHP",
-      "description": "Music streaming solution that works."
+      "description": "Music streaming solution that works.",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 17147,
       "forks": 1932,
       "language": "PHP",
-      "description": "《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。"
+      "description": "《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 16719,
       "forks": 1377,
       "language": "PHP",
-      "description": "A free, self-hostable news aggregator…"
+      "description": "A free, self-hostable news aggregator…",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 16587,
       "forks": 1291,
       "language": "PHP",
-      "description": "A simple PHP API extension for DateTime."
+      "description": "A simple PHP API extension for DateTime.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 16445,
       "forks": 1681,
       "language": "PHP",
-      "description": "Simple forum software for building great communities."
+      "description": "Simple forum software for building great communities.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 15750,
       "forks": 1431,
       "language": "PHP",
-      "description": "Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, and Symfony"
+      "description": "Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, and Symfony",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 15306,
       "forks": 4090,
       "language": "PHP",
-      "description": "A free open source IT asset/license management system"
+      "description": "A free open source IT asset/license management system",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 15276,
       "forks": 1629,
       "language": "PHP",
-      "description": "🚦 Cachet, the open source, self-hosted status page system."
+      "description": "🚦 Cachet, the open source, self-hosted status page system.",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 15060,
       "forks": 1131,
       "language": "PHP",
-      "description": "Better Markdown Parser in PHP"
+      "description": "Better Markdown Parser in PHP",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 14986,
       "forks": 1194,
       "language": "PHP",
-      "description": "IDE Helper for Laravel"
+      "description": "IDE Helper for Laravel",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 14533,
       "forks": 847,
       "language": "PHP",
-      "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests."
+      "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hotel operations with QloApps to streamline processes and provide an enhanced experience for both hoteliers and guests.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 14395,
       "forks": 1502,
       "language": "PHP",
-      "description": "PHP Image Processing"
+      "description": "PHP Image Processing",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 14281,
       "forks": 6735,
       "language": "PHP",
-      "description": "Yii 2: The Fast, Secure and Professional PHP Framework"
+      "description": "Yii 2: The Fast, Secure and Professional PHP Framework",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 14178,
       "forks": 970,
       "language": "PHP",
-      "description": "PHP Static Analysis Tool - discover bugs in your code without running it!"
+      "description": "PHP Static Analysis Tool - discover bugs in your code without running it!",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 14116,
       "forks": 5300,
       "language": "PHP",
-      "description": "Damn Vulnerable Web Application (DVWA)"
+      "description": "Damn Vulnerable Web Application (DVWA)",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 14022,
       "forks": 3641,
       "language": "PHP",
-      "description": "A pure PHP library for reading and writing spreadsheet files"
+      "description": "A pure PHP library for reading and writing spreadsheet files",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 13902,
       "forks": 1884,
       "language": "PHP",
-      "description": "mailcow: dockerized - 🐮 + 🐋 = 💕"
+      "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 13601,
       "forks": 870,
       "language": "PHP",
-      "description": "Abstraction for local and remote filesystems"
+      "description": "Abstraction for local and remote filesystems",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 13584,
       "forks": 1660,
       "language": "PHP",
-      "description": "A tool to automatically fix PHP Coding Standards issues"
+      "description": "A tool to automatically fix PHP Coding Standards issues",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 13567,
       "forks": 669,
       "language": "PHP",
-      "description": "Loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` automagically."
+      "description": "Loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` automagically.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 13289,
       "forks": 2977,
       "language": "PHP",
-      "description": "WordPress starter theme with Laravel Blade components and templates, Tailwind CSS, and block editor support"
+      "description": "WordPress starter theme with Laravel Blade components and templates, Tailwind CSS, and block editor support",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 13241,
       "forks": 601,
       "language": "PHP",
-      "description": "PHP errors for cool kids"
+      "description": "PHP errors for cool kids",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 13079,
       "forks": 925,
       "language": "PHP",
-      "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely."
+      "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 12999,
       "forks": 1820,
       "language": "PHP",
-      "description": "Associate users with roles and permissions"
+      "description": "Associate users with roles and permissions",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 12883,
       "forks": 2208,
       "language": "PHP",
-      "description": "ShowDoc is a tool greatly applicable for an IT team to share documents online一个非常适合IT团队的在线API文档、技术文档工具"
+      "description": "ShowDoc is a tool greatly applicable for an IT team to share documents online一个非常适合IT团队的在线API文档、技术文档工具",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 12718,
       "forks": 1985,
       "language": "PHP",
-      "description": "🚀 Supercharged Excel exports and imports in Laravel"
+      "description": "🚀 Supercharged Excel exports and imports in Laravel",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 12642,
       "forks": 534,
       "language": "PHP",
-      "description": ":snowflake: A PHP library for generating universally unique identifiers (UUIDs)."
+      "description": ":snowflake: A PHP library for generating universally unique identifiers (UUIDs).",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 12463,
       "forks": 2113,
       "language": "PHP",
-      "description": "A PHP Blogging Platform. Simple and Powerful."
+      "description": "A PHP Blogging Platform. Simple and Powerful.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 12457,
       "forks": 2222,
       "language": "PHP",
-      "description": ":bathtub: Clean Code concepts adapted for PHP"
+      "description": ":bathtub: Clean Code concepts adapted for PHP",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 12330,
       "forks": 2081,
       "language": "PHP",
-      "description": "🔗 The 𝘥𝘦 𝘧𝘢𝘤𝘵𝘰 standard, self hosted, powerful and customizable, URL shortener in PHP"
+      "description": "🔗 The 𝘥𝘦 𝘧𝘢𝘤𝘵𝘰 standard, self hosted, powerful and customizable, URL shortener in PHP",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 12327,
       "forks": 641,
       "language": "PHP",
-      "description": "Free and Open Source ERP software"
+      "description": "Free and Open Source ERP software",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 12289,
       "forks": 1636,
       "language": "PHP",
-      "description": "Effective June 1, 2021: Phabricator is no longer actively maintained."
+      "description": "Effective June 1, 2021: Phabricator is no longer actively maintained.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 12285,
       "forks": 1959,
       "language": "PHP",
-      "description": "Slim is a PHP micro framework that helps you quickly write simple yet powerful web applications and APIs."
+      "description": "Slim is a PHP micro framework that helps you quickly write simple yet powerful web applications and APIs.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 12251,
       "forks": 9352,
       "language": "PHP",
-      "description": "Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement."
+      "description": "Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns and subsidiaries (collectively “Adobe”) are subject to the terms of the Adobe Contributor License Agreement.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 12180,
       "forks": 1193,
       "language": "PHP",
-      "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind."
+      "description": "Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 11881,
       "forks": 5141,
       "language": "PHP",
-      "description": "This is a collection of tutorials for learning how to use Docker with various tools. Contributions welcome."
+      "description": "This is a collection of tutorials for learning how to use Docker with various tools. Contributions welcome.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 11798,
       "forks": 568,
       "language": "PHP",
-      "description": "The elegant testing framework for PHP developers and AI agents."
+      "description": "The elegant testing framework for PHP developers and AI agents.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 11775,
       "forks": 2632,
       "language": "PHP",
-      "description": "Voyager - The Missing Laravel Admin"
+      "description": "Voyager - The Missing Laravel Admin",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 11644,
       "forks": 236,
       "language": "PHP",
-      "description": "PHP Email address validator"
+      "description": "PHP Email address validator",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 11550,
       "forks": 2241,
       "language": "PHP",
-      "description": "An asynchronous event driven PHP socket framework. Supports HTTP, Websocket, SSL and other custom protocols."
+      "description": "An asynchronous event driven PHP socket framework. Supports HTTP, Websocket, SSL and other custom protocols.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 11469,
       "forks": 1532,
       "language": "PHP",
-      "description": "🔐 JSON Web Token Authentication for Laravel & Lumen"
+      "description": "🔐 JSON Web Token Authentication for Laravel & Lumen",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 11331,
       "forks": 4087,
       "language": "PHP",
-      "description": "ARCHIVED"
+      "description": "ARCHIVED",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 11328,
       "forks": 144,
       "language": "PHP",
-      "description": "Doctrine Inflector is a small library that can perform string manipulations with regard to uppercase/lowercase and singular/plural forms of words."
+      "description": "Doctrine Inflector is a small library that can perform string manipulations with regard to uppercase/lowercase and singular/plural forms of words.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 11222,
       "forks": 1852,
       "language": "PHP",
-      "description": "HTML to PDF converter for PHP"
+      "description": "HTML to PDF converter for PHP",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 11151,
       "forks": 2198,
       "language": "PHP",
-      "description": "Self-hosted CMS platform based on the Laravel PHP Framework."
+      "description": "Self-hosted CMS platform based on the Laravel PHP Framework.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 11151,
       "forks": 3581,
       "language": "PHP",
-      "description": "Mautic: Open Source Marketing Automation Software."
+      "description": "Mautic: Open Source Marketing Automation Software.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 11141,
       "forks": 69,
       "language": "PHP",
-      "description": "Base library for a lexer that can be used in Top-Down, Recursive Descent Parsers."
+      "description": "Base library for a lexer that can be used in Top-Down, Recursive Descent Parsers.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 11140,
       "forks": 200,
       "language": "PHP",
-      "description": "Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale product data and digital assets beyond 10 million products. Free forever."
+      "description": "Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale product data and digital assets beyond 10 million products. Free forever.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 11128,
       "forks": 1511,
       "language": "PHP",
-      "description": "The PHP deployment tool with support for popular frameworks out of the box"
+      "description": "The PHP deployment tool with support for popular frameworks out of the box",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 11128,
       "forks": 2788,
       "language": "PHP",
-      "description": "Build a full-featured administrative interface in ten minutes"
+      "description": "Build a full-featured administrative interface in ten minutes",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 10981,
       "forks": 64,
       "language": "PHP",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 10928,
       "forks": 1134,
       "language": "PHP",
-      "description": "📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance."
+      "description": "📦 The official Nextcloud installation method. Provides easy deployment and maintenance with most features included in this one Nextcloud instance.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 10820,
       "forks": 1928,
       "language": "PHP",
-      "description": "High performance, full-stack PHP framework delivered as a C extension."
+      "description": "High performance, full-stack PHP framework delivered as a C extension.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 10812,
       "forks": 5530,
       "language": "PHP",
-      "description": "This is a webshell open source project"
+      "description": "This is a webshell open source project",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 10761,
       "forks": 1436,
       "language": "PHP",
-      "description": "PHP_CodeSniffer tokenizes PHP files and detects violations of a defined set of coding standards."
+      "description": "PHP_CodeSniffer tokenizes PHP files and detects violations of a defined set of coding standards.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 10721,
       "forks": 471,
       "language": "PHP",
-      "description": "Mockery is a simple yet flexible PHP mock object framework for use in unit testing with PHPUnit, PHPSpec or any other testing framework. Its core goal is to offer a test double framework with a succinct API capable of clearly defining all possible object operations and interactions using a human readable Domain Specific Language (DSL)."
+      "description": "Mockery is a simple yet flexible PHP mock object framework for use in unit testing with PHPUnit, PHPSpec or any other testing framework. Its core goal is to offer a test double framework with a succinct API capable of clearly defining all possible object operations and interactions using a human readable Domain Specific Language (DSL).",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 10680,
       "forks": 2585,
       "language": "PHP",
-      "description": "Mobile_Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent string combined with specific HTTP headers to detect the mobile environment."
+      "description": "Mobile_Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent string combined with specific HTTP headers to detect the mobile environment.",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 10638,
       "forks": 2822,
       "language": "PHP",
-      "description": "A source-available invoice, quote, project and time-tracking app built with Laravel"
+      "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 10617,
       "forks": 10670,
       "language": "PHP",
-      "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine."
+      "description": "A customizable, open-source ecommerce platform built on WordPress. Build any commerce solution you can imagine.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 10521,
       "forks": 743,
       "language": "PHP",
-      "description": "Instant Upgrades and Automated Refactoring of any PHP 5.3+ code"
+      "description": "Instant Upgrades and Automated Refactoring of any PHP 5.3+ code",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 10447,
       "forks": 3400,
       "language": "PHP",
-      "description": "Multi-purpose proxy service management system"
+      "description": "Multi-purpose proxy service management system",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 10418,
       "forks": 193,
       "language": "PHP",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 10359,
       "forks": 2366,
       "language": "PHP",
-      "description": "📦 一个 PHP 微信 SDK"
+      "description": "📦 一个 PHP 微信 SDK",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 10357,
       "forks": 3032,
       "language": "PHP",
-      "description": "Online Accounting Software"
+      "description": "Online Accounting Software",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 10170,
       "forks": 2545,
       "language": "PHP",
-      "description": "Doctrine Object Relational Mapper (ORM)"
+      "description": "Doctrine Object Relational Mapper (ORM)",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 10141,
       "forks": 1991,
       "language": "PHP",
-      "description": "AV 电影管理系统， avmoo , javbus , javlibrary 爬虫，线上 AV 影片图书馆，AV 磁力链接数据库，Japanese Adult Video Library,Adult Video Magnet Links - Japanese Adult Video Database"
+      "description": "AV 电影管理系统， avmoo , javbus , javlibrary 爬虫，线上 AV 影片图书馆，AV 磁力链接数据库，Japanese Adult Video Library,Adult Video Magnet Links - Japanese Adult Video Database",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 10130,
       "forks": 1892,
       "language": "PHP",
-      "description": ":octocat:GitHub最全的前端资源汇总仓库（包括前端学习、开发资源、求职面试等）"
+      "description": ":octocat:GitHub最全的前端资源汇总仓库（包括前端学习、开发资源、求职面试等）",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 9992,
       "forks": 2030,
       "language": "PHP",
-      "description": "Kanban project management software"
+      "description": "Kanban project management software",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 9991,
       "forks": 54,
       "language": "PHP",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 9830,
       "forks": 319,
       "language": "PHP",
-      "description": "A REPL for PHP"
+      "description": "A REPL for PHP",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 9813,
       "forks": 264,
       "language": "PHP",
-      "description": "Eases the creation of beautiful and testable command line interfaces"
+      "description": "Eases the creation of beautiful and testable command line interfaces",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 9813,
       "forks": 3521,
       "language": "PHP",
-      "description": "A PHP client library for accessing Google APIs"
+      "description": "A PHP client library for accessing Google APIs",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 9703,
       "forks": 1387,
       "language": "PHP",
-      "description": "Doctrine Database Abstraction Layer"
+      "description": "Doctrine Database Abstraction Layer",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 9566,
       "forks": 2746,
       "language": "PHP",
-      "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users."
+      "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a beautiful and intuitive UI to end users.",
+      "size": 0
     }
   ]
 }

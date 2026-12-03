@@ -3,7 +3,7 @@
   "label": "Erlang",
   "title": "Top 100 Erlang Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AErlang&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:48.355Z",
+  "lastUpdated": "2026-12-02T23:44:02.864Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 2587,
       "language": "Erlang",
       "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "size": 154499,
       "sizeFormatted": "150.88 MB",
       "weightTier": "heavy"
     },
@@ -30,6 +31,7 @@
       "forks": 3225,
       "language": "Erlang",
       "description": "Erlang/OTP",
+      "size": 650302,
       "sizeFormatted": "635.06 MB",
       "weightTier": "heavy"
     },
@@ -44,6 +46,7 @@
       "forks": 1176,
       "language": "Erlang",
       "description": "Small, fast, modern HTTP server for Erlang/OTP.",
+      "size": 10479,
       "sizeFormatted": "10.23 MB",
       "weightTier": "light"
     },
@@ -58,6 +61,7 @@
       "forks": 1095,
       "language": "Erlang",
       "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
+      "size": 51498,
       "sizeFormatted": "50.29 MB",
       "weightTier": "medium"
     },
@@ -72,6 +76,7 @@
       "forks": 1551,
       "language": "Erlang",
       "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
+      "size": 49946,
       "sizeFormatted": "48.78 MB",
       "weightTier": "medium"
     },
@@ -86,6 +91,7 @@
       "forks": 968,
       "language": "Erlang",
       "description": "Open Source Industrial IoT Platform | 300+ protocols | 6-min deploy | Modbus OPC UA MQTT | 12K Stars",
+      "size": 130453,
       "sizeFormatted": "127.40 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 267,
       "language": "Erlang",
       "description": "A description of the Erlang Runtime System ERTS and the virtual Machine BEAM.",
+      "size": 10609,
       "sizeFormatted": "10.36 MB",
       "weightTier": "light"
     },
@@ -114,6 +121,7 @@
       "forks": 439,
       "language": "Erlang",
       "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
+      "size": 24483,
       "sizeFormatted": "23.91 MB",
       "weightTier": "medium"
     },
@@ -128,6 +136,7 @@
       "forks": 403,
       "language": "Erlang",
       "description": "Tsung is a high-performance benchmark framework for various protocols including HTTP, XMPP, LDAP, etc.",
+      "size": 5483,
       "sizeFormatted": "5.35 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 145,
       "language": "Erlang",
       "description": "Lisp Flavoured Erlang (LFE)",
+      "size": 6129,
       "sizeFormatted": "5.99 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 158,
       "language": "Erlang",
       "description": "Delayed Messaging for RabbitMQ",
+      "size": 624,
       "sizeFormatted": "624 KB",
       "weightTier": "feather"
     },
@@ -170,6 +181,7 @@
       "forks": 175,
       "language": "Erlang",
       "description": "Tiny Erlang VM",
+      "size": 14947,
       "sizeFormatted": "14.60 MB",
       "weightTier": "light"
     },
@@ -184,6 +196,7 @@
       "forks": 459,
       "language": "Erlang",
       "description": "MochiWeb is an Erlang library for building lightweight HTTP servers.",
+      "size": 1732,
       "sizeFormatted": "1.69 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 71,
       "language": "Erlang",
       "description": "ActorDB distributed SQL database",
+      "size": 3095,
       "sizeFormatted": "3.02 MB",
       "weightTier": "light"
     },
@@ -212,6 +226,7 @@
       "forks": 283,
       "language": "Erlang",
       "description": "Erlang web MVC, now featuring Comet",
+      "size": 5606,
       "sizeFormatted": "5.47 MB",
       "weightTier": "light"
     },
@@ -226,6 +241,7 @@
       "forks": 533,
       "language": "Erlang",
       "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
+      "size": 8415,
       "sizeFormatted": "8.22 MB",
       "weightTier": "light"
     },
@@ -240,6 +256,7 @@
       "forks": 445,
       "language": "Erlang",
       "description": "MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant and can utilise the resources of multiple clustered machines.",
+      "size": 74617,
       "sizeFormatted": "72.87 MB",
       "weightTier": "medium"
     },
@@ -254,6 +271,7 @@
       "forks": 47,
       "language": "Erlang",
       "description": "Clojure for the Erlang VM (unofficial)",
+      "size": 4775,
       "sizeFormatted": "4.66 MB",
       "weightTier": "light"
     },
@@ -268,6 +286,7 @@
       "forks": 241,
       "language": "Erlang",
       "description": "a Map/Reduce framework for distributed computing",
+      "size": 9971,
       "sizeFormatted": "9.74 MB",
       "weightTier": "light"
     },
@@ -282,6 +301,7 @@
       "forks": 351,
       "language": "Erlang",
       "description": "A hunky Erlang worker pool factory",
+      "size": 3339,
       "sizeFormatted": "3.26 MB",
       "weightTier": "light"
     },
@@ -296,6 +316,7 @@
       "forks": 155,
       "language": "Erlang",
       "description": "The LeoFS Storage System",
+      "size": 39065,
       "sizeFormatted": "38.15 MB",
       "weightTier": "medium"
     },
@@ -310,6 +331,7 @@
       "forks": 94,
       "language": "Erlang",
       "description": "Visualize Erlang/Elixir Nodes On The Command Line",
+      "size": 4814,
       "sizeFormatted": "4.70 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 277,
       "language": "Erlang",
       "description": "A REST-based system for building web applications. ",
+      "size": 3759,
       "sizeFormatted": "3.67 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 48,
       "language": "Erlang",
       "description": "Functional programming inspired by ML for the Erlang VM",
+      "size": 1901,
       "sizeFormatted": "1.86 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 176,
       "language": "Erlang",
       "description": "because you need another a key/value storage engine",
+      "size": 6263,
       "sizeFormatted": "6.12 MB",
       "weightTier": "light"
     },
@@ -366,6 +391,7 @@
       "forks": 277,
       "language": "Erlang",
       "description": "Collection of functions and scripts to debug Erlang in production.",
+      "size": 1162,
       "sizeFormatted": "1.13 MB",
       "weightTier": "light"
     },
@@ -380,6 +406,7 @@
       "forks": 461,
       "language": "Erlang",
       "description": "simple HTTP client in Erlang",
+      "size": 30162,
       "sizeFormatted": "29.46 MB",
       "weightTier": "medium"
     },
@@ -394,6 +421,7 @@
       "forks": 167,
       "language": "Erlang",
       "description": "⭕ N2O: Distributed WebSocket Application Server ISO 20922",
+      "size": 7777,
       "sizeFormatted": "7.59 MB",
       "weightTier": "light"
     },
@@ -408,6 +436,7 @@
       "forks": 273,
       "language": "Erlang",
       "description": "Yaws webserver",
+      "size": 13128,
       "sizeFormatted": "12.82 MB",
       "weightTier": "light"
     },
@@ -422,6 +451,7 @@
       "forks": 384,
       "language": "Erlang",
       "description": "Distributed systems infrastructure used by Riak.",
+      "size": 7425,
       "sizeFormatted": "7.25 MB",
       "weightTier": "light"
     },
@@ -436,6 +466,7 @@
       "forks": 337,
       "language": "Erlang",
       "description": "Socket acceptor pool for TCP protocols.",
+      "size": 1398,
       "sizeFormatted": "1.37 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 148,
       "language": "Erlang",
       "description": "Lua in Erlang",
+      "size": 3198,
       "sizeFormatted": "3.12 MB",
       "weightTier": "light"
     },
@@ -464,6 +496,7 @@
       "forks": 440,
       "language": "Erlang",
       "description": "RabbitMQ系统3.5.3版本中文完全注释(同时实现了RabbitMQ系统和插件源代码编译，根据配置文件创建RabbitMQ集群，创建连接RabbitMQ系统的客户端节点等相关功能，方便源代码的阅读)",
+      "size": 19137,
       "sizeFormatted": "18.69 MB",
       "weightTier": "light"
     },
@@ -478,6 +511,7 @@
       "forks": 448,
       "language": "Erlang",
       "description": "A logging framework for Erlang/OTP",
+      "size": 2213,
       "sizeFormatted": "2.16 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 230,
       "language": "Erlang",
       "description": "Extended process registry for Erlang",
+      "size": 4272,
       "sizeFormatted": "4.17 MB",
       "weightTier": "light"
     },
@@ -506,6 +541,7 @@
       "forks": 241,
       "language": "Erlang",
       "description": "æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens",
+      "size": 38923,
       "sizeFormatted": "38.01 MB",
       "weightTier": "medium"
     },
@@ -520,6 +556,7 @@
       "forks": 233,
       "language": "Erlang",
       "description": "The Arweave server and App Developer Toolkit.",
+      "size": 420595,
       "sizeFormatted": "410.74 MB",
       "weightTier": "heavy"
     },
@@ -534,6 +571,7 @@
       "forks": 72,
       "language": "Erlang",
       "description": "High-performance, high-scalability distributed computing for the BEAM.",
+      "size": 8233,
       "sizeFormatted": "8.04 MB",
       "weightTier": "light"
     },
@@ -548,6 +586,7 @@
       "forks": 233,
       "language": "Erlang",
       "description": "ATTENTION: Please find the canonical repository here: ",
+      "size": 3812,
       "sizeFormatted": "3.72 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 39,
       "language": "Erlang",
       "description": "Haskell-style functional programming language running on Erlang VM.",
+      "size": 1683,
       "sizeFormatted": "1.64 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 339,
       "language": "Erlang",
       "description": "Compact server for private LoRaWAN networks",
+      "size": 5122,
       "sizeFormatted": "5.00 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 465,
       "language": "Erlang",
       "description": "The core of an open-source, distributed, highly scalable platform designed to provide robust telecom services",
+      "size": 395926,
       "sizeFormatted": "386.65 MB",
       "weightTier": "heavy"
     },
@@ -604,6 +646,7 @@
       "forks": 161,
       "language": "Erlang",
       "description": "Nitrogen Web Framework for Erlang (now with websockets!)",
+      "size": 8387,
       "sizeFormatted": "8.19 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 116,
       "language": "Erlang",
       "description": "A Multi-Raft implementation for Erlang and Elixir that strives to be efficient and make it easier to use multiple Raft clusters in a single system.",
+      "size": 21811,
       "sizeFormatted": "21.30 MB",
       "weightTier": "medium"
     },
@@ -632,6 +676,7 @@
       "forks": 92,
       "language": "Erlang",
       "description": "[DEPRECATED] Heroku log router",
+      "size": 8683,
       "sizeFormatted": "8.48 MB",
       "weightTier": "light"
     },
@@ -646,6 +691,7 @@
       "forks": 247,
       "language": "Erlang",
       "description": "HTTP/1.1, HTTP/2, Websocket client (and more) for Erlang/OTP.",
+      "size": 1898,
       "sizeFormatted": "1.85 MB",
       "weightTier": "light"
     },
@@ -660,6 +706,7 @@
       "forks": 289,
       "language": "Erlang",
       "description": "Deprecated Erlang build tool that makes it easy to compile and test Erlang applications, port drivers and releases. We encourage you to move to https://github.com/erlang/rebar3.",
+      "size": 2819,
       "sizeFormatted": "2.75 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 78,
       "language": "Erlang",
       "description": "Dynamic dispatching library for metrics and instrumentations.",
+      "size": 243,
       "sizeFormatted": "243 KB",
       "weightTier": "feather"
     },
@@ -688,6 +736,7 @@
       "forks": 166,
       "language": "Erlang",
       "description": "PropEr: a QuickCheck-inspired property-based testing tool for Erlang",
+      "size": 3940,
       "sizeFormatted": "3.85 MB",
       "weightTier": "light"
     },
@@ -702,6 +751,7 @@
       "forks": 92,
       "language": "Erlang",
       "description": "A planet scale, highly available, transactional database built on CRDT technology",
+      "size": 18062,
       "sizeFormatted": "17.64 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 71,
       "language": "Erlang",
       "description": "Prototype implementation of Lasp in Erlang.",
+      "size": 34470,
       "sizeFormatted": "33.66 MB",
       "weightTier": "medium"
     },
@@ -730,6 +781,7 @@
       "forks": 208,
       "language": "Erlang",
       "description": "Zotonic - The Erlang Web Framework & CMS",
+      "size": 273562,
       "sizeFormatted": "267.15 MB",
       "weightTier": "heavy"
     },
@@ -744,6 +796,7 @@
       "forks": 232,
       "language": "Erlang",
       "description": "A mocking library for Erlang",
+      "size": 2476,
       "sizeFormatted": "2.42 MB",
       "weightTier": "light"
     },
@@ -758,6 +811,7 @@
       "forks": 133,
       "language": "Erlang",
       "description": "High performance Erlang MTProto proxy that powers https://t.me/socksy_bot",
+      "size": 6558,
       "sizeFormatted": "6.40 MB",
       "weightTier": "light"
     },
@@ -772,6 +826,7 @@
       "forks": 34,
       "language": "Erlang",
       "description": "Ruby-like hybrid OOP/functional programming language for BEAM, the Erlang VM",
+      "size": 11753,
       "sizeFormatted": "11.48 MB",
       "weightTier": "light"
     },
@@ -786,6 +841,7 @@
       "forks": 156,
       "language": "Erlang",
       "description": "On-the-fly recompiling and reloading in Erlang. Code without friction.",
+      "size": 1266,
       "sizeFormatted": "1.24 MB",
       "weightTier": "light"
     },
@@ -800,6 +856,7 @@
       "forks": 297,
       "language": "Erlang",
       "description": "The extensible Erlang SMTP client and server library.",
+      "size": 4930,
       "sizeFormatted": "4.81 MB",
       "weightTier": "light"
     },
@@ -814,6 +871,7 @@
       "forks": 89,
       "language": "Erlang",
       "description": "A scalable global Process Registry and Process Group manager for Erlang and Elixir.",
+      "size": 4244,
       "sizeFormatted": "4.14 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 213,
       "language": "Erlang",
       "description": "an erlang application for consuming, producing and manipulating json. inspired by yajl",
+      "size": 2375,
       "sizeFormatted": "2.32 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 236,
       "language": "Erlang",
       "description": "Sane, simple release creation for Erlang",
+      "size": 6452,
       "sizeFormatted": "6.30 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 38,
       "language": "Erlang",
       "description": "See gitlab: https://gitlab.com/Project-FiFo/DalmatinerDB/dalmatinerdb",
+      "size": 10871,
       "sizeFormatted": "10.62 MB",
       "weightTier": "light"
     },
@@ -870,6 +931,7 @@
       "forks": 221,
       "language": "Erlang",
       "description": "Apache Kafka client library for Erlang/Elixir",
+      "size": 3446,
       "sizeFormatted": "3.37 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 108,
       "language": "Erlang",
       "description": "Wings3D is an advanced sub-division 3D modeller.",
+      "size": 20487,
       "sizeFormatted": "20.01 MB",
       "weightTier": "medium"
     },
@@ -898,6 +961,7 @@
       "forks": 229,
       "language": "Erlang",
       "description": "Riak Key/Value Store",
+      "size": 16894,
       "sizeFormatted": "16.50 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 74,
       "language": "Erlang",
       "description": "Simple, robust and performant Erlang web server",
+      "size": 734,
       "sizeFormatted": "734 KB",
       "weightTier": "feather"
     },
@@ -926,6 +991,7 @@
       "forks": 142,
       "language": "Erlang",
       "description": "The Erlang Language Server",
+      "size": 3705,
       "sizeFormatted": "3.62 MB",
       "weightTier": "light"
     },
@@ -940,6 +1006,7 @@
       "forks": 443,
       "language": "Erlang",
       "description": "AWS APIs library for Erlang (Amazon EC2, S3, SQS, DDB,  ELB and etc)",
+      "size": 5108,
       "sizeFormatted": "4.99 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 93,
       "language": "Erlang",
       "description": "Misultin (pronounced mee-sool-téen) is an Erlang library for building fast lightweight HTTP(S) servers, which also supports websockets.",
+      "size": 1387,
       "sizeFormatted": "1.35 MB",
       "weightTier": "light"
     },
@@ -968,6 +1036,7 @@
       "forks": 121,
       "language": "Erlang",
       "description": "Inaka's Erlang Coding Guidelines",
+      "size": 297,
       "sizeFormatted": "297 KB",
       "weightTier": "feather"
     },
@@ -982,6 +1051,7 @@
       "forks": 134,
       "language": "Erlang",
       "description": "ErlPort - connect Erlang to other languages",
+      "size": 1224,
       "sizeFormatted": "1.20 MB",
       "weightTier": "light"
     },
@@ -996,6 +1066,7 @@
       "forks": 39,
       "language": "Erlang",
       "description": "Vegur: HTTP Proxy Library",
+      "size": 5764,
       "sizeFormatted": "5.63 MB",
       "weightTier": "light"
     },
@@ -1010,6 +1081,7 @@
       "forks": 277,
       "language": "Erlang",
       "description": "Erlang Redis client",
+      "size": 302,
       "sizeFormatted": "302 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 35,
       "language": "Erlang",
       "description": "A Gradual type system for Erlang",
+      "size": 4978,
       "sizeFormatted": "4.86 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 157,
       "language": "Erlang",
       "description": "Execute and control OS processes from Erlang/OTP",
+      "size": 2887,
       "sizeFormatted": "2.82 MB",
       "weightTier": "light"
     },
@@ -1052,6 +1126,7 @@
       "forks": 48,
       "language": "Erlang",
       "description": "An Erlang implementation of RAFT from WhatsApp",
+      "size": 2721,
       "sizeFormatted": "2.66 MB",
       "weightTier": "light"
     },
@@ -1066,6 +1141,7 @@
       "forks": 249,
       "language": "Erlang",
       "description": "Miner for the helium blockchain",
+      "size": 15077,
       "sizeFormatted": "14.72 MB",
       "weightTier": "light"
     },
@@ -1080,6 +1156,7 @@
       "forks": 69,
       "language": "Erlang",
       "description": "A decentralized, k-ordered id generation service in Erlang",
+      "size": 285,
       "sizeFormatted": "285 KB",
       "weightTier": "feather"
     },
@@ -1094,6 +1171,7 @@
       "forks": 159,
       "language": "Erlang",
       "description": "Expose Erlang Events and Metrics",
+      "size": 2121,
       "sizeFormatted": "2.07 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 155,
       "language": "Erlang",
       "description": "A Google Protobuf implementation for Erlang",
+      "size": 4731,
       "sizeFormatted": "4.62 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 94,
       "language": "Erlang",
       "description": "Riak CS is simple, available cloud storage built on Riak.",
+      "size": 10884,
       "sizeFormatted": "10.63 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 142,
       "language": "Erlang",
       "description": "Lightweight MQTT benchmark tool written in Erlang",
+      "size": 2679,
       "sizeFormatted": "2.62 MB",
       "weightTier": "light"
     },
@@ -1150,6 +1231,7 @@
       "forks": 39,
       "language": "Erlang",
       "description": "Tool for developers working with systems running on the Erlang VM (BEAM). It helps with performance analysis.",
+      "size": 2421,
       "sizeFormatted": "2.36 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 102,
       "language": "Erlang",
       "description": "Basic measurement objects and probe behavior",
+      "size": 1698,
       "sizeFormatted": "1.66 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 197,
       "language": "Erlang",
       "description": "Erlang HTTP client",
+      "size": 986,
       "sizeFormatted": "986 KB",
       "weightTier": "feather"
     },
@@ -1192,6 +1276,7 @@
       "forks": 36,
       "language": "Erlang",
       "description": "An Erlang implementation of Redis",
+      "size": 1465,
       "sizeFormatted": "1.43 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 65,
       "language": "Erlang",
       "description": "GeoCouch, a spatial index for CouchDB",
+      "size": 1409,
       "sizeFormatted": "1.38 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 186,
       "language": "Erlang",
       "description": "Django templates for Erlang",
+      "size": 2174,
       "sizeFormatted": "2.12 MB",
       "weightTier": "light"
     },
@@ -1234,6 +1321,7 @@
       "forks": 52,
       "language": "Erlang",
       "description": "A Circuit Breaker for Erlang",
+      "size": 455,
       "sizeFormatted": "455 KB",
       "weightTier": "feather"
     },
@@ -1248,6 +1336,7 @@
       "forks": 207,
       "language": "Erlang",
       "description": "SS7 MAP (pen-)testing toolkit. DISCONTINUED REPO, please use: https://github.com/0xc0decafe/ss7MAPer/",
+      "size": 52818,
       "sizeFormatted": "51.58 MB",
       "weightTier": "medium"
     },
@@ -1262,6 +1351,7 @@
       "forks": 25,
       "language": "Erlang",
       "description": "Khepri is a tree-like replicated on-disk database library for Erlang and Elixir.",
+      "size": 7142,
       "sizeFormatted": "6.97 MB",
       "weightTier": "light"
     },
@@ -1276,6 +1366,7 @@
       "forks": 107,
       "language": "Erlang",
       "description": "DNS server, in Erlang.",
+      "size": 4046,
       "sizeFormatted": "3.95 MB",
       "weightTier": "light"
     },
@@ -1290,6 +1381,7 @@
       "forks": 102,
       "language": "Erlang",
       "description": "The smallest currency I can make",
+      "size": 1119,
       "sizeFormatted": "1.09 MB",
       "weightTier": "light"
     },
@@ -1304,6 +1396,7 @@
       "forks": 30,
       "language": "Erlang",
       "description": "Hacks to add shell history to Erlang's shell",
+      "size": 85,
       "sizeFormatted": "85 KB",
       "weightTier": "feather"
     },
@@ -1318,6 +1411,7 @@
       "forks": 48,
       "language": "Erlang",
       "description": "A Modern Lisp for the Erlang VM",
+      "size": 7743,
       "sizeFormatted": "7.56 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 51,
       "language": "Erlang",
       "description": "Ernie is an Erlang/Ruby BERT-RPC Server.",
+      "size": 277,
       "sizeFormatted": "277 KB",
       "weightTier": "feather"
     },
@@ -1346,6 +1441,7 @@
       "forks": 71,
       "language": "Erlang",
       "description": "An automated code formatter for Erlang",
+      "size": 1051,
       "sizeFormatted": "1.03 MB",
       "weightTier": "light"
     },
@@ -1360,6 +1456,7 @@
       "forks": 103,
       "language": "Erlang",
       "description": "A blockchain for trust-free markets in financial derivatives",
+      "size": 14345,
       "sizeFormatted": "14.01 MB",
       "weightTier": "light"
     },
@@ -1374,6 +1471,7 @@
       "forks": 186,
       "language": "Erlang",
       "description": "The official \"Erlang and OTP in Action\" source code - see the README below for more details",
+      "size": 212,
       "sizeFormatted": "212 KB",
       "weightTier": "feather"
     },
@@ -1388,6 +1486,7 @@
       "forks": 167,
       "language": "Erlang",
       "description": "Erlang PostgreSQL client library.",
+      "size": 1173,
       "sizeFormatted": "1.15 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 177,
       "language": "Erlang",
       "description": "Erlang MQTT 5.0 Client",
+      "size": 4980,
       "sizeFormatted": "4.86 MB",
       "weightTier": "light"
     }

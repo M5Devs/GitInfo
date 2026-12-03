@@ -1,8 +1,11 @@
 import { describe, it, expect, vi } from 'vitest';
 import {
   CATEGORIES,
+  DERIVED_CATEGORIES,
   GITHUB_SEARCH_CATEGORIES,
   PLACEHOLDER_CATEGORIES,
+  buildHeaviestRepos,
+  buildLightestRepos,
   fetchGitHubSearch,
   formatSizeTier,
   mapGitHubSearchItems,
@@ -93,6 +96,33 @@ describe('sync-rankings parser', () => {
       sizeFormatted: '2.00 MB',
       weightTier: 'light',
     });
+  });
+
+  it('builds heaviest and lightest derived rankings', () => {
+    const repos = [
+      { full_name: 'big/one', stars: 10, size: 500000 },
+      { full_name: 'small/one', stars: 900, size: 200 },
+      { full_name: 'big/one', stars: 10, size: 500000 },
+      { full_name: 'tiny/one', stars: 500, size: 900 },
+      { full_name: 'unknown/one', stars: 1000, size: 0 },
+      { full_name: 'huge/one', stars: 5, size: 900000 },
+    ];
+
+    const heaviest = buildHeaviestRepos(repos);
+    expect(heaviest.map((repo) => repo.full_name)).toEqual([
+      'huge/one',
+      'big/one',
+      'tiny/one',
+      'small/one',
+    ]);
+    expect(heaviest[0].rank).toBe(1);
+    expect(heaviest[1].rank).toBe(2);
+
+    const lightest = buildLightestRepos(repos);
+    expect(lightest.map((repo) => repo.full_name)).toEqual(['small/one', 'tiny/one']);
+    expect(lightest[0].stars).toBe(900);
+    expect(DERIVED_CATEGORIES.heaviest.slug).toBe('heaviest');
+    expect(DERIVED_CATEGORIES.lightest.slug).toBe('lightest');
   });
 
   it('queries GitHub Search with a token and the language qualifier', async () => {

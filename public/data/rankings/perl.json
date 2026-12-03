@@ -3,7 +3,7 @@
   "label": "Perl",
   "title": "Top 100 Perl Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Perl.md",
-  "lastUpdated": "2026-12-02T23:22:39.437Z",
+  "lastUpdated": "2026-12-02T23:42:57.413Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 23702,
       "forks": 1126,
       "language": "Perl",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages."
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 19860,
       "forks": 2107,
       "language": "Perl",
-      "description": "Stack trace visualizer"
+      "description": "Stack trace visualizer",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 18129,
       "forks": 354,
       "language": "Perl",
-      "description": "Make your diffs human readable for improved code quality and faster defect detection. :tada:"
+      "description": "Make your diffs human readable for improved code quality and faster defect detection. :tada:",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 10895,
       "forks": 1489,
       "language": "Perl",
-      "description": "Nikto web server scanner"
+      "description": "Nikto web server scanner",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 9477,
       "forks": 1281,
       "language": "Perl",
-      "description": "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability."
+      "description": "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 8599,
       "forks": 1000,
       "language": "Perl",
-      "description": "Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features."
+      "description": "Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 7447,
       "forks": 32,
       "language": "Perl",
-      "description": "The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model."
+      "description": "The canonical reference for Astrid: kernel, capsules, host ABI, IPC, and the security model.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 5341,
       "forks": 507,
       "language": "Perl",
-      "description": "ExifTool meta information reader/writer"
+      "description": "ExifTool meta information reader/writer",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 4883,
       "forks": 1211,
       "language": "Perl",
-      "description": ":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub"
+      "description": ":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 4424,
       "forks": 256,
       "language": "Perl",
-      "description": "A simple static site generator for photoessays"
+      "description": "A simple static site generator for photoessays",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 4417,
       "forks": 553,
       "language": "Perl",
-      "description": "SICP PDF with Texinfo and LaTeX source"
+      "description": "SICP PDF with Texinfo and LaTeX source",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 4209,
       "forks": 2068,
       "language": "Perl",
-      "description": "Decrypted content of eqgrp-auction-file.tar.xz"
+      "description": "Decrypted content of eqgrp-auction-file.tar.xz",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 4080,
       "forks": 377,
       "language": "Perl",
-      "description": "A fast PostgreSQL Log Analyzer"
+      "description": "A fast PostgreSQL Log Analyzer",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 4054,
       "forks": 235,
       "language": "Perl",
-      "description": "A terminal for iOS, with multiple windows"
+      "description": "A terminal for iOS, with multiple windows",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 3923,
       "forks": 350,
       "language": "Perl",
-      "description": "These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. (Btrfs support plans are shelved unless and until btrfs becomes reliable.)"
+      "description": "These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. (Btrfs support plans are shelved unless and until btrfs becomes reliable.)",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 3694,
       "forks": 271,
       "language": "Perl",
-      "description": "a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinfo/rsnapshot-discuss)"
+      "description": "a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinfo/rsnapshot-discuss)",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 3595,
       "forks": 403,
       "language": "Perl",
-      "description": "ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services."
+      "description": "ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 3472,
       "forks": 309,
       "language": "Perl",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 3378,
       "forks": 120,
       "language": "Perl",
-      "description": "a command line tool for URL parsing and manipulation."
+      "description": "a command line tool for URL parsing and manipulation.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 3275,
       "forks": 318,
       "language": "Perl",
-      "description": "An open-source digital image forensic toolset"
+      "description": "An open-source digital image forensic toolset",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 3273,
       "forks": 140,
       "language": "Perl",
-      "description": "rc file (dotfile) management"
+      "description": "rc file (dotfile) management",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 3177,
       "forks": 211,
       "language": "Perl",
-      "description": "Sensible database change management"
+      "description": "Sensible database change management",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 3160,
       "forks": 237,
       "language": "Perl",
-      "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers."
+      "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 2862,
       "forks": 430,
       "language": "Perl",
-      "description": "Nginx Tutorials"
+      "description": "Nginx Tutorials",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 2764,
       "forks": 593,
       "language": "Perl",
-      "description": ":sparkles: Mojolicious - Perl real-time web framework"
+      "description": ":sparkles: Mojolicious - Perl real-time web framework",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 2702,
       "forks": 191,
       "language": "Perl",
-      "description": "Simple script to analyse your PostgreSQL database configuration, and give tuning advice"
+      "description": "Simple script to analyse your PostgreSQL database configuration, and give tuning advice",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 2686,
       "forks": 511,
       "language": "Perl",
-      "description": "Th3Inspector 🕵️ Best Tool For Information Gathering 🔎"
+      "description": "Th3Inspector 🕵️ Best Tool For Information Gathering 🔎",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 2574,
       "forks": 252,
       "language": "Perl",
-      "description": "A utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds"
+      "description": "A utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 2488,
       "forks": 718,
       "language": "Perl",
-      "description": "OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository)"
+      "description": "OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository)",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 2417,
       "forks": 340,
       "language": "Perl",
-      "description": "An engine to make Tor network your default gateway"
+      "description": "An engine to make Tor network your default gateway",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 2367,
       "forks": 664,
       "language": "Perl",
-      "description": "🐪 The Perl programming language"
+      "description": "🐪 The Perl programming language",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 2345,
       "forks": 752,
       "language": "Perl",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 2278,
       "forks": 345,
       "language": "Perl",
-      "description": "The book documenting the curl project, the curl tool, libcurl and more. Simply put: everything curl."
+      "description": "The book documenting the curl project, the curl tool, libcurl and more. Simply put: everything curl.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 2210,
       "forks": 135,
       "language": "Perl",
-      "description": "Authentication, authorization, traceability and auditability for SSH accesses."
+      "description": "Authentication, authorization, traceability and auditability for SSH accesses.",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 2188,
       "forks": 141,
       "language": "Perl",
-      "description": "Tool for creating snapshots and remote backups of btrfs subvolumes"
+      "description": "Tool for creating snapshots and remote backups of btrfs subvolumes",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 2151,
       "forks": 484,
       "language": "Perl",
-      "description": "Main repository for munin master / node / plugins"
+      "description": "Main repository for munin master / node / plugins",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 2083,
       "forks": 134,
       "language": "Perl",
-      "description": "[DEPRECATED] A minimal dark Theme for Sublime Text 2 and 3"
+      "description": "[DEPRECATED] A minimal dark Theme for Sublime Text 2 and 3",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 2000,
       "forks": 215,
       "language": "Perl",
-      "description": "The Active Monitoring System"
+      "description": "The Active Monitoring System",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 1988,
       "forks": 214,
       "language": "Perl",
-      "description": "NAT Slipstreaming allows an attacker to remotely access any TCP/UDP services bound to a victim machine, bypassing the victim’s NAT/firewall, just by anyone on the victim's network visiting a website"
+      "description": "NAT Slipstreaming allows an attacker to remotely access any TCP/UDP services bound to a victim machine, bypassing the victim’s NAT/firewall, just by anyone on the victim's network visiting a website",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 1977,
       "forks": 297,
       "language": "Perl",
-      "description": "Next-Generation Linux Kernel Exploit Suggester"
+      "description": "Next-Generation Linux Kernel Exploit Suggester",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 1959,
       "forks": 479,
       "language": "Perl",
-      "description": "A multi-language port of Browserscope's user agent parser."
+      "description": "A multi-language port of Browserscope's user agent parser.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 1866,
       "forks": 311,
       "language": "Perl",
-      "description": "ModSecurity v3 Nginx Connector"
+      "description": "ModSecurity v3 Nginx Connector",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 1835,
       "forks": 389,
       "language": "Perl",
-      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server."
+      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 1814,
       "forks": 395,
       "language": "Perl",
-      "description": "Linux Exploit Suggester; based on operating system release number"
+      "description": "Linux Exploit Suggester; based on operating system release number",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 1812,
       "forks": 238,
       "language": "Perl",
-      "description": "DuckDuckGo Instant Answer Infrastructure"
+      "description": "DuckDuckGo Instant Answer Infrastructure",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 1788,
       "forks": 313,
       "language": "Perl",
-      "description": "Rip web accessible (distributed) version control systems: SVN/GIT/HG..."
+      "description": "Rip web accessible (distributed) version control systems: SVN/GIT/HG...",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 1775,
       "forks": 469,
       "language": "Perl",
-      "description": "X Attacker Tool ☣ Website Vulnerability Scanner & Auto Exploiter"
+      "description": "X Attacker Tool ☣ Website Vulnerability Scanner & Auto Exploiter",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 1718,
       "forks": 337,
       "language": "Perl",
-      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence can be used to effectively secure networks small to very large heterogeneous networks."
+      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence can be used to effectively secure networks small to very large heterogeneous networks.",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 1701,
       "forks": 196,
       "language": "Perl",
-      "description": "中文古籍刻本風格直排電子書製作工具 Chinese Ancient eBooks Generator"
+      "description": "中文古籍刻本風格直排電子書製作工具 Chinese Ancient eBooks Generator",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 1698,
       "forks": 315,
       "language": "Perl",
-      "description": "【重要通知：WebQQ将在2019年1月1日停止服务，此项目目前已停止维护，感谢大家四年来的一路陪伴】使用Perl语言（不会没关系）编写的smartqq/webqq客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其他语言或系统调用"
+      "description": "【重要通知：WebQQ将在2019年1月1日停止服务，此项目目前已停止维护，感谢大家四年来的一路陪伴】使用Perl语言（不会没关系）编写的smartqq/webqq客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其他语言或系统调用",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 1686,
       "forks": 715,
       "language": "Perl",
-      "description": "ggplot2: elegant graphics for data analysis"
+      "description": "ggplot2: elegant graphics for data analysis",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 1664,
       "forks": 348,
       "language": "Perl",
-      "description": "Real-time analysis and diagnostics tools for OpenResty (including NGINX, LuaJIT, ngx_lua, and more) based on SystemTap"
+      "description": "Real-time analysis and diagnostics tools for OpenResty (including NGINX, LuaJIT, ngx_lua, and more) based on SystemTap",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 1628,
       "forks": 206,
       "language": "Perl",
-      "description": "BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk."
+      "description": "BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 1597,
       "forks": 347,
       "language": "Perl",
-      "description": "Advanced dork Search & Mass Exploit Scanner"
+      "description": "Advanced dork Search & Mass Exploit Scanner",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 1568,
       "forks": 380,
       "language": "Perl",
-      "description": "Percona Toolkit: a collection of advanced open source command-line tools."
+      "description": "Percona Toolkit: a collection of advanced open source command-line tools.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 1560,
       "forks": 1234,
       "language": "Perl",
-      "description": "A free/open source client and automation tool for Ragnarok Online"
+      "description": "A free/open source client and automation tool for Ragnarok Online",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 1509,
       "forks": 505,
       "language": "Perl",
-      "description": "Development tree of Master High Availability Manager and tools for MySQL (MHA), Manager part"
+      "description": "Development tree of Master High Availability Manager and tools for MySQL (MHA), Manager part",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 1506,
       "forks": 259,
       "language": "Perl",
-      "description": "Single Packet Authorization > Port Knocking"
+      "description": "Single Packet Authorization > Port Knocking",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 1462,
       "forks": 138,
       "language": "Perl",
-      "description": "**ack 2 is no longer being maintained.  ack 3 is the latest version.**"
+      "description": "**ack 2 is no longer being maintained.  ack 3 is the latest version.**",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 1439,
       "forks": 246,
       "language": "Perl",
-      "description": "enum4Linux is a Linux alternative to enum.exe for enumerating data from Windows and Samba hosts"
+      "description": "enum4Linux is a Linux alternative to enum.exe for enumerating data from Windows and Samba hosts",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 1389,
       "forks": 328,
       "language": "Perl",
-      "description": "一个主要运行在 𝐞𝐥𝐞𝐜𝐕𝟐𝐏 或 𝐪𝐢𝐧𝐠𝐥𝐨𝐧𝐠 等定时面板，同时支持系统运行环境的签到项目（环境：𝑷𝒚𝒕𝒉𝒐𝒏 3.8+ / 𝑵𝒐𝒅𝒆.𝒋𝒔 10+ / 𝑩𝒂𝒔𝒉 4+ / 𝑶𝒑𝒆𝒏𝑱𝑫𝑲8 / 𝑷𝒆𝒓𝒍5）"
+      "description": "一个主要运行在 𝐞𝐥𝐞𝐜𝐕𝟐𝐏 或 𝐪𝐢𝐧𝐠𝐥𝐨𝐧𝐠 等定时面板，同时支持系统运行环境的签到项目（环境：𝑷𝒚𝒕𝒉𝒐𝒏 3.8+ / 𝑵𝒐𝒅𝒆.𝒋𝒔 10+ / 𝑩𝒂𝒔𝒉 4+ / 𝑶𝒑𝒆𝒏𝑱𝑫𝑲8 / 𝑷𝒆𝒓𝒍5）",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 1360,
       "forks": 95,
       "language": "Perl",
-      "description": "Swaks - Swiss Army Knife for SMTP"
+      "description": "Swaks - Swiss Army Knife for SMTP",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 1331,
       "forks": 269,
       "language": "Perl",
-      "description": "Evilgrade is a modular framework that allows the user to take advantage of poor upgrade implementations by injecting fake updates."
+      "description": "Evilgrade is a modular framework that allows the user to take advantage of poor upgrade implementations by injecting fake updates.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 1327,
       "forks": 164,
       "language": "Perl",
-      "description": "LaTeXML: a TeX and LaTeX to XML/HTML/ePub/MathML translator."
+      "description": "LaTeXML: a TeX and LaTeX to XML/HTML/ePub/MathML translator.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 1325,
       "forks": 91,
       "language": "Perl",
-      "description": "Lightweight YouTube client for Linux"
+      "description": "Lightweight YouTube client for Linux",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 1325,
       "forks": 306,
       "language": "Perl",
-      "description": "High-performance WAF built on the OpenResty stack"
+      "description": "High-performance WAF built on the OpenResty stack",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 1311,
       "forks": 112,
       "language": "Perl",
-      "description": "Enjoy the mysteries of the sea from the safety of your own terminal!"
+      "description": "Enjoy the mysteries of the sea from the safety of your own terminal!",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 1310,
       "forks": 155,
       "language": "Perl",
-      "description": "Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive tasks."
+      "description": "Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive tasks.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 1306,
       "forks": 252,
       "language": "Perl",
-      "description": "Image Payload Creating/Injecting tools"
+      "description": "Image Payload Creating/Injecting tools",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 1281,
       "forks": 89,
       "language": "Perl",
-      "description": "inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs."
+      "description": "inxi is a full featured CLI system information tool. It is available in most Linux distribution repositories, and does its best to support the BSDs.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 1262,
       "forks": 105,
       "language": "Perl",
-      "description": "A simple terminal-based open source Spritz-alike (per-word RSVP aligned on optimal reading points)"
+      "description": "A simple terminal-based open source Spritz-alike (per-word RSVP aligned on optimal reading points)",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 1259,
       "forks": 1734,
       "language": "Perl",
-      "description": "Holberton-style C code checker written in Perl"
+      "description": "Holberton-style C code checker written in Perl",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 1249,
       "forks": 253,
       "language": "Perl",
-      "description": "使用Perl语言（不会没关系）编写的个人账号微信/weixin/wechat客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其他语言或系统调用"
+      "description": "使用Perl语言（不会没关系）编写的个人账号微信/weixin/wechat客户端框架（非GUI），可通过插件提供基于HTTP协议的api接口供其他语言或系统调用",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 1247,
       "forks": 385,
       "language": "Perl",
-      "description": "Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle database, scan it automatically and extracts its structure or data, it then generates SQL scripts that you can load into PostgreSQL."
+      "description": "Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle database, scan it automatically and extracts its structure or data, it then generates SQL scripts that you can load into PostgreSQL.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 1214,
       "forks": 171,
       "language": "Perl",
-      "description": "Monitorix is a free, open source, lightweight system monitoring tool."
+      "description": "Monitorix is a free, open source, lightweight system monitoring tool.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 1211,
       "forks": 128,
       "language": "Perl",
-      "description": "Infrastructure for examining and patching Thinkpad embedded controller firmware"
+      "description": "Infrastructure for examining and patching Thinkpad embedded controller firmware",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 1210,
       "forks": 101,
       "language": "Perl",
-      "description": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）"
+      "description": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 1206,
       "forks": 65,
       "language": "Perl",
-      "description": "it's like Rainmeter, but for CLI!"
+      "description": "it's like Rainmeter, but for CLI!",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 1175,
       "forks": 300,
       "language": "Perl",
-      "description": "Request Tracker, an enterprise-grade issue tracking system"
+      "description": "Request Tracker, an enterprise-grade issue tracking system",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 1172,
       "forks": 307,
       "language": "Perl",
-      "description": "lm-sensors repository"
+      "description": "lm-sensors repository",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 1163,
       "forks": 58,
       "language": "Perl",
-      "description": "GNU Stow - mirror of savannah git repository occasionally with more bleeding-edge branches"
+      "description": "GNU Stow - mirror of savannah git repository occasionally with more bleeding-edge branches",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 1135,
       "forks": 136,
       "language": "Perl",
-      "description": "Golang - Regular Expression Tutorial"
+      "description": "Golang - Regular Expression Tutorial",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1124,
       "forks": 62,
       "language": "Perl",
-      "description": "github like contributions calendar on terminal"
+      "description": "github like contributions calendar on terminal",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1123,
       "forks": 181,
       "language": "Perl",
-      "description": "DotDotPwn - The Directory Traversal Fuzzer"
+      "description": "DotDotPwn - The Directory Traversal Fuzzer",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1120,
       "forks": 350,
       "language": "Perl",
-      "description": "Server for the MusicBrainz project (website, API, database tools)"
+      "description": "Server for the MusicBrainz project (website, API, database tools)",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1107,
       "forks": 317,
       "language": "Perl",
-      "description": "SortPhotos is a Python script that organizes photos and videos into folders using date/time information"
+      "description": "SortPhotos is a Python script that organizes photos and videos into folders using date/time information",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1084,
       "forks": 149,
       "language": "Perl",
-      "description": "Free Communications For Everyone."
+      "description": "Free Communications For Everyone.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1072,
       "forks": 507,
       "language": "Perl",
-      "description": "This project is now deprecated.  Please use MultiMarkdown-7 instead!"
+      "description": "This project is now deprecated.  Please use MultiMarkdown-7 instead!",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1070,
       "forks": 145,
       "language": "Perl",
-      "description": "Repository for various Broadcom Bluetooth firmware"
+      "description": "Repository for various Broadcom Bluetooth firmware",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1067,
       "forks": 65,
       "language": "Perl",
-      "description": "Node.js version manager"
+      "description": "Node.js version manager",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 1045,
       "forks": 662,
       "language": "Perl",
-      "description": "Contributed stuff for munin (plugins, tools, etc...)"
+      "description": "Contributed stuff for munin (plugins, tools, etc...)",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 1038,
       "forks": 214,
       "language": "Perl",
-      "description": "An OpenResty Lua MVC Web Framework"
+      "description": "An OpenResty Lua MVC Web Framework",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 1031,
       "forks": 389,
       "language": "Perl",
-      "description": "shell script that used to auto-build xcode project"
+      "description": "shell script that used to auto-build xcode project",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 1015,
       "forks": 385,
       "language": "Perl",
-      "description": "A Database of Real Faults and an Experimental Infrastructure to Enable Controlled Experiments in Software Engineering Research"
+      "description": "A Database of Real Faults and an Experimental Infrastructure to Enable Controlled Experiments in Software Engineering Research",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 1014,
       "forks": 483,
       "language": "Perl",
-      "description": "The Sipwise media proxy for Kamailio"
+      "description": "The Sipwise media proxy for Kamailio",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 1005,
       "forks": 239,
       "language": "Perl",
-      "description": ":zap: :aquarius: Rapid prokaryotic genome annotation"
+      "description": ":zap: :aquarius: Rapid prokaryotic genome annotation",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 1004,
       "forks": 112,
       "language": "Perl",
-      "description": "Tools for Linux/Unix sysadmins."
+      "description": "Tools for Linux/Unix sysadmins.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 988,
       "forks": 75,
       "language": "Perl",
-      "description": "Cluster SSH - Cluster Admin Via SSH"
+      "description": "Cluster SSH - Cluster Admin Via SSH",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 985,
       "forks": 1717,
       "language": "Perl",
-      "description": "DuckDuckGo Instant Answers based on Perl & JavaScript"
+      "description": "DuckDuckGo Instant Answers based on Perl & JavaScript",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 962,
       "forks": 166,
       "language": "Perl",
-      "description": "Official theme for the best server management panel of the 21st Century"
+      "description": "Official theme for the best server management panel of the 21st Century",
+      "size": 0
     }
   ]
 }

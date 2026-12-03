@@ -3,7 +3,7 @@
   "label": "Top 100 Stars",
   "title": "Top 100 Starred Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Top-100-stars.md",
-  "lastUpdated": "2026-12-02T23:22:37.322Z",
+  "lastUpdated": "2026-12-02T23:42:48.350Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,10 @@
       "stars": 566845,
       "forks": 52949,
       "language": "Markdown",
-      "description": "Master programming by recreating your favorite technologies from scratch."
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "size": 1182,
+      "sizeFormatted": "1.15 MB",
+      "weightTier": "light"
     },
     {
       "rank": 2,
@@ -27,7 +30,10 @@
       "stars": 546078,
       "forks": 38796,
       "language": null,
-      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]"
+      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "size": 1566,
+      "sizeFormatted": "1.53 MB",
+      "weightTier": "light"
     },
     {
       "rank": 3,
@@ -39,7 +45,10 @@
       "stars": 502474,
       "forks": 56666,
       "language": "Python",
-      "description": "A collective list of free APIs"
+      "description": "A collective list of free APIs",
+      "size": 25183,
+      "sizeFormatted": "24.59 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 4,
@@ -51,7 +60,10 @@
       "stars": 486277,
       "forks": 117784,
       "language": "TypeScript",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries."
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "size": 254320,
+      "sizeFormatted": "248.36 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 5,
@@ -63,7 +75,10 @@
       "stars": 459829,
       "forks": 47356,
       "language": "TypeScript",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "size": 587179,
+      "sizeFormatted": "573.42 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 6,
@@ -75,7 +90,10 @@
       "stars": 402974,
       "forks": 67345,
       "language": "Python",
-      "description": ":books: Freely available programming books"
+      "description": ":books: Freely available programming books",
+      "size": 22357,
+      "sizeFormatted": "21.83 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 7,
@@ -87,7 +105,10 @@
       "stars": 395529,
       "forks": 83061,
       "language": "TypeScript",
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞"
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "size": 19883250,
+      "sizeFormatted": "18.96 GB",
+      "weightTier": "blackHole"
     },
     {
       "rank": 8,
@@ -99,7 +120,10 @@
       "stars": 379983,
       "forks": 59435,
       "language": "Python",
-      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards."
+      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "size": 11273,
+      "sizeFormatted": "11.01 MB",
+      "weightTier": "light"
     },
     {
       "rank": 9,
@@ -111,7 +135,10 @@
       "stars": 373174,
       "forks": 45564,
       "language": "TypeScript",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "size": 365481,
+      "sizeFormatted": "356.92 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 10,
@@ -123,7 +150,10 @@
       "stars": 365295,
       "forks": 85293,
       "language": null,
-      "description": "A complete computer science study plan to become a software engineer."
+      "description": "A complete computer science study plan to become a software engineer.",
+      "size": 24629,
+      "sizeFormatted": "24.05 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 11,
@@ -135,7 +165,10 @@
       "stars": 342368,
       "forks": 16014,
       "language": null,
-      "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "size": 17297,
+      "sizeFormatted": "16.89 MB",
+      "weightTier": "light"
     },
     {
       "rank": 12,
@@ -147,7 +180,10 @@
       "stars": 338447,
       "forks": 29173,
       "language": "Python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\""
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "size": 7276,
+      "sizeFormatted": "7.11 MB",
+      "weightTier": "light"
     },
     {
       "rank": 13,
@@ -159,7 +195,10 @@
       "stars": 337274,
       "forks": 28423,
       "language": "Shell",
-      "description": "Skills for Real Engineers. Straight from my .agents directory."
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "size": 2551,
+      "sizeFormatted": "2.49 MB",
+      "weightTier": "light"
     },
     {
       "rank": 14,
@@ -171,7 +210,10 @@
       "stars": 330702,
       "forks": 29606,
       "language": "Shell",
-      "description": "An agentic skills framework & software development methodology that works."
+      "description": "An agentic skills framework & software development methodology that works.",
+      "size": 8374,
+      "sizeFormatted": "8.18 MB",
+      "weightTier": "light"
     },
     {
       "rank": 15,
@@ -183,7 +225,10 @@
       "stars": 314649,
       "forks": 46152,
       "language": "JavaScript",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "size": 64962,
+      "sizeFormatted": "63.44 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 16,
@@ -195,7 +240,10 @@
       "stars": 290835,
       "forks": 36892,
       "language": "Python",
-      "description": "Curated list of project-based tutorials"
+      "description": "Curated list of project-based tutorials",
+      "size": 475,
+      "sizeFormatted": "475 KB",
+      "weightTier": "feather"
     },
     {
       "rank": 17,
@@ -207,7 +255,10 @@
       "stars": 289811,
       "forks": 36301,
       "language": "TypeScript",
-      "description": "DeepSeek Harness: Everything is a Plugin."
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "size": 450653,
+      "sizeFormatted": "440.09 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 18,
@@ -219,7 +270,10 @@
       "stars": 277255,
       "forks": 20605,
       "language": null,
-      "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers."
+      "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
+      "size": 189351,
+      "sizeFormatted": "184.91 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 19,
@@ -231,7 +285,10 @@
       "stars": 267558,
       "forks": 60904,
       "language": "Python",
-      "description": "The agent that grows with you"
+      "description": "The agent that grows with you",
+      "size": 1583587,
+      "sizeFormatted": "1.51 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 20,
@@ -243,7 +300,10 @@
       "stars": 262924,
       "forks": 15034,
       "language": null,
-      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more."
+      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "size": 1748,
+      "sizeFormatted": "1.71 MB",
+      "weightTier": "light"
     },
     {
       "rank": 21,
@@ -255,7 +315,10 @@
       "stars": 257489,
       "forks": 66879,
       "language": "C",
-      "description": "Linux kernel source tree"
+      "description": "Linux kernel source tree",
+      "size": 6484416,
+      "sizeFormatted": "6.18 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 22,
@@ -267,7 +330,10 @@
       "stars": 253025,
       "forks": 51921,
       "language": "JavaScript",
-      "description": "The library for web and native user interfaces."
+      "description": "The library for web and native user interfaces.",
+      "size": 1161736,
+      "sizeFormatted": "1.11 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 23,
@@ -279,7 +345,10 @@
       "stars": 237865,
       "forks": 23622,
       "language": null,
-      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "size": 20,
+      "sizeFormatted": "20 KB",
+      "weightTier": "feather"
     },
     {
       "rank": 24,
@@ -291,7 +360,10 @@
       "stars": 230510,
       "forks": 31458,
       "language": "TypeScript",
-      "description": "The open source coding agent."
+      "description": "The open source coding agent.",
+      "size": 793396,
+      "sizeFormatted": "774.80 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 25,
@@ -303,7 +375,10 @@
       "stars": 226597,
       "forks": 51374,
       "language": "Python",
-      "description": "All Algorithms implemented in Python"
+      "description": "All Algorithms implemented in Python",
+      "size": 18385,
+      "sizeFormatted": "17.95 MB",
+      "weightTier": "light"
     },
     {
       "rank": 26,
@@ -315,7 +390,10 @@
       "stars": 214653,
       "forks": 11442,
       "language": "TypeScript",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "size": 196986,
+      "sizeFormatted": "192.37 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 27,
@@ -327,7 +405,10 @@
       "stars": 212796,
       "forks": 61723,
       "language": "TypeScript",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "size": 925442,
+      "sizeFormatted": "903.75 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 28,
@@ -339,7 +420,10 @@
       "stars": 212559,
       "forks": 33658,
       "language": "TypeScript",
-      "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core"
+      "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
+      "size": 32152,
+      "sizeFormatted": "31.40 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 29,
@@ -351,7 +435,10 @@
       "stars": 212226,
       "forks": 18825,
       "language": "Python",
-      "description": "A feature-rich command-line audio/video downloader"
+      "description": "A feature-rich command-line audio/video downloader",
+      "size": 65404,
+      "sizeFormatted": "63.87 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 30,
@@ -363,7 +450,10 @@
       "stars": 211741,
       "forks": 26177,
       "language": "HTML",
-      "description": "🎓 Path to a free self-taught education in Computer Science!"
+      "description": "🎓 Path to a free self-taught education in Computer Science!",
+      "size": 1795,
+      "sizeFormatted": "1.75 MB",
+      "weightTier": "light"
     },
     {
       "rank": 31,
@@ -375,7 +465,10 @@
       "stars": 209809,
       "forks": 4715,
       "language": "Markdown",
-      "description": "Free domain registration and practical DNS learning resources for everyone."
+      "description": "Free domain registration and practical DNS learning resources for everyone.",
+      "size": 1144,
+      "sizeFormatted": "1.12 MB",
+      "weightTier": "light"
     },
     {
       "rank": 32,
@@ -387,7 +480,10 @@
       "stars": 203315,
       "forks": 23797,
       "language": "Python",
-      "description": "Public repository for Agent Skills"
+      "description": "Public repository for Agent Skills",
+      "size": 5726,
+      "sizeFormatted": "5.59 MB",
+      "weightTier": "light"
     },
     {
       "rank": 33,
@@ -399,7 +495,10 @@
       "stars": 203054,
       "forks": 11624,
       "language": "JavaScript",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "size": 13139,
+      "sizeFormatted": "12.83 MB",
+      "weightTier": "light"
     },
     {
       "rank": 34,
@@ -411,7 +510,10 @@
       "stars": 201949,
       "forks": 77310,
       "language": "C++",
-      "description": "An Open Source Machine Learning Framework for Everyone"
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "size": 1462905,
+      "sizeFormatted": "1.40 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 35,
@@ -423,7 +525,10 @@
       "stars": 201723,
       "forks": 19009,
       "language": "Batchfile",
-      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."
+      "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
+      "size": 13825,
+      "sizeFormatted": "13.50 MB",
+      "weightTier": "light"
     },
     {
       "rank": 36,
@@ -435,7 +540,10 @@
       "stars": 199335,
       "forks": 15159,
       "language": "Python",
-      "description": "Python tool for converting files and office documents to Markdown."
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "size": 6153,
+      "sizeFormatted": "6.01 MB",
+      "weightTier": "light"
     },
     {
       "rank": 37,
@@ -447,7 +555,10 @@
       "stars": 197110,
       "forks": 13792,
       "language": "Go",
-      "description": "A curated list of awesome Go frameworks, libraries and software"
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "size": 13364,
+      "sizeFormatted": "13.05 MB",
+      "weightTier": "light"
     },
     {
       "rank": 38,
@@ -459,7 +570,10 @@
       "stars": 196776,
       "forks": 30956,
       "language": "JavaScript",
-      "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings"
+      "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+      "size": 14964,
+      "sizeFormatted": "14.61 MB",
+      "weightTier": "light"
     },
     {
       "rank": 39,
@@ -471,7 +585,10 @@
       "stars": 195986,
       "forks": 44738,
       "language": "TypeScript",
-      "description": "Visual Studio Code"
+      "description": "Visual Studio Code",
+      "size": 1771043,
+      "sizeFormatted": "1.69 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 40,
@@ -483,7 +600,10 @@
       "stars": 194681,
       "forks": 106953,
       "language": "Rust",
-      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention."
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "size": 26827,
+      "sizeFormatted": "26.20 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 41,
@@ -495,7 +615,10 @@
       "stars": 192429,
       "forks": 13442,
       "language": "Python",
-      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub."
+      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+      "size": 12839,
+      "sizeFormatted": "12.54 MB",
+      "weightTier": "light"
     },
     {
       "rank": 42,
@@ -507,7 +630,10 @@
       "stars": 191035,
       "forks": 27040,
       "language": "Shell",
-      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home."
+      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+      "size": 14706,
+      "sizeFormatted": "14.36 MB",
+      "weightTier": "light"
     },
     {
       "rank": 43,
@@ -519,7 +645,10 @@
       "stars": 188784,
       "forks": 19325,
       "language": "Go",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "size": 98585,
+      "sizeFormatted": "96.27 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 44,
@@ -531,7 +660,10 @@
       "stars": 188250,
       "forks": 45810,
       "language": "Python",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters."
+      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "size": 705200,
+      "sizeFormatted": "688.67 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 45,
@@ -543,7 +675,10 @@
       "stars": 188097,
       "forks": 55652,
       "language": "Jupyter Notebook",
-      "description": "Python - 100天从新手到大师"
+      "description": "Python - 100天从新手到大师",
+      "size": 405586,
+      "sizeFormatted": "396.08 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 46,
@@ -555,7 +690,10 @@
       "stars": 186633,
       "forks": 50571,
       "language": "JavaScript",
-      "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
+      "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
+      "size": 260298,
+      "sizeFormatted": "254.20 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 47,
@@ -567,7 +705,10 @@
       "stars": 184856,
       "forks": 33290,
       "language": null,
-      "description": "A book series (2 published editions) on the JS language."
+      "description": "A book series (2 published editions) on the JS language.",
+      "size": 15294,
+      "sizeFormatted": "14.94 MB",
+      "weightTier": "light"
     },
     {
       "rank": 48,
@@ -579,7 +720,10 @@
       "stars": 181532,
       "forks": 31979,
       "language": "Dart",
-      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "size": 489509,
+      "sizeFormatted": "478.04 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 49,
@@ -591,7 +735,10 @@
       "stars": 179063,
       "forks": 22789,
       "language": "MDX",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy."
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "size": 1022426,
+      "sizeFormatted": "998.46 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 50,
@@ -603,7 +750,10 @@
       "stars": 176497,
       "forks": 81971,
       "language": null,
-      "description": "A collection of useful .gitignore templates"
+      "description": "A collection of useful .gitignore templates",
+      "size": 3284,
+      "sizeFormatted": "3.21 MB",
+      "weightTier": "light"
     },
     {
       "rank": 51,
@@ -615,7 +765,10 @@
       "stars": 175128,
       "forks": 78922,
       "language": "JavaScript",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "size": 333135,
+      "sizeFormatted": "325.33 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 52,
@@ -627,7 +780,10 @@
       "stars": 172600,
       "forks": 28131,
       "language": "Shell",
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "size": 5343,
+      "sizeFormatted": "5.22 MB",
+      "weightTier": "light"
     },
     {
       "rank": 53,
@@ -639,7 +795,10 @@
       "stars": 169494,
       "forks": 35364,
       "language": "Python",
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training."
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "size": 587389,
+      "sizeFormatted": "573.62 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 54,
@@ -651,7 +810,10 @@
       "stars": 165419,
       "forks": 30978,
       "language": "Python",
-      "description": "Stable Diffusion web UI"
+      "description": "Stable Diffusion web UI",
+      "size": 36552,
+      "sizeFormatted": "35.70 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 55,
@@ -663,7 +825,10 @@
       "stars": 162883,
       "forks": 14854,
       "language": null,
-      "description": "Master the command line, in one page"
+      "description": "Master the command line, in one page",
+      "size": 2772,
+      "sizeFormatted": "2.71 MB",
+      "weightTier": "light"
     },
     {
       "rank": 56,
@@ -675,7 +840,10 @@
       "stars": 162260,
       "forks": 25627,
       "language": "Python",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "size": 760488,
+      "sizeFormatted": "742.66 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 57,
@@ -687,7 +855,10 @@
       "stars": 161937,
       "forks": 11654,
       "language": "TypeScript",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience"
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "size": 91528,
+      "sizeFormatted": "89.38 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 58,
@@ -699,7 +870,10 @@
       "stars": 160010,
       "forks": 23214,
       "language": "Svelte",
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "size": 790760,
+      "sizeFormatted": "772.23 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 59,
@@ -711,7 +885,10 @@
       "stars": 159759,
       "forks": 46084,
       "language": "JavaScript",
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发"
+      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+      "size": 183870,
+      "sizeFormatted": "179.56 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 60,
@@ -723,7 +900,10 @@
       "stars": 158573,
       "forks": 10360,
       "language": "Rust",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "size": 126569,
+      "sizeFormatted": "123.60 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 61,
@@ -735,7 +915,10 @@
       "stars": 157810,
       "forks": 25135,
       "language": "TypeScript",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "size": 38268,
+      "sizeFormatted": "37.37 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 62,
@@ -747,7 +930,10 @@
       "stars": 157057,
       "forks": 10479,
       "language": "Python",
-      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "size": 1787694,
+      "sizeFormatted": "1.70 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 63,
@@ -759,7 +945,10 @@
       "stars": 157045,
       "forks": 16553,
       "language": "Python",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "size": 9145,
+      "sizeFormatted": "8.93 MB",
+      "weightTier": "light"
     },
     {
       "rank": 64,
@@ -771,7 +960,10 @@
       "stars": 156309,
       "forks": 14325,
       "language": "C",
-      "description": "Display and control your Android device"
+      "description": "Display and control your Android device",
+      "size": 9415,
+      "sizeFormatted": "9.19 MB",
+      "weightTier": "light"
     },
     {
       "rank": 65,
@@ -783,7 +975,10 @@
       "stars": 155944,
       "forks": 15002,
       "language": "Python",
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "size": 39006,
+      "sizeFormatted": "38.09 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 66,
@@ -795,7 +990,10 @@
       "stars": 153358,
       "forks": 13773,
       "language": "Python",
-      "description": "💫 Toolkit to help you get started with SDD or any other process!"
+      "description": "💫 Toolkit to help you get started with SDD or any other process!",
+      "size": 24245,
+      "sizeFormatted": "23.68 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 67,
@@ -807,7 +1005,10 @@
       "stars": 150263,
       "forks": 25220,
       "language": "Python",
-      "description": "The agent engineering platform."
+      "description": "The agent engineering platform.",
+      "size": 643900,
+      "sizeFormatted": "628.81 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 68,
@@ -819,7 +1020,10 @@
       "stars": 149858,
       "forks": 9614,
       "language": "TypeScript",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "size": 4198820,
+      "sizeFormatted": "4.00 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 69,
@@ -831,7 +1035,10 @@
       "stars": 149546,
       "forks": 17880,
       "language": "Python",
-      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world."
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "size": 109499,
+      "sizeFormatted": "106.93 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 70,
@@ -843,7 +1050,10 @@
       "stars": 148019,
       "forks": 26464,
       "language": "JavaScript",
-      "description": "JavaScript Style Guide"
+      "description": "JavaScript Style Guide",
+      "size": 3738,
+      "sizeFormatted": "3.65 MB",
+      "weightTier": "light"
     },
     {
       "rank": 71,
@@ -855,7 +1065,10 @@
       "stars": 147138,
       "forks": 23750,
       "language": "Python",
-      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow."
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "size": 542407,
+      "sizeFormatted": "529.69 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 72,
@@ -867,7 +1080,10 @@
       "stars": 146524,
       "forks": 21604,
       "language": "Python",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "size": 222748,
+      "sizeFormatted": "217.53 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 73,
@@ -879,7 +1095,10 @@
       "stars": 145145,
       "forks": 8675,
       "language": "TypeScript",
-      "description": "Collection of publicly available IPTV channels from all over the world"
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "size": 1446058,
+      "sizeFormatted": "1.38 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 74,
@@ -891,7 +1110,10 @@
       "stars": 144959,
       "forks": 34609,
       "language": null,
-      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models"
+      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
+      "size": 1725,
+      "sizeFormatted": "1.68 MB",
+      "weightTier": "light"
     },
     {
       "rank": 75,
@@ -903,7 +1125,10 @@
       "stars": 144612,
       "forks": 15652,
       "language": "HTML",
-      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "size": 11435,
+      "sizeFormatted": "11.17 MB",
+      "weightTier": "light"
     },
     {
       "rank": 76,
@@ -915,7 +1140,10 @@
       "stars": 143903,
       "forks": 32666,
       "language": "JavaScript",
-      "description": "The React Framework"
+      "description": "The React Framework",
+      "size": 2653744,
+      "sizeFormatted": "2.53 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 77,
@@ -927,7 +1155,10 @@
       "stars": 143828,
       "forks": 16928,
       "language": "TypeScript",
-      "description": "Curated coding interview preparation materials for busy software engineers"
+      "description": "Curated coding interview preparation materials for busy software engineers",
+      "size": 33702,
+      "sizeFormatted": "32.91 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 78,
@@ -939,7 +1170,10 @@
       "stars": 143203,
       "forks": 21115,
       "language": "TypeScript",
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "size": 297224,
+      "sizeFormatted": "290.26 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 79,
@@ -951,7 +1185,10 @@
       "stars": 141717,
       "forks": 10677,
       "language": "Python",
-      "description": "Command-line program to download videos from YouTube.com and other video sites"
+      "description": "Command-line program to download videos from YouTube.com and other video sites",
+      "size": 65522,
+      "sizeFormatted": "63.99 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 80,
@@ -963,7 +1200,10 @@
       "stars": 141650,
       "forks": 8748,
       "language": "C",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows"
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "size": 599745,
+      "sizeFormatted": "585.69 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 81,
@@ -975,7 +1215,10 @@
       "stars": 140053,
       "forks": 20089,
       "language": "Go",
-      "description": "The Go programming language"
+      "description": "The Go programming language",
+      "size": 480928,
+      "sizeFormatted": "469.66 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 82,
@@ -987,7 +1230,10 @@
       "stars": 137029,
       "forks": 21707,
       "language": "Rust",
-      "description": "Lightweight coding agent that runs in your terminal"
+      "description": "Lightweight coding agent that runs in your terminal",
+      "size": 787929,
+      "sizeFormatted": "769.46 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 83,
@@ -999,7 +1245,10 @@
       "stars": 136965,
       "forks": 26366,
       "language": "C++",
-      "description": "LLM inference in C/C++"
+      "description": "LLM inference in C/C++",
+      "size": 525968,
+      "sizeFormatted": "513.64 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 84,
@@ -1011,7 +1260,10 @@
       "stars": 136718,
       "forks": 16428,
       "language": "TypeScript",
-      "description": "Virtual whiteboard for sketching hand-drawn like diagrams"
+      "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "size": 110503,
+      "sizeFormatted": "107.91 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 85,
@@ -1023,7 +1275,10 @@
       "stars": 136115,
       "forks": 23491,
       "language": "Markdown",
-      "description": "Crack LeetCode, not only how, but also why."
+      "description": "Crack LeetCode, not only how, but also why.",
+      "size": 125948,
+      "sizeFormatted": "123.00 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 86,
@@ -1035,7 +1290,10 @@
       "stars": 132903,
       "forks": 15625,
       "language": "Python",
-      "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现"
+      "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
+      "size": 1160879,
+      "sizeFormatted": "1.11 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 87,
@@ -1047,7 +1305,10 @@
       "stars": 132587,
       "forks": 21546,
       "language": "Rust",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "size": 90340,
+      "sizeFormatted": "88.22 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 88,
@@ -1059,7 +1320,10 @@
       "stars": 130295,
       "forks": 14358,
       "language": null,
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "size": 2075,
+      "sizeFormatted": "2.03 MB",
+      "weightTier": "light"
     },
     {
       "rank": 89,
@@ -1071,7 +1335,10 @@
       "stars": 129702,
       "forks": 11455,
       "language": "TypeScript",
-      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own."
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "size": 75271,
+      "sizeFormatted": "73.51 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 90,
@@ -1083,7 +1350,10 @@
       "stars": 129654,
       "forks": 12506,
       "language": "JavaScript",
-      "description": "Coding articles to level up your development skills"
+      "description": "Coding articles to level up your development skills",
+      "size": 742546,
+      "sizeFormatted": "725.14 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 91,
@@ -1095,7 +1365,10 @@
       "stars": 129480,
       "forks": 45044,
       "language": "Go",
-      "description": "Production-Grade Container Scheduling and Management"
+      "description": "Production-Grade Container Scheduling and Management",
+      "size": 1568461,
+      "sizeFormatted": "1.50 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 92,
@@ -1107,7 +1380,10 @@
       "stars": 127136,
       "forks": 11100,
       "language": null,
-      "description": "A collection of various awesome lists for hackers, pentesters and security researchers"
+      "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
+      "size": 1476,
+      "sizeFormatted": "1.44 MB",
+      "weightTier": "light"
     },
     {
       "rank": 93,
@@ -1119,7 +1395,10 @@
       "stars": 127034,
       "forks": 25449,
       "language": "C++",
-      "description": "A framework for building native applications using React"
+      "description": "A framework for building native applications using React",
+      "size": 1008800,
+      "sizeFormatted": "985.16 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 94,
@@ -1131,7 +1410,10 @@
       "stars": 125139,
       "forks": 16193,
       "language": "TypeScript",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "size": 144117,
+      "sizeFormatted": "140.74 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 95,
@@ -1143,7 +1425,10 @@
       "stars": 124689,
       "forks": 67349,
       "language": "Jupyter Notebook",
-      "description": "21 Lessons, Get Started Building with Generative AI"
+      "description": "21 Lessons, Get Started Building with Generative AI",
+      "size": 6650936,
+      "sizeFormatted": "6.34 GB",
+      "weightTier": "titan"
     },
     {
       "rank": 96,
@@ -1155,7 +1440,10 @@
       "stars": 124343,
       "forks": 23780,
       "language": "TypeScript",
-      "description": "TradingAgents: Towards Agentic Finance Research"
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "size": 11469,
+      "sizeFormatted": "11.20 MB",
+      "weightTier": "light"
     },
     {
       "rank": 97,
@@ -1167,7 +1455,10 @@
       "stars": 124259,
       "forks": 7284,
       "language": "Go",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "size": 25648,
+      "sizeFormatted": "25.05 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 98,
@@ -1179,7 +1470,10 @@
       "stars": 124251,
       "forks": 17929,
       "language": "C++",
-      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "size": 238625,
+      "sizeFormatted": "233.03 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 99,
@@ -1191,7 +1485,10 @@
       "stars": 124227,
       "forks": 8410,
       "language": "JavaScript",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "size": 105519,
+      "sizeFormatted": "103.05 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 100,
@@ -1203,7 +1500,10 @@
       "stars": 124146,
       "forks": 37938,
       "language": "JavaScript",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨"
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "size": 1713575,
+      "sizeFormatted": "1.63 GB",
+      "weightTier": "titan"
     }
   ]
 }

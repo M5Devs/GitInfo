@@ -3,7 +3,7 @@
   "label": "Scala",
   "title": "Top 100 Scala Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Scala.md",
-  "lastUpdated": "2026-12-02T23:22:39.140Z",
+  "lastUpdated": "2026-12-02T23:42:57.355Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 74132,
       "forks": 13223,
       "language": "Scala",
-      "description": "Source code for the X Recommendation Algorithm"
+      "description": "Source code for the X Recommendation Algorithm",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 44704,
       "forks": 29548,
       "language": "Scala",
-      "description": "Apache Spark - A unified analytics engine for large-scale data processing"
+      "description": "Apache Spark - A unified analytics engine for large-scale data processing",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 19057,
       "forks": 2823,
       "language": "Scala",
-      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞"
+      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 16362,
       "forks": 835,
       "language": "Scala",
-      "description": "💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated]"
+      "description": "💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL & MongoDB) [deprecated]",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 14544,
       "forks": 3190,
       "language": "Scala",
-      "description": "Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3"
+      "description": "Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scala/scala3",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 13295,
       "forks": 3526,
       "language": "Scala",
-      "description": "A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments."
+      "description": "A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 12627,
       "forks": 4012,
       "language": "Scala",
-      "description": "The Community Maintained High Velocity Web Framework For Java and Scala."
+      "description": "The Community Maintained High Velocity Web Framework For Java and Scala.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 12523,
       "forks": 1890,
       "language": "Scala",
-      "description": "PredictionIO, a machine learning server for developers and ML engineers."
+      "description": "PredictionIO, a machine learning server for developers and ML engineers.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 12226,
       "forks": 584,
       "language": "Scala",
-      "description": "Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala"
+      "description": "Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 11910,
       "forks": 2463,
       "language": "Scala",
-      "description": "CMAK is a tool for managing Apache Kafka clusters"
+      "description": "CMAK is a tool for managing Apache Kafka clusters",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 9431,
       "forks": 1263,
       "language": "Scala",
-      "description": "A Git platform powered by Scala with easy installation, high extensibility & GitHub API compatibility"
+      "description": "A Git platform powered by Scala with easy installation, high extensibility & GitHub API compatibility",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 9087,
       "forks": 2230,
       "language": "Scala",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs"
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 8873,
       "forks": 1424,
       "language": "Scala",
-      "description": "A fault tolerant, protocol-agnostic RPC system"
+      "description": "A fault tolerant, protocol-agnostic RPC system",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 7750,
       "forks": 1106,
       "language": "Scala",
-      "description": "Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees."
+      "description": "Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 7445,
       "forks": 992,
       "language": "Scala",
-      "description": "Open-source high-performance RISC-V processor"
+      "description": "Open-source high-performance RISC-V processor",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 7052,
       "forks": 1170,
       "language": "Scala",
-      "description": "The leader in Customer Data Infrastructure"
+      "description": "The leader in Customer Data Infrastructure",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 6971,
       "forks": 1209,
       "language": "Scala",
-      "description": "Modern Load Testing as Code"
+      "description": "Modern Load Testing as Code",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 6884,
       "forks": 294,
       "language": "Scala",
-      "description": "Arnold Schwarzenegger based programming language"
+      "description": "Arnold Schwarzenegger based programming language",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 6809,
       "forks": 1179,
       "language": "Scala",
-      "description": "Apache OpenWhisk is an open source serverless cloud platform"
+      "description": "Apache OpenWhisk is an open source serverless cloud platform",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 6341,
       "forks": 1197,
       "language": "Scala",
-      "description": "The Scala 3 compiler, also known as Dotty."
+      "description": "The Scala 3 compiler, also known as Dotty.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 5894,
       "forks": 571,
       "language": "Scala",
-      "description": "The Guardian DotCom."
+      "description": "The Guardian DotCom.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 5884,
       "forks": 3038,
       "language": "Scala",
-      "description": "Code, exercises, answers, and hints to go along with the book \"Functional Programming in Scala\""
+      "description": "Code, exercises, answers, and hints to go along with the book \"Functional Programming in Scala\"",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 5476,
       "forks": 1241,
       "language": "Scala",
-      "description": "Lightweight, modular, and extensible library for functional programming."
+      "description": "Lightweight, modular, and extensible library for functional programming.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 5301,
       "forks": 493,
       "language": "Scala",
-      "description": "Old repo for Linkerd 1.x. See the linkerd2 repo for Linkerd   2.x."
+      "description": "Old repo for Linkerd 1.x. See the linkerd2 repo for Linkerd   2.x.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 5262,
       "forks": 874,
       "language": "Scala",
-      "description": "Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark"
+      "description": "Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 4962,
       "forks": 1056,
       "language": "Scala",
-      "description": "sbt, the interactive build tool"
+      "description": "sbt, the interactive build tool",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 4848,
       "forks": 669,
       "language": "Scala",
-      "description": "Chisel: A Modern Hardware Design Language"
+      "description": "Chisel: A Modern Hardware Design Language",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 4807,
       "forks": 558,
       "language": "Scala",
-      "description": "A machine learning package built for humans."
+      "description": "A machine learning package built for humans.",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 4713,
       "forks": 405,
       "language": "Scala",
-      "description": "Scala.js, the Scala to JavaScript compiler"
+      "description": "Scala.js, the Scala to JavaScript compiler",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 4713,
       "forks": 411,
       "language": "Scala",
-      "description": "Your favorite language gets closer to bare metal."
+      "description": "Your favorite language gets closer to bare metal.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 4671,
       "forks": 695,
       "language": "Scala",
-      "description": "Principled Functional Programming in Scala"
+      "description": "Principled Functional Programming in Scala",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 4440,
       "forks": 1600,
       "language": "Scala",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala"
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 4369,
       "forks": 515,
       "language": "Scala",
-      "description": "Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules"
+      "description": "Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 4159,
       "forks": 742,
       "language": "Scala",
-      "description": "State of the Art Natural Language Processing"
+      "description": "State of the Art Natural Language Processing",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 4019,
       "forks": 827,
       "language": "Scala",
-      "description": "Deploy and manage containers (including Docker) on top of Apache Mesos at scale."
+      "description": "Deploy and manage containers (including Docker) on top of Apache Mesos at scale.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 3953,
       "forks": 713,
       "language": "Scala",
-      "description": "TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:"
+      "description": "TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 3916,
       "forks": 1320,
       "language": "Scala",
-      "description": "Rocket Chip Generator"
+      "description": "Rocket Chip Generator",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 3797,
       "forks": 359,
       "language": "Scala",
-      "description": "Find potential bugs in your services with Diffy"
+      "description": "Find potential bugs in your services with Diffy",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 3682,
       "forks": 478,
       "language": "Scala",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc"
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 3664,
       "forks": 581,
       "language": "Scala",
-      "description": "Deequ is a library built on top of Apache Spark for defining \"unit tests for data\", which measure data quality in large datasets."
+      "description": "Deequ is a library built on top of Apache Spark for defining \"unit tests for data\", which measure data quality in large datasets.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 3589,
       "forks": 363,
       "language": "Scala",
-      "description": "In-memory dimensional time series database."
+      "description": "In-memory dimensional time series database.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 3521,
       "forks": 695,
       "language": "Scala",
-      "description": "A Scala API for Cascading"
+      "description": "A Scala API for Cascading",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 3471,
       "forks": 1372,
       "language": "Scala",
-      "description": "酷玩 Spark: Spark 源代码解析、Spark 类库等"
+      "description": "酷玩 Spark: Spark 源代码解析、Spark 类库等",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 3464,
       "forks": 686,
       "language": "Scala",
-      "description": "Breeze is/was a numerical processing library for Scala."
+      "description": "Breeze is/was a numerical processing library for Scala.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 3402,
       "forks": 521,
       "language": "Scala",
-      "description": "Generic programming for Scala"
+      "description": "Generic programming for Scala",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 3307,
       "forks": 243,
       "language": "Scala",
-      "description": "A distributed, fault-tolerant graph database"
+      "description": "A distributed, fault-tolerant graph database",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 3156,
       "forks": 371,
       "language": "Scala",
-      "description": "A simple client for Android"
+      "description": "A simple client for Android",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 3154,
       "forks": 2912,
       "language": "Scala",
-      "description": "Spark: The Definitive Guide's Code Repository"
+      "description": "Spark: The Definitive Guide's Code Repository",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 2966,
       "forks": 202,
       "language": "Scala",
-      "description": "In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded."
+      "description": "In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 2870,
       "forks": 166,
       "language": "Scala",
-      "description": "Steam Play for macOS"
+      "description": "Steam Play for macOS",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 2833,
       "forks": 963,
       "language": "Scala",
-      "description": "REST job server for Apache Spark"
+      "description": "REST job server for Apache Spark",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 2809,
       "forks": 452,
       "language": "Scala",
-      "description": "A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools"
+      "description": "A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 2750,
       "forks": 306,
       "language": "Scala",
-      "description": "simple, distributed message queue system (inactive)"
+      "description": "simple, distributed message queue system (inactive)",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 2741,
       "forks": 903,
       "language": "Scala",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 2718,
       "forks": 566,
       "language": "Scala",
-      "description": "Wonderful reusable code from Twitter"
+      "description": "Wonderful reusable code from Twitter",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 2666,
       "forks": 610,
       "language": "Scala",
-      "description": "Slick (Scala Language Integrated Connection Kit) is a modern database query and access library for Scala"
+      "description": "Slick (Scala Language Integrated Connection Kit) is a modern database query and access library for Scala",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 2650,
       "forks": 332,
       "language": "Scala",
-      "description": "Tiny Scala high-performance, async web framework, inspired by Sinatra"
+      "description": "Tiny Scala high-performance, async web framework, inspired by Sinatra",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 2648,
       "forks": 533,
       "language": "Scala",
-      "description": "The easy way to learn Scala."
+      "description": "The easy way to learn Scala.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 2633,
       "forks": 540,
       "language": "Scala",
-      "description": "A Scala API for Apache Beam and Google Cloud Dataflow."
+      "description": "A Scala API for Apache Beam and Google Cloud Dataflow.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 2629,
       "forks": 820,
       "language": "Scala",
-      "description": "A minimal, idiomatic Scala interface for HTTP"
+      "description": "A minimal, idiomatic Scala interface for HTTP",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 2628,
       "forks": 615,
       "language": "Scala",
-      "description": "Reactive Microservices for the JVM"
+      "description": "Reactive Microservices for the JVM",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 2628,
       "forks": 363,
       "language": "Scala",
-      "description": "Scala Scripting"
+      "description": "Scala Scripting",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 2540,
       "forks": 547,
       "language": "Scala",
-      "description": "Yet another JSON library for Scala"
+      "description": "Yet another JSON library for Scala",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 2489,
       "forks": 547,
       "language": "Scala",
-      "description": "A suite of scala libraries for building and consuming RESTful web services on top of Akka: lightweight, asynchronous, non-blocking, actor-based, testable"
+      "description": "A suite of scala libraries for building and consuming RESTful web services on top of Akka: lightweight, asynchronous, non-blocking, actor-based, testable",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 2475,
       "forks": 949,
       "language": "Scala",
-      "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more"
+      "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 2471,
       "forks": 611,
       "language": "Scala",
-      "description": "深圳地铁大数据客流分析系统🚇🚄🌟"
+      "description": "深圳地铁大数据客流分析系统🚇🚄🌟",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 2461,
       "forks": 111,
       "language": "Scala",
-      "description": "A low code Machine Learning personalized ranking service for articles, listings, search results, recommendations that boosts user engagement. A friendly Learn-to-Rank engine"
+      "description": "A low code Machine Learning personalized ranking service for articles, listings, search results, recommendations that boosts user engagement. A friendly Learn-to-Rank engine",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 2458,
       "forks": 632,
       "language": "Scala",
-      "description": "Compositional, streaming I/O library for Scala"
+      "description": "Compositional, streaming I/O library for Scala",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 2382,
       "forks": 1044,
       "language": "Scala",
-      "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses."
+      "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 2347,
       "forks": 459,
       "language": "Scala",
-      "description": "Scala language server with rich IDE features 🚀"
+      "description": "Scala language server with rich IDE features 🚀",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 2295,
       "forks": 345,
       "language": "Scala",
-      "description": "Abstract Algebra for Scala"
+      "description": "Abstract Algebra for Scala",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 2294,
       "forks": 545,
       "language": "Scala",
-      "description": "SonicBOOM: The Berkeley Out-of-Order Machine"
+      "description": "SonicBOOM: The Berkeley Out-of-Order Machine",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 2280,
       "forks": 396,
       "language": "Scala",
-      "description": "TransmogrifAI (pronounced trăns-mŏgˈrə-fī) is an AutoML library for building modular, reusable, strongly typed machine learning workflows on Apache Spark with minimal hand-tuning"
+      "description": "TransmogrifAI (pronounced trăns-mŏgˈrə-fī) is an AutoML library for building modular, reusable, strongly typed machine learning workflows on Apache Spark with minimal hand-tuning",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 2269,
       "forks": 402,
       "language": "Scala",
-      "description": "Fast, testable, Scala services built on TwitterServer and Finagle"
+      "description": "Fast, testable, Scala services built on TwitterServer and Finagle",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 2253,
       "forks": 586,
       "language": "Scala",
-      "description": "The pure asynchronous runtime for Scala"
+      "description": "The pure asynchronous runtime for Scala",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 2242,
       "forks": 204,
       "language": "Scala",
-      "description": "[Archived] A flexible sharding framework for creating eventually-consistent distributed datastores"
+      "description": "[Archived] A flexible sharding framework for creating eventually-consistent distributed datastores",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 2226,
       "forks": 374,
       "language": "Scala",
-      "description": "Functional JDBC layer for Scala."
+      "description": "Functional JDBC layer for Scala.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 2213,
       "forks": 175,
       "language": "Scala",
-      "description": "Manage an S3 website: sync, deliver via CloudFront, benefit from advanced S3 website features."
+      "description": "Manage an S3 website: sync, deliver via CloudFront, benefit from advanced S3 website features.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 2166,
       "forks": 353,
       "language": "Scala",
-      "description": "Compile-time Language Integrated Queries for Scala"
+      "description": "Compile-time Language Integrated Queries for Scala",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 2142,
       "forks": 335,
       "language": "Scala",
-      "description": "Pure Scala Artifact Fetching"
+      "description": "Pure Scala Artifact Fetching",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 2121,
       "forks": 253,
       "language": "Scala",
-      "description": "Streaming MapReduce with Scalding and Storm"
+      "description": "Streaming MapReduce with Scalding and Storm",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 2086,
       "forks": 155,
       "language": "Scala",
-      "description": "Scaloid makes your Android code easy to understand and maintain."
+      "description": "Scaloid makes your Android code easy to understand and maintain.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 2066,
       "forks": 398,
       "language": "Scala",
-      "description": "Scala based HDL"
+      "description": "Scala based HDL",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 2033,
       "forks": 60,
       "language": "Scala",
-      "description": "Compiler for the Vale programming language - http://vale.dev/"
+      "description": "Compiler for the Vale programming language - http://vale.dev/",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1965,
       "forks": 247,
       "language": "Scala",
-      "description": "TextTeaser is an automatic summarization algorithm."
+      "description": "TextTeaser is an automatic summarization algorithm.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1963,
       "forks": 393,
       "language": "Scala",
-      "description": "Property-based testing for Scala"
+      "description": "Property-based testing for Scala",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1962,
       "forks": 219,
       "language": "Scala",
-      "description": "Scala GraphQL implementation"
+      "description": "Scala GraphQL implementation",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1958,
       "forks": 933,
       "language": "Scala",
-      "description": "Apache Spark to Apache Cassandra connector"
+      "description": "Apache Spark to Apache Cassandra connector",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1945,
       "forks": 245,
       "language": "Scala",
-      "description": "Feathr – A scalable, unified data and AI engineering platform for enterprise"
+      "description": "Feathr – A scalable, unified data and AI engineering platform for enterprise",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1931,
       "forks": 242,
       "language": "Scala",
-      "description": "Asynchronous, Reactive Programming for Scala and Scala.js."
+      "description": "Asynchronous, Reactive Programming for Scala and Scala.js.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 1828,
       "forks": 535,
       "language": "Scala",
-      "description": "Byzer (former MLSQL): A low-code open-source programming language for data pipeline, analytics and AI."
+      "description": "Byzer (former MLSQL): A low-code open-source programming language for data pipeline, analytics and AI.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 1773,
       "forks": 238,
       "language": "Scala",
-      "description": "Powerful new number types and numeric abstractions for Scala."
+      "description": "Powerful new number types and numeric abstractions for Scala.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 1752,
       "forks": 124,
       "language": "Scala",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 1750,
       "forks": 225,
       "language": "Scala",
-      "description": "a command line tool to apply templates defined on GitHub"
+      "description": "a command line tool to apply templates defined on GitHub",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 1745,
       "forks": 487,
       "language": "Scala",
-      "description": "An open source RESTful API platform for banks that supports Open Banking, XS2A, PSD2 and Open Finance through access to accounts, transactions, counterparties, payments, entitlements and metadata - plus a host of internal banking and management APIs."
+      "description": "An open source RESTful API platform for banks that supports Open Banking, XS2A, PSD2 and Open Finance through access to accounts, transactions, counterparties, payments, entitlements and metadata - plus a host of internal banking and management APIs.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 1744,
       "forks": 526,
       "language": "Scala",
-      "description": "Home of the OpenComputers mod for Minecraft."
+      "description": "Home of the OpenComputers mod for Minecraft.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 1731,
       "forks": 150,
       "language": "Scala",
-      "description": "Refinement types for Scala"
+      "description": "Refinement types for Scala",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 1701,
       "forks": 208,
       "language": "Scala",
-      "description": "Optics library for Scala"
+      "description": "Optics library for Scala",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 1675,
       "forks": 213,
       "language": "Scala",
-      "description": "Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala"
+      "description": "Build highly concurrent, distributed, and resilient message-driven applications using Java/Scala",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 1665,
       "forks": 176,
       "language": "Scala",
-      "description": "A data access library for Scala + Postgres."
+      "description": "A data access library for Scala + Postgres.",
+      "size": 0
     }
   ]
 }

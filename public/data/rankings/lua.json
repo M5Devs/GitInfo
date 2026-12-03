@@ -3,7 +3,7 @@
   "label": "Lua",
   "title": "Top 100 Lua Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Lua.md",
-  "lastUpdated": "2026-12-02T23:22:38.842Z",
+  "lastUpdated": "2026-12-02T23:42:57.293Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 44437,
       "forks": 5256,
       "language": "Lua",
-      "description": "🦍 The API and AI Gateway"
+      "description": "🦍 The API and AI Gateway",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 37047,
       "forks": 2783,
       "language": "Lua",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 31729,
       "forks": 46125,
       "language": "Lua",
-      "description": "A launch point for your personal nvim configuration"
+      "description": "A launch point for your personal nvim configuration",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 31497,
       "forks": 2080,
       "language": "Lua",
-      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices"
+      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 28572,
       "forks": 2206,
       "language": "Lua",
-      "description": "Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience."
+      "description": "Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 28237,
       "forks": 2649,
       "language": "Lua",
-      "description": "Image Super-Resolution for Anime-Style Art"
+      "description": "Image Super-Resolution for Anime-Style Art",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 27940,
       "forks": 1831,
       "language": "Lua",
-      "description": "Neovim config for the lazy"
+      "description": "Neovim config for the lazy",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 21830,
       "forks": 656,
       "language": "Lua",
-      "description": "💤 A modern plugin manager for Neovim"
+      "description": "💤 A modern plugin manager for Neovim",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 20484,
       "forks": 1206,
       "language": "Lua",
-      "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库"
+      "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 19948,
       "forks": 970,
       "language": "Lua",
-      "description": "Find, Filter, Preview, Pick. All lua, all the time."
+      "description": "Find, Filter, Preview, Pick. All lua, all the time.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 19237,
       "forks": 1479,
       "language": "Lua",
-      "description": "🌙 LunarVim is an IDE layer for Neovim. Completely free and community driven."
+      "description": "🌙 LunarVim is an IDE layer for Neovim. Completely free and community driven.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 18267,
       "forks": 2624,
       "language": "Lua",
-      "description": "Torch implementation of neural style algorithm"
+      "description": "Torch implementation of neural style algorithm",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 18219,
       "forks": 861,
       "language": "Lua",
-      "description": "Use your Neovim like using Cursor AI IDE!"
+      "description": "Use your Neovim like using Cursor AI IDE!",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 17393,
       "forks": 3025,
       "language": "Lua",
-      "description": "The Cloud-Native API Gateway and AI Gateway"
+      "description": "The Cloud-Native API Gateway and AI Gateway",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 15453,
       "forks": 3544,
       "language": "Lua",
-      "description": "Face recognition with deep neural networks."
+      "description": "Face recognition with deep neural networks.",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 14488,
       "forks": 945,
       "language": "Lua",
-      "description": "AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins"
+      "description": "AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 14029,
       "forks": 2512,
       "language": "Lua",
-      "description": "Quickstart configs for Nvim LSP"
+      "description": "Quickstart configs for Nvim LSP",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 12882,
       "forks": 1943,
       "language": "Lua",
-      "description": "Software that can generate photos from paintings,  turn horses into zebras,  perform style transfer, and more."
+      "description": "Software that can generate photos from paintings,  turn horses into zebras,  perform style transfer, and more.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 12333,
       "forks": 968,
       "language": "Lua",
-      "description": "🔥 A cross-platform build utility based on Lua"
+      "description": "🔥 A cross-platform build utility based on Lua",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 12151,
       "forks": 2621,
       "language": "Lua",
-      "description": "Multi-layer Recurrent Neural Networks (LSTM, GRU, RNN) for character-level language models in Torch"
+      "description": "Multi-layer Recurrent Neural Networks (LSTM, GRU, RNN) for character-level language models in Torch",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 11435,
       "forks": 7763,
       "language": "Lua",
-      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app"
+      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 10663,
       "forks": 1725,
       "language": "Lua",
-      "description": "Image-to-image translation with conditional adversarial nets"
+      "description": "Image-to-image translation with conditional adversarial nets",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 10591,
       "forks": 348,
       "language": "Lua",
-      "description": "Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters."
+      "description": "Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 10041,
       "forks": 2950,
       "language": "Lua",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 9687,
       "forks": 320,
       "language": "Lua",
-      "description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort"
+      "description": "Library of 45+ independent Lua modules improving Neovim experience with minimal effort",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 9545,
       "forks": 442,
       "language": "Lua",
-      "description": "A completion plugin for neovim coded in Lua."
+      "description": "A completion plugin for neovim coded in Lua.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 9244,
       "forks": 490,
       "language": "Lua",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 8698,
       "forks": 643,
       "language": "Lua",
-      "description": "A file explorer tree for neovim written in lua"
+      "description": "A file explorer tree for neovim written in lua",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 8380,
       "forks": 775,
       "language": "Lua",
-      "description": "Web-based Traffic and Cybersecurity Network Traffic Monitoring"
+      "description": "Web-based Traffic and Cybersecurity Network Traffic Monitoring",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 8333,
       "forks": 555,
       "language": "Lua",
-      "description": "🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish."
+      "description": "🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 8253,
       "forks": 531,
       "language": "Lua",
-      "description": "🍿 A collection of QoL plugins for Neovim"
+      "description": "🍿 A collection of QoL plugins for Neovim",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 8244,
       "forks": 392,
       "language": "Lua",
-      "description": "A lightweight text editor written in Lua"
+      "description": "A lightweight text editor written in Lua",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 8206,
       "forks": 553,
       "language": "Lua",
-      "description": "A blazing fast and easy to configure neovim statusline plugin written in pure lua."
+      "description": "A blazing fast and easy to configure neovim statusline plugin written in pure lua.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 8080,
       "forks": 263,
       "language": "Lua",
-      "description": "A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config"
+      "description": "A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 7676,
       "forks": 340,
       "language": "Lua",
-      "description": "🍨 Soothing pastel theme for Neovim"
+      "description": "🍨 Soothing pastel theme for Neovim",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 7517,
       "forks": 245,
       "language": "Lua",
-      "description": "Modernity meets insane extensibility. The future of organizing your life in Neovim."
+      "description": "Modernity meets insane extensibility. The future of organizing your life in Neovim.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 7492,
       "forks": 402,
       "language": "Lua",
-      "description": "Docker + Minecraft = Dockercraft"
+      "description": "Docker + Minecraft = Dockercraft",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 7414,
       "forks": 274,
       "language": "Lua",
-      "description": "💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in a popup as you type."
+      "description": "💥   Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in a popup as you type.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 7358,
       "forks": 1154,
       "language": "Lua",
-      "description": "My personal dotfiles"
+      "description": "My personal dotfiles",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 7320,
       "forks": 266,
       "language": "Lua",
-      "description": "Debug Adapter Protocol client implementation for Neovim"
+      "description": "Debug Adapter Protocol client implementation for Neovim",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 7283,
       "forks": 313,
       "language": "Lua",
-      "description": "Git integration for buffers"
+      "description": "Git integration for buffers",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 7059,
       "forks": 269,
       "language": "Lua",
-      "description": "Neovim file explorer: edit your filesystem like a buffer"
+      "description": "Neovim file explorer: edit your filesystem like a buffer",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 7008,
       "forks": 635,
       "language": "Lua",
-      "description": "awesome window manager"
+      "description": "awesome window manager",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 6978,
       "forks": 218,
       "language": "Lua",
-      "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing."
+      "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 6964,
       "forks": 475,
       "language": "Lua",
-      "description": "✨ AI Coding, Vim Style"
+      "description": "✨ AI Coding, Vim Style",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 6695,
       "forks": 371,
       "language": "Lua",
-      "description": "Performant, batteries-included completion plugin for Neovim"
+      "description": "Performant, batteries-included completion plugin for Neovim",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 6577,
       "forks": 337,
       "language": "Lua",
-      "description": "A lightweight text editor written in Lua"
+      "description": "A lightweight text editor written in Lua",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 6466,
       "forks": 235,
       "language": "Lua",
-      "description": "NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai."
+      "description": "NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 6221,
       "forks": 249,
       "language": "Lua",
-      "description": "Obsidian 🤝 Neovim"
+      "description": "Obsidian 🤝 Neovim",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 6079,
       "forks": 476,
       "language": "Lua",
-      "description": "Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets"
+      "description": "Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 5968,
       "forks": 937,
       "language": "Lua",
-      "description": "A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards."
+      "description": "A very powerful and friendly  nginx base on lua-nginx-module( openresty ) which provide WAF, Control Panel, and Dashboards.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 5895,
       "forks": 235,
       "language": "Lua",
-      "description": "Single tabpage interface for easily cycling through diffs for all modified files for any git rev."
+      "description": "Single tabpage interface for easily cycling through diffs for all modified files for any git rev.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 5835,
       "forks": 183,
       "language": "Lua",
-      "description": "💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu."
+      "description": "💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 5678,
       "forks": 373,
       "language": "Lua",
-      "description": "An interactive and powerful Git interface for Neovim, inspired by Magit"
+      "description": "An interactive and powerful Git interface for Neovim, inspired by Magit",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 5670,
       "forks": 317,
       "language": "Lua",
-      "description": "Neovim plugin to manage the file system and other tree like structures."
+      "description": "Neovim plugin to manage the file system and other tree like structures.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 5624,
       "forks": 205,
       "language": "Lua",
-      "description": "A neovim lua plugin to help easily manage multiple terminal windows"
+      "description": "A neovim lua plugin to help easily manage multiple terminal windows",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 5565,
       "forks": 1076,
       "language": "Lua",
-      "description": "📚 A Neovim config designed from scratch to be understandable"
+      "description": "📚 A Neovim config designed from scratch to be understandable",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 5562,
       "forks": 2484,
       "language": "Lua",
-      "description": "Offline build planner for Path of Exile."
+      "description": "Offline build planner for Path of Exile.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 5483,
       "forks": 325,
       "language": "Lua",
-      "description": "Lightweight yet powerful formatter plugin for Neovim"
+      "description": "Lightweight yet powerful formatter plugin for Neovim",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 5299,
       "forks": 160,
       "language": "Lua",
-      "description": "Improve viewing Markdown in Neovim"
+      "description": "Improve viewing Markdown in Neovim",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 5266,
       "forks": 183,
       "language": "Lua",
-      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。"
+      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 5050,
       "forks": 319,
       "language": "Lua",
-      "description": "The Simple Config Template Of Rime By Mintimate."
+      "description": "The Simple Config Template Of Rime By Mintimate.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 5011,
       "forks": 126,
       "language": "Lua",
-      "description": "Indent guides  for Neovim"
+      "description": "Indent guides  for Neovim",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 4875,
       "forks": 1062,
       "language": "Lua",
-      "description": "Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award)."
+      "description": "Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award).",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 4763,
       "forks": 469,
       "language": "Lua",
-      "description": "Open source clone of Theme Hospital"
+      "description": "Open source clone of Theme Hospital",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 4745,
       "forks": 262,
       "language": "Lua",
-      "description": "Neovim AI agent done right"
+      "description": "Neovim AI agent done right",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 4660,
       "forks": 193,
       "language": "Lua",
-      "description": ":brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more"
+      "description": ":brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 4587,
       "forks": 188,
       "language": "Lua",
-      "description": "vim-be-good is a nvim plugin designed to make you better at Vim Movements."
+      "description": "vim-be-good is a nvim plugin designed to make you better at Vim Movements.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 4505,
       "forks": 274,
       "language": "Lua",
-      "description": "Improved fzf.vim written in lua"
+      "description": "Improved fzf.vim written in lua",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 4485,
       "forks": 270,
       "language": "Lua",
-      "description": "Snippet Engine for Neovim written in Lua."
+      "description": "Snippet Engine for Neovim written in Lua.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 4427,
       "forks": 460,
       "language": "Lua",
-      "description": "A language server that offers Lua language support - programmed in Lua"
+      "description": "A language server that offers Lua language support - programmed in Lua",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 4402,
       "forks": 608,
       "language": "Lua",
-      "description": "A modern Neovim configuration with full battery for Python, Lua, golang, Markdown, LaTeX, and more..."
+      "description": "A modern Neovim configuration with full battery for Python, Lua, golang, Markdown, LaTeX, and more...",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 4398,
       "forks": 239,
       "language": "Lua",
-      "description": "A snazzy bufferline for Neovim"
+      "description": "A snazzy bufferline for Neovim",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 4373,
       "forks": 713,
       "language": "Lua",
-      "description": "Main game repository for Beyond All Reason."
+      "description": "Main game repository for Beyond All Reason.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 4363,
       "forks": 801,
       "language": "Lua",
-      "description": "Feedforward style transfer"
+      "description": "Feedforward style transfer",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 4323,
       "forks": 80,
       "language": "Lua",
-      "description": "Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua."
+      "description": "Add/change/delete surrounding delimiter pairs with ease. Written with :heart: in Lua.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 4289,
       "forks": 101,
       "language": "Lua",
-      "description": "Navigate your code with search labels, enhanced character motions and Treesitter integration"
+      "description": "Navigate your code with search labels, enhanced character motions and Treesitter integration",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 4230,
       "forks": 375,
       "language": "Lua",
-      "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke"
+      "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 4230,
       "forks": 141,
       "language": "Lua",
-      "description": "✅  Highlight, list and search todo comments in your projects"
+      "description": "✅  Highlight, list and search todo comments in your projects",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 4141,
       "forks": 885,
       "language": "Lua",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 4110,
       "forks": 145,
       "language": "Lua",
-      "description": "autopairs for neovim written in lua"
+      "description": "autopairs for neovim written in lua",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 4106,
       "forks": 174,
       "language": "Lua",
-      "description": "🦊A highly customizable theme for vim and neovim with support for lsp, treesitter and a variety of plugins."
+      "description": "🦊A highly customizable theme for vim and neovim with support for lsp, treesitter and a variety of plugins.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 4093,
       "forks": 163,
       "language": "Lua",
-      "description": "Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot"
+      "description": "Fully featured & enhanced replacement for copilot.vim complete with API for interacting with Github Copilot",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 4020,
       "forks": 675,
       "language": "Lua",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 4018,
       "forks": 1446,
       "language": "Lua",
-      "description": "ngx_lua_waf是一个基于lua-nginx-module(openresty)的web应用防火墙"
+      "description": "ngx_lua_waf是一个基于lua-nginx-module(openresty)的web应用防火墙",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 3986,
       "forks": 312,
       "language": "Lua",
-      "description": "ChatGPT Neovim Plugin: Effortless Natural Language Generation with OpenAI's ChatGPT API"
+      "description": "ChatGPT Neovim Plugin: Effortless Natural Language Generation with OpenAI's ChatGPT API",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 3972,
       "forks": 375,
       "language": "Lua",
-      "description": "Lua + libUV + jIT = pure awesomesauce"
+      "description": "Lua + libUV + jIT = pure awesomesauce",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 3959,
       "forks": 88,
       "language": "Lua",
-      "description": "A starting point to setup some lsp related features in neovim."
+      "description": "A starting point to setup some lsp related features in neovim.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 3959,
       "forks": 228,
       "language": "Lua",
-      "description": "Extension to mason.nvim that makes it easier to use lspconfig with mason.nvim."
+      "description": "Extension to mason.nvim that makes it easier to use lspconfig with mason.nvim.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 3951,
       "forks": 193,
       "language": "Lua",
-      "description": "Org mode clone written in Lua for Neovim 0.12.0+."
+      "description": "Org mode clone written in Lua for Neovim 0.12.0+.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 3928,
       "forks": 403,
       "language": "Lua",
-      "description": "Ant game engine"
+      "description": "Ant game engine",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 3926,
       "forks": 160,
       "language": "Lua",
-      "description": "Neovim 🤝 OpenCode in the flow that you already know."
+      "description": "Neovim 🤝 OpenCode in the flow that you already know.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 3905,
       "forks": 171,
       "language": "Lua",
-      "description": "There is no place like ~/"
+      "description": "There is no place like ~/",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 3904,
       "forks": 49,
       "language": "Lua",
-      "description": "Break bad habits, master Vim motions"
+      "description": "Break bad habits, master Vim motions",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 3883,
       "forks": 188,
       "language": "Lua",
-      "description": "白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。"
+      "description": "白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 3842,
       "forks": 766,
       "language": "Lua",
-      "description": "A simple powerful OpenWrt LuCI proxy application."
+      "description": "A simple powerful OpenWrt LuCI proxy application.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 3813,
       "forks": 102,
       "language": "Lua",
-      "description": "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization."
+      "description": "Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 3804,
       "forks": 306,
       "language": "Lua",
-      "description": "improve neovim lsp experience"
+      "description": "improve neovim lsp experience",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 3802,
       "forks": 685,
       "language": "Lua",
-      "description": "Advanced vulnerability scanning with Nmap NSE"
+      "description": "Advanced vulnerability scanning with Nmap NSE",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 3758,
       "forks": 482,
       "language": "Lua",
-      "description": "LuaRocks is the package manager for the Lua programming language."
+      "description": "LuaRocks is the package manager for the Lua programming language.",
+      "size": 0
     }
   ]
 }

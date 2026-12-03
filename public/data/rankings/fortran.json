@@ -3,7 +3,7 @@
   "label": "Fortran",
   "title": "Top 100 Fortran Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AFortran&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:24:23.308Z",
+  "lastUpdated": "2026-12-02T23:44:37.749Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 523,
       "language": "Fortran",
       "description": "LAPACK development repository",
+      "size": 42115,
       "sizeFormatted": "41.13 MB",
       "weightTier": "medium"
     },
@@ -30,6 +31,7 @@
       "forks": 909,
       "language": "Fortran",
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
+      "size": 276575,
       "sizeFormatted": "270.09 MB",
       "weightTier": "heavy"
     },
@@ -40,10 +42,11 @@
       "owner": "ElmerCSC",
       "avatar_url": "https://avatars.githubusercontent.com/u/6661362?v=4",
       "html_url": "https://github.com/ElmerCSC/elmerfem",
-      "stars": 1804,
-      "forks": 418,
+      "stars": 1805,
+      "forks": 419,
       "language": "Fortran",
       "description": "Official git repository of Elmer FEM software",
+      "size": 140700,
       "sizeFormatted": "137.40 MB",
       "weightTier": "heavy"
     },
@@ -58,6 +61,7 @@
       "forks": 245,
       "language": "Fortran",
       "description": "Fortran Standard Library",
+      "size": 40217,
       "sizeFormatted": "39.27 MB",
       "weightTier": "medium"
     },
@@ -72,6 +76,7 @@
       "forks": 530,
       "language": "Fortran",
       "description": "Quantum chemistry and solid state physics software package",
+      "size": 341067,
       "sizeFormatted": "333.07 MB",
       "weightTier": "heavy"
     },
@@ -86,6 +91,7 @@
       "forks": 148,
       "language": "Fortran",
       "description": "Fortran Package Manager (fpm)",
+      "size": 100511,
       "sizeFormatted": "98.16 MB",
       "weightTier": "medium"
     },
@@ -100,6 +106,7 @@
       "forks": 554,
       "language": "Fortran",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "size": 349941,
       "sizeFormatted": "341.74 MB",
       "weightTier": "heavy"
     },
@@ -114,6 +121,7 @@
       "forks": 700,
       "language": "Fortran",
       "description": "Fire Dynamics Simulator",
+      "size": 431159,
       "sizeFormatted": "421.05 MB",
       "weightTier": "heavy"
     },
@@ -128,6 +136,7 @@
       "forks": 222,
       "language": "Fortran",
       "description": "Semiempirical Extended Tight-Binding Program Package",
+      "size": 7119,
       "sizeFormatted": "6.95 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 224,
       "language": "Fortran",
       "description": "THIS IS THE **OLD** PYMC PROJECT (VERSION 2). PLEASE USE PYMC INSTEAD:",
+      "size": 28008,
       "sizeFormatted": "27.35 MB",
       "weightTier": "medium"
     },
@@ -156,6 +166,7 @@
       "forks": 44,
       "language": "Fortran",
       "description": "Finally a Fortran MVC web platform",
+      "size": 1399,
       "sizeFormatted": "1.37 MB",
       "weightTier": "light"
     },
@@ -170,6 +181,7 @@
       "forks": 334,
       "language": "Fortran",
       "description": "Mirror of the Quantum ESPRESSO repository. Please do not post Issues or pull requests here. Use gitlab.com/QEF/q-e instead.",
+      "size": 823215,
       "sizeFormatted": "803.92 MB",
       "weightTier": "heavy"
     },
@@ -184,6 +196,7 @@
       "forks": 126,
       "language": "Fortran",
       "description": ":rocket: High Performance Linear Algebra (low level)",
+      "size": 11018,
       "sizeFormatted": "10.76 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 197,
       "language": "Fortran",
       "description": "NWChem: Open Source High-Performance Computational Chemistry",
+      "size": 362264,
       "sizeFormatted": "353.77 MB",
       "weightTier": "heavy"
     },
@@ -212,6 +226,7 @@
       "forks": 259,
       "language": "FORTRAN",
       "description": "",
+      "size": 87810,
       "sizeFormatted": "85.75 MB",
       "weightTier": "medium"
     },
@@ -226,6 +241,7 @@
       "forks": 262,
       "language": "Fortran",
       "description": "SPECFEM3D Cartesian simulates acoustic (fluid), elastic (solid), coupled acoustic/elastic, or poroelastic seismic wave propagation in any type of conforming mesh of hexahedra (structured & unstructured).",
+      "size": 691521,
       "sizeFormatted": "675.31 MB",
       "weightTier": "heavy"
     },
@@ -240,6 +256,7 @@
       "forks": 268,
       "language": "Fortran",
       "description": "our classic",
+      "size": 22233,
       "sizeFormatted": "21.71 MB",
       "weightTier": "medium"
     },
@@ -254,6 +271,7 @@
       "forks": 109,
       "language": "Fortran",
       "description": "A parallel framework for deep learning",
+      "size": 20648,
       "sizeFormatted": "20.16 MB",
       "weightTier": "medium"
     },
@@ -268,6 +286,7 @@
       "forks": 125,
       "language": "Fortran",
       "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events.",
+      "size": 181928,
       "sizeFormatted": "177.66 MB",
       "weightTier": "heavy"
     },
@@ -282,7 +301,8 @@
       "forks": 492,
       "language": "Fortran",
       "description": "Energy Exascale Earth System Model source code.  NOTE:  use \"maint\" branches for your work.  Head of master is not validated.",
-      "sizeFormatted": "576.85 MB",
+      "size": 590601,
+      "sizeFormatted": "576.76 MB",
       "weightTier": "heavy"
     },
     {
@@ -296,6 +316,7 @@
       "forks": 193,
       "language": "Fortran",
       "description": "Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs",
+      "size": 688517,
       "sizeFormatted": "672.38 MB",
       "weightTier": "heavy"
     },
@@ -310,6 +331,7 @@
       "forks": 195,
       "language": "Fortran",
       "description": "DFTB+ general package for performing fast atomistic simulations",
+      "size": 32984,
       "sizeFormatted": "32.21 MB",
       "weightTier": "medium"
     },
@@ -324,6 +346,7 @@
       "forks": 47,
       "language": "Fortran",
       "description": "trying to collect all useful tutorials for famous C math and linear algebra libraries such as CBLAS, CLAPACK, GSL...",
+      "size": 3850,
       "sizeFormatted": "3.76 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 41,
       "language": "Fortran",
       "description": "Functional programming for modern Fortran",
+      "size": 167,
       "sizeFormatted": "167 KB",
       "weightTier": "feather"
     },
@@ -352,6 +376,7 @@
       "forks": 55,
       "language": "Fortran",
       "description": "PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the reference implementation for Powell's derivative-free optimization methods, i.e., COBYLA, UOBYQA, NEWUOA, BOBYQA, and LINCOA. PRIMA means Reference Implementation for Powell's methods with Modernization and Amelioration,  P for Powell.",
+      "size": 23409,
       "sizeFormatted": "22.86 MB",
       "weightTier": "medium"
     },
@@ -366,6 +391,7 @@
       "forks": 72,
       "language": "Fortran",
       "description": "Fortran 2018 standard examples with broad applications",
+      "size": 1892,
       "sizeFormatted": "1.85 MB",
       "weightTier": "light"
     },
@@ -380,6 +406,7 @@
       "forks": 299,
       "language": "Fortran",
       "description": "M.I.T General Circulation Model master code and documentation repository",
+      "size": 382840,
       "sizeFormatted": "373.87 MB",
       "weightTier": "heavy"
     },
@@ -394,7 +421,8 @@
       "forks": 811,
       "language": "Fortran",
       "description": "Collection of builder repositories for BinaryBuilder.jl",
-      "sizeFormatted": "154.33 MB",
+      "size": 158049,
+      "sizeFormatted": "154.34 MB",
       "weightTier": "heavy"
     },
     {
@@ -408,6 +436,7 @@
       "forks": 132,
       "language": "Fortran",
       "description": "libAtoms/QUIP molecular dynamics framework: https://libatoms.github.io",
+      "size": 209903,
       "sizeFormatted": "204.98 MB",
       "weightTier": "heavy"
     },
@@ -422,6 +451,7 @@
       "forks": 176,
       "language": "Fortran",
       "description": "USGS Modular Hydrologic Model",
+      "size": 39226,
       "sizeFormatted": "38.31 MB",
       "weightTier": "medium"
     },
@@ -436,6 +466,7 @@
       "forks": 120,
       "language": "Fortran",
       "description": "Fluidity",
+      "size": 634266,
       "sizeFormatted": "619.40 MB",
       "weightTier": "heavy"
     },
@@ -450,6 +481,7 @@
       "forks": 66,
       "language": "Fortran",
       "description": "Packmol - Initial configurations for molecular dynamics simulations",
+      "size": 11942,
       "sizeFormatted": "11.66 MB",
       "weightTier": "light"
     },
@@ -464,6 +496,7 @@
       "forks": 100,
       "language": "Fortran",
       "description": "A Modern Fortran JSON API",
+      "size": 235619,
       "sizeFormatted": "230.10 MB",
       "weightTier": "heavy"
     },
@@ -478,6 +511,7 @@
       "forks": 94,
       "language": "Fortran",
       "description": "A data-driven method combining symbolic regression and compressed sensing for accurate & interpretable models.",
+      "size": 4019,
       "sizeFormatted": "3.92 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 235,
       "language": "Fortran",
       "description": "Code for U.S. EPA’s Community Multiscale Air Quality Model (CMAQ) for estimating ozone, particulates, toxics, and deposition of acids and nutrients at neighborhood to global scales.",
+      "size": 156880,
       "sizeFormatted": "153.20 MB",
       "weightTier": "heavy"
     },
@@ -506,6 +541,7 @@
       "forks": 80,
       "language": "Fortran",
       "description": "CREST - A program for the automated exploration of low-energy molecular chemical space.",
+      "size": 1931,
       "sizeFormatted": "1.89 MB",
       "weightTier": "light"
     },
@@ -520,6 +556,7 @@
       "forks": 109,
       "language": "Fortran",
       "description": "Unstructured Compressible Navier Stokes 3D code (UCNS3D) ",
+      "size": 140336,
       "sizeFormatted": "137.05 MB",
       "weightTier": "heavy"
     },
@@ -534,6 +571,7 @@
       "forks": 686,
       "language": "Fortran",
       "description": "WAVEWATCH III",
+      "size": 86572,
       "sizeFormatted": "84.54 MB",
       "weightTier": "medium"
     },
@@ -548,6 +586,7 @@
       "forks": 139,
       "language": "Fortran",
       "description": "Collection of Fortran77 subroutines designed to solve large scale eigenvalue problems.",
+      "size": 2782,
       "sizeFormatted": "2.72 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 374,
       "language": "Fortran",
       "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
+      "size": 53501,
       "sizeFormatted": "52.25 MB",
       "weightTier": "medium"
     },
@@ -576,6 +616,7 @@
       "forks": 183,
       "language": "Fortran",
       "description": "Wannier90: Maximally-localised Wannier functions for electronic-structure calculations (standalone code and Fortran/C/Python library)",
+      "size": 1164320,
       "sizeFormatted": "1.11 GB",
       "weightTier": "titan"
     },
@@ -590,6 +631,7 @@
       "forks": 196,
       "language": "Fortran",
       "description": "",
+      "size": 119552,
       "sizeFormatted": "116.75 MB",
       "weightTier": "heavy"
     },
@@ -604,6 +646,7 @@
       "forks": 106,
       "language": "Fortran",
       "description": "Fortran and Python examples to accompany the book \"Computer Simulation of Liquids\" by Michael P. Allen and Dominic J. Tildesley (2nd edition, Oxford University Press, 2017). Use the \"Code\" button, or follow the \"Releases\" link below.",
+      "size": 3277,
       "sizeFormatted": "3.20 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 161,
       "language": "Fortran",
       "description": "WannierTools: An open-source software package for novel topological materials. Full documentation:",
+      "size": 275291,
       "sizeFormatted": "268.84 MB",
       "weightTier": "heavy"
     },
@@ -632,6 +676,7 @@
       "forks": 128,
       "language": "Fortran",
       "description": "ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization.",
+      "size": 31627,
       "sizeFormatted": "30.89 MB",
       "weightTier": "medium"
     },
@@ -646,6 +691,7 @@
       "forks": 105,
       "language": "Fortran",
       "description": "CP UMAT and CZM UEL for Abaqus",
+      "size": 25824,
       "sizeFormatted": "25.22 MB",
       "weightTier": "medium"
     },
@@ -660,6 +706,7 @@
       "forks": 63,
       "language": "Fortran",
       "description": "Productivity tool for populating an IAR Embedded Workbench project",
+      "size": 1946,
       "sizeFormatted": "1.90 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 442,
       "language": "Fortran",
       "description": "Repository for MPAS models and shared framework releases.",
+      "size": 48241,
       "sizeFormatted": "47.11 MB",
       "weightTier": "medium"
     },
@@ -688,6 +736,7 @@
       "forks": 73,
       "language": "Fortran",
       "description": "Collection of personal scientific routines in Fortran :book:",
+      "size": 291,
       "sizeFormatted": "291 KB",
       "weightTier": "feather"
     },
@@ -702,6 +751,7 @@
       "forks": 36,
       "language": "Fortran",
       "description": "ParaMonte: Parallel Monte Carlo and Machine Learning Library for Python, MATLAB, Fortran, C++, C.",
+      "size": 59517,
       "sizeFormatted": "58.12 MB",
       "weightTier": "medium"
     },
@@ -716,6 +766,7 @@
       "forks": 169,
       "language": "Fortran",
       "description": "Torrence & Compo Wavelet Analysis Software",
+      "size": 3109,
       "sizeFormatted": "3.04 MB",
       "weightTier": "light"
     },
@@ -730,6 +781,7 @@
       "forks": 77,
       "language": "Fortran",
       "description": "FLEXI: A high order discontinuous Galerkin framework for hyperbolic–parabolic conservation laws",
+      "size": 81302,
       "sizeFormatted": "79.40 MB",
       "weightTier": "medium"
     },
@@ -744,6 +796,7 @@
       "forks": 46,
       "language": "Fortran",
       "description": "A GTK / Fortran binding, and its documentation (in the Wiki tab).",
+      "size": 20087,
       "sizeFormatted": "19.62 MB",
       "weightTier": "light"
     },
@@ -758,6 +811,7 @@
       "forks": 95,
       "language": "Fortran",
       "description": "A code for fast, massively-parallel direct numerical simulations (DNS) of canonical flows",
+      "size": 1483,
       "sizeFormatted": "1.45 MB",
       "weightTier": "light"
     },
@@ -772,6 +826,7 @@
       "forks": 58,
       "language": "Fortran",
       "description": "A parallel application binary interface for Fortran 2018 compilers. ",
+      "size": 9211,
       "sizeFormatted": "9.00 MB",
       "weightTier": "light"
     },
@@ -786,6 +841,7 @@
       "forks": 108,
       "language": "Fortran",
       "description": "Official GitHub repository for netCDF-Fortran libraries, which depend on the netCDF C library.  Install the netCDF C library first. ",
+      "size": 14914,
       "sizeFormatted": "14.56 MB",
       "weightTier": "light"
     },
@@ -800,6 +856,7 @@
       "forks": 113,
       "language": "Fortran",
       "description": "The official github mirror of the Abinit repository. We welcome bug fixes and improvements. Note that most of the active developments are hosted on our https://gitlab.uliege.be/ server.  Before embarking on making significant changes, please contact the Abinit group. Note that questions will NOT be treated on github, please use the ABINIT Forum.",
+      "size": 629838,
       "sizeFormatted": "615.08 MB",
       "weightTier": "heavy"
     },
@@ -814,7 +871,8 @@
       "forks": 85,
       "language": "Fortran",
       "description": "Space Science library for Python - contains superposed epoch classes, drift shell tracing, access to magnetic field models, streamline tracing, bootstrap confidence limits, time and coordinate conversions, etc.",
-      "sizeFormatted": "90.04 MB",
+      "size": 92347,
+      "sizeFormatted": "90.18 MB",
       "weightTier": "medium"
     },
     {
@@ -828,6 +886,7 @@
       "forks": 186,
       "language": "Fortran",
       "description": "Data Assimilation Research Testbed",
+      "size": 725857,
       "sizeFormatted": "708.84 MB",
       "weightTier": "heavy"
     },
@@ -842,6 +901,7 @@
       "forks": 206,
       "language": "Fortran",
       "description": "The official repository for the WRF Preprocessing System (WPS)",
+      "size": 6357,
       "sizeFormatted": "6.21 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 88,
       "language": "Fortran",
       "description": "Modules for Experiments in Stellar Astrophysics",
+      "size": 153975,
       "sizeFormatted": "150.37 MB",
       "weightTier": "heavy"
     },
@@ -870,6 +931,7 @@
       "forks": 83,
       "language": "Fortran",
       "description": "Particle-in-cell code for plasma physics simulations",
+      "size": 17056,
       "sizeFormatted": "16.66 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 198,
       "language": "Fortran",
       "description": "Code for Anisotropies in the Microwave Background",
+      "size": 176644,
       "sizeFormatted": "172.50 MB",
       "weightTier": "heavy"
     },
@@ -898,6 +961,7 @@
       "forks": 83,
       "language": "Fortran",
       "description": "Atomsk: A Tool For Manipulating And Converting Atomic Data Files - ",
+      "size": 4040,
       "sizeFormatted": "3.95 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 95,
       "language": "Fortran",
       "description": "High-performance object-based library for DLA computations",
+      "size": 32867,
       "sizeFormatted": "32.10 MB",
       "weightTier": "medium"
     },
@@ -926,6 +991,7 @@
       "forks": 86,
       "language": "Fortran",
       "description": "Open Calphad, thermodynamic calculation code",
+      "size": 151830,
       "sizeFormatted": "148.27 MB",
       "weightTier": "heavy"
     },
@@ -940,6 +1006,7 @@
       "forks": 61,
       "language": "Fortran",
       "description": "/ᐠ. ｡.ᐟ\\ᵐᵉᵒʷˎˊ˗",
+      "size": 3214307,
       "sizeFormatted": "3.07 GB",
       "weightTier": "titan"
     },
@@ -954,6 +1021,7 @@
       "forks": 157,
       "language": "Fortran",
       "description": "WRF-Hydro model code",
+      "size": 30852,
       "sizeFormatted": "30.13 MB",
       "weightTier": "medium"
     },
@@ -968,6 +1036,7 @@
       "forks": 66,
       "language": "Fortran",
       "description": "AOMP is an open source Clang/LLVM based compiler with added support for the OpenMP® API on Radeon™ GPUs.   Use this repository for releases, issues, documentation, packaging, and examples.  ",
+      "size": 16631,
       "sizeFormatted": "16.24 MB",
       "weightTier": "light"
     },
@@ -982,6 +1051,7 @@
       "forks": 86,
       "language": "Fortran",
       "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
+      "size": 27349,
       "sizeFormatted": "26.71 MB",
       "weightTier": "medium"
     },
@@ -996,6 +1066,7 @@
       "forks": 113,
       "language": "Fortran",
       "description": "A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles",
+      "size": 410606,
       "sizeFormatted": "400.98 MB",
       "weightTier": "heavy"
     },
@@ -1010,6 +1081,7 @@
       "forks": 97,
       "language": "FORTRAN",
       "description": "A variety of ABAQUS user element (UELs) and user material (UMATs) subroutines",
+      "size": 407,
       "sizeFormatted": "407 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 201,
       "language": "Fortran",
       "description": "GEOS-Chem \"Science Codebase\" repository.  Contains GEOS-Chem science routines, run directory generation scripts, and interface code.  This repository is used as a submodule within the GCClassic and GCHP wrappers, as well as in other modeling contexts (external ESMs).",
+      "size": 105278,
       "sizeFormatted": "102.81 MB",
       "weightTier": "heavy"
     },
@@ -1038,6 +1111,7 @@
       "forks": 50,
       "language": "Fortran",
       "description": "Forpy - use Python from Fortran",
+      "size": 1516,
       "sizeFormatted": "1.48 MB",
       "weightTier": "light"
     },
@@ -1052,6 +1126,7 @@
       "forks": 51,
       "language": "Fortran",
       "description": "CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product concentrations to determine thermodynamic and transport properties. It includes a large database of species with thermodynamic curve-fit data, and can be used for rocket performance, detonation parameters, and shock-wave analysis.",
+      "size": 1865,
       "sizeFormatted": "1.82 MB",
       "weightTier": "light"
     },
@@ -1066,6 +1141,7 @@
       "forks": 221,
       "language": "Fortran",
       "description": "DSSAT Cropping System Model",
+      "size": 53718,
       "sizeFormatted": "52.46 MB",
       "weightTier": "medium"
     },
@@ -1080,6 +1156,7 @@
       "forks": 67,
       "language": "Fortran",
       "description": "Development of the Failure Criteria for Composites using ABAQUS Subroutines (UMAT/VUMAT)",
+      "size": 114039,
       "sizeFormatted": "111.37 MB",
       "weightTier": "heavy"
     },
@@ -1094,6 +1171,7 @@
       "forks": 66,
       "language": "Fortran",
       "description": "Generally Applicable Atomic-Charge Dependent London Dispersion Correction ",
+      "size": 2607,
       "sizeFormatted": "2.55 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 78,
       "language": "Fortran",
       "description": "Light-weight tight-binding framework",
+      "size": 3588,
       "sizeFormatted": "3.50 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 70,
       "language": "Fortran",
       "description": "Various utilities for Fortran programs",
+      "size": 202,
       "sizeFormatted": "202 KB",
       "weightTier": "feather"
     },
@@ -1136,6 +1216,7 @@
       "forks": 296,
       "language": "Fortran",
       "description": "Modular Ocean Model",
+      "size": 74764,
       "sizeFormatted": "73.01 MB",
       "weightTier": "medium"
     },
@@ -1150,6 +1231,7 @@
       "forks": 55,
       "language": "Fortran",
       "description": "For generating plots from Fortran using Python's matplotlib.pyplot 📈",
+      "size": 927,
       "sizeFormatted": "927 KB",
       "weightTier": "feather"
     },
@@ -1164,6 +1246,7 @@
       "forks": 82,
       "language": "FORTRAN",
       "description": "Computational economics in Python",
+      "size": 14606,
       "sizeFormatted": "14.26 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 69,
       "language": "Fortran",
       "description": "MPM3D-F90: An open source code for three dimensional material point method.",
+      "size": 9431,
       "sizeFormatted": "9.21 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 147,
       "language": "Fortran",
       "description": "Current CPU version of our solver for the Navier-Stokes equations",
+      "size": 179600,
       "sizeFormatted": "175.39 MB",
       "weightTier": "heavy"
     },
@@ -1206,6 +1291,7 @@
       "forks": 60,
       "language": "Fortran",
       "description": "A Modern Fortran Library for Astrodynamics 🚀",
+      "size": 3421,
       "sizeFormatted": "3.34 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 73,
       "language": "Fortran",
       "description": "Starlink Software Collection",
+      "size": 882771,
       "sizeFormatted": "862.08 MB",
       "weightTier": "heavy"
     },
@@ -1234,6 +1321,7 @@
       "forks": 54,
       "language": "Fortran",
       "description": "A repository of ABAQUS FORTRAN subroutines",
+      "size": 8745,
       "sizeFormatted": "8.54 MB",
       "weightTier": "light"
     },
@@ -1248,6 +1336,7 @@
       "forks": 40,
       "language": "Fortran",
       "description": "An open-source Fortran library for mathematics, science and engineering (*in a way* just like scipy for python)",
+      "size": 59115,
       "sizeFormatted": "57.73 MB",
       "weightTier": "medium"
     },
@@ -1262,6 +1351,7 @@
       "forks": 46,
       "language": "Fortran",
       "description": "A library for directly calling PyTorch ML models from Fortran.",
+      "size": 17956,
       "sizeFormatted": "17.54 MB",
       "weightTier": "light"
     },
@@ -1276,6 +1366,7 @@
       "forks": 92,
       "language": "Fortran",
       "description": "The Earth System Modeling Framework (ESMF) is a suite of software tools for developing high-performance, multi-component Earth science modeling applications.",
+      "size": 160637,
       "sizeFormatted": "156.87 MB",
       "weightTier": "heavy"
     },
@@ -1290,6 +1381,7 @@
       "forks": 64,
       "language": "Fortran",
       "description": "Parallel Fortran Unit Testing Framework",
+      "size": 13030,
       "sizeFormatted": "12.72 MB",
       "weightTier": "light"
     },
@@ -1304,6 +1396,7 @@
       "forks": 73,
       "language": "Fortran",
       "description": "Basic Computational Fluid Dynamics (CFD) schemes implemented in FORTRAN using Finite-Volume and Finite-Difference Methods. Sample simulations and figures are provided.",
+      "size": 7947,
       "sizeFormatted": "7.76 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 23,
       "language": "Fortran",
       "description": "Fast GPT-2 inference written in Fortran",
+      "size": 215,
       "sizeFormatted": "215 KB",
       "weightTier": "feather"
     },
@@ -1332,6 +1426,7 @@
       "forks": 290,
       "language": "Fortran",
       "description": "UFS Weather Model",
+      "size": 86592,
       "sizeFormatted": "84.56 MB",
       "weightTier": "medium"
     },
@@ -1346,6 +1441,7 @@
       "forks": 71,
       "language": "Fortran",
       "description": "The Fortran 77 codes for the open-loop  and the closed-loop simulations for the Tennessee Eastman process (TEP) as well as the training and testing data files used for evaluating the data-driven methods (PCA, PLS, FDA, and CVA).",
+      "size": 4497,
       "sizeFormatted": "4.39 MB",
       "weightTier": "light"
     },
@@ -1360,6 +1456,7 @@
       "forks": 63,
       "language": "Fortran",
       "description": "Multidimensional B-Spline Interpolation of Data on a Regular Grid",
+      "size": 2712,
       "sizeFormatted": "2.65 MB",
       "weightTier": "light"
     },
@@ -1374,6 +1471,7 @@
       "forks": 49,
       "language": "Fortran",
       "description": "The official home of climt, a Python based climate modelling toolkit.",
+      "size": 110640,
       "sizeFormatted": "108.05 MB",
       "weightTier": "heavy"
     },
@@ -1388,6 +1486,7 @@
       "forks": 108,
       "language": "Fortran",
       "description": "PyClaw is a Python-based interface to the algorithms of Clawpack and SharpClaw.  It also contains the PetClaw package, which adds parallelism through PETSc.",
+      "size": 16971,
       "sizeFormatted": "16.57 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 39,
       "language": "Fortran",
       "description": "A two-way deep learning bridge between Keras and Fortran",
+      "size": 355,
       "sizeFormatted": "355 KB",
       "weightTier": "feather"
     }

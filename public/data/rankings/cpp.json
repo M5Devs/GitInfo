@@ -3,7 +3,7 @@
   "label": "C++",
   "title": "Top 100 C++ Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CPP.md",
-  "lastUpdated": "2026-12-02T23:22:37.933Z",
+  "lastUpdated": "2026-12-02T23:42:57.108Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 201949,
       "forks": 77310,
       "language": "C++",
-      "description": "An Open Source Machine Learning Framework for Everyone"
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 136965,
       "forks": 26366,
       "language": "C++",
-      "description": "LLM inference in C/C++"
+      "description": "LLM inference in C/C++",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 127034,
       "forks": 25449,
       "language": "C++",
-      "description": "A framework for building native applications using React"
+      "description": "A framework for building native applications using React",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 124251,
       "forks": 17929,
       "language": "C++",
-      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 121298,
       "forks": 27748,
       "language": "C++",
-      "description": "Godot Engine – Multi-platform 2D and 3D game engine"
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 105576,
       "forks": 9770,
       "language": "C++",
-      "description": "The new Windows Terminal and the original Windows console host, all in the same place!"
+      "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 91803,
       "forks": 57141,
       "language": "C++",
-      "description": "Open Source Computer Vision Library"
+      "description": "Open Source Computer Vision Library",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 90789,
       "forks": 39462,
       "language": "C++",
-      "description": "Bitcoin Core integration/staging tree"
+      "description": "Bitcoin Core integration/staging tree",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 77751,
       "forks": 10938,
       "language": "C++",
-      "description": "Tesseract Open Source OCR Engine (main repository)"
+      "description": "Tesseract Open Source OCR Engine (main repository)",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 77337,
       "forks": 8258,
       "language": "C++",
-      "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use."
+      "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 77328,
       "forks": 12107,
       "language": "C++",
-      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies"
+      "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 72216,
       "forks": 16368,
       "language": "C++",
-      "description": "Protocol Buffers - Google's data interchange format"
+      "description": "Protocol Buffers - Google's data interchange format",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 63562,
       "forks": 6207,
       "language": "C++",
-      "description": "Tool for automatic PS5 executables porting to Linux and Windows"
+      "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 56144,
       "forks": 2656,
       "language": "C++",
-      "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM."
+      "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 55763,
       "forks": 6380,
       "language": "C++",
-      "description": "Port of OpenAI's Whisper model in C/C++"
+      "description": "Port of OpenAI's Whisper model in C/C++",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 51288,
       "forks": 9357,
       "language": "C++",
-      "description": "ClickHouse® is a real-time analytics database management system"
+      "description": "ClickHouse® is a real-time analytics database management system",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 51050,
       "forks": 7591,
       "language": "C++",
-      "description": "JSON for Modern C++"
+      "description": "JSON for Modern C++",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 50463,
       "forks": 2973,
       "language": "C++",
-      "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis."
+      "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 49878,
       "forks": 5666,
       "language": "C++",
-      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input."
+      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 47149,
       "forks": 3886,
       "language": "C++",
-      "description": "这是一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，并支持任务栏显示，支持更换皮肤。"
+      "description": "这是一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，并支持任务栏显示，支持更换皮肤。",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 46107,
       "forks": 2050,
       "language": "C++",
-      "description": "Welcome to a calmer internet"
+      "description": "Welcome to a calmer internet",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 45479,
       "forks": 11341,
       "language": "C++",
-      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)"
+      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 44202,
       "forks": 2496,
       "language": "C++",
-      "description": "Self-hosted game stream host for Moonlight."
+      "description": "Self-hosted game stream host for Moonlight.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 43686,
       "forks": 3962,
       "language": "C++",
-      "description": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink."
+      "description": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 43643,
       "forks": 8781,
       "language": "C++",
-      "description": "C++那些事"
+      "description": "C++那些事",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 43598,
       "forks": 4233,
       "language": "C++",
-      "description": "DuckDB is a high-performance analytical database system"
+      "description": "DuckDB is a high-performance analytical database system",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 42581,
       "forks": 4026,
       "language": "C++",
-      "description": "Official inference framework for 1-bit LLMs"
+      "description": "Official inference framework for 1-bit LLMs",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 42141,
       "forks": 5029,
       "language": "C++",
-      "description": "qBittorrent BitTorrent client"
+      "description": "qBittorrent BitTorrent client",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 42000,
       "forks": 4691,
       "language": "C++",
-      "description": "A library for efficient similarity search and clustering of dense vectors."
+      "description": "A library for efficient similarity search and clustering of dense vectors.",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 41294,
       "forks": 9607,
       "language": "C++",
-      "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)"
+      "description": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 40872,
       "forks": 2211,
       "language": "C++",
-      "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks."
+      "description": "Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 39815,
       "forks": 11013,
       "language": "C++",
-      "description": "GoogleTest - Google Testing and Mocking Framework"
+      "description": "GoogleTest - Google Testing and Mocking Framework",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 39589,
       "forks": 8248,
       "language": "C++",
-      "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values."
+      "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 38342,
       "forks": 8050,
       "language": "C++",
-      "description": "📚 C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘、内推等信息。This repository is a summary of the basic knowledge of recruiting job seekers and beginners in the direction of C/C++ technology, including language, program library, data structure, algorithm, system, network, link loading library, interview experience, recruitment, recommendation, etc."
+      "description": "📚 C/C++ 技术面试基础知识总结，包括语言、程序库、数据结构、算法、系统、网络、链接装载库等知识及面试经验、招聘、内推等信息。This repository is a summary of the basic knowledge of recruiting job seekers and beginners in the direction of C/C++ technology, including language, program library, data structure, algorithm, system, network, link loading library, interview experience, recruitment, recommendation, etc.",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 37978,
       "forks": 6256,
       "language": "C++",
-      "description": "Cross-platform, customizable ML solutions for live and streaming media."
+      "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 35960,
       "forks": 6506,
       "language": "C++",
-      "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler."
+      "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 35606,
       "forks": 1278,
       "language": "C++",
-      "description": "A monitor of resources"
+      "description": "A monitor of resources",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 34938,
       "forks": 7922,
       "language": "C++",
-      "description": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes."
+      "description": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 34628,
       "forks": 8035,
       "language": "C++",
-      "description": "OpenPose: Real-time multi-person keypoint detection library for body, face, hands, and foot estimation"
+      "description": "OpenPose: Real-time multi-person keypoint detection library for body, face, hands, and foot estimation",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 34546,
       "forks": 18363,
       "language": "C++",
-      "description": "Caffe: a fast open framework for deep learning."
+      "description": "Caffe: a fast open framework for deep learning.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 34518,
       "forks": 1909,
       "language": "C++",
-      "description": "Windows Subsystem for Linux"
+      "description": "Windows Subsystem for Linux",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 34435,
       "forks": 4923,
       "language": "C++",
-      "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment."
+      "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 34435,
       "forks": 2942,
       "language": "C++",
-      "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++"
+      "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 34093,
       "forks": 8252,
       "language": "C++",
-      "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人"
+      "description": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 34057,
       "forks": 3483,
       "language": "C++",
-      "description": "The Serenity Operating System 🐞"
+      "description": "The Serenity Operating System 🐞",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 34000,
       "forks": 1617,
       "language": "C++",
-      "description": "Carbon Language's main repository: documents, design, implementation, and related tools. (NOTE: Carbon Language is experimental; see README)"
+      "description": "Carbon Language's main repository: documents, design, implementation, and related tools. (NOTE: Carbon Language is experimental; see README)",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 33762,
       "forks": 7779,
       "language": "C++",
-      "description": "Telegram Desktop messaging app"
+      "description": "Telegram Desktop messaging app",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 33420,
       "forks": 1802,
       "language": "C++",
-      "description": "Compatibility tool for Steam Play based on Wine and additional components"
+      "description": "Compatibility tool for Steam Play based on Wine and additional components",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 33126,
       "forks": 3925,
       "language": "C++",
-      "description": "Android real-time display control software"
+      "description": "Android real-time display control software",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 32368,
       "forks": 7051,
       "language": "C++",
-      "description": "A library that provides an embeddable, persistent key-value store for fast storage."
+      "description": "A library that provides an embeddable, persistent key-value store for fast storage.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 32000,
       "forks": 5240,
       "language": "C++",
-      "description": "Share a single keyboard and mouse between multiple computers."
+      "description": "Share a single keyboard and mouse between multiple computers.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 31978,
       "forks": 1300,
       "language": "C++",
-      "description": "A modern replacement for Redis and Memcached"
+      "description": "A modern replacement for Redis and Memcached",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 31786,
       "forks": 2153,
       "language": "C++",
-      "description": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:"
+      "description": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 30577,
       "forks": 5891,
       "language": "C++",
-      "description": "An open-source C++ library developed and used at Facebook."
+      "description": "An open-source C++ library developed and used at Facebook.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 30315,
       "forks": 2096,
       "language": "C++",
-      "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”."
+      "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 30033,
       "forks": 5465,
       "language": "C++",
-      "description": "Notepad++ official repository"
+      "description": "Notepad++ official repository",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 29870,
       "forks": 5334,
       "language": "C++",
-      "description": "Fast C++ logging library."
+      "description": "Fast C++ logging library.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 29475,
       "forks": 5701,
       "language": "C++",
-      "description": "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711."
+      "description": "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 29401,
       "forks": 5639,
       "language": "C++",
-      "description": "Scriptable Headless Browser"
+      "description": "Scriptable Headless Browser",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 29347,
       "forks": 2500,
       "language": "C++",
-      "description": "MLX: An array framework for Apple silicon"
+      "description": "MLX: An array framework for Apple silicon",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 29335,
       "forks": 5765,
       "language": "C++",
-      "description": "Cloud-native high-performance edge/middle/service proxy"
+      "description": "Cloud-native high-performance edge/middle/service proxy",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 29047,
       "forks": 8999,
       "language": "C++",
-      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 28786,
       "forks": 5860,
       "language": "C++",
-      "description": "The MongoDB Database"
+      "description": "The MongoDB Database",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 28480,
       "forks": 2391,
       "language": "C++",
-      "description": "Productive, portable, and performant GPU programming in Python."
+      "description": "Productive, portable, and performant GPU programming in Python.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 27802,
       "forks": 3597,
       "language": "C++",
-      "description": "Emscripten: An LLVM-to-WebAssembly Compiler"
+      "description": "Emscripten: An LLVM-to-WebAssembly Compiler",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 27197,
       "forks": 1039,
       "language": "C++",
-      "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences"
+      "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 27017,
       "forks": 1850,
       "language": "C++",
-      "description": "The open-source database for the realtime web."
+      "description": "The open-source database for the realtime web.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 26928,
       "forks": 9961,
       "language": "C++",
-      "description": "An open autonomous driving platform"
+      "description": "An open autonomous driving platform",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 26770,
       "forks": 4065,
       "language": "C++",
-      "description": "DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspberry Pi 4 to high power GPU servers."
+      "description": "DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspberry Pi 4 to high power GPU servers.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 26760,
       "forks": 1682,
       "language": "C++",
-      "description": "Distribute and run LLMs with a single file."
+      "description": "Distribute and run LLMs with a single file.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 26681,
       "forks": 3754,
       "language": "C++",
-      "description": "FlatBuffers: Memory Efficient Serialization Library"
+      "description": "FlatBuffers: Memory Efficient Serialization Library",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 26670,
       "forks": 1829,
       "language": "C++",
-      "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface)."
+      "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 26001,
       "forks": 3120,
       "language": "C++",
-      "description": "A modern formatting library"
+      "description": "A modern formatting library",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 25983,
       "forks": 3114,
       "language": "C++",
-      "description": "📚 Modern C++ Tutorial: C++11 to C++26 On the Fly | https://changkun.de/modern-cpp/"
+      "description": "📚 Modern C++ Tutorial: C++11 to C++26 On the Fly | https://changkun.de/modern-cpp/",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 25786,
       "forks": 6185,
       "language": "C++",
-      "description": "Solidity, the Smart Contract Programming Language"
+      "description": "Solidity, the Smart Contract Programming Language",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 25358,
       "forks": 4365,
       "language": "C++",
-      "description": "The official mirror of the V8 Git repository"
+      "description": "The official mirror of the V8 Git repository",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 24887,
       "forks": 2989,
       "language": "C++",
-      "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients."
+      "description": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 24855,
       "forks": 2388,
       "language": "C++",
-      "description": "Official home of the DB Browser for SQLite (DB4S) project. Previously known as \"SQLite Database Browser\" and \"Database Browser for SQLite\". Website at:"
+      "description": "Official home of the DB Browser for SQLite (DB4S) project. Previously known as \"SQLite Database Browser\" and \"Database Browser for SQLite\". Website at:",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 24687,
       "forks": 1374,
       "language": "C++",
-      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks"
+      "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 24596,
       "forks": 2318,
       "language": "C++",
-      "description": "A brief computer graphics / rendering course"
+      "description": "A brief computer graphics / rendering course",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 24152,
       "forks": 6028,
       "language": "C++",
-      "description": "PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署）"
+      "description": "PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial Practice （『飞桨』核心框架，深度学习&机器学习高性能单机、分布式训练和跨平台部署）",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 24138,
       "forks": 4569,
       "language": "C++",
-      "description": "ncnn is a high-performance neural network inference framework optimized for the mobile platform"
+      "description": "ncnn is a high-performance neural network inference framework optimized for the mobile platform",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 23819,
       "forks": 2658,
       "language": "C++",
-      "description": "SQL powered operating system instrumentation, monitoring, and analytics."
+      "description": "SQL powered operating system instrumentation, monitoring, and analytics.",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 23255,
       "forks": 730,
       "language": "C++",
-      "description": "Private, fast, and honest web browser"
+      "description": "Private, fast, and honest web browser",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 23213,
       "forks": 3230,
       "language": "C++",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 23195,
       "forks": 968,
       "language": "C++",
-      "description": "Karabiner-Elements is a powerful tool for customizing keyboards on macOS"
+      "description": "Karabiner-Elements is a powerful tool for customizing keyboards on macOS",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 22969,
       "forks": 2010,
       "language": "C++",
-      "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018."
+      "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 22899,
       "forks": 3755,
       "language": "C++",
-      "description": "Official mirror of Blender"
+      "description": "Official mirror of Blender",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 22381,
       "forks": 1291,
       "language": "C++",
-      "description": "Haptic input knob with software-defined endstops and virtual detents"
+      "description": "Haptic input knob with software-defined endstops and virtual detents",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 21651,
       "forks": 3437,
       "language": "C++",
-      "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)"
+      "description": "A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, C++17 and later (C++11 support is in v2.x branch, and C++03 on the Catch1.x branch)",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 21585,
       "forks": 6710,
       "language": "C++",
-      "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows."
+      "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 21369,
       "forks": 5453,
       "language": "C++",
-      "description": "Command & Conquer: Remastered Collection"
+      "description": "Command & Conquer: Remastered Collection",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 21047,
       "forks": 1297,
       "language": "C++",
-      "description": "A lightweight utility that makes the Windows taskbar translucent/transparent."
+      "description": "A lightweight utility that makes the Windows taskbar translucent/transparent.",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 20828,
       "forks": 2324,
       "language": "C++",
-      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2"
+      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 20786,
       "forks": 6664,
       "language": "C++",
-      "description": "Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Scala, Go, Javascript and more"
+      "description": "Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Scala, Go, Javascript and more",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 20561,
       "forks": 2614,
       "language": "C++",
-      "description": "PlayStation 3 emulator and debugger"
+      "description": "PlayStation 3 emulator and debugger",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 20481,
       "forks": 1538,
       "language": "C++",
-      "description": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch."
+      "description": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 20299,
       "forks": 1565,
       "language": "C++",
-      "description": "Free and Open Source Reverse Engineering Platform powered by rizin"
+      "description": "Free and Open Source Reverse Engineering Platform powered by rizin",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 20186,
       "forks": 2111,
       "language": "C++",
-      "description": "Sandboxie Plus & Classic"
+      "description": "Sandboxie Plus & Classic",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 20180,
       "forks": 1497,
       "language": "C++",
-      "description": "🎮 A step-by-step guide to implementing SSAO, depth of field, lighting, normal mapping, and more for your 3D game."
+      "description": "🎮 A step-by-step guide to implementing SSAO, depth of field, lighting, normal mapping, and more for your 3D game.",
+      "size": 0
     }
   ]
 }

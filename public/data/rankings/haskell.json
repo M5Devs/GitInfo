@@ -3,7 +3,7 @@
   "label": "Haskell",
   "title": "Top 100 Haskell Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Haskell.md",
-  "lastUpdated": "2026-12-02T23:22:38.920Z",
+  "lastUpdated": "2026-12-02T23:42:57.307Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 47169,
       "forks": 4352,
       "language": "Haskell",
-      "description": "Universal markup converter"
+      "description": "Universal markup converter",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 40412,
       "forks": 1986,
       "language": "Haskell",
-      "description": "ShellCheck, a static analysis tool for shell scripts"
+      "description": "ShellCheck, a static analysis tool for shell scripts",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 27772,
       "forks": 1239,
       "language": "Haskell",
-      "description": "REST API for any Postgres database"
+      "description": "REST API for any Postgres database",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 19815,
       "forks": 1332,
       "language": "Haskell",
-      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!"
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 12560,
       "forks": 517,
       "language": "Haskell",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell"
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 9041,
       "forks": 468,
       "language": "Haskell",
-      "description": "Parsing, analyzing, and comparing source code across many languages"
+      "description": "Parsing, analyzing, and comparing source code across many languages",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 8937,
       "forks": 575,
       "language": "Haskell",
-      "description": "A strongly-typed language that compiles to JavaScript"
+      "description": "A strongly-typed language that compiles to JavaScript",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 7949,
       "forks": 707,
       "language": "Haskell",
-      "description": "Compiler for Elm, a functional language for reliable webapps."
+      "description": "Compiler for Elm, a functional language for reliable webapps.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 6808,
       "forks": 320,
       "language": "Haskell",
-      "description": "A friendly programming language from the future"
+      "description": "A friendly programming language from the future",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 6117,
       "forks": 190,
       "language": "Haskell",
-      "description": "A statically typed lisp, without a GC, for real-time applications."
+      "description": "A statically typed lisp, without a GC, for real-time applications.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 5391,
       "forks": 226,
       "language": "Haskell",
-      "description": "🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and programmer happiness"
+      "description": "🔥 The fastest way to build type safe web apps. IHP is a new batteries-included web framework optimized for longterm productivity and programmer happiness",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 5110,
       "forks": 359,
       "language": "Haskell",
-      "description": "An advanced keyboard manager"
+      "description": "An advanced keyboard manager",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 4844,
       "forks": 429,
       "language": "Haskell",
-      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces."
+      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 4369,
       "forks": 307,
       "language": "Haskell",
-      "description": "A Haskell library that simplifies access to remote data, such as databases or web-based services."
+      "description": "A Haskell library that simplifies access to remote data, such as databases or web-based services.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 4331,
       "forks": 738,
       "language": "Haskell",
-      "description": "Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings."
+      "description": "Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings.",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 4245,
       "forks": 1194,
       "language": "Haskell",
-      "description": "Functional Programming Course"
+      "description": "Functional Programming Course",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 4087,
       "forks": 857,
       "language": "Haskell",
-      "description": "The Haskell Tool Stack"
+      "description": "The Haskell Tool Stack",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 3768,
       "forks": 164,
       "language": "Haskell",
-      "description": "A modern proof language"
+      "description": "A modern proof language",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 3739,
       "forks": 607,
       "language": "Haskell",
-      "description": "Cryptographic currency implementing Ouroboros PoS protocol"
+      "description": "Cryptographic currency implementing Ouroboros PoS protocol",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 3620,
       "forks": 300,
       "language": "Haskell",
-      "description": "The core of xmonad, a small but functional ICCCM-compliant tiling window manager"
+      "description": "The core of xmonad, a small but functional ICCCM-compliant tiling window manager",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 3476,
       "forks": 630,
       "language": "Haskell",
-      "description": "A Dependently Typed Functional Programming Language"
+      "description": "A Dependently Typed Functional Programming Language",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 3423,
       "forks": 197,
       "language": "Haskell",
-      "description": "A shell script which checks your $HOME for unwanted files and directories."
+      "description": "A shell script which checks your $HOME for unwanted files and directories.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 3287,
       "forks": 745,
       "language": "Haskell",
-      "description": "Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.haskell.org/ghc/ghc). First time contributors are encouraged to get started with the newcomers info (https://gitlab.haskell.org/ghc/ghc/wikis/contributing)."
+      "description": "Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.haskell.org/ghc/ghc). First time contributors are encouraged to get started with the newcomers info (https://gitlab.haskell.org/ghc/ghc/wikis/contributing).",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 3213,
       "forks": 121,
       "language": "Haskell",
-      "description": "Linux VR Desktop"
+      "description": "Linux VR Desktop",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 3204,
       "forks": 442,
       "language": "Haskell",
-      "description": "Ethereum smart contract fuzzer"
+      "description": "Ethereum smart contract fuzzer",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 3173,
       "forks": 761,
       "language": "Haskell",
-      "description": "The core component that is used to participate in a Cardano decentralised blockchain."
+      "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 2984,
       "forks": 436,
       "language": "Haskell",
-      "description": "Agda is a dependently typed programming language / interactive theorem prover."
+      "description": "Agda is a dependently typed programming language / interactive theorem prover.",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 2969,
       "forks": 474,
       "language": "Haskell",
-      "description": "Official Haskell IDE support via the language server protocol (LSP)"
+      "description": "Official Haskell IDE support via the language server protocol (LSP)",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 2879,
       "forks": 436,
       "language": "Haskell",
-      "description": "A static website compiler library in Haskell"
+      "description": "A static website compiler library in Haskell",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 2844,
       "forks": 269,
       "language": "Haskell",
-      "description": "Pattern language"
+      "description": "Pattern language",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 2821,
       "forks": 217,
       "language": "Haskell",
-      "description": ":boom::computer::boom: A data-parallel functional programming language"
+      "description": ":boom::computer::boom: A data-parallel functional programming language",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 2786,
       "forks": 335,
       "language": "Haskell",
-      "description": "🇪🇺 Wire back-end services"
+      "description": "🇪🇺 Wire back-end services",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 2751,
       "forks": 66,
       "language": "Haskell",
-      "description": "Terminal-based presentations using Pandoc"
+      "description": "Terminal-based presentations using Pandoc",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 2730,
       "forks": 386,
       "language": "Haskell",
-      "description": "A RESTful Haskell web framework built on WAI."
+      "description": "A RESTful Haskell web framework built on WAI.",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 2690,
       "forks": 155,
       "language": "Haskell",
-      "description": "Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python"
+      "description": "Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 2666,
       "forks": 241,
       "language": "Haskell",
-      "description": "What I Wish I Knew When Learning Haskell"
+      "description": "What I Wish I Knew When Learning Haskell",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 2638,
       "forks": 142,
       "language": "Haskell",
-      "description": "The Eta Programming Language, a dialect of Haskell on the JVM"
+      "description": "The Eta Programming Language, a dialect of Haskell on the JVM",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 2617,
       "forks": 184,
       "language": "Haskell",
-      "description": "Haskell to JavaScript compiler, based on GHC"
+      "description": "Haskell to JavaScript compiler, based on GHC",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 2584,
       "forks": 414,
       "language": "Haskell",
-      "description": "A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India."
+      "description": "A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 2450,
       "forks": 173,
       "language": "Haskell",
-      "description": ":ramen: A tasty Haskell web and mobile framework"
+      "description": ":ramen: A tasty Haskell web and mobile framework",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 2349,
       "forks": 204,
       "language": "Haskell",
-      "description": "The engine for haskell ide-integration. Not an IDE"
+      "description": "The engine for haskell ide-integration. Not an IDE",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 2282,
       "forks": 232,
       "language": "Haskell",
-      "description": "A wiki using HAppS, pandoc, and git"
+      "description": "A wiki using HAppS, pandoc, and git",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 2186,
       "forks": 117,
       "language": "Haskell",
-      "description": "C to Rust translator"
+      "description": "C to Rust translator",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 2160,
       "forks": 91,
       "language": "Haskell",
-      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs."
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 2120,
       "forks": 334,
       "language": "Haskell",
-      "description": "Dapp, Seth, Hevm, and more"
+      "description": "Dapp, Seth, Hevm, and more",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 2108,
       "forks": 274,
       "language": "Haskell",
-      "description": "Lenses, Folds, and Traversals - Join us on web.libera.chat #haskell-lens"
+      "description": "Lenses, Folds, and Traversals - Join us on web.libera.chat #haskell-lens",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 1970,
       "forks": 434,
       "language": "Haskell",
-      "description": "Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!"
+      "description": "Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more!",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 1948,
       "forks": 56,
       "language": "Haskell",
-      "description": "DEPRECATED in favor of ghc wasm backend, see https://www.tweag.io/blog/2022-11-22-wasm-backend-merged-in-ghc"
+      "description": "DEPRECATED in favor of ghc wasm backend, see https://www.tweag.io/blog/2022-11-22-wasm-backend-merged-in-ghc",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 1922,
       "forks": 124,
       "language": "Haskell",
-      "description": "A multilingual package manager for Arch Linux and the AUR."
+      "description": "A multilingual package manager for Arch Linux and the AUR.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 1894,
       "forks": 90,
       "language": "Haskell",
-      "description": "lamdu - towards the next generation IDE"
+      "description": "lamdu - towards the next generation IDE",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 1870,
       "forks": 75,
       "language": "Haskell",
-      "description": "Easy dependency management for Nix projects"
+      "description": "Easy dependency management for Nix projects",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 1862,
       "forks": 153,
       "language": "Haskell",
-      "description": "Translates a plain text description of a relational database schema to a graphical entity-relationship diagram."
+      "description": "Translates a plain text description of a relational database schema to a graphical entity-relationship diagram.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 1779,
       "forks": 74,
       "language": "Haskell",
-      "description": "Command-line Kanban board/task manager with support for Trello boards and GitHub projects"
+      "description": "Command-line Kanban board/task manager with support for Trello boards and GitHub projects",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 1777,
       "forks": 391,
       "language": "Haskell",
-      "description": "Informative git prompt for zsh"
+      "description": "Informative git prompt for zsh",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 1777,
       "forks": 134,
       "language": "Haskell",
-      "description": "Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)"
+      "description": "Haskell web framework inspired by Ruby's Sinatra, using WAI and Warp (Official Repository)",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 1753,
       "forks": 769,
       "language": "Haskell",
-      "description": "Official upstream development repository for Cabal and cabal-install"
+      "description": "Official upstream development repository for Cabal and cabal-install",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 1743,
       "forks": 62,
       "language": "Haskell",
-      "description": "Pipe your nix-build output through the nix-output-monitor a.k.a nom to get additional information while building."
+      "description": "Pipe your nix-build output through the nix-output-monitor a.k.a nom to get additional information while building.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 1741,
       "forks": 192,
       "language": "Haskell",
-      "description": "A declarative Unix terminal UI library written in Haskell"
+      "description": "A declarative Unix terminal UI library written in Haskell",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 1710,
       "forks": 117,
       "language": "Haskell",
-      "description": "Research language for array processing in the Haskell/ML family"
+      "description": "Research language for array processing in the Haskell/ML family",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 1646,
       "forks": 78,
       "language": "Haskell",
-      "description": "The official formatter for Nix code"
+      "description": "The official formatter for Nix code",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 1645,
       "forks": 134,
       "language": "Haskell",
-      "description": "Homomorphic machine learning"
+      "description": "Homomorphic machine learning",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 1636,
       "forks": 504,
       "language": "Haskell",
-      "description": "The Plutus language implementation and tools"
+      "description": "The Plutus language implementation and tools",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 1636,
       "forks": 173,
       "language": "Haskell",
-      "description": "Haskell to VHDL/Verilog/SystemVerilog compiler"
+      "description": "Haskell to VHDL/Verilog/SystemVerilog compiler",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 1619,
       "forks": 224,
       "language": "Haskell",
-      "description": "Haskell source code suggestions"
+      "description": "Haskell source code suggestions",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 1600,
       "forks": 195,
       "language": "Haskell",
-      "description": "Haskell bindings for TensorFlow"
+      "description": "Haskell bindings for TensorFlow",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 1569,
       "forks": 225,
       "language": "Haskell",
-      "description": "《Real World Haskell》中文翻译项目"
+      "description": "《Real World Haskell》中文翻译项目",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 1562,
       "forks": 64,
       "language": "Haskell",
-      "description": "📜 Haskell course info, plan, video lectures, slides"
+      "description": "📜 Haskell course info, plan, video lectures, slides",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 1561,
       "forks": 145,
       "language": "Haskell",
-      "description": "Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote)"
+      "description": "Future-proof note-taking and publishing based on Zettelkasten (superseded by Emanote: https://github.com/srid/emanote)",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 1553,
       "forks": 196,
       "language": "Haskell",
-      "description": "The Haskell-Scriptable Editor"
+      "description": "The Haskell-Scriptable Editor",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 1538,
       "forks": 38,
       "language": "Haskell",
-      "description": "Simple clipboard manager to be integrated with rofi - Static binary available"
+      "description": "Simple clipboard manager to be integrated with rofi - Static binary available",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 1534,
       "forks": 209,
       "language": "Haskell",
-      "description": "Fast, portable and reliable dependency analysis for any codebase.  Supports license & vulnerability scanning for large monoliths.  Language-agnostic; integrates with 20+ build systems."
+      "description": "Fast, portable and reliable dependency analysis for any codebase.  Supports license & vulnerability scanning for large monoliths.  Language-agnostic; integrates with 20+ build systems.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 1474,
       "forks": 105,
       "language": "Haskell",
-      "description": "A GHC-based Haskell to JavaScript compiler"
+      "description": "A GHC-based Haskell to JavaScript compiler",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 1462,
       "forks": 107,
       "language": "Haskell",
-      "description": "Haskell library for building declarative animations based on SVG graphics"
+      "description": "Haskell library for building declarative animations based on SVG graphics",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 1460,
       "forks": 60,
       "language": "Haskell",
-      "description": "😎 The open-source, Haskell-built video editor for GIF makers."
+      "description": "😎 The open-source, Haskell-built video editor for GIF makers.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 1449,
       "forks": 81,
       "language": "Haskell",
-      "description": "Deep Learning in Haskell"
+      "description": "Deep Learning in Haskell",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 1408,
       "forks": 109,
       "language": "Haskell",
-      "description": "Haskell 101 and 102: slides and codelabs"
+      "description": "Haskell 101 and 102: slides and codelabs",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 1362,
       "forks": 993,
       "language": "Haskell",
-      "description": "This repository hosts the lectures of the Plutus Pioneers Program. This program is a training course that the IOG Education Team provides to recruit and train software developers in Plutus, the native smart contract language for the Cardano ecosystem."
+      "description": "This repository hosts the lectures of the Plutus Pioneers Program. This program is a training course that the IOG Education Team provides to recruit and train software developers in Plutus, the native smart contract language for the Cardano ecosystem.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 1346,
       "forks": 172,
       "language": "Haskell",
-      "description": "Liquid Types For Haskell"
+      "description": "Liquid Types For Haskell",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 1336,
       "forks": 150,
       "language": "Haskell",
-      "description": "elm-format formats Elm source code according to a standard set of rules based on the official Elm Style Guide"
+      "description": "elm-format formats Elm source code according to a standard set of rules based on the official Elm Style Guide",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 1308,
       "forks": 89,
       "language": "Haskell",
-      "description": "Miscellaneous articles. The readme is the table of contents."
+      "description": "Miscellaneous articles. The readme is the table of contents.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 1306,
       "forks": 342,
       "language": "Haskell",
-      "description": "A fast Haskell JSON library"
+      "description": "A fast Haskell JSON library",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 1285,
       "forks": 86,
       "language": "Haskell",
-      "description": "A proper subset of Haskell that compiles to JavaScript"
+      "description": "A proper subset of Haskell that compiles to JavaScript",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1271,
       "forks": 203,
       "language": "Haskell",
-      "description": "Educational computer programming environment using Haskell"
+      "description": "Educational computer programming environment using Haskell",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1231,
       "forks": 144,
       "language": "Haskell",
-      "description": "Cryptol: The Language of Cryptography"
+      "description": "Cryptol: The Language of Cryptography",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1222,
       "forks": 255,
       "language": "Haskell",
-      "description": "How to learn front-end or back-end development"
+      "description": "How to learn front-end or back-end development",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1215,
       "forks": 128,
       "language": "Haskell",
-      "description": "Tensors and neural networks in Haskell"
+      "description": "Tensors and neural networks in Haskell",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1204,
       "forks": 118,
       "language": "Haskell",
-      "description": "Very low feature GHCi based IDE"
+      "description": "Very low feature GHCi based IDE",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1177,
       "forks": 41,
       "language": "Haskell",
-      "description": "A statically typed concatenative systems programming language."
+      "description": "A statically typed concatenative systems programming language.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1170,
       "forks": 83,
       "language": "Haskell",
-      "description": "A feature-rich Unix terminal client for the Mattermost chat system"
+      "description": "A feature-rich Unix terminal client for the Mattermost chat system",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1153,
       "forks": 206,
       "language": "Haskell",
-      "description": "Bluespec Compiler (BSC)"
+      "description": "Bluespec Compiler (BSC)",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 1148,
       "forks": 59,
       "language": "Haskell",
-      "description": "Command line client for Nix binary cache hosting:"
+      "description": "Command line client for Nix binary cache hosting:",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 1142,
       "forks": 55,
       "language": "Haskell",
-      "description": "Huge list of  videos, talks, courses for Haskell programming language."
+      "description": "Huge list of  videos, talks, courses for Haskell programming language.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 1118,
       "forks": 150,
       "language": "Haskell",
-      "description": "Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events and time-varying values to describe interactive systems as pure functions. Just like other pure functional code, functional reactive code is easier to get right on the first try, maintain, and reuse."
+      "description": "Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events and time-varying values to describe interactive systems as pure functions. Just like other pure functional code, functional reactive code is easier to get right on the first try, maintain, and reuse.",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 1116,
       "forks": 69,
       "language": "Haskell",
-      "description": "Software Design in Haskell. A structured set of materials. How to build real-world applications in Haskell."
+      "description": "Software Design in Haskell. A structured set of materials. How to build real-world applications in Haskell.",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 1091,
       "forks": 22,
       "language": "Haskell",
-      "description": "Interactively browse dependency graphs of Nix derivations."
+      "description": "Interactively browse dependency graphs of Nix derivations.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 1083,
       "forks": 41,
       "language": "Haskell",
-      "description": "GRIN is a compiler back-end for lazy and strict functional languages with whole program optimization support."
+      "description": "GRIN is a compiler back-end for lazy and strict functional languages with whole program optimization support.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 1079,
       "forks": 146,
       "language": "Haskell",
-      "description": "Parsing and analysis of Vertica, Hive, and Presto SQL."
+      "description": "Parsing and analysis of Vertica, Hive, and Presto SQL.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 1077,
       "forks": 101,
       "language": "Haskell",
-      "description": ":gemini: higher-order, no-boilerplate monads"
+      "description": ":gemini: higher-order, no-boilerplate monads",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 1077,
       "forks": 82,
       "language": "Haskell",
-      "description": "Pandoc filter for cross-references"
+      "description": "Pandoc filter for cross-references",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 1076,
       "forks": 89,
       "language": "Haskell",
-      "description": "A formatter for Haskell source code"
+      "description": "A formatter for Haskell source code",
+      "size": 0
     }
   ]
 }

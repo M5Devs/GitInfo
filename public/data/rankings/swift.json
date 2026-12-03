@@ -3,7 +3,7 @@
   "label": "Swift",
   "title": "Top 100 Swift Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Swift.md",
-  "lastUpdated": "2026-12-02T23:22:38.453Z",
+  "lastUpdated": "2026-12-02T23:42:57.217Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 120023,
       "forks": 10853,
       "language": "Swift",
-      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use."
+      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 70649,
       "forks": 11177,
       "language": "Swift",
-      "description": "The Swift Programming Language"
+      "description": "The Swift Programming Language",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 54169,
       "forks": 7024,
       "language": "Swift",
-      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects"
+      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 52199,
       "forks": 1851,
       "language": "Swift",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon."
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 47399,
       "forks": 3023,
       "language": "Swift",
-      "description": "The modern video player for macOS."
+      "description": "The modern video player for macOS.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 43794,
       "forks": 1666,
       "language": "Swift",
-      "description": "macOS system monitor in your menu bar"
+      "description": "macOS system monitor in your menu bar",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 42400,
       "forks": 7636,
       "language": "Swift",
-      "description": "Elegant HTTP Networking in Swift"
+      "description": "Elegant HTTP Networking in Swift",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 37245,
       "forks": 1985,
       "language": "Swift",
-      "description": "Free and open-source macOS menu bar toolkit."
+      "description": "Free and open-source macOS menu bar toolkit.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 37230,
       "forks": 5897,
       "language": "Swift",
-      "description": "bluetooth mesh chat, IRC vibes"
+      "description": "bluetooth mesh chat, IRC vibes",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 37151,
       "forks": 1935,
       "language": "Swift",
-      "description": "Virtual machines for iOS and macOS"
+      "description": "Virtual machines for iOS and macOS",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 34913,
       "forks": 1057,
       "language": "Swift",
-      "description": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs."
+      "description": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 32871,
       "forks": 7687,
       "language": "Swift",
-      "description": "Shadowsocks GUI client for mac OS"
+      "description": "Shadowsocks GUI client for mac OS",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 30379,
       "forks": 1057,
       "language": "Swift",
-      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas"
+      "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 30148,
       "forks": 1070,
       "language": "Swift",
-      "description": "Powerful menu bar manager for macOS"
+      "description": "Powerful menu bar manager for macOS",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 29057,
       "forks": 2722,
       "language": "Swift",
-      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+      "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 29041,
       "forks": 4915,
       "language": "Swift",
-      "description": "Algorithms and data structures in Swift, with explanations!"
+      "description": "Algorithms and data structures in Swift, with explanations!",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 27969,
       "forks": 5975,
       "language": "Swift",
-      "description": "Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart."
+      "description": "Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroidChart.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 26965,
       "forks": 3842,
       "language": "Swift",
-      "description": "An iOS library to natively render After Effects vector animations"
+      "description": "An iOS library to natively render After Effects vector animations",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 26232,
       "forks": 1542,
       "language": "Swift",
-      "description": "💧 A server-side Swift HTTP web framework."
+      "description": "💧 A server-side Swift HTTP web framework.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 24936,
       "forks": 2159,
       "language": "Swift",
-      "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for."
+      "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 24626,
       "forks": 4138,
       "language": "Swift",
-      "description": "Reactive Programming in Swift"
+      "description": "Reactive Programming in Swift",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 24420,
       "forks": 2778,
       "language": "Swift",
-      "description": "A lightweight, pure-Swift library for downloading and caching images from the web."
+      "description": "A lightweight, pure-Swift library for downloading and caching images from the web.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 24021,
       "forks": 839,
       "language": "Swift",
-      "description": "AeroSpace is an i3-like tiling window manager for macOS"
+      "description": "AeroSpace is an i3-like tiling window manager for macOS",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 23516,
       "forks": 2284,
       "language": "Swift",
-      "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login."
+      "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 23146,
       "forks": 1200,
       "language": "Swift",
-      "description": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever."
+      "description": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 22921,
       "forks": 3412,
       "language": "Swift",
-      "description": "The better way to deal with JSON data in Swift."
+      "description": "The better way to deal with JSON data in Swift.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 22555,
       "forks": 1323,
       "language": "Swift",
-      "description": "Lightweight clipboard manager for macOS"
+      "description": "Lightweight clipboard manager for macOS",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 22499,
       "forks": 1722,
       "language": "Swift",
-      "description": "Elegant transition library for iOS & tvOS"
+      "description": "Elegant transition library for iOS & tvOS",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 22044,
       "forks": 722,
       "language": "Swift",
-      "description": "一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS"
+      "description": "一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 21325,
       "forks": 1058,
       "language": "Swift",
-      "description": "Apple TV Aerial Screensaver for Mac"
+      "description": "Apple TV Aerial Screensaver for Mac",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 20346,
       "forks": 2042,
       "language": "Swift",
-      "description": "A Swift Autolayout DSL for iOS & OS X"
+      "description": "A Swift Autolayout DSL for iOS & OS X",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 19810,
       "forks": 2342,
       "language": "Swift",
-      "description": "A tool to enforce Swift style and conventions."
+      "description": "A tool to enforce Swift style and conventions.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 19771,
       "forks": 3407,
       "language": "Swift",
-      "description": "Cocoa framework and Obj-C dynamism bindings for ReactiveSwift."
+      "description": "Cocoa framework and Obj-C dynamism bindings for ReactiveSwift.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 18999,
       "forks": 1887,
       "language": "Swift",
-      "description": "The Photoshop alternative for Mac"
+      "description": "The Photoshop alternative for Mac",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 18354,
       "forks": 1580,
       "language": "Swift",
-      "description": "iTerm2 is a terminal emulator for Mac OS X that does amazing things."
+      "description": "iTerm2 is a terminal emulator for Mac OS X that does amazing things.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 17892,
       "forks": 1363,
       "language": "Swift",
-      "description": "🕹 Retro video game emulation for macOS"
+      "description": "🕹 Retro video game emulation for macOS",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 17161,
       "forks": 2002,
       "language": "Swift",
-      "description": "Run a virtual iPhone on an Apple Silicon Mac."
+      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 16623,
       "forks": 2444,
       "language": "Swift",
-      "description": "Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. Neither need to write any code nor any setup required and much more."
+      "description": "Codeless drop-in universal library allows to prevent issues of keyboard sliding up and cover UITextField/UITextView. Neither need to write any code nor any setup required and much more.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 16599,
       "forks": 944,
       "language": "Swift",
-      "description": "Windows alt-tab on macOS"
+      "description": "Windows alt-tab on macOS",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 16352,
       "forks": 551,
       "language": "Swift",
-      "description": "Automatic tiling window manager for macOS à la xmonad."
+      "description": "Automatic tiling window manager for macOS à la xmonad.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 16286,
       "forks": 1002,
       "language": "Swift",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 15987,
       "forks": 3476,
       "language": "Swift",
-      "description": "Swift Featured Projects in brain Mapping"
+      "description": "Swift Featured Projects in brain Mapping",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 15689,
       "forks": 554,
       "language": "Swift",
-      "description": "An ultra-light MacOS utility that helps hide menu bar icons"
+      "description": "An ultra-light MacOS utility that helps hide menu bar icons",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 15502,
       "forks": 827,
       "language": "Swift",
-      "description": "一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text."
+      "description": "一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 15359,
       "forks": 1989,
       "language": "Swift",
-      "description": "Network abstraction layer written in Swift."
+      "description": "Network abstraction layer written in Swift.",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 15289,
       "forks": 1659,
       "language": "Swift",
-      "description": "A handy collection of more than 500 native Swift extensions to boost your productivity."
+      "description": "A handy collection of more than 500 native Swift extensions to boost your productivity.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 15228,
       "forks": 1723,
       "language": "Swift",
-      "description": "📖 Design Patterns implemented in Swift 5.0"
+      "description": "📖 Design Patterns implemented in Swift 5.0",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 15227,
       "forks": 411,
       "language": "Swift",
-      "description": "A free, source-available and fair-code licensed mac app cleaner"
+      "description": "A free, source-available and fair-code licensed mac app cleaner",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 15141,
       "forks": 1543,
       "language": "Swift",
-      "description": "A simple, decentralized dependency manager for Cocoa"
+      "description": "A simple, decentralized dependency manager for Cocoa",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 15136,
       "forks": 1832,
       "language": "Swift",
-      "description": "AltStore is an alternative app store for non-jailbroken iOS devices."
+      "description": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 15047,
       "forks": 1686,
       "language": "Swift",
-      "description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind."
+      "description": "A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 15039,
       "forks": 654,
       "language": "Swift",
-      "description": "A modern Wine wrapper for macOS built with SwiftUI"
+      "description": "A modern Wine wrapper for macOS built with SwiftUI",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 14956,
       "forks": 1404,
       "language": "Swift",
-      "description": "Run iOS apps without actually installing them!"
+      "description": "Run iOS apps without actually installing them!",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 14830,
       "forks": 1165,
       "language": "Swift",
-      "description": "macOS video editor built for AI"
+      "description": "macOS video editor built for AI",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 14308,
       "forks": 720,
       "language": "Swift",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 14207,
       "forks": 1454,
       "language": "Swift",
-      "description": "Promises for Swift & ObjC."
+      "description": "Promises for Swift & ObjC.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 14054,
       "forks": 1799,
       "language": "Swift",
-      "description": "A library to simplify iOS animations in Swift."
+      "description": "A library to simplify iOS animations in Swift.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 13838,
       "forks": 1672,
       "language": "Swift",
-      "description": "A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨"
+      "description": "A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦截与多开 🔨",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 13760,
       "forks": 1601,
       "language": "Swift",
-      "description": "Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX."
+      "description": "Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 13405,
       "forks": 1016,
       "language": "Swift",
-      "description": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more"
+      "description": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight!  Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 13088,
       "forks": 3311,
       "language": "Swift",
-      "description": "Firefox for iOS"
+      "description": "Firefox for iOS",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 12998,
       "forks": 362,
       "language": "Swift",
-      "description": "The open source menu bar manager"
+      "description": "The open source menu bar manager",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 12902,
       "forks": 1123,
       "language": "Swift",
-      "description": "☠️ An elegant way to show users that something is happening and also prepare them to which contents they are awaiting"
+      "description": "☠️ An elegant way to show users that something is happening and also prepare them to which contents they are awaiting",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 12448,
       "forks": 300,
       "language": "Swift",
-      "description": ":package: Mac App Store command-line interface"
+      "description": ":package: Mac App Store command-line interface",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 12362,
       "forks": 3543,
       "language": "Swift",
-      "description": "A private messenger for iOS."
+      "description": "A private messenger for iOS.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 12232,
       "forks": 1044,
       "language": "Swift",
-      "description": "Community fork of PlayCover"
+      "description": "Community fork of PlayCover",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 12069,
       "forks": 292,
       "language": "Swift",
-      "description": "Window management made elegant."
+      "description": "Window management made elegant.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 12029,
       "forks": 1262,
       "language": "Swift",
-      "description": "A UI/UX framework for creating beautiful applications."
+      "description": "A UI/UX framework for creating beautiful applications.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 11803,
       "forks": 1307,
       "language": "Swift",
-      "description": "Elegant iOS form builder in Swift"
+      "description": "Elegant iOS form builder in Swift",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 11521,
       "forks": 1284,
       "language": "Swift",
-      "description": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶"
+      "description": "TheBoringNotch: Not so boring notch That Rocks 🎸🎶",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 11518,
       "forks": 1617,
       "language": "Swift",
-      "description": "Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS"
+      "description": "Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 11444,
       "forks": 1982,
       "language": "Swift",
-      "description": "A self-taught project to learn Swift."
+      "description": "A self-taught project to learn Swift.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 11076,
       "forks": 1300,
       "language": "Swift",
-      "description": ":octocat: RAMAnimatedTabBarController is a Swift UI module library for adding animation to iOS tabbar items and icons. iOS library made by @Ramotion"
+      "description": ":octocat: RAMAnimatedTabBarController is a Swift UI module library for adding animation to iOS tabbar items and icons. iOS library made by @Ramotion",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 10741,
       "forks": 7759,
       "language": "Swift",
-      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app"
+      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 10714,
       "forks": 1151,
       "language": "Swift",
-      "description": "A collection of awesome loading animations"
+      "description": "A collection of awesome loading animations",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 10592,
       "forks": 797,
       "language": "Swift",
-      "description": "RSS reader for macOS and iOS."
+      "description": "RSS reader for macOS and iOS.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 10592,
       "forks": 1817,
       "language": "Swift",
-      "description": "CryptoSwift is a growing collection of standard and secure cryptographic algorithms implemented in Swift"
+      "description": "CryptoSwift is a growing collection of standard and secure cryptographic algorithms implemented in Swift",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 10339,
       "forks": 433,
       "language": "Swift",
-      "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource."
+      "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 10257,
       "forks": 1557,
       "language": "Swift",
-      "description": "The Package Manager for the Swift Programming Language"
+      "description": "The Package Manager for the Swift Programming Language",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 10190,
       "forks": 1610,
       "language": "Swift",
-      "description": "A type-safe, Swift-language layer over SQLite3."
+      "description": "A type-safe, Swift-language layer over SQLite3.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 10176,
       "forks": 386,
       "language": "Swift",
-      "description": "Widgets manager for MacBook Touch Bar"
+      "description": "Widgets manager for MacBook Touch Bar",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 10170,
       "forks": 648,
       "language": "Swift",
-      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source."
+      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 10169,
       "forks": 1129,
       "language": "Swift",
-      "description": ":octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion"
+      "description": ":octocat: 📃 FoldingCell is an expanding content cell with animation made by @Ramotion",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 9963,
       "forks": 383,
       "language": "Swift",
-      "description": "🖥️ macOS status monitoring app written in SwiftUI."
+      "description": "🖥️ macOS status monitoring app written in SwiftUI.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 9822,
       "forks": 895,
       "language": "Swift",
-      "description": "The Swift (and Objective-C) testing framework."
+      "description": "The Swift (and Objective-C) testing framework.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 9664,
       "forks": 775,
       "language": "Swift",
-      "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone"
+      "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 9663,
       "forks": 2609,
       "language": "Swift",
-      "description": "swift implementation of flappy bird. More at fullstackedu.com"
+      "description": "swift implementation of flappy bird. More at fullstackedu.com",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 9587,
       "forks": 252,
       "language": "Swift",
-      "description": "Protect your SSH keys with your Mac's Secure Enclave"
+      "description": "Protect your SSH keys with your Mac's Secure Enclave",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 9552,
       "forks": 2777,
       "language": "Swift",
-      "description": "iOS interview questions;iOS面试题集锦（附答案）"
+      "description": "iOS interview questions;iOS面试题集锦（附答案）",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 9546,
       "forks": 772,
       "language": "Swift",
-      "description": "Strong typed, autocompleted resources like images, fonts and segues in Swift projects"
+      "description": "Strong typed, autocompleted resources like images, fonts and segues in Swift projects",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 9546,
       "forks": 760,
       "language": "Swift",
-      "description": "The Swift code generator for your assets, storyboards, Localizable.strings, … — Get rid of all String-based APIs!"
+      "description": "The Swift code generator for your assets, storyboards, Localizable.strings, … — Get rid of all String-based APIs!",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 9516,
       "forks": 3432,
       "language": "Swift",
-      "description": "Telegram-iOS"
+      "description": "Telegram-iOS",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 9470,
       "forks": 292,
       "language": "Swift",
-      "description": "macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do"
+      "description": "macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 9263,
       "forks": 336,
       "language": "Swift",
-      "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan"
+      "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 9234,
       "forks": 403,
       "language": "Swift",
-      "description": "Use your Mac trackpad as a weighing scale"
+      "description": "Use your Mac trackpad as a weighing scale",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 9220,
       "forks": 2794,
       "language": "Swift",
-      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups."
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 9176,
       "forks": 373,
       "language": "Swift",
-      "description": "DevToys For mac"
+      "description": "DevToys For mac",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 9118,
       "forks": 1020,
       "language": "Swift",
-      "description": "Simple JSON Object mapping written in Swift"
+      "description": "Simple JSON Object mapping written in Swift",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 9094,
       "forks": 276,
       "language": "Swift",
-      "description": "Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4"
+      "description": "Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 9040,
       "forks": 424,
       "language": "Swift",
-      "description": "Containerization is a Swift package for running Linux containers on macOS."
+      "description": "Containerization is a Swift package for running Linux containers on macOS.",
+      "size": 0
     }
   ]
 }

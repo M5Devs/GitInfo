@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2026-12-02T23:22:39.511Z",
+  "lastUpdated": "2026-12-02T23:42:57.428Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 18963,
       "forks": 5256,
       "language": "Groovy",
-      "description": "Adaptable, fast automation for all"
+      "description": "Adaptable, fast automation for all",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 9747,
       "forks": 2425,
       "language": "Groovy",
-      "description": "DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP"
+      "description": "DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 6388,
       "forks": 992,
       "language": "Groovy",
-      "description": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts"
+      "description": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 5498,
       "forks": 1917,
       "language": "Groovy",
-      "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
+      "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 4280,
       "forks": 3561,
       "language": "Groovy",
-      "description": "A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin"
+      "description": "A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 4092,
       "forks": 205,
       "language": "Groovy",
-      "description": "Gradle plugin to discover dependency updates"
+      "description": "Gradle plugin to discover dependency updates",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 3948,
       "forks": 569,
       "language": "Groovy",
-      "description": "A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file."
+      "description": "A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 3540,
       "forks": 827,
       "language": "Groovy",
-      "description": "A workflow language for data-driven computational pipelines"
+      "description": "A workflow language for data-driven computational pipelines",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 3284,
       "forks": 702,
       "language": "Groovy",
-      "description": "A gradle plugin that merge dependencies into the final aar file works with AGP 3.+"
+      "description": "A gradle plugin that merge dependencies into the final aar file works with AGP 3.+",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 2941,
       "forks": 977,
       "language": "Groovy",
-      "description": "Grails - the Web Application Framework"
+      "description": "Grails - the Web Application Framework",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 2673,
       "forks": 85766,
       "language": "Groovy",
-      "description": "SmartThings open-source DeviceType Handlers and SmartApps code"
+      "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 2223,
       "forks": 389,
       "language": "Groovy",
-      "description": "[Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments and cloud management in Amazon Web Services (AWS). Binary download: http://github.com/Netflix/asgard/releases"
+      "description": "[Asgard is deprecated at Netflix. We use Spinnaker ( www.spinnaker.io ).] Web interface for application deployments and cloud management in Amazon Web Services (AWS). Binary download: http://github.com/Netflix/asgard/releases",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 1923,
       "forks": 821,
       "language": "Groovy",
-      "description": "A Groovy DSL for Jenkins Jobs"
+      "description": "A Groovy DSL for Jenkins Jobs",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 1833,
       "forks": 208,
       "language": "Groovy",
-      "description": "A helper for releasing from gradle up to bintray"
+      "description": "A helper for releasing from gradle up to bintray",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 1832,
       "forks": 294,
       "language": "Groovy",
-      "description": "Protobuf Plugin for Gradle"
+      "description": "Protobuf Plugin for Gradle",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 1587,
       "forks": 392,
       "language": "Groovy",
-      "description": "Framework for unit testing Jenkins pipelines"
+      "description": "Framework for unit testing Jenkins pipelines",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 1403,
       "forks": 130,
       "language": "Groovy",
-      "description": "DEPRECATED Gradle plugin which downloads and manages your Android SDK."
+      "description": "DEPRECATED Gradle plugin which downloads and manages your Android SDK.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 1345,
       "forks": 276,
       "language": "Groovy",
-      "description": "Android渠道打包工具"
+      "description": "Android渠道打包工具",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 1267,
       "forks": 197,
       "language": "Groovy",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 1204,
       "forks": 65,
       "language": "Groovy",
-      "description": "Gradle plugin to continuously track and report your build times"
+      "description": "Gradle plugin to continuously track and report your build times",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 1174,
       "forks": 237,
       "language": "Groovy",
-      "description": "Apache Geb: Very Groovy Browser Automation"
+      "description": "Apache Geb: Very Groovy Browser Automation",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 1117,
       "forks": 171,
       "language": "Groovy",
-      "description": "基于字节码插桩，在Android中实现跨module自动注册的gradle插件，可用于模块解耦。已应用于ARouter和CC"
+      "description": "基于字节码插桩，在Android中实现跨module自动注册的gradle插件，可用于模块解耦。已应用于ARouter和CC",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 1075,
       "forks": 135,
       "language": "Groovy",
-      "description": "Abandoned. This is now supported by the android build plugin: https://developer.android.com/studio/build/maven-publish-plugin"
+      "description": "Abandoned. This is now supported by the android build plugin: https://developer.android.com/studio/build/maven-publish-plugin",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 1037,
       "forks": 501,
       "language": "Groovy",
-      "description": "OKCoin韭菜收割机"
+      "description": "OKCoin韭菜收割机",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 938,
       "forks": 521,
       "language": "Groovy",
-      "description": "OpenBoxes is a warehouse management system designed to manage inventory and track stock movements for healthcare facilities."
+      "description": "OpenBoxes is a warehouse management system designed to manage inventory and track stock movements for healthcare facilities.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 909,
       "forks": 560,
       "language": "Groovy",
-      "description": "Scripts in Groovy, shell, Ruby, Python, whatever for managing/interacting with Jenkins"
+      "description": "Scripts in Groovy, shell, Ruby, Python, whatever for managing/interacting with Jenkins",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 907,
       "forks": 269,
       "language": "Groovy",
-      "description": "Buildstep uses Docker and Buildpacks to build applications like Heroku"
+      "description": "Buildstep uses Docker and Buildpacks to build applications like Heroku",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 895,
       "forks": 58,
       "language": "Groovy",
-      "description": "Gradle plugin that adds a 'taskTree' task that prints task dependency tree"
+      "description": "Gradle plugin that adds a 'taskTree' task that prints task dependency tree",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 891,
       "forks": 146,
       "language": "Groovy",
-      "description": "A web frontend/UI for easy private/local Docker Registry integration"
+      "description": "A web frontend/UI for easy private/local Docker Registry integration",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 890,
       "forks": 218,
       "language": "Groovy",
-      "description": "gradle-release is a plugin for providing a Maven-like release process for projects using Gradle"
+      "description": "gradle-release is a plugin for providing a Maven-like release process for projects using Gradle",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 886,
       "forks": 41,
       "language": "Groovy",
-      "description": "A Gradle plugin for printing beautiful logs on the console while running tests"
+      "description": "A Gradle plugin for printing beautiful logs on the console while running tests",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 878,
       "forks": 242,
       "language": "Groovy",
-      "description": "a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation"
+      "description": "a AsciiDoc Toolchain for technical Software Documentation, focused on Software Architecture Documentation",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 862,
       "forks": 202,
       "language": "Groovy",
-      "description": "Gradle plugin for integrating NodeJS in your build. :rocket:"
+      "description": "Gradle plugin for integrating NodeJS in your build. :rocket:",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 851,
       "forks": 756,
       "language": "Groovy",
-      "description": "Ansible Role - Jenkins CI"
+      "description": "Ansible Role - Jenkins CI",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 844,
       "forks": 115,
       "language": "Groovy",
-      "description": "A Gradle plugin to support the Groovy language for building Android apps"
+      "description": "A Gradle plugin to support the Groovy language for building Android apps",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 819,
       "forks": 581,
       "language": "Groovy",
-      "description": "Docker Infrastructure via docker-compose (Jenkins, SonarQube, Nexus, GitLab, Selenium Grid)"
+      "description": "Docker Infrastructure via docker-compose (Jenkins, SonarQube, Nexus, GitLab, Selenium Grid)",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 793,
       "forks": 92,
       "language": "Groovy",
-      "description": "A pluggable and configurable linter tool for identifying and reporting on patterns of misuse or deprecations in Gradle scripts."
+      "description": "A pluggable and configurable linter tool for identifying and reporting on patterns of misuse or deprecations in Gradle scripts.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 790,
       "forks": 99,
       "language": "Groovy",
-      "description": "一款用于优化png图片的gradle插件，有效减少APK体积，支持极限压缩和无损压缩。"
+      "description": "一款用于优化png图片的gradle插件，有效减少APK体积，支持极限压缩和无损压缩。",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 786,
       "forks": 504,
       "language": "Groovy",
-      "description": "Spock example specifications along with ready-to-go Gradle and Maven builds"
+      "description": "Spock example specifications along with ready-to-go Gradle and Maven builds",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 783,
       "forks": 71,
       "language": "Groovy",
-      "description": "📼 Record and replay OkHttp network interaction in your tests."
+      "description": "📼 Record and replay OkHttp network interaction in your tests.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 768,
       "forks": 90,
       "language": "Groovy",
-      "description": "A Gradle Plugin Providing Full Support for Go"
+      "description": "A Gradle Plugin Providing Full Support for Go",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 761,
       "forks": 118,
       "language": "Groovy",
-      "description": "🔧 Cross module Android development made easy!"
+      "description": "🔧 Cross module Android development made easy!",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 756,
       "forks": 158,
       "language": "Groovy",
-      "description": "a Gradle plugin for orchestrating docker builds and pushes."
+      "description": "a Gradle plugin for orchestrating docker builds and pushes.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 745,
       "forks": 101,
       "language": "Groovy",
-      "description": "A curated list of awesome groovy libraries, frameworks and resources"
+      "description": "A curated list of awesome groovy libraries, frameworks and resources",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 744,
       "forks": 109,
       "language": "Groovy",
-      "description": "A dialect for Thymeleaf that lets you build layouts and reusable templates in order to improve code reuse"
+      "description": "A dialect for Thymeleaf that lets you build layouts and reusable templates in order to improve code reuse",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 723,
       "forks": 85,
       "language": "Groovy",
-      "description": "Integrates the JMH benchmarking framework with Gradle"
+      "description": "Integrates the JMH benchmarking framework with Gradle",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 720,
       "forks": 102,
       "language": "Groovy",
-      "description": "(UNMAINTAINED)微信热更新方案实践"
+      "description": "(UNMAINTAINED)微信热更新方案实践",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 708,
       "forks": 93,
       "language": "Groovy",
-      "description": "HiBeaver is a gradle plugin for java byte code manipulation and AOP design by modifying project byte code during build of the package, or modifying byte code within Jar independently."
+      "description": "HiBeaver is a gradle plugin for java byte code manipulation and AOP design by modifying project byte code during build of the package, or modifying byte code within Jar independently.",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 707,
       "forks": 140,
       "language": "Groovy",
-      "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications."
+      "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 703,
       "forks": 13,
       "language": "Groovy",
-      "description": "A set of Gradle plugins that greatly simplify project management / 一套极大简化项目管理的Gradle插件集"
+      "description": "A set of Gradle plugins that greatly simplify project management / 一套极大简化项目管理的Gradle插件集",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 700,
       "forks": 102,
       "language": "Groovy",
-      "description": "A Gradle Plugin that removes unused resources in Android projects."
+      "description": "A Gradle Plugin that removes unused resources in Android projects.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 691,
       "forks": 409,
       "language": "Groovy",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 685,
       "forks": 110,
       "language": "Groovy",
-      "description": "a gradle plugin for minifying activities, services, receivers, providers and custom view"
+      "description": "a gradle plugin for minifying activities, services, receivers, providers and custom view",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 681,
       "forks": 527,
       "language": "Groovy",
-      "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components."
+      "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 678,
       "forks": 121,
       "language": "Groovy",
-      "description": "Gradle plugin for integrating NodeJS in your build. :rocket:"
+      "description": "Gradle plugin for integrating NodeJS in your build. :rocket:",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 648,
       "forks": 179,
       "language": "Groovy",
-      "description": "Advanced gradle plugin for running web-apps on jetty and tomcat."
+      "description": "Advanced gradle plugin for running web-apps on jetty and tomcat.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 648,
       "forks": 134,
       "language": "Groovy",
-      "description": "A Gradle plugin to build Docker images from the build script."
+      "description": "A Gradle plugin to build Docker images from the build script.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 643,
       "forks": 164,
       "language": "Groovy",
-      "description": "Gradle release & version management plugin."
+      "description": "Gradle release & version management plugin.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 640,
       "forks": 77,
       "language": "Groovy",
-      "description": "Project to generate POS tag dictionary for Ukrainian language"
+      "description": "Project to generate POS tag dictionary for Ukrainian language",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 616,
       "forks": 101,
       "language": "Groovy",
-      "description": "A simple project creation tool that uses packaged project templates."
+      "description": "A simple project creation tool that uses packaged project templates.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 597,
       "forks": 425,
       "language": "Groovy",
-      "description": "Maven template to create best-practice websites on AEM."
+      "description": "Maven template to create best-practice websites on AEM.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 585,
       "forks": 76,
       "language": "Groovy",
-      "description": "DevOps. Make the project development and release simpler, easier and more efficient."
+      "description": "DevOps. Make the project development and release simpler, easier and more efficient.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 566,
       "forks": 262,
       "language": "Groovy",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 564,
       "forks": 107,
       "language": "Groovy",
-      "description": "Gradle plugin that creates JaCoCo test reports for Android unit tests"
+      "description": "Gradle plugin that creates JaCoCo test reports for Android unit tests",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 561,
       "forks": 88,
       "language": "Groovy",
-      "description": "Git plugin for Gradle"
+      "description": "Git plugin for Gradle",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 548,
       "forks": 79,
       "language": "Groovy",
-      "description": "Gradle plugin that integrates jOOQ."
+      "description": "Gradle plugin that integrates jOOQ.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 545,
       "forks": 132,
       "language": "Groovy",
-      "description": "Web UI for private docker registry v2"
+      "description": "Web UI for private docker registry v2",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 541,
       "forks": 1421,
       "language": "Groovy",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 537,
       "forks": 104,
       "language": "Groovy",
-      "description": "Font Mfizz - Vector Icons for Technology and Software Geeks"
+      "description": "Font Mfizz - Vector Icons for Technology and Software Geeks",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 525,
       "forks": 113,
       "language": "Groovy",
-      "description": "Gradle plugin supporting deployment of your web application to an embedded Tomcat web container"
+      "description": "Gradle plugin supporting deployment of your web application to an embedded Tomcat web container",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 523,
       "forks": 57,
       "language": "Groovy",
-      "description": "Gradle plugin that fixes Android build caching problems."
+      "description": "Gradle plugin that fixes Android build caching problems.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 521,
       "forks": 92,
       "language": "Groovy",
-      "description": "The Groovy way to use Git."
+      "description": "The Groovy way to use Git.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 519,
       "forks": 95,
       "language": "Groovy",
-      "description": "Deployment Automation Platform"
+      "description": "Deployment Automation Platform",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 481,
       "forks": 70,
       "language": "Groovy",
-      "description": "P2Rank: Protein-ligand binding site prediction from protein structure based on machine learning."
+      "description": "P2Rank: Protein-ligand binding site prediction from protein structure based on machine learning.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 471,
       "forks": 129,
       "language": "Groovy",
-      "description": "Betamax is a tool for mocking external HTTP resources such as web services and REST APIs in your tests. The project was inspired by the VCR library for Ruby."
+      "description": "Betamax is a tool for mocking external HTTP resources such as web services and REST APIs in your tests. The project was inspired by the VCR library for Ruby.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 464,
       "forks": 231,
       "language": "Groovy",
-      "description": "A repository of one-off script console scripts for Jenkins."
+      "description": "A repository of one-off script console scripts for Jenkins.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 464,
       "forks": 124,
       "language": "Groovy",
-      "description": "gradle plugin for building Xcode Projects for iOS, watchOS, macOS or tvOS"
+      "description": "gradle plugin for building Xcode Projects for iOS, watchOS, macOS or tvOS",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 462,
       "forks": 32,
       "language": "Groovy",
-      "description": "💍Gradle 执行流程、什么叫DSL、领域专用语言、Gradle常见用法、Gradle高级插件用法、Gradle对Android优化、结合Javassist使用给上一层楼以及Gradle开发中的遇到的问题"
+      "description": "💍Gradle 执行流程、什么叫DSL、领域专用语言、Gradle常见用法、Gradle高级插件用法、Gradle对Android优化、结合Javassist使用给上一层楼以及Gradle开发中的遇到的问题",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 454,
       "forks": 70,
       "language": "Groovy",
-      "description": "A powerful web application framework based on the Groovy language"
+      "description": "A powerful web application framework based on the Groovy language",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 450,
       "forks": 320,
       "language": "Groovy",
-      "description": "An example Job DSL project that uses Gradle for building and testing."
+      "description": "An example Job DSL project that uses Gradle for building and testing.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 444,
       "forks": 71,
       "language": "Groovy",
-      "description": "Gradle plugin that provides a task to generate a HTML license report of your project."
+      "description": "Gradle plugin that provides a task to generate a HTML license report of your project.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 443,
       "forks": 995,
       "language": "Groovy",
-      "description": "read and write operations across cloud providers"
+      "description": "read and write operations across cloud providers",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 433,
       "forks": 204,
       "language": "Groovy",
-      "description": "Fabric8 Pipeline for Jenkins"
+      "description": "Fabric8 Pipeline for Jenkins",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 432,
       "forks": 42,
       "language": "Groovy",
-      "description": "Gradle plugin to optimize png files and reduce resultant apk size within an Android project."
+      "description": "Gradle plugin to optimize png files and reduce resultant apk size within an Android project.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 429,
       "forks": 102,
       "language": "Groovy",
-      "description": "Simplifies usage of Docker Compose for integration testing in Gradle environment."
+      "description": "Simplifies usage of Docker Compose for integration testing in Gradle environment.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 427,
       "forks": 30,
       "language": "Groovy",
-      "description": "Create a custom runtime image of your modular application"
+      "description": "Create a custom runtime image of your modular application",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 427,
       "forks": 1351,
       "language": "Groovy",
-      "description": "Document templates for open-source projects (README, CONTRIBUTING, GitHub templates)"
+      "description": "Document templates for open-source projects (README, CONTRIBUTING, GitHub templates)",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 426,
       "forks": 118,
       "language": "Groovy",
-      "description": "Manage your license(s)"
+      "description": "Manage your license(s)",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 419,
       "forks": 60,
       "language": "Groovy",
-      "description": "Gradle plugin for Robolectric."
+      "description": "Gradle plugin for Robolectric.",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 406,
       "forks": 74,
       "language": "Groovy",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 406,
       "forks": 91,
       "language": "Groovy",
-      "description": "Android plugin for the Gradle build system."
+      "description": "Android plugin for the Gradle build system.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 403,
       "forks": 27,
       "language": "Groovy",
-      "description": "Easy setup of static analysis tools for Android and Java projects."
+      "description": "Easy setup of static analysis tools for Android and Java projects.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 400,
       "forks": 112,
       "language": "Groovy",
-      "description": "Lightweight SOAP and REST webservice clients for Groovy"
+      "description": "Lightweight SOAP and REST webservice clients for Groovy",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 398,
       "forks": 74,
       "language": "Groovy",
-      "description": "Gradle plugin that generates JaCoCo reports from an Android Gradle Project"
+      "description": "Gradle plugin that generates JaCoCo reports from an Android Gradle Project",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 392,
       "forks": 59,
       "language": "Groovy",
-      "description": "深入理解Android Gradle"
+      "description": "深入理解Android Gradle",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 391,
       "forks": 129,
       "language": "Groovy",
-      "description": "Gradle plugin for constructing linux packages, specifically RPM and DEBs."
+      "description": "Gradle plugin for constructing linux packages, specifically RPM and DEBs.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 388,
       "forks": 2098,
       "language": "Groovy",
-      "description": "NST Manager (SmartThings)"
+      "description": "NST Manager (SmartThings)",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 386,
       "forks": 100,
       "language": "Groovy",
-      "description": "The dependency-check gradle plugin is a Software Composition Analysis (SCA) tool that allows projects to monitor dependent libraries for known, published vulnerabilities."
+      "description": "The dependency-check gradle plugin is a Software Composition Analysis (SCA) tool that allows projects to monitor dependent libraries for known, published vulnerabilities.",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 385,
       "forks": 47,
       "language": "Groovy",
-      "description": "Android构建工具集：包含快速实现组件化构建脚本，快速实现屏幕最小宽度适配脚本"
+      "description": "Android构建工具集：包含快速实现组件化构建脚本，快速实现屏幕最小宽度适配脚本",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 383,
       "forks": 110,
       "language": "Groovy",
-      "description": "A plugin for generating reports about the licenses of third party software using Gradle"
+      "description": "A plugin for generating reports about the licenses of third party software using Gradle",
+      "size": 0
     }
   ]
 }

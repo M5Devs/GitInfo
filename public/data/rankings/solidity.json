@@ -3,7 +3,7 @@
   "label": "Solidity",
   "title": "Top 100 Solidity Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ASolidity&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:05.532Z",
+  "lastUpdated": "2026-12-02T23:43:21.427Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 12423,
       "language": "Solidity",
       "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
+      "size": 53955,
       "sizeFormatted": "52.69 MB",
       "weightTier": "medium"
     },
@@ -30,6 +31,7 @@
       "forks": 2432,
       "language": "Solidity",
       "description": "WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy",
+      "size": 236025,
       "sizeFormatted": "230.49 MB",
       "weightTier": "heavy"
     },
@@ -44,6 +46,7 @@
       "forks": 74,
       "language": "Solidity",
       "description": "",
+      "size": 7725,
       "sizeFormatted": "7.54 MB",
       "weightTier": "light"
     },
@@ -58,6 +61,7 @@
       "forks": 34,
       "language": "Solidity",
       "description": "Solidity contracts implementing hash based post quantum signatures",
+      "size": 88401,
       "sizeFormatted": "86.33 MB",
       "weightTier": "medium"
     },
@@ -72,6 +76,7 @@
       "forks": 1493,
       "language": "Solidity",
       "description": "Reproduce DeFi hacked incidents using Foundry.",
+      "size": 14819,
       "sizeFormatted": "14.47 MB",
       "weightTier": "light"
     },
@@ -86,6 +91,7 @@
       "forks": 1457,
       "language": "Solidity",
       "description": "Dapp learning project for developers at all stages. Becoming and cultivating sovereign individuals. Nonprofit organization.",
+      "size": 253342,
       "sizeFormatted": "247.40 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 704,
       "language": "Solidity",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
+      "size": 825,
       "sizeFormatted": "825 KB",
       "weightTier": "feather"
     },
@@ -114,6 +121,7 @@
       "forks": 503,
       "language": "Solidity",
       "description": "Optimized Solidity snippets.",
+      "size": 7434,
       "sizeFormatted": "7.26 MB",
       "weightTier": "light"
     },
@@ -128,6 +136,7 @@
       "forks": 523,
       "language": "Solidity",
       "description": "A compilation of patterns and best practices for the smart contract programming language Solidity",
+      "size": 211,
       "sizeFormatted": "211 KB",
       "weightTier": "feather"
     },
@@ -142,6 +151,7 @@
       "forks": 878,
       "language": "Solidity",
       "description": "The Lens Protocol",
+      "size": 4350,
       "sizeFormatted": "4.25 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 589,
       "language": "Solidity",
       "description": "Cash system for AIR.",
+      "size": 70435,
       "sizeFormatted": "68.78 MB",
       "weightTier": "medium"
     },
@@ -170,6 +181,7 @@
       "forks": 1348,
       "language": "Solidity",
       "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "size": 67789,
       "sizeFormatted": "66.20 MB",
       "weightTier": "medium"
     },
@@ -184,6 +196,7 @@
       "forks": 395,
       "language": "Solidity",
       "description": "Guidelines and training material to write secure smart contracts",
+      "size": 5635,
       "sizeFormatted": "5.50 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 788,
       "language": "Solidity",
       "description": "Web3/Solidity based wargame",
+      "size": 28006,
       "sizeFormatted": "27.35 MB",
       "weightTier": "medium"
     },
@@ -212,6 +226,7 @@
       "forks": 663,
       "language": "Solidity",
       "description": "Seaport is a marketplace protocol for safely and efficiently buying and selling NFTs.",
+      "size": 24350,
       "sizeFormatted": "23.78 MB",
       "weightTier": "medium"
     },
@@ -226,6 +241,7 @@
       "forks": 362,
       "language": "Solidity",
       "description": "Examples of Solidity security issues",
+      "size": 473,
       "sizeFormatted": "473 KB",
       "weightTier": "feather"
     },
@@ -240,6 +256,7 @@
       "forks": 521,
       "language": "Solidity",
       "description": "A practical example on how to perform sandwich attacks on Ethereum",
+      "size": 87,
       "sizeFormatted": "87 KB",
       "weightTier": "feather"
     },
@@ -254,6 +271,7 @@
       "forks": 598,
       "language": "Solidity",
       "description": "The companion to the Youtube tutorials",
+      "size": 548,
       "sizeFormatted": "548 KB",
       "weightTier": "feather"
     },
@@ -268,6 +286,7 @@
       "forks": 344,
       "language": "Solidity",
       "description": "To learn common smart contract vulnerabilities using Foundry!",
+      "size": 415,
       "sizeFormatted": "415 KB",
       "weightTier": "feather"
     },
@@ -282,6 +301,7 @@
       "forks": 807,
       "language": "Solidity",
       "description": "An arbitrage bot between Uniswap AMMs",
+      "size": 371,
       "sizeFormatted": "371 KB",
       "weightTier": "feather"
     },
@@ -296,6 +316,7 @@
       "forks": 458,
       "language": "Solidity",
       "description": "The ultimate, most advanced, security, DeFi, assembly, web3 auditor course ever created. ",
+      "size": 25678,
       "sizeFormatted": "25.08 MB",
       "weightTier": "medium"
     },
@@ -310,6 +331,7 @@
       "forks": 1240,
       "language": "Solidity",
       "description": "An Omnichain Interoperability Protocol",
+      "size": 3476,
       "sizeFormatted": "3.39 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 244,
       "language": "Solidity",
       "description": "Demystifying Exploitable Bugs in Smart Contracts",
+      "size": 152789,
       "sizeFormatted": "149.21 MB",
       "weightTier": "heavy"
     },
@@ -338,6 +361,7 @@
       "forks": 31,
       "language": "Solidity",
       "description": "Proof of Inference - Trustless AI verification",
+      "size": 9936,
       "sizeFormatted": "9.70 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 235,
       "language": "Solidity",
       "description": "🚀 Try the Learn EVM Explorer we just launched!!!",
+      "size": 12221,
       "sizeFormatted": "11.93 MB",
       "weightTier": "light"
     },
@@ -366,6 +391,7 @@
       "forks": 218,
       "language": "Solidity",
       "description": "weird erc20 tokens",
+      "size": 80,
       "sizeFormatted": "80 KB",
       "weightTier": "feather"
     },
@@ -380,6 +406,7 @@
       "forks": 177,
       "language": "Solidity",
       "description": "",
+      "size": 928,
       "sizeFormatted": "928 KB",
       "weightTier": "feather"
     },
@@ -394,6 +421,7 @@
       "forks": 18,
       "language": "Solidity",
       "description": "Core protocol repository for Ridera — Mobility RWA on Base.  Includes docs, architecture, smart contracts, and protocol design.",
+      "size": 1057,
       "sizeFormatted": "1.03 MB",
       "weightTier": "light"
     },
@@ -408,6 +436,7 @@
       "forks": 274,
       "language": "Solidity",
       "description": "4年打磨-2022年海外一线大厂-以太坊开发教程（a solidity tutorial makes you a dapp expert）WIP",
+      "size": 295068,
       "sizeFormatted": "288.15 MB",
       "weightTier": "heavy"
     },
@@ -422,6 +451,7 @@
       "forks": 384,
       "language": "Solidity",
       "description": "This repo is the sample code that goes with the video tutorials. It’s no longer maintained. 这个仓库（repo）是视频教程的配套代码，目前已经停止维护了。   视频地址是：https://www.bilibili.com/video/BV1RFsfe5Ek5",
+      "size": 300,
       "sizeFormatted": "300 KB",
       "weightTier": "feather"
     },
@@ -436,6 +466,7 @@
       "forks": 1757,
       "language": "Solidity",
       "description": "🎚 Peripheral smart contracts for interacting with Uniswap V2",
+      "size": 660,
       "sizeFormatted": "660 KB",
       "weightTier": "feather"
     },
@@ -450,6 +481,7 @@
       "forks": 441,
       "language": "Solidity",
       "description": "Tutorial for building DeFi arbitrage bots",
+      "size": 848,
       "sizeFormatted": "848 KB",
       "weightTier": "feather"
     },
@@ -464,6 +496,7 @@
       "forks": 102,
       "language": "Solidity",
       "description": "Best resources for Solidity gas optimizations ⛽",
+      "size": 106,
       "sizeFormatted": "106 KB",
       "weightTier": "feather"
     },
@@ -478,6 +511,7 @@
       "forks": 108,
       "language": "Solidity",
       "description": "Simple, intentionally-limited versions of web3 protocols & apps.",
+      "size": 75,
       "sizeFormatted": "75 KB",
       "weightTier": "feather"
     },
@@ -492,6 +526,7 @@
       "forks": 372,
       "language": "Solidity",
       "description": "Basic string utilities for Solidity",
+      "size": 58,
       "sizeFormatted": "58 KB",
       "weightTier": "feather"
     },
@@ -506,6 +541,7 @@
       "forks": 83,
       "language": "Solidity",
       "description": "A summary and solutions for 200+ CTF blockchain challenges",
+      "size": 5659,
       "sizeFormatted": "5.53 MB",
       "weightTier": "light"
     },
@@ -520,6 +556,7 @@
       "forks": 575,
       "language": "Solidity",
       "description": "Collection of smart contracts deployable via thirdweb",
+      "size": 22835,
       "sizeFormatted": "22.30 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 543,
       "language": "Solidity",
       "description": "A collection of helpful contracts and libraries for use with Forge and Foundry",
+      "size": 1215,
       "sizeFormatted": "1.19 MB",
       "weightTier": "light"
     },
@@ -548,6 +586,7 @@
       "forks": 389,
       "language": "Solidity",
       "description": "The reference implementation of the ERC-721 non-fungible token standard.",
+      "size": 1197,
       "sizeFormatted": "1.17 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 213,
       "language": "Solidity",
       "description": "💰One stop shop for Ethereum ABIs, addresses, and Solidity interfaces!",
+      "size": 1356,
       "sizeFormatted": "1.32 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 151,
       "language": "Solidity",
       "description": "Solidity library for advanced fixed-point math",
+      "size": 10447,
       "sizeFormatted": "10.20 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 633,
       "language": "Solidity",
       "description": "All the learning projects code from Metaschool website.",
+      "size": 5799664,
       "sizeFormatted": "5.53 GB",
       "weightTier": "titan"
     },
@@ -604,6 +646,7 @@
       "forks": 686,
       "language": "Solidity",
       "description": "BNB Evolution Proposals",
+      "size": 18397,
       "sizeFormatted": "17.97 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 236,
       "language": "Solidity",
       "description": "Documentação e arquivos de configuração para participação no Piloto do Real Digital",
+      "size": 13991,
       "sizeFormatted": "13.66 MB",
       "weightTier": "light"
     },
@@ -632,6 +676,7 @@
       "forks": 309,
       "language": "Solidity",
       "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "size": 5869,
       "sizeFormatted": "5.73 MB",
       "weightTier": "light"
     },
@@ -646,6 +691,7 @@
       "forks": 187,
       "language": "Solidity",
       "description": "I'm sharing everything I'm learning to become a Blockchain Engineer",
+      "size": 173597,
       "sizeFormatted": "169.53 MB",
       "weightTier": "heavy"
     },
@@ -660,6 +706,7 @@
       "forks": 673,
       "language": "Solidity",
       "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
+      "size": 12433,
       "sizeFormatted": "12.14 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 561,
       "language": "Solidity",
       "description": "Multicall: Aggregate multiple constant function call results into one",
+      "size": 40,
       "sizeFormatted": "40 KB",
       "weightTier": "feather"
     },
@@ -688,6 +736,7 @@
       "forks": 457,
       "language": "Solidity",
       "description": "Dai Stablecoin System",
+      "size": 2266,
       "sizeFormatted": "2.21 MB",
       "weightTier": "light"
     },
@@ -702,6 +751,7 @@
       "forks": 642,
       "language": "Solidity",
       "description": "A simple NFT smart contract that works with the rest of the HashLips ecosystem.",
+      "size": 754,
       "sizeFormatted": "754 KB",
       "weightTier": "feather"
     },
@@ -716,6 +766,7 @@
       "forks": 334,
       "language": "Solidity",
       "description": "十四君公众号文章的相关代码资源开源",
+      "size": 21129,
       "sizeFormatted": "20.63 MB",
       "weightTier": "medium"
     },
@@ -730,6 +781,7 @@
       "forks": 484,
       "language": "Solidity",
       "description": "Official repository for core projects comprising the Celo platform",
+      "size": 170390,
       "sizeFormatted": "166.40 MB",
       "weightTier": "heavy"
     },
@@ -744,6 +796,7 @@
       "forks": 60,
       "language": "Solidity",
       "description": "XTblock Token - Smart Contracts",
+      "size": 410,
       "sizeFormatted": "410 KB",
       "weightTier": "feather"
     },
@@ -758,6 +811,7 @@
       "forks": 395,
       "language": "Solidity",
       "description": "",
+      "size": 97,
       "sizeFormatted": "97 KB",
       "weightTier": "feather"
     },
@@ -772,6 +826,7 @@
       "forks": 428,
       "language": "Solidity",
       "description": "Provable API for Ethereum smart contracts",
+      "size": 598,
       "sizeFormatted": "598 KB",
       "weightTier": "feather"
     },
@@ -786,6 +841,7 @@
       "forks": 826,
       "language": "Solidity",
       "description": "The genesis contracts of BNB Smart Chain.",
+      "size": 5102,
       "sizeFormatted": "4.98 MB",
       "weightTier": "light"
     },
@@ -800,7 +856,8 @@
       "forks": 1120,
       "language": "Solidity",
       "description": "The Ethereum Request for Comment repository ",
-      "sizeFormatted": "97.09 MB",
+      "size": 99436,
+      "sizeFormatted": "97.11 MB",
       "weightTier": "medium"
     },
     {
@@ -814,6 +871,7 @@
       "forks": 1486,
       "language": "Solidity",
       "description": "",
+      "size": 293,
       "sizeFormatted": "293 KB",
       "weightTier": "feather"
     },
@@ -828,6 +886,7 @@
       "forks": 143,
       "language": "Solidity",
       "description": "Smart contracts which are formally verified",
+      "size": 9914,
       "sizeFormatted": "9.68 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 149,
       "language": "Solidity",
       "description": "Accelerate your onchain creativity with the Build Onchain Apps Template. ⛵️",
+      "size": 43574,
       "sizeFormatted": "42.55 MB",
       "weightTier": "medium"
     },
@@ -856,6 +916,7 @@
       "forks": 390,
       "language": "Solidity",
       "description": "Build your first app on Optimism!",
+      "size": 12877,
       "sizeFormatted": "12.58 MB",
       "weightTier": "light"
     },
@@ -870,6 +931,7 @@
       "forks": 483,
       "language": "Solidity",
       "description": "Contracts of EigenLayer",
+      "size": 46239,
       "sizeFormatted": "45.16 MB",
       "weightTier": "medium"
     },
@@ -884,6 +946,7 @@
       "forks": 853,
       "language": "Solidity",
       "description": "",
+      "size": 21958,
       "sizeFormatted": "21.44 MB",
       "weightTier": "medium"
     },
@@ -898,6 +961,7 @@
       "forks": 102,
       "language": "Solidity",
       "description": "Semgrep rules for smart contracts based on DeFi exploits",
+      "size": 439,
       "sizeFormatted": "439 KB",
       "weightTier": "feather"
     },
@@ -912,6 +976,7 @@
       "forks": 340,
       "language": "Solidity",
       "description": "Example arbitrage trading bot",
+      "size": 96,
       "sizeFormatted": "96 KB",
       "weightTier": "feather"
     },
@@ -926,6 +991,7 @@
       "forks": 238,
       "language": "Solidity",
       "description": "(Aragon 1) Reference implementation for aragonOS: a Solidity framework for building complex dApps and protocols",
+      "size": 6094,
       "sizeFormatted": "5.95 MB",
       "weightTier": "light"
     },
@@ -940,6 +1006,7 @@
       "forks": 286,
       "language": "Solidity",
       "description": "Minimi Token. ERC20 compatible clonable token",
+      "size": 274,
       "sizeFormatted": "274 KB",
       "weightTier": "feather"
     },
@@ -954,6 +1021,7 @@
       "forks": 132,
       "language": "Solidity",
       "description": "⭐ Minimal tutorials to build Dapps | DEX Development Tutorial | Uniswap 代码解析 | 去中心化交易所实战全栈教程 WTFSwap | DApp 智能合约和前端教程 ⭐",
+      "size": 36860,
       "sizeFormatted": "36.00 MB",
       "weightTier": "medium"
     },
@@ -968,6 +1036,7 @@
       "forks": 172,
       "language": "Solidity",
       "description": "A repo to showcase web3 hacks",
+      "size": 10620,
       "sizeFormatted": "10.37 MB",
       "weightTier": "light"
     },
@@ -982,6 +1051,7 @@
       "forks": 200,
       "language": "Solidity",
       "description": "",
+      "size": 123,
       "sizeFormatted": "123 KB",
       "weightTier": "feather"
     },
@@ -996,6 +1066,7 @@
       "forks": 848,
       "language": "Solidity",
       "description": "safemoon contract",
+      "size": 12,
       "sizeFormatted": "12 KB",
       "weightTier": "feather"
     },
@@ -1010,6 +1081,7 @@
       "forks": 84,
       "language": "Solidity",
       "description": "",
+      "size": 79,
       "sizeFormatted": "79 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 134,
       "language": "Solidity",
       "description": "Foundry-based template for developing Solidity smart contracts",
+      "size": 2642,
       "sizeFormatted": "2.58 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 140,
       "language": "Solidity",
       "description": "Securify v2.0",
+      "size": 886,
       "sizeFormatted": "886 KB",
       "weightTier": "feather"
     },
@@ -1052,6 +1126,7 @@
       "forks": 92,
       "language": "Solidity",
       "description": "Solidity smart contracts of CodeforDAO",
+      "size": 568,
       "sizeFormatted": "568 KB",
       "weightTier": "feather"
     },
@@ -1066,6 +1141,7 @@
       "forks": 239,
       "language": "Solidity",
       "description": "A stablizing reserve currency protocol",
+      "size": 10266,
       "sizeFormatted": "10.03 MB",
       "weightTier": "light"
     },
@@ -1080,6 +1156,7 @@
       "forks": 311,
       "language": "Solidity",
       "description": "1inch Protocol – fully on-chain DeFi aggregation protocol",
+      "size": 1953,
       "sizeFormatted": "1.91 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 83,
       "language": "Solidity",
       "description": "State-of-the-art, highly opinionated, hyper-optimised, and secure 🐍Vyper smart contract building blocks.",
+      "size": 4658,
       "sizeFormatted": "4.55 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 123,
       "language": "Solidity",
       "description": "d20srd reference implementation codified in solidity",
+      "size": 1302,
       "sizeFormatted": "1.27 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 218,
       "language": "Solidity",
       "description": "Smart Contracts for Argent Wallet",
+      "size": 11420,
       "sizeFormatted": "11.15 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 231,
       "language": "Solidity",
       "description": "A box containing all you need to get started with developing  Aave v1 flash loans",
+      "size": 583,
       "sizeFormatted": "583 KB",
       "weightTier": "feather"
     },
@@ -1150,6 +1231,7 @@
       "forks": 168,
       "language": "Solidity",
       "description": "MEV bot templates written in Python/Javascript/Rust. All implementing DEX flashloan arbitrage",
+      "size": 6412,
       "sizeFormatted": "6.26 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 470,
       "language": "Solidity",
       "description": "A list of smart contracts coded in solidity ",
+      "size": 94,
       "sizeFormatted": "94 KB",
       "weightTier": "feather"
     },
@@ -1178,6 +1261,7 @@
       "forks": 135,
       "language": "Solidity",
       "description": "On chain interactive fault prover for Ethereum",
+      "size": 12820,
       "sizeFormatted": "12.52 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 85,
       "language": "Solidity",
       "description": "Factory smart contract to make easier and safer usage of the `CREATE` and `CREATE2` EVM opcodes as well as of `CREATE3`-based (i.e. without an initcode factor) contract creations.",
+      "size": 4765,
       "sizeFormatted": "4.65 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 107,
       "language": "Solidity",
       "description": "Long-tail MEV contracts to claim Otherside land NFTs",
+      "size": 16,
       "sizeFormatted": "16 KB",
       "weightTier": "feather"
     },
@@ -1220,6 +1306,7 @@
       "forks": 159,
       "language": "Solidity",
       "description": "Loose collection of Solidity example code",
+      "size": 1143,
       "sizeFormatted": "1.12 MB",
       "weightTier": "light"
     },
@@ -1234,6 +1321,7 @@
       "forks": 237,
       "language": "Solidity",
       "description": "Enzyme Protocol Implementation",
+      "size": 31793,
       "sizeFormatted": "31.05 MB",
       "weightTier": "medium"
     },
@@ -1248,6 +1336,7 @@
       "forks": 113,
       "language": "Solidity",
       "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
+      "size": 460,
       "sizeFormatted": "460 KB",
       "weightTier": "feather"
     },
@@ -1262,6 +1351,7 @@
       "forks": 158,
       "language": "Solidity",
       "description": "Implementation of a co-joined ERC20 and ERC721 pair.",
+      "size": 909,
       "sizeFormatted": "909 KB",
       "weightTier": "feather"
     },
@@ -1276,6 +1366,7 @@
       "forks": 217,
       "language": "Solidity",
       "description": "",
+      "size": 732,
       "sizeFormatted": "732 KB",
       "weightTier": "feather"
     },
@@ -1290,6 +1381,7 @@
       "forks": 128,
       "language": "Solidity",
       "description": "we do a little bit of mathematics to make a little bit of money",
+      "size": 2,
       "sizeFormatted": "2 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 298,
       "language": "Solidity",
       "description": "This repo introduces a simple example of how to arbitrage trade on-chain using flash loans.",
+      "size": 5953,
       "sizeFormatted": "5.81 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 92,
       "language": "Solidity",
       "description": "Official repository for Paradigm CTF 2021",
+      "size": 201,
       "sizeFormatted": "201 KB",
       "weightTier": "feather"
     },
@@ -1332,6 +1426,7 @@
       "forks": 427,
       "language": "Solidity",
       "description": "",
+      "size": 5782,
       "sizeFormatted": "5.65 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 430,
       "language": "Solidity",
       "description": "Smart Contract Submodule For zkSync Era",
+      "size": 511642,
       "sizeFormatted": "499.65 MB",
       "weightTier": "heavy"
     },
@@ -1360,6 +1456,7 @@
       "forks": 206,
       "language": "Solidity",
       "description": "Solidity implementation of the Frax Protocol",
+      "size": 21891,
       "sizeFormatted": "21.38 MB",
       "weightTier": "medium"
     },
@@ -1374,6 +1471,7 @@
       "forks": 44,
       "language": "Solidity",
       "description": "A Token for Empowering Creators, Fueling Boundless Innovation.",
+      "size": 215,
       "sizeFormatted": "215 KB",
       "weightTier": "feather"
     },
@@ -1388,6 +1486,7 @@
       "forks": 75,
       "language": "Solidity",
       "description": "Solidity Contracts that allow developers to use FHE on Fhenix",
+      "size": 740,
       "sizeFormatted": "740 KB",
       "weightTier": "feather"
     },
@@ -1402,6 +1501,7 @@
       "forks": 120,
       "language": "Solidity",
       "description": "Template to develop ethereum smart contracts",
+      "size": 2013,
       "sizeFormatted": "1.97 MB",
       "weightTier": "light"
     }

@@ -3,7 +3,7 @@
   "label": "R",
   "title": "Top 100 R Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/R.md",
-  "lastUpdated": "2026-12-02T23:22:39.301Z",
+  "lastUpdated": "2026-12-02T23:42:57.384Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 7227,
       "forks": 294,
       "language": "R",
-      "description": "Friends don't let friends make certain types of data visualization - What are they and why are they bad."
+      "description": "Friends don't let friends make certain types of data visualization - What are they and why are they bad.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 7031,
       "forks": 2130,
       "language": "R",
-      "description": "An implementation of the Grammar of Graphics in R"
+      "description": "An implementation of the Grammar of Graphics in R",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 6547,
       "forks": 1509,
       "language": "R",
-      "description": "A curated list of awesome R packages, frameworks and software."
+      "description": "A curated list of awesome R packages, frameworks and software.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 5708,
       "forks": 1892,
       "language": "R",
-      "description": "Easy interactive web applications with R"
+      "description": "Easy interactive web applications with R",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 5214,
       "forks": 4449,
       "language": "R",
-      "description": "R for data science: a book"
+      "description": "R for data science: a book",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 5089,
       "forks": 2110,
       "language": "R",
-      "description": "dplyr: A grammar of data manipulation"
+      "description": "dplyr: A grammar of data manipulation",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 4625,
       "forks": 7186,
       "language": "R",
-      "description": ":mortar_board: A collection of interactive courses for the swirl R package."
+      "description": ":mortar_board: A collection of interactive courses for the swirl R package.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 4161,
       "forks": 643,
       "language": "R",
-      "description": "A curated list of awesome network analysis resources."
+      "description": "A curated list of awesome network analysis resources.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 4104,
       "forks": 432,
       "language": "R",
-      "description": "Statistical Rethinking course winter 2022"
+      "description": "Statistical Rethinking course winter 2022",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 3930,
       "forks": 1062,
       "language": "R",
-      "description": "R's data.table package extends data.frame:"
+      "description": "R's data.table package extends data.frame:",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 3730,
       "forks": 2170,
       "language": "R",
-      "description": "Code accompanying the book \"Machine Learning for Hackers\""
+      "description": "Code accompanying the book \"Machine Learning for Hackers\"",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 3604,
       "forks": 758,
       "language": "R",
-      "description": "Anomaly Detection with R"
+      "description": "Anomaly Detection with R",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 3072,
       "forks": 990,
       "language": "R",
-      "description": "Dynamic Documents for R"
+      "description": "Dynamic Documents for R",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 2822,
       "forks": 1002,
       "language": "R",
-      "description": "R toolkit for single cell genomics"
+      "description": "R toolkit for single cell genomics",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 2686,
       "forks": 642,
       "language": "R",
-      "description": "An interactive graphing library for R"
+      "description": "An interactive graphing library for R",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 2621,
       "forks": 170,
       "language": "R",
-      "description": "The Composer of ggplots"
+      "description": "The Composer of ggplots",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 2528,
       "forks": 763,
       "language": "R",
-      "description": "Tools to make an R developer's life easier"
+      "description": "Tools to make an R developer's life easier",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 2473,
       "forks": 875,
       "language": "R",
-      "description": "A general-purpose tool for dynamic report generation in R"
+      "description": "A general-purpose tool for dynamic report generation in R",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 2439,
       "forks": 632,
       "language": "R",
-      "description": "Statistical Rethinking course and book package"
+      "description": "Statistical Rethinking course and book package",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 2385,
       "forks": 268,
       "language": "R",
-      "description": "Statistical Rethinking Course for Jan-Mar 2023"
+      "description": "Statistical Rethinking Course for Jan-Mar 2023",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 2210,
       "forks": 199,
       "language": "R",
-      "description": "Enhancing {ggplot2} plots with statistical analysis 📊📣"
+      "description": "Enhancing {ggplot2} plots with statistical analysis 📊📣",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 2204,
       "forks": 222,
       "language": "R",
-      "description": "R Package for 2D and 3D mapping and data visualization"
+      "description": "R Package for 2D and 3D mapping and data visualization",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 2183,
       "forks": 1948,
       "language": "R",
-      "description": "Rmd source files for the HarvardX series PH525x"
+      "description": "Rmd source files for the HarvardX series PH525x",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 2178,
       "forks": 152,
       "language": "R",
-      "description": "A Wes Anderson color palette for R"
+      "description": "A Wes Anderson color palette for R",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 2163,
       "forks": 229,
       "language": "R",
-      "description": "Easily generate information-rich, publication-quality tables from R"
+      "description": "Easily generate information-rich, publication-quality tables from R",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 2152,
       "forks": 872,
       "language": "R",
-      "description": "a curated list of R tutorials for Data Science, NLP and Machine Learning"
+      "description": "a curated list of R tutorials for Data Science, NLP and Machine Learning",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 2084,
       "forks": 555,
       "language": "R",
-      "description": "Import public NYC taxi and for-hire vehicle (Uber, Lyft) trip data into a PostgreSQL or ClickHouse database"
+      "description": "Import public NYC taxi and for-hire vehicle (Uber, Lyft) trip data into a PostgreSQL or ClickHouse database",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 1986,
       "forks": 317,
       "language": "R",
-      "description": "A Grammar of Animated Graphics"
+      "description": "A Grammar of Animated Graphics",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 1893,
       "forks": 325,
       "language": "R",
-      "description": "A minimal benchmark for scalability, speed and accuracy of commonly used open source implementations (R packages, Python scikit-learn, H2O, xgboost, Spark MLlib etc.) of the top machine learning algorithms for binary classification (random forests, gradient boosted trees, deep neural networks etc.)."
+      "description": "A minimal benchmark for scalability, speed and accuracy of commonly used open source implementations (R packages, Python scikit-learn, H2O, xgboost, Spark MLlib etc.) of the top machine learning algorithms for binary classification (random forests, gradient boosted trees, deep neural networks etc.).",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 1868,
       "forks": 241,
       "language": "R",
-      "description": "RStudio add-in to make plots interactively with ggplot2"
+      "description": "RStudio add-in to make plots interactively with ggplot2",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 1867,
       "forks": 263,
       "language": "R",
-      "description": "An R package for causal inference in time series"
+      "description": "An R package for causal inference in time series",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 1846,
       "forks": 215,
       "language": "R",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 1809,
       "forks": 292,
       "language": "R",
-      "description": "Easily install and load packages from the tidyverse"
+      "description": "Easily install and load packages from the tidyverse",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 1801,
       "forks": 618,
       "language": "R",
-      "description": "Geocomputation with R: an open source book"
+      "description": "Geocomputation with R: an open source book",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 1793,
       "forks": 325,
       "language": "R",
-      "description": "Create Blogs and Websites with R Markdown"
+      "description": "Create Blogs and Websites with R Markdown",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 1767,
       "forks": 354,
       "language": "R",
-      "description": "R Interface to Python"
+      "description": "R Interface to Python",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 1750,
       "forks": 243,
       "language": "R",
-      "description": "Graph and network visualization using tabular data in R"
+      "description": "Graph and network visualization using tabular data in R",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 1743,
       "forks": 107,
       "language": "R",
-      "description": "Investing Returns on the Market as a Whole"
+      "description": "Investing Returns on the Market as a Whole",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 1733,
       "forks": 148,
       "language": "R",
-      "description": "Comprehensive list of color palettes available in R ❤️🧡💛💚💙💜"
+      "description": "Comprehensive list of color palettes available in R ❤️🧡💛💚💙💜",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 1696,
       "forks": 187,
       "language": "R",
-      "description": "🐝 Awesome R and Python packages offering extended UI or server components for the web framework Shiny"
+      "description": "🐝 Awesome R and Python packages offering extended UI or server components for the web framework Shiny",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 1686,
       "forks": 400,
       "language": "R",
-      "description": "Machine Learning in R"
+      "description": "Machine Learning in R",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 1668,
       "forks": 626,
       "language": "R",
-      "description": "caret (Classification And Regression Training) R package that contains misc functions for training and plotting classification and regression models"
+      "description": "caret (Classification And Regression Training) R package that contains misc functions for training and plotting classification and regression models",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 1645,
       "forks": 270,
       "language": "R",
-      "description": "R package that helps create and export ggplot2 charts in the style used by the BBC News data team"
+      "description": "R package that helps create and export ggplot2 charts in the style used by the BBC News data team",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 1605,
       "forks": 221,
       "language": "R",
-      "description": "Readings in applied data science"
+      "description": "Readings in applied data science",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 1567,
       "forks": 258,
       "language": "R",
-      "description": "Make Complex Heatmaps"
+      "description": "Make Complex Heatmaps",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 1530,
       "forks": 301,
       "language": "R",
-      "description": "Convert statistical analysis objects from R into tidy format"
+      "description": "Convert statistical analysis objects from R into tidy format",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 1525,
       "forks": 350,
       "language": "R",
-      "description": "Simple web scraping for R"
+      "description": "Simple web scraping for R",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 1486,
       "forks": 6,
       "language": "R",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 1462,
       "forks": 135,
       "language": "R",
-      "description": "simple tools for data cleaning in R"
+      "description": "simple tools for data cleaning in R",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 1461,
       "forks": 308,
       "language": "R",
-      "description": "Simple Features for R"
+      "description": "Simple Features for R",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 1447,
       "forks": 420,
       "language": "R",
-      "description": "Tidy Messy Data"
+      "description": "Tidy Messy Data",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 1442,
       "forks": 232,
       "language": "R",
-      "description": "brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan"
+      "description": "brms R package for Bayesian generalized multivariate non-linear multilevel models using Stan",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 1440,
       "forks": 258,
       "language": "R",
-      "description": "Turn your R code into a web API."
+      "description": "Turn your R code into a web API.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 1437,
       "forks": 612,
       "language": "R",
-      "description": "Informatics for RNA-seq: A web resource for analysis on the cloud. Educational tutorials and working pipelines for RNA-seq analysis including an introduction to: cloud computing, critical file formats, reference genomes, gene annotation, expression, differential expression, alternative splicing, data visualization, and interpretation."
+      "description": "Informatics for RNA-seq: A web resource for analysis on the cloud. Educational tutorials and working pipelines for RNA-seq analysis including an introduction to: cloud computing, critical file formats, reference genomes, gene annotation, expression, differential expression, alternative splicing, data visualization, and interpretation.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 1411,
       "forks": 297,
       "language": "R",
-      "description": "A functional programming toolkit for R"
+      "description": "A functional programming toolkit for R",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 1381,
       "forks": 561,
       "language": "R",
-      "description": "Mastering Shiny: a book"
+      "description": "Mastering Shiny: a book",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 1363,
       "forks": 95,
       "language": "R",
-      "description": ":lock_with_ink_pen: Opinionated, typographic-centric ggplot2 themes and theme components"
+      "description": ":lock_with_ink_pen: Opinionated, typographic-centric ggplot2 themes and theme components",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 1355,
       "forks": 224,
       "language": "R",
-      "description": "Themes, scales, and geoms for ggplot2 that reproduce the styles of The Economist, the WSJ, Tufte, and others"
+      "description": "Themes, scales, and geoms for ggplot2 that reproduce the styles of The Economist, the WSJ, Tufte, and others",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 1344,
       "forks": 128,
       "language": "R",
-      "description": "An R-focused pipeline toolkit for reproducibility and high-performance computing"
+      "description": "An R-focused pipeline toolkit for reproducibility and high-performance computing",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 1342,
       "forks": 314,
       "language": "R",
-      "description": "TensorFlow for R"
+      "description": "TensorFlow for R",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 1302,
       "forks": 202,
       "language": "R",
-      "description": "Static Code Analysis for R"
+      "description": "Static Code Analysis for R",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 1290,
       "forks": 89,
       "language": "R",
-      "description": "Color palette package in R inspired by works at the Metropolitan Museum of Art in New York"
+      "description": "Color palette package in R inspired by works at the Metropolitan Museum of Art in New York",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 1287,
       "forks": 180,
       "language": "R",
-      "description": "'ggplot2' Based Publication Ready Plots"
+      "description": "'ggplot2' Based Publication Ready Plots",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 1276,
       "forks": 244,
       "language": "R",
-      "description": "R Markdown Résumés and CVs"
+      "description": "R Markdown Résumés and CVs",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 1265,
       "forks": 95,
       "language": "R",
-      "description": ":round_pushpin: Repel overlapping text labels away from each other in your ggplot2 figures."
+      "description": ":round_pushpin: Repel overlapping text labels away from each other in your ggplot2 figures.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 1264,
       "forks": 330,
       "language": "R",
-      "description": "Read-only mirror of R source code from https://svn.r-project.org/R/, updated hourly. See the build instructions on the wiki page."
+      "description": "Read-only mirror of R source code from https://svn.r-project.org/R/, updated hourly. See the build instructions on the wiki page.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 1252,
       "forks": 269,
       "language": "R",
-      "description": ":bar_chart: A universal enrichment tool for interpreting omics data"
+      "description": ":bar_chart: A universal enrichment tool for interpreting omics data",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 1238,
       "forks": 659,
       "language": "R",
-      "description": "Code and data associated with the book \"Statistics for Data Scientists: 50 Essential Concepts\""
+      "description": "Code and data associated with the book \"Statistics for Data Scientists: 50 Essential Concepts\"",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 1227,
       "forks": 363,
       "language": "R",
-      "description": "Collection of various algorithms implemented in R."
+      "description": "Collection of various algorithms implemented in R.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 1226,
       "forks": 594,
       "language": "R",
-      "description": ":cyclone: Learn R, in R."
+      "description": ":cyclone: Learn R, in R.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 1222,
       "forks": 153,
       "language": "R",
-      "description": "Presentation-Ready Data Summary and Analytic Result Tables"
+      "description": "Presentation-Ready Data Summary and Analytic Result Tables",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 1216,
       "forks": 377,
       "language": "R",
-      "description": "🤹 Shiny tips & tricks for improving your apps and solving common problems"
+      "description": "🤹 Shiny tips & tricks for improving your apps and solving common problems",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 1208,
       "forks": 184,
       "language": "R",
-      "description": "Text mining using tidy tools :sparkles::page_facing_up::sparkles:"
+      "description": "Text mining using tidy tools :sparkles::page_facing_up::sparkles:",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 1193,
       "forks": 129,
       "language": "R",
-      "description": "A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live"
+      "description": "A lightweight, cross-platform, portable, and easy-to-maintain LaTeX distribution based on TeX Live",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 1187,
       "forks": 335,
       "language": "R",
-      "description": "Forecasting Functions for Time Series and Linear Models"
+      "description": "Forecasting Functions for Time Series and Linear Models",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 1174,
       "forks": 196,
       "language": "R",
-      "description": "Fast Lane to Learning R!"
+      "description": "Fast Lane to Learning R!",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 1167,
       "forks": 171,
       "language": "R",
-      "description": "renv: Project environments for R."
+      "description": "renv: Project environments for R.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 1161,
       "forks": 113,
       "language": "R",
-      "description": ":muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...)"
+      "description": ":muscle: Models' quality and performance metrics (R2, ICC, LOO, AIC, BF, ...)",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 1161,
       "forks": 89,
       "language": "R",
-      "description": ":milky_way: The R easystats-project"
+      "description": ":milky_way: The R easystats-project",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 1121,
       "forks": 114,
       "language": "R",
-      "description": "Grammar of Graph Graphics"
+      "description": "Grammar of Graph Graphics",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 1106,
       "forks": 86,
       "language": "R",
-      "description": "Function-oriented Make-like declarative workflows for R"
+      "description": "Function-oriented Make-like declarative workflows for R",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 1091,
       "forks": 264,
       "language": "R",
-      "description": "RStan, the R interface to Stan"
+      "description": "RStan, the R interface to Stan",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 1081,
       "forks": 100,
       "language": "R",
-      "description": "mlr3: Machine Learning in R - next generation"
+      "description": "mlr3: Machine Learning in R - next generation",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 1057,
       "forks": 63,
       "language": "R",
-      "description": "Data quality assessment and metadata reporting for data frames and database tables"
+      "description": "Data quality assessment and metadata reporting for data frames and database tables",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 1046,
       "forks": 53,
       "language": "R",
-      "description": "🎨🎨🎨 Collection of most color palettes in a single R package"
+      "description": "🎨🎨🎨 Collection of most color palettes in a single R package",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 1042,
       "forks": 300,
       "language": "R",
-      "description": "Read flat files (csv, tsv, fwf) into R"
+      "description": "Read flat files (csv, tsv, fwf) into R",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 1031,
       "forks": 147,
       "language": "R",
-      "description": "Circular visualization in R"
+      "description": "Circular visualization in R",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 1029,
       "forks": 267,
       "language": "R",
-      "description": "A great intro dataset for data exploration & visualization (alternative to iris)."
+      "description": "A great intro dataset for data exploration & visualization (alternative to iris).",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 1015,
       "forks": 94,
       "language": "R",
-      "description": ":rocket: R package: future: Unified Parallel and Distributed Processing in R for Everyone"
+      "description": ":rocket: R package: future: Unified Parallel and Distributed Processing in R for Everyone",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 1009,
       "forks": 118,
       "language": "R",
-      "description": "Statistical Rethinking Course 2026"
+      "description": "Statistical Rethinking Course 2026",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 993,
       "forks": 49,
       "language": "R",
-      "description": "Write reusable, composable and modular R code"
+      "description": "Write reusable, composable and modular R code",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 991,
       "forks": 115,
       "language": "R",
-      "description": "GPT RStudio addins that enable GPT assisted coding, writing & analysis"
+      "description": "GPT RStudio addins that enable GPT assisted coding, writing & analysis",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 984,
       "forks": 1951,
       "language": "R",
-      "description": "httr: a friendly http package for R"
+      "description": "httr: a friendly http package for R",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 971,
       "forks": 162,
       "language": "R",
-      "description": "Improve the readability of R code with the pipe"
+      "description": "Improve the readability of R code with the pipe",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 970,
       "forks": 310,
       "language": "R",
-      "description": "R interface for Apache Spark"
+      "description": "R interface for Apache Spark",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 968,
       "forks": 108,
       "language": "R",
-      "description": "A list of awesome resources for Computational Social Science"
+      "description": "A list of awesome resources for Computational Social Science",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 964,
       "forks": 159,
       "language": "R",
-      "description": "Create Generative Art with R"
+      "description": "Create Generative Art with R",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 958,
       "forks": 648,
       "language": "R",
-      "description": "Building R packages"
+      "description": "Building R packages",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 958,
       "forks": 50,
       "language": "R",
-      "description": ":art: Visualisation toolbox for beautiful and publication-ready figures"
+      "description": ":art: Visualisation toolbox for beautiful and publication-ready figures",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 956,
       "forks": 110,
       "language": "R",
-      "description": "Accelerating ggplot2"
+      "description": "Accelerating ggplot2",
+      "size": 0
     }
   ]
 }

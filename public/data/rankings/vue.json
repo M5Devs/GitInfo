@@ -3,7 +3,7 @@
   "label": "Vue",
   "title": "Top 100 Vue Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AVue&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:31.089Z",
+  "lastUpdated": "2026-12-02T23:43:47.065Z",
   "repos": [
     {
       "rank": 1,
@@ -13,9 +13,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/8121621?v=4",
       "html_url": "https://github.com/PanJiaChen/vue-element-admin",
       "stars": 90076,
-      "forks": 30137,
+      "forks": 30138,
       "language": "Vue",
       "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
+      "size": 15433,
       "sizeFormatted": "15.07 MB",
       "weightTier": "light"
     },
@@ -30,6 +31,7 @@
       "forks": 14333,
       "language": "Vue",
       "description": "A Vue.js 2.0 UI Toolkit for Web",
+      "size": 93346,
       "sizeFormatted": "91.16 MB",
       "weightTier": "medium"
     },
@@ -44,6 +46,7 @@
       "forks": 5614,
       "language": "Vue",
       "description": "Collection of handy online tools for developers, with great UX. ",
+      "size": 13678,
       "sizeFormatted": "13.36 MB",
       "weightTier": "light"
     },
@@ -58,6 +61,7 @@
       "forks": 12168,
       "language": "Vue",
       "description": "Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + vuex 构建一个具有 45 个页面的大型单页面应用",
+      "size": 34425,
       "sizeFormatted": "33.62 MB",
       "weightTier": "medium"
     },
@@ -72,6 +76,7 @@
       "forks": 10534,
       "language": "Vue",
       "description": "用 Express 和  Vue3 搭建的 ChatGPT 演示网页",
+      "size": 6223,
       "sizeFormatted": "6.08 MB",
       "weightTier": "light"
     },
@@ -86,6 +91,7 @@
       "forks": 1976,
       "language": "Vue",
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
+      "size": 949529,
       "sizeFormatted": "927.27 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 3068,
       "language": "Vue",
       "description": "开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速",
+      "size": 13656,
       "sizeFormatted": "13.34 MB",
       "weightTier": "light"
     },
@@ -114,6 +121,7 @@
       "forks": 4032,
       "language": "Vue",
       "description": "A high quality UI Toolkit built on Vue.js 2.0",
+      "size": 32725,
       "sizeFormatted": "31.96 MB",
       "weightTier": "medium"
     },
@@ -128,6 +136,7 @@
       "forks": 1618,
       "language": "Vue",
       "description": "An Open Source YouTube app for privacy",
+      "size": 43815,
       "sizeFormatted": "42.79 MB",
       "weightTier": "medium"
     },
@@ -142,6 +151,7 @@
       "forks": 3883,
       "language": "Vue",
       "description": "🌈  An enterprise-class UI components based on Ant Design and Vue. 🐜",
+      "size": 33786,
       "sizeFormatted": "32.99 MB",
       "weightTier": "medium"
     },
@@ -156,6 +166,7 @@
       "forks": 2338,
       "language": "Vue",
       "description": "A browser extension for automating your browser by connecting blocks",
+      "size": 9055,
       "sizeFormatted": "8.84 MB",
       "weightTier": "light"
     },
@@ -170,6 +181,7 @@
       "forks": 3785,
       "language": "Vue",
       "description": "全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端）",
+      "size": 450895,
       "sizeFormatted": "440.33 MB",
       "weightTier": "heavy"
     },
@@ -184,6 +196,7 @@
       "forks": 510,
       "language": "Vue",
       "description": "Tool for visualizing GitHub profiles",
+      "size": 3283,
       "sizeFormatted": "3.21 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 6048,
       "language": "Vue",
       "description": "Vue3、Element Plus、typescript后台管理系统",
+      "size": 3844,
       "sizeFormatted": "3.75 MB",
       "weightTier": "light"
     },
@@ -212,6 +226,7 @@
       "forks": 3917,
       "language": "Vue",
       "description": "🎉 vue admin,vue3 admin,vue3.0 admin,vue后台管理,vue-admin,vue3.0-admin,admin,vue-admin,vue-element-admin,ant-design,vab admin pro,vab admin plus,vue admin plus,vue admin pro ",
+      "size": 197850,
       "sizeFormatted": "193.21 MB",
       "weightTier": "heavy"
     },
@@ -226,6 +241,7 @@
       "forks": 3605,
       "language": "Vue",
       "description": "Mobile UI Components based on Vue & WeUI",
+      "size": 41349,
       "sizeFormatted": "40.38 MB",
       "weightTier": "medium"
     },
@@ -240,6 +256,7 @@
       "forks": 2255,
       "language": "Vue",
       "description": ":necktie: :briefcase: Build fast :rocket: and easy multiple beautiful resumes and create your best CV ever! Made with Vue and LESS.",
+      "size": 120255,
       "sizeFormatted": "117.44 MB",
       "weightTier": "heavy"
     },
@@ -250,10 +267,11 @@
       "owner": "ElemeFE",
       "avatar_url": "https://avatars.githubusercontent.com/u/12810740?v=4",
       "html_url": "https://github.com/ElemeFE/mint-ui",
-      "stars": 16415,
+      "stars": 16414,
       "forks": 3461,
       "language": "Vue",
       "description": "Mobile UI elements for Vue.js",
+      "size": 3420,
       "sizeFormatted": "3.34 MB",
       "weightTier": "light"
     },
@@ -268,6 +286,7 @@
       "forks": 4726,
       "language": "Vue",
       "description": "Vue 2.0 admin management system template based on iView",
+      "size": 61421,
       "sizeFormatted": "59.98 MB",
       "weightTier": "medium"
     },
@@ -282,6 +301,7 @@
       "forks": 2224,
       "language": "Vue",
       "description": "▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞",
+      "size": 19743,
       "sizeFormatted": "19.28 MB",
       "weightTier": "light"
     },
@@ -296,6 +316,7 @@
       "forks": 1791,
       "language": "Vue",
       "description": "Next Generation Vue UI Component Library",
+      "size": 164400,
       "sizeFormatted": "160.55 MB",
       "weightTier": "heavy"
     },
@@ -310,6 +331,7 @@
       "forks": 4264,
       "language": "Vue",
       "description": "A admin template based on vue + element-ui. 基于vue + element-ui的后台管理系统基于 vue + element-ui 的后台管理系统",
+      "size": 9272,
       "sizeFormatted": "9.05 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 668,
       "language": "Vue",
       "description": "Tiny RDM (Tiny Redis Desktop Manager) - A modern, colorful, super lightweight Redis GUI client for Mac, Windows, and Linux. It also provides a web version that can be deployed via Docker.",
+      "size": 15063,
       "sizeFormatted": "14.71 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 7435,
       "language": "Vue",
       "description": "mall-admin-web是一个电商后台管理系统的前端项目，基于Vue 3+Element Plus实现。 主要包括商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等功能。",
+      "size": 2752,
       "sizeFormatted": "2.69 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 1513,
       "language": "Vue",
       "description": "Practice English, one strike, one step forward",
+      "size": 20512,
       "sizeFormatted": "20.03 MB",
       "weightTier": "medium"
     },
@@ -366,6 +391,7 @@
       "forks": 2170,
       "language": "Vue",
       "description": "鲜亮的高饱和色彩，专注视觉的小程序组件库",
+      "size": 7118,
       "sizeFormatted": "6.95 MB",
       "weightTier": "light"
     },
@@ -380,6 +406,7 @@
       "forks": 1872,
       "language": "Vue",
       "description": "一款长亭自研的完善的安全评估工具，支持常见 web 安全问题扫描和自定义 poc | 使用之前务必先阅读文档",
+      "size": 36681,
       "sizeFormatted": "35.82 MB",
       "weightTier": "medium"
     },
@@ -394,6 +421,7 @@
       "forks": 932,
       "language": "Vue",
       "description": "A very simple static homepage for your server.",
+      "size": 5597,
       "sizeFormatted": "5.47 MB",
       "weightTier": "light"
     },
@@ -408,6 +436,7 @@
       "forks": 3081,
       "language": "Vue",
       "description": " Vue3 + Pinia 仿抖音，Vue 在移动端的最佳实践 .  Imitate TikTok ，Vue Best practices on Mobile",
+      "size": 630190,
       "sizeFormatted": "615.42 MB",
       "weightTier": "heavy"
     },
@@ -422,6 +451,7 @@
       "forks": 1778,
       "language": "Vue",
       "description": "Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic UI, Vue 3, Vite, Pinia, and Tailwind CSS. Maintained by Epicmax (@epicmaxco).",
+      "size": 11842,
       "sizeFormatted": "11.56 MB",
       "weightTier": "light"
     },
@@ -436,6 +466,7 @@
       "forks": 3032,
       "language": "Vue",
       "description": "👨🏻‍💻👩🏻‍💻 Use Ant Design Vue like a Pro!   (vue2)",
+      "size": 6599,
       "sizeFormatted": "6.44 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 903,
       "language": "Vue",
       "description": "An alternative privacy-friendly YouTube frontend which is efficient by design.",
+      "size": 22989,
       "sizeFormatted": "22.45 MB",
       "weightTier": "medium"
     },
@@ -464,6 +496,7 @@
       "forks": 1113,
       "language": "Vue",
       "description": "Vue.js Framework - ready-to-use Vue components with Material Design, free forever.",
+      "size": 20168,
       "sizeFormatted": "19.70 MB",
       "weightTier": "light"
     },
@@ -478,6 +511,7 @@
       "forks": 1810,
       "language": "Vue",
       "description": "Vue数据可视化组件库（类似阿里DataV，大屏数据展示），提供SVG的边框及装饰、图表、水位图、飞线图等组件，简单易用，长期更新(React版已发布)",
+      "size": 3158,
       "sizeFormatted": "3.08 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 1785,
       "language": "Vue",
       "description": "PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview.",
+      "size": 279351,
       "sizeFormatted": "272.80 MB",
       "weightTier": "heavy"
     },
@@ -506,6 +541,7 @@
       "forks": 1094,
       "language": "Vue",
       "description": "Lightweight UI components for Vue.js based on Bulma",
+      "size": 35795,
       "sizeFormatted": "34.96 MB",
       "weightTier": "medium"
     },
@@ -520,6 +556,7 @@
       "forks": 786,
       "language": "Vue",
       "description": "一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。",
+      "size": 44008,
       "sizeFormatted": "42.98 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 2146,
       "language": "Vue",
       "description": ":sparkles:Element UI表单设计及代码生成器",
+      "size": 3965,
       "sizeFormatted": "3.87 MB",
       "weightTier": "light"
     },
@@ -548,6 +586,7 @@
       "forks": 1218,
       "language": "Vue",
       "description": "V1 interface for Snapshot. Join us on Discord http://discord.snapshot.org",
+      "size": 24646,
       "sizeFormatted": "24.07 MB",
       "weightTier": "medium"
     },
@@ -562,6 +601,7 @@
       "forks": 429,
       "language": "Vue",
       "description": "Just make a few small changes to your Bilibili homepage. (English | 简体中文 | 正體中文 | 廣東話)",
+      "size": 33509,
       "sizeFormatted": "32.72 MB",
       "weightTier": "medium"
     },
@@ -576,6 +616,7 @@
       "forks": 702,
       "language": "Vue",
       "description": "Modern, lightweight desktop app built with Wails (Go) and Vue 3. Efficient, cross-platform, and fast.",
+      "size": 5344,
       "sizeFormatted": "5.22 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 879,
       "language": "Vue",
       "description": "Material Design UI library for Vuejs 2.0",
+      "size": 12373,
       "sizeFormatted": "12.08 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 1669,
       "language": "Vue",
       "description": "✨✨✨ Geeker Admin，基于 Vue3.4、TypeScript、Vite5、Pinia、Element-Plus 开源的一套后台管理框架。",
+      "size": 29418,
       "sizeFormatted": "28.73 MB",
       "weightTier": "medium"
     },
@@ -618,6 +661,7 @@
       "forks": 5524,
       "language": "Vue",
       "description": "👍Java 低代码, 轻量级, Spring Boot, MyBatis, Flowable, TypeScript, Vue, Antdv, 包括核心模块如：组织机构、角色用户、权限授权、数据权限、内容管理、工作流、Spring Cloud 微服务等。",
+      "size": 149803,
       "sizeFormatted": "146.29 MB",
       "weightTier": "heavy"
     },
@@ -632,6 +676,7 @@
       "forks": 1401,
       "language": "Vue",
       "description": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+      "size": 201491,
       "sizeFormatted": "196.77 MB",
       "weightTier": "heavy"
     },
@@ -646,6 +691,7 @@
       "forks": 1078,
       "language": "Vue",
       "description": "🍀 A cross-platform instant messaging desktop application with exceptional performance built on Rust + Vue3, compatible with Windows, macOS, Linux, Android, and iOS（一款基于Rust+Vue3极致性能的跨平台即时通讯桌面应用，兼容Windows、MacOS、Linux、Android、IOS）",
+      "size": 98765,
       "sizeFormatted": "96.45 MB",
       "weightTier": "medium"
     },
@@ -660,6 +706,7 @@
       "forks": 469,
       "language": "Vue",
       "description": "一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports  Windows / macOS / Linux / Web :electron:",
+      "size": 47566,
       "sizeFormatted": "46.45 MB",
       "weightTier": "medium"
     },
@@ -674,6 +721,7 @@
       "forks": 662,
       "language": "Vue",
       "description": "Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment.",
+      "size": 29823,
       "sizeFormatted": "29.12 MB",
       "weightTier": "medium"
     },
@@ -688,6 +736,7 @@
       "forks": 1207,
       "language": "Vue",
       "description": "☀️ AI-friendly Vue3 admin template | Vue Admin | Vue Template | Vue3 Admin | Vue3 Template | Vue 后台 | Vue 模板 | Vue3 后台 | Vue3 模板",
+      "size": 54313,
       "sizeFormatted": "53.04 MB",
       "weightTier": "medium"
     },
@@ -702,6 +751,7 @@
       "forks": 363,
       "language": "Vue",
       "description": "The sleekest looking WEBUI for qBittorrent made with Vuejs!",
+      "size": 311620,
       "sizeFormatted": "304.32 MB",
       "weightTier": "heavy"
     },
@@ -716,6 +766,7 @@
       "forks": 2512,
       "language": "Vue",
       "description": ":tada: (RuoYi)官方仓库 基于SpringBoot，Spring Security，JWT，Vue3 & Vite、Element Plus 的前后端分离权限管理系统",
+      "size": 2216,
       "sizeFormatted": "2.16 MB",
       "weightTier": "light"
     },
@@ -730,6 +781,7 @@
       "forks": 1629,
       "language": "Vue",
       "description": "🎧 Vue + SpringBoot + MyBatis 音乐网站",
+      "size": 1032317,
       "sizeFormatted": "1008.12 MB",
       "weightTier": "heavy"
     },
@@ -744,6 +796,7 @@
       "forks": 743,
       "language": "Vue",
       "description": "🥣 AIGC 提示词可视化编辑器  | OPS | Open Prompt Studio",
+      "size": 7343,
       "sizeFormatted": "7.17 MB",
       "weightTier": "light"
     },
@@ -755,9 +808,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/26454305?v=4",
       "html_url": "https://github.com/hinesboy/mavonEditor",
       "stars": 6550,
-      "forks": 889,
+      "forks": 888,
       "language": "Vue",
       "description": "mavonEditor - A markdown editor based on Vue that supports a variety of personalized features",
+      "size": 20344,
       "sizeFormatted": "19.87 MB",
       "weightTier": "light"
     },
@@ -772,6 +826,7 @@
       "forks": 2620,
       "language": "Vue",
       "description": "admin template based on vuejs2 and element.",
+      "size": 16502,
       "sizeFormatted": "16.12 MB",
       "weightTier": "light"
     },
@@ -786,6 +841,7 @@
       "forks": 836,
       "language": "Vue",
       "description": "京东风格的移动端 Vue 组件库，支持多端小程序(A Vue.js UI Toolkit for Mobile Web)",
+      "size": 266867,
       "sizeFormatted": "260.61 MB",
       "weightTier": "heavy"
     },
@@ -800,6 +856,7 @@
       "forks": 1568,
       "language": "Vue",
       "description": "🔥 🎉Vue3 全家桶 + Vant 搭建大型单页面商城项目，新蜂商城 Vue3.2 版本，技术栈为 Vue3.2 + Vue-Router4.x + Pinia + Vant4.x。",
+      "size": 2560,
       "sizeFormatted": "2.50 MB",
       "weightTier": "light"
     },
@@ -814,6 +871,7 @@
       "forks": 1856,
       "language": "Vue",
       "description": "東京都 新型コロナウイルス感染症対策サイト / Tokyo COVID-19 Task Force website",
+      "size": 6737424,
       "sizeFormatted": "6.43 GB",
       "weightTier": "titan"
     },
@@ -828,6 +886,7 @@
       "forks": 347,
       "language": "Vue",
       "description": "✨ Beautifully simple click-to-copy CSS effects",
+      "size": 1235,
       "sizeFormatted": "1.21 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 1132,
       "language": "Vue",
       "description": "A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.",
+      "size": 11514,
       "sizeFormatted": "11.24 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 618,
       "language": "Vue",
       "description": "A nimble Mastodon web client",
+      "size": 19349,
       "sizeFormatted": "18.90 MB",
       "weightTier": "light"
     },
@@ -870,6 +931,7 @@
       "forks": 1391,
       "language": "Vue",
       "description": "🔴 Beautiful colour gradients for design and code",
+      "size": 4145,
       "sizeFormatted": "4.05 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 1061,
       "language": "Vue",
       "description": "基于 Vue 3、Vite 7、Naive UI 与 TypeScript 的开源中后台解决方案。内置二次封装组件、动态菜单、路由与按钮级权限、国际化，开箱即用，助力快速搭建企业级中后台。",
+      "size": 1963,
       "sizeFormatted": "1.92 MB",
       "weightTier": "light"
     },
@@ -898,6 +961,7 @@
       "forks": 1734,
       "language": "Vue",
       "description": "🖖 A vue-cli 3.0 + typescript minimal admin template",
+      "size": 10836,
       "sizeFormatted": "10.58 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 1264,
       "language": "Vue",
       "description": "商城低代码平台，可视化搭建H5、小程序多端商城",
+      "size": 12448,
       "sizeFormatted": "12.16 MB",
       "weightTier": "light"
     },
@@ -926,6 +991,7 @@
       "forks": 1589,
       "language": "Vue",
       "description": "一个低代码（可视化拖拽）教学项目",
+      "size": 15356,
       "sizeFormatted": "15.00 MB",
       "weightTier": "light"
     },
@@ -940,6 +1006,7 @@
       "forks": 710,
       "language": "Vue",
       "description": "New Framework Components for Vue.js 2",
+      "size": 144690,
       "sizeFormatted": "141.30 MB",
       "weightTier": "heavy"
     },
@@ -954,6 +1021,7 @@
       "forks": 1440,
       "language": "Vue",
       "description": "A visual form designer/generator base on Vue.js, make form development simple and efficient.（基于Vue的可视化表单设计器，让表单开发简单而高效。）",
+      "size": 114028,
       "sizeFormatted": "111.36 MB",
       "weightTier": "heavy"
     },
@@ -968,6 +1036,7 @@
       "forks": 626,
       "language": "Vue",
       "description": "A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、NAS导航面板、Homepage、浏览器首页。",
+      "size": 8652,
       "sizeFormatted": "8.45 MB",
       "weightTier": "light"
     },
@@ -982,6 +1051,7 @@
       "forks": 566,
       "language": "Vue",
       "description": "🧮 Generate basic CSS Grid code to make dynamic layouts!",
+      "size": 1029,
       "sizeFormatted": "1.00 MB",
       "weightTier": "light"
     },
@@ -996,6 +1066,7 @@
       "forks": 616,
       "language": "Vue",
       "description": "A Vue3 component library based on Material Design 2 and 3, supporting mobile and desktop.",
+      "size": 47374,
       "sizeFormatted": "46.26 MB",
       "weightTier": "medium"
     },
@@ -1010,6 +1081,7 @@
       "forks": 168,
       "language": "Vue",
       "description": "A curated list of resources for devs and designers. Join me on devcord.com if you are up for a chit chat :)",
+      "size": 2275,
       "sizeFormatted": "2.22 MB",
       "weightTier": "light"
     },
@@ -1024,6 +1096,7 @@
       "forks": 494,
       "language": "Vue",
       "description": "Тимлид – это ❄️, потому что в каждой компании он уникален и неповторим.",
+      "size": 32924,
       "sizeFormatted": "32.15 MB",
       "weightTier": "medium"
     },
@@ -1038,6 +1111,7 @@
       "forks": 359,
       "language": "Vue",
       "description": "Build beautiful website using Vue & Nuxt.",
+      "size": 9541,
       "sizeFormatted": "9.32 MB",
       "weightTier": "light"
     },
@@ -1052,6 +1126,7 @@
       "forks": 762,
       "language": "Vue",
       "description": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
+      "size": 14331,
       "sizeFormatted": "14.00 MB",
       "weightTier": "light"
     },
@@ -1066,6 +1141,7 @@
       "forks": 1333,
       "language": "Vue",
       "description": "A comprehensive Python cheat sheet with code examples, built-in functions, module references, and hands-on labs by LabEx.",
+      "size": 52178,
       "sizeFormatted": "50.96 MB",
       "weightTier": "medium"
     },
@@ -1080,6 +1156,7 @@
       "forks": 1191,
       "language": "Vue",
       "description": "🚀一款简洁高效的VuePress知识管理&博客(blog)主题",
+      "size": 11148,
       "sizeFormatted": "10.89 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 1068,
       "language": "Vue",
       "description": "AI 助手全套开源解决方案，自带运营管理后台，开箱即用。集成了 ChatGPT, Azure, ChatGLM,讯飞星火，文心一言等多个平台的大语言模型。支持 MJ AI 绘画，Stable Diffusion AI  绘画，微博热搜等插件工具。采用 Go + Vue3 + element-plus 实现。",
+      "size": 105557,
       "sizeFormatted": "103.08 MB",
       "weightTier": "heavy"
     },
@@ -1108,6 +1186,7 @@
       "forks": 881,
       "language": "Vue",
       "description": "🏄  A rich interaction, lightweight, high performance UI library based on Weex.",
+      "size": 6179,
       "sizeFormatted": "6.03 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 184,
       "language": "Vue",
       "description": "An open source collection of animated, interactive & fully customizable Vue components for building stunning, memorable websites.",
+      "size": 232076,
       "sizeFormatted": "226.64 MB",
       "weightTier": "heavy"
     },
@@ -1136,6 +1216,7 @@
       "forks": 2723,
       "language": "Vue",
       "description": "eladmin jpa版本：前端源码，项目基于 Spring Boot 2.7.18 、 Spring Boot Jpa、 Spring Security、Redis、Vue的前后端分离后台管理系统",
+      "size": 4786,
       "sizeFormatted": "4.67 MB",
       "weightTier": "light"
     },
@@ -1150,6 +1231,7 @@
       "forks": 706,
       "language": "Vue",
       "description": "A simple  picture clipping plugin for vue",
+      "size": 1718,
       "sizeFormatted": "1.68 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 2974,
       "language": "Vue",
       "description": "个人主页，我的个人主页，个人主页源码，主页模板，homepage",
+      "size": 16511,
       "sizeFormatted": "16.12 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 493,
       "language": "Vue",
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538  同义替换等。Everything during preparing for my IELTS exam. ",
+      "size": 752943,
       "sizeFormatted": "735.30 MB",
       "weightTier": "heavy"
     },
@@ -1192,6 +1276,7 @@
       "forks": 924,
       "language": "Vue",
       "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
+      "size": 1150,
       "sizeFormatted": "1.12 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 889,
       "language": "Vue",
       "description": "精致的下拉刷新和上拉加载 js框架.支持vue,完美运行于移动端和主流PC浏览器 (JS framework for pull-refresh and pull-up-loading)",
+      "size": 12407,
       "sizeFormatted": "12.12 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 783,
       "language": "Vue",
       "description": "基于vue的高扩展在线网页制作平台，可自定义组件，可添加脚本，可数据统计。A mobile page builder/editor, similar with amolink. ",
+      "size": 2658,
       "sizeFormatted": "2.60 MB",
       "weightTier": "light"
     },
@@ -1234,6 +1321,7 @@
       "forks": 1318,
       "language": "Vue",
       "description": "👏vue后台管理框架👏",
+      "size": 108565,
       "sizeFormatted": "106.02 MB",
       "weightTier": "heavy"
     },
@@ -1248,6 +1336,7 @@
       "forks": 568,
       "language": "Vue",
       "description": "Easy to use, highly customizable Vue.js modal library.",
+      "size": 6237,
       "sizeFormatted": "6.09 MB",
       "weightTier": "light"
     },
@@ -1262,6 +1351,7 @@
       "forks": 629,
       "language": "Vue",
       "description": "ChatGPT Plus 共享方案。ChatGPT Plus / OpenAI API sharing solution.",
+      "size": 3809,
       "sizeFormatted": "3.72 MB",
       "weightTier": "light"
     },
@@ -1276,6 +1366,7 @@
       "forks": 346,
       "language": "Vue",
       "description": "PDF Guru Anki是你整个知识世界的“中枢转换器”，与 Anki 的强大记忆引擎无缝融合，能将来自任何地方、任何格式的知识精华，高效、系统、可持续地转化为牢固的长期记忆资产，打造专属自己的个性化Anki知识库，助你高效学习、轻松记忆。",
+      "size": 82620,
       "sizeFormatted": "80.68 MB",
       "weightTier": "medium"
     },
@@ -1290,6 +1381,7 @@
       "forks": 755,
       "language": "Vue",
       "description": "uView UI，是uni-app生态最优秀的UI框架，全面的组件和便捷的工具会让您信手拈来，如鱼得水",
+      "size": 3244,
       "sizeFormatted": "3.17 MB",
       "weightTier": "light"
     },
@@ -1304,6 +1396,7 @@
       "forks": 1488,
       "language": "Vue",
       "description": " 基于vue2.0 +vuex+ element-ui后台管理系统 ",
+      "size": 33158,
       "sizeFormatted": "32.38 MB",
       "weightTier": "medium"
     },
@@ -1318,6 +1411,7 @@
       "forks": 297,
       "language": "Vue",
       "description": "猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一份独特、优美、专业的求职简历。",
+      "size": 216119,
       "sizeFormatted": "211.05 MB",
       "weightTier": "heavy"
     },
@@ -1332,6 +1426,7 @@
       "forks": 550,
       "language": "Vue",
       "description": "一键将音视频转化为小红书/公众号/知识笔记/思维导图/视频字幕等各种风格的文档。",
+      "size": 19983,
       "sizeFormatted": "19.51 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 976,
       "language": "Vue",
       "description": "精通以太坊 （中文版）",
+      "size": 5334,
       "sizeFormatted": "5.21 MB",
       "weightTier": "light"
     },
@@ -1360,6 +1456,7 @@
       "forks": 513,
       "language": "Vue",
       "description": "CSGHub is a brand-new open-source platform for managing LLMs, developed by the OpenCSG team. It offers both open-source and on-premise/SaaS solutions, with features comparable to Hugging Face. Gain full control over the lifecycle of LLMs, datasets, and agents, with Python SDK compatibility with Hugging Face. Join us! ⭐️",
+      "size": 53273,
       "sizeFormatted": "52.02 MB",
       "weightTier": "medium"
     },
@@ -1374,6 +1471,7 @@
       "forks": 1654,
       "language": "Vue",
       "description": "Fully featured, open source CRM",
+      "size": 128533,
       "sizeFormatted": "125.52 MB",
       "weightTier": "heavy"
     },
@@ -1388,6 +1486,7 @@
       "forks": 1316,
       "language": "Vue",
       "description": "An exemplary real-world application built with Vue.js, Vuex, axios and different other technologies. This is a good example to discover Vue for beginners.",
+      "size": 2951,
       "sizeFormatted": "2.88 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 177,
       "language": "Vue",
       "description": "Universal Drag-and-Drop Component Supporting both Vue 3 and Vue 2",
+      "size": 12085,
       "sizeFormatted": "11.80 MB",
       "weightTier": "light"
     }

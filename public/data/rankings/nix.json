@@ -3,7 +3,7 @@
   "label": "Nix",
   "title": "Top 100 Nix Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ANix&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:23:14.126Z",
+  "lastUpdated": "2026-12-02T23:43:29.076Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 20932,
       "language": "Nix",
       "description": "Nix Packages collection & NixOS",
+      "size": 3654867,
       "sizeFormatted": "3.49 GB",
       "weightTier": "titan"
     },
@@ -30,6 +31,7 @@
       "forks": 2532,
       "language": "Nix",
       "description": "Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] ",
+      "size": 580870,
       "sizeFormatted": "567.26 MB",
       "weightTier": "heavy"
     },
@@ -44,6 +46,7 @@
       "forks": 1903,
       "language": "Nix",
       "description": "Some setup scripts for security research tools.",
+      "size": 965,
       "sizeFormatted": "965 KB",
       "weightTier": "feather"
     },
@@ -58,6 +61,7 @@
       "forks": 682,
       "language": "Nix",
       "description": "Manage your macOS using Nix",
+      "size": 8322,
       "sizeFormatted": "8.13 MB",
       "weightTier": "light"
     },
@@ -72,6 +76,7 @@
       "forks": 173,
       "language": "Nix",
       "description": "Simple and documented config templates to help you get started with NixOS + home-manager + flakes. All the boilerplate you need!",
+      "size": 129,
       "sizeFormatted": "129 KB",
       "weightTier": "feather"
     },
@@ -86,6 +91,7 @@
       "forks": 196,
       "language": "Nix",
       "description": "General purpose Nix starter template for macOS or NixOS w/ step-by-step instructions",
+      "size": 9490,
       "sizeFormatted": "9.27 MB",
       "weightTier": "light"
     },
@@ -100,6 +106,7 @@
       "forks": 347,
       "language": "Nix",
       "description": "Declarative disk partitioning and formatting using nix [maintainers=@Lassulus @Enzime @iFreilicht @Mic92 @phaer]",
+      "size": 1758,
       "sizeFormatted": "1.72 MB",
       "weightTier": "light"
     },
@@ -114,6 +121,7 @@
       "forks": 1013,
       "language": "Nix",
       "description": "A collection of NixOS modules covering hardware quirks.",
+      "size": 3198,
       "sizeFormatted": "3.12 MB",
       "weightTier": "light"
     },
@@ -128,6 +136,7 @@
       "forks": 246,
       "language": "Nix",
       "description": "Atomic secret provisioning for NixOS based on sops",
+      "size": 1663,
       "sizeFormatted": "1.62 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 166,
       "language": "Nix",
       "description": "NixOS on WSL [maintainer=@nzbr] ",
+      "size": 1358,
       "sizeFormatted": "1.33 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 242,
       "language": "Nix",
       "description": "My NixOS configurations.",
+      "size": 4079,
       "sizeFormatted": "3.98 MB",
       "weightTier": "light"
     },
@@ -170,6 +181,7 @@
       "forks": 249,
       "language": "Nix",
       "description": "NixOS MicroVMs",
+      "size": 12351,
       "sizeFormatted": "12.06 MB",
       "weightTier": "light"
     },
@@ -184,6 +196,7 @@
       "forks": 408,
       "language": "Nix",
       "description": "Configure Neovim with Nix! [maintainers=@GaetanLepage, @traxys, @mattsturgeon, @khaneliman]",
+      "size": 9561,
       "sizeFormatted": "9.34 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 160,
       "language": "Nix",
       "description": "age-encrypted secrets for NixOS and Home manager",
+      "size": 556,
       "sizeFormatted": "556 KB",
       "weightTier": "feather"
     },
@@ -212,6 +226,7 @@
       "forks": 377,
       "language": "Nix",
       "description": "Theming framework for NixOS, Home Manager, nix-darwin, and Nix-on-Droid [maintainers=@0xda157, @danth, @trueNAHO]",
+      "size": 4866,
       "sizeFormatted": "4.75 MB",
       "weightTier": "light"
     },
@@ -226,6 +241,7 @@
       "forks": 185,
       "language": "Nix",
       "description": "Dev environments for numerous languages based on Nix flakes [maintainer=@lucperkins]",
+      "size": 594,
       "sizeFormatted": "594 KB",
       "weightTier": "feather"
     },
@@ -240,6 +256,7 @@
       "forks": 154,
       "language": "Nix",
       "description": "Collection of image builders [maintainer=@Lassulus]",
+      "size": 338,
       "sizeFormatted": "338 KB",
       "weightTier": "feather"
     },
@@ -254,6 +271,7 @@
       "forks": 345,
       "language": "Nix",
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "size": 47578,
       "sizeFormatted": "46.46 MB",
       "weightTier": "medium"
     },
@@ -268,6 +286,7 @@
       "forks": 174,
       "language": "Nix",
       "description": "Nix-enabled environment for your Android device. [maintainers=@t184256] ",
+      "size": 580,
       "sizeFormatted": "580 KB",
       "weightTier": "feather"
     },
@@ -282,6 +301,7 @@
       "forks": 101,
       "language": "Nix",
       "description": "❄️ My nix config for both desktops(NixOS+macOS) and homelab servers(NixOS).",
+      "size": 49484,
       "sizeFormatted": "48.32 MB",
       "weightTier": "medium"
     },
@@ -296,6 +316,7 @@
       "forks": 143,
       "language": "Nix",
       "description": "Modules to help you handle persistent state on systems with ephemeral root storage [maintainer=@talyz]",
+      "size": 218,
       "sizeFormatted": "218 KB",
       "weightTier": "feather"
     },
@@ -310,6 +331,7 @@
       "forks": 75,
       "language": "Nix",
       "description": "Manage system config using nix on any distro",
+      "size": 4742,
       "sizeFormatted": "4.63 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 288,
       "language": "Nix",
       "description": "PostgreSQL with extensions and Supabase stuff",
+      "size": 12209,
       "sizeFormatted": "11.92 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 179,
       "language": "Nix",
       "description": "Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]",
+      "size": 1000,
       "sizeFormatted": "1000 KB",
       "weightTier": "feather"
     },
@@ -349,9 +373,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/62766066?v=4",
       "html_url": "https://github.com/NotAShelf/nvf",
       "stars": 1675,
-      "forks": 240,
+      "forks": 241,
       "language": "Nix",
       "description": "Modular, extensible and distro-agnostic Neovim configuration framework for Nix/NixOS",
+      "size": 99576,
       "sizeFormatted": "97.24 MB",
       "weightTier": "medium"
     },
@@ -366,6 +391,7 @@
       "forks": 87,
       "language": "Nix",
       "description": "Pure Nix flake utility functions [maintainer=@zimbatm]",
+      "size": 101,
       "sizeFormatted": "101 KB",
       "weightTier": "feather"
     },
@@ -380,6 +406,7 @@
       "forks": 61,
       "language": "Nix",
       "description": "An awesome list for niri related projects [Maintainer - @Vortriz]",
+      "size": 168,
       "sizeFormatted": "168 KB",
       "weightTier": "feather"
     },
@@ -394,6 +421,7 @@
       "forks": 88,
       "language": "Nix",
       "description": "Pure and reproducible nix overlay of binary distributed rust toolchains",
+      "size": 55655,
       "sizeFormatted": "54.35 MB",
       "weightTier": "medium"
     },
@@ -408,6 +436,7 @@
       "forks": 87,
       "language": "Nix",
       "description": "Per project developer environments",
+      "size": 1572,
       "sizeFormatted": "1.54 MB",
       "weightTier": "light"
     },
@@ -422,6 +451,7 @@
       "forks": 149,
       "language": "Nix",
       "description": "Simple GUI for ByteDance's Piano Transcription with Pedals",
+      "size": 268,
       "sizeFormatted": "268 KB",
       "weightTier": "feather"
     },
@@ -436,6 +466,7 @@
       "forks": 86,
       "language": "Nix",
       "description": "❄️ Simplify Nix Flakes with the module system",
+      "size": 403,
       "sizeFormatted": "403 KB",
       "weightTier": "feather"
     },
@@ -446,10 +477,11 @@
       "owner": "ipetkov",
       "avatar_url": "https://avatars.githubusercontent.com/u/1638690?v=4",
       "html_url": "https://github.com/ipetkov/crane",
-      "stars": 1515,
+      "stars": 1516,
       "forks": 142,
       "language": "Nix",
       "description": "A Nix library for building cargo projects. Never build twice thanks to incremental artifact caching.",
+      "size": 2611,
       "sizeFormatted": "2.55 MB",
       "weightTier": "light"
     },
@@ -464,6 +496,7 @@
       "forks": 68,
       "language": "Nix",
       "description": "Nix - Static, Permissionless, Installation-free, Pre-configured",
+      "size": 174,
       "sizeFormatted": "174 KB",
       "weightTier": "feather"
     },
@@ -478,6 +511,7 @@
       "forks": 75,
       "language": "Nix",
       "description": "The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka] ",
+      "size": 12233,
       "sizeFormatted": "11.95 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 57,
       "language": "Nix",
       "description": "The Uncompromising Nix Code Formatter",
+      "size": 1744,
       "sizeFormatted": "1.70 MB",
       "weightTier": "light"
     },
@@ -506,6 +541,7 @@
       "forks": 57,
       "language": "Nix",
       "description": "Personal monorepo. NixOS+home-manager configs, website, and other projects.",
+      "size": 18336,
       "sizeFormatted": "17.91 MB",
       "weightTier": "light"
     },
@@ -520,6 +556,7 @@
       "forks": 146,
       "language": "Nix",
       "description": "Simplified nix packaging for various programming language ecosystems [maintainer=@DavHau]",
+      "size": 28825,
       "sizeFormatted": "28.15 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 123,
       "language": "Nix",
       "description": "Manage KDE Plasma with Home Manager [maintainer=@HeitorAugustoLN] ",
+      "size": 763,
       "sizeFormatted": "763 KB",
       "weightTier": "feather"
     },
@@ -548,6 +586,7 @@
       "forks": 108,
       "language": "Nix",
       "description": "Nix and Haskell in production",
+      "size": 136,
       "sizeFormatted": "136 KB",
       "weightTier": "feather"
     },
@@ -562,6 +601,7 @@
       "forks": 58,
       "language": "Nix",
       "description": "SécurixOS is a NixOS-based secure operating system tailored for small to medium-sized teams. It provides a minimal, hardened environment with strong isolation, reproducibility, and policy-driven configurations to ensure operational security and compliance.",
+      "size": 1635,
       "sizeFormatted": "1.60 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 61,
       "language": "Nix",
       "description": "A pack of GRUB2 themes for each Linux distribution",
+      "size": 86553,
       "sizeFormatted": "84.52 MB",
       "weightTier": "medium"
     },
@@ -590,6 +631,7 @@
       "forks": 53,
       "language": "Nix",
       "description": "NixOS system config & Home-Manager user config",
+      "size": 3427,
       "sizeFormatted": "3.35 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 68,
       "language": "Nix",
       "description": "Rust toolchains and rust-analyzer nightly for Nix [maintainers=@figsoda, @eureka-cpu]",
+      "size": 99881,
       "sizeFormatted": "97.54 MB",
       "weightTier": "medium"
     },
@@ -618,6 +661,7 @@
       "forks": 31,
       "language": "Nix",
       "description": "NixOS Guide. Learn all about the immutable Nix Operating System and the declarative Nix Expression Language.",
+      "size": 189,
       "sizeFormatted": "189 KB",
       "weightTier": "feather"
     },
@@ -632,6 +676,7 @@
       "forks": 79,
       "language": "Nix",
       "description": ":space_invader: NixOS configuration :space_invader:",
+      "size": 176274,
       "sizeFormatted": "172.14 MB",
       "weightTier": "heavy"
     },
@@ -646,6 +691,7 @@
       "forks": 41,
       "language": "Nix",
       "description": "An unofficial NixOS fork with a FreeBSD kernel [maintainer=@artemist,@rhelmot]",
+      "size": 1482,
       "sizeFormatted": "1.45 MB",
       "weightTier": "light"
     },
@@ -660,6 +706,7 @@
       "forks": 92,
       "language": "Nix",
       "description": "Configuration for NixOS, sway, kitty, helix, zsh and more",
+      "size": 3737,
       "sizeFormatted": "3.65 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 91,
       "language": "Nix",
       "description": "Community-driven Nix Flake for the Zen browser",
+      "size": 1141,
       "sizeFormatted": "1.11 MB",
       "weightTier": "light"
     },
@@ -688,6 +736,7 @@
       "forks": 152,
       "language": "Nix",
       "description": "A wrapper tool for nix OpenGL application [maintainer=@guibou]",
+      "size": 122,
       "sizeFormatted": "122 KB",
       "weightTier": "feather"
     },
@@ -702,6 +751,7 @@
       "forks": 92,
       "language": "Nix",
       "description": "Discussions: https://matrix.to/#/#Jovian-Experiments:matrix.org",
+      "size": 8047,
       "sizeFormatted": "7.86 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 69,
       "language": "Nix",
       "description": "Nix noob trying to build his system",
+      "size": 20885,
       "sizeFormatted": "20.40 MB",
       "weightTier": "medium"
     },
@@ -730,6 +781,7 @@
       "forks": 48,
       "language": "Nix",
       "description": "🍁 Generate infrastructure and network diagrams directly from your NixOS configurations",
+      "size": 3871,
       "sizeFormatted": "3.78 MB",
       "weightTier": "light"
     },
@@ -744,6 +796,7 @@
       "forks": 61,
       "language": "Nix",
       "description": "NixOS profiles for servers [maintainer=@numtide]",
+      "size": 4748,
       "sizeFormatted": "4.64 MB",
       "weightTier": "light"
     },
@@ -758,6 +811,7 @@
       "forks": 44,
       "language": "Nix",
       "description": "An operating system generator, based on NixOS, that, given a config, outputs a small (47 MB), read-only squashfs for a runit-based operating system, with support for iPXE and signed boot.",
+      "size": 155,
       "sizeFormatted": "155 KB",
       "weightTier": "feather"
     },
@@ -772,6 +826,7 @@
       "forks": 101,
       "language": "Nix",
       "description": "Build Rust projects in Nix - no configuration, no code generation, no IFD, sandbox friendly.",
+      "size": 475,
       "sizeFormatted": "475 KB",
       "weightTier": "feather"
     },
@@ -786,6 +841,7 @@
       "forks": 28,
       "language": "Nix",
       "description": "A (more or less) one page introduction to Nix, the language.",
+      "size": 27,
       "sizeFormatted": "27 KB",
       "weightTier": "feather"
     },
@@ -800,6 +856,7 @@
       "forks": 103,
       "language": "Nix",
       "description": "A flake utility library to craft shell-, home-, and hosts- environments. ",
+      "size": 4899,
       "sizeFormatted": "4.78 MB",
       "weightTier": "light"
     },
@@ -814,6 +871,7 @@
       "forks": 34,
       "language": "Nix",
       "description": "Install flatpaks declaratively",
+      "size": 250,
       "sizeFormatted": "250 KB",
       "weightTier": "feather"
     },
@@ -828,6 +886,7 @@
       "forks": 151,
       "language": "Nix",
       "description": "Nix-native configuration for niri",
+      "size": 2087,
       "sizeFormatted": "2.04 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 62,
       "language": "Nix",
       "description": "Real-time audio in NixOS",
+      "size": 294,
       "sizeFormatted": "294 KB",
       "weightTier": "feather"
     },
@@ -856,6 +916,7 @@
       "forks": 85,
       "language": "Nix",
       "description": "Gaming on Nix",
+      "size": 1492,
       "sizeFormatted": "1.46 MB",
       "weightTier": "light"
     },
@@ -870,6 +931,7 @@
       "forks": 85,
       "language": "Nix",
       "description": "❄️ NixOs / Hyprland rice with Home-Manager ❄️",
+      "size": 144615,
       "sizeFormatted": "141.23 MB",
       "weightTier": "heavy"
     },
@@ -884,6 +946,7 @@
       "forks": 60,
       "language": "Nix",
       "description": "Run docker-compose with help from Nix/NixOS",
+      "size": 752,
       "sizeFormatted": "752 KB",
       "weightTier": "feather"
     },
@@ -898,6 +961,7 @@
       "forks": 49,
       "language": "Nix",
       "description": "Spawns lightweight nixos vms in a shell",
+      "size": 252,
       "sizeFormatted": "252 KB",
       "weightTier": "feather"
     },
@@ -912,6 +976,7 @@
       "forks": 454,
       "language": "Nix",
       "description": "Convert poetry projects to nix automagically [maintainer=] ",
+      "size": 6135,
       "sizeFormatted": "5.99 MB",
       "weightTier": "light"
     },
@@ -926,6 +991,7 @@
       "forks": 21,
       "language": "Nix",
       "description": "nix dotfiles for chilly people",
+      "size": 1568053,
       "sizeFormatted": "1.50 GB",
       "weightTier": "titan"
     },
@@ -940,6 +1006,7 @@
       "forks": 230,
       "language": "Nix",
       "description": "Seamless integration of https://pre-commit.com git hooks with Nix.",
+      "size": 1297,
       "sizeFormatted": "1.27 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 48,
       "language": "Nix",
       "description": "A study in structural evolution. An elegant NixOS environment designed to move with the rhythm of your creative core.",
+      "size": 9813,
       "sizeFormatted": "9.58 MB",
       "weightTier": "light"
     },
@@ -968,6 +1036,7 @@
       "forks": 58,
       "language": "Nix",
       "description": "Bundle Nix derivations to run anywhere! [maintainer=@matthewbauer, @Artturin] ",
+      "size": 1489,
       "sizeFormatted": "1.45 MB",
       "weightTier": "light"
     },
@@ -982,6 +1051,7 @@
       "forks": 96,
       "language": "Nix",
       "description": "A Nix flake for many AI projects",
+      "size": 31455,
       "sizeFormatted": "30.72 MB",
       "weightTier": "medium"
     },
@@ -996,6 +1066,7 @@
       "forks": 119,
       "language": "Nix",
       "description": "A Haskell re-implementation of the Nix expression language",
+      "size": 4888,
       "sizeFormatted": "4.77 MB",
       "weightTier": "light"
     },
@@ -1010,6 +1081,7 @@
       "forks": 64,
       "language": "Nix",
       "description": "An opinionated NixOS config based on DHH's Omarchy",
+      "size": 30399,
       "sizeFormatted": "29.69 MB",
       "weightTier": "medium"
     },
@@ -1024,6 +1096,7 @@
       "forks": 115,
       "language": "Nix",
       "description": "",
+      "size": 9615,
       "sizeFormatted": "9.39 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 9,
       "language": "Nix",
       "description": "Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.",
+      "size": 124,
       "sizeFormatted": "124 KB",
       "weightTier": "feather"
     },
@@ -1052,6 +1126,7 @@
       "forks": 102,
       "language": "Nix",
       "description": "Build Android (AOSP) using Nix [maintainer=@cyclic-pentane]",
+      "size": 31713,
       "sizeFormatted": "30.97 MB",
       "weightTier": "medium"
     },
@@ -1066,6 +1141,7 @@
       "forks": 30,
       "language": "Nix",
       "description": "CachyOS kernel for NixOS",
+      "size": 359,
       "sizeFormatted": "359 KB",
       "weightTier": "feather"
     },
@@ -1080,6 +1156,7 @@
       "forks": 84,
       "language": "Nix",
       "description": "Nix flake for \"too much bleeding-edge\" and unreleased packages (e.g., mesa_git, linux_cachyos, firefox_nightly, sway_git, gamescope_git). And experimental modules (e.g., HDR, duckdns).",
+      "size": 11898,
       "sizeFormatted": "11.62 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 45,
       "language": "Nix",
       "description": "Uv2nix - Ingest uv workspaces using Nix [maintainer=@adisbladis] ",
+      "size": 1529,
       "sizeFormatted": "1.49 MB",
       "weightTier": "light"
     },
@@ -1108,6 +1186,7 @@
       "forks": 60,
       "language": "Nix",
       "description": "Homebrew installation manager for nix-darwin",
+      "size": 172,
       "sizeFormatted": "172 KB",
       "weightTier": "feather"
     },
@@ -1122,6 +1201,7 @@
       "forks": 71,
       "language": "Nix",
       "description": "NixOS-like services for Nix flakes [maintainer=@shivaraj-bh,@srid]",
+      "size": 2759,
       "sizeFormatted": "2.69 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 91,
       "language": "Nix",
       "description": "A repository that gathered files starting with dot",
+      "size": 11310,
       "sizeFormatted": "11.04 MB",
       "weightTier": "light"
     },
@@ -1150,6 +1231,7 @@
       "forks": 121,
       "language": "Nix",
       "description": "❄️ Soothing pastel theme for Nix",
+      "size": 3432,
       "sizeFormatted": "3.35 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 104,
       "language": "Nix",
       "description": "Flake templates",
+      "size": 190,
       "sizeFormatted": "190 KB",
       "weightTier": "feather"
     },
@@ -1178,6 +1261,7 @@
       "forks": 151,
       "language": "Nix",
       "description": "Declarative and reproducible Jupyter environments - powered by Nix",
+      "size": 10737,
       "sizeFormatted": "10.49 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 63,
       "language": "Nix",
       "description": "My Personal Nix, NixOS and Nix-Darwin System Configuration Flake",
+      "size": 41094,
       "sizeFormatted": "40.13 MB",
       "weightTier": "medium"
     },
@@ -1206,6 +1291,7 @@
       "forks": 166,
       "language": "Nix",
       "description": "A curated package set and set of tools that let you build Haskell packages so they can run on a variety of platforms. reflex-platform is built on top of the nix package manager.",
+      "size": 4717,
       "sizeFormatted": "4.61 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 36,
       "language": "Nix",
       "description": "A bare-bones Twitter clone implemented in a single file",
+      "size": 23,
       "sizeFormatted": "23 KB",
       "weightTier": "feather"
     },
@@ -1234,6 +1321,7 @@
       "forks": 31,
       "language": "Nix",
       "description": "Streamlined, elegant $HOME management with Nix",
+      "size": 1507,
       "sizeFormatted": "1.47 MB",
       "weightTier": "light"
     },
@@ -1248,6 +1336,7 @@
       "forks": 226,
       "language": "Nix",
       "description": "Packages OpenClaw for nix.",
+      "size": 7435,
       "sizeFormatted": "7.26 MB",
       "weightTier": "light"
     },
@@ -1262,6 +1351,7 @@
       "forks": 22,
       "language": "Nix",
       "description": "Run macOS, Windows and more via a single Nix command, or simple nixosModules",
+      "size": 28127,
       "sizeFormatted": "27.47 MB",
       "weightTier": "medium"
     },
@@ -1276,6 +1366,7 @@
       "forks": 83,
       "language": "Nix",
       "description": "Nix flake for a fully declarative NixOS on Raspberry Pi",
+      "size": 612,
       "sizeFormatted": "612 KB",
       "weightTier": "feather"
     },
@@ -1290,6 +1381,7 @@
       "forks": 40,
       "language": "Nix",
       "description": "Runtime sandboxing for Nix",
+      "size": 307,
       "sizeFormatted": "307 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 23,
       "language": "Nix",
       "description": "the predecessor to nix-wrapper-modules#neovim",
+      "size": 1864,
       "sizeFormatted": "1.82 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 221,
       "language": "Nix",
       "description": "An opinionated distribution of U-Boot. — https://matrix.to/#/#Tow-Boot:matrix.org?via=matrix.org",
+      "size": 2433,
       "sizeFormatted": "2.38 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 56,
       "language": "Nix",
       "description": "Aspect-oriented, context-driven Nix configurations.",
+      "size": 4750,
       "sizeFormatted": "4.64 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 183,
       "language": "Nix",
       "description": "treefmt nix configuration",
+      "size": 671,
       "sizeFormatted": "671 KB",
       "weightTier": "feather"
     },
@@ -1360,6 +1456,7 @@
       "forks": 42,
       "language": "Nix",
       "description": "macOS as Code! A beginner-friendly nix-darwin + home-manager + flakes startup configuration. 一份易于理解的 nix-darwin 初始配置模板，专为新手制作.",
+      "size": 228,
       "sizeFormatted": "228 KB",
       "weightTier": "feather"
     },
@@ -1374,6 +1471,7 @@
       "forks": 40,
       "language": "Nix",
       "description": "A continually evolving multi-user, multi-host NixOS configuration.",
+      "size": 18023,
       "sizeFormatted": "17.60 MB",
       "weightTier": "light"
     },
@@ -1388,6 +1486,7 @@
       "forks": 47,
       "language": "Nix",
       "description": "Flake for using COSMIC on NixOS",
+      "size": 5201,
       "sizeFormatted": "5.08 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 47,
       "language": "Nix",
       "description": "A daily-drivable experimental os, featuring finit as pid 1, to explore the NixOS design space",
+      "size": 5217,
       "sizeFormatted": "5.09 MB",
       "weightTier": "light"
     }

@@ -3,7 +3,7 @@
   "label": "C",
   "title": "Top 100 C Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/C.md",
-  "lastUpdated": "2026-12-02T23:22:37.855Z",
+  "lastUpdated": "2026-12-02T23:42:57.093Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 257489,
       "forks": 66879,
       "language": "C",
-      "description": "Linux kernel source tree"
+      "description": "Linux kernel source tree",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 156309,
       "forks": 14325,
       "language": "C",
-      "description": "Display and control your Android device"
+      "description": "Display and control your Android device",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 141651,
       "forks": 8748,
       "language": "C",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows"
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 81347,
       "forks": 5097,
       "language": "C",
-      "description": "A new bootable USB solution."
+      "description": "A new bootable USB solution.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 80395,
       "forks": 11430,
       "language": "C",
-      "description": "OBS Studio - Free and open source software for live streaming and screen recording"
+      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 77893,
       "forks": 24983,
       "language": "C",
-      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 68676,
       "forks": 14824,
       "language": "C",
-      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git"
+      "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 64595,
       "forks": 28716,
       "language": "C",
-      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements."
+      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 54242,
       "forks": 6552,
       "language": "C",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own."
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 50734,
       "forks": 3055,
       "language": "C",
-      "description": "tmux source code"
+      "description": "tmux source code",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 49471,
       "forks": 4155,
       "language": "C",
-      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection."
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 43778,
       "forks": 7540,
       "language": "C",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features"
+      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 41889,
       "forks": 8550,
       "language": "C",
-      "description": "The PHP Interpreter"
+      "description": "The PHP Interpreter",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 40430,
       "forks": 3020,
       "language": "C",
-      "description": "Modern HTTP benchmarking tool"
+      "description": "Modern HTTP benchmarking tool",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 38563,
       "forks": 3214,
       "language": "C",
-      "description": "The Reliable USB Formatting Utility"
+      "description": "The Reliable USB Formatting Utility",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 38399,
       "forks": 3705,
       "language": "C",
-      "description": "🎥 Command line media player"
+      "description": "🎥 Command line media player",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 36528,
       "forks": 2255,
       "language": "C",
-      "description": "Command-line JSON processor"
+      "description": "Command-line JSON processor",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 35861,
       "forks": 3418,
       "language": "C",
-      "description": "A simple and easy-to-use library to enjoy videogames programming"
+      "description": "A simple and easy-to-use library to enjoy videogames programming",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 35135,
       "forks": 8130,
       "language": "C",
-      "description": "stb single-file public domain libraries for C/C++"
+      "description": "stb single-file public domain libraries for C/C++",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 34475,
       "forks": 1395,
       "language": "C",
-      "description": "This project aims to enhance the working environment on Windows"
+      "description": "This project aims to enhance the working environment on Windows",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 34168,
       "forks": 8691,
       "language": "C",
-      "description": "The official NGINX Open Source repository."
+      "description": "The official NGINX Open Source repository.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 33232,
       "forks": 8240,
       "language": "C",
-      "description": "Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support."
+      "description": "Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support.",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 32792,
       "forks": 2522,
       "language": "C",
-      "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal."
+      "description": "A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 31957,
       "forks": 3575,
       "language": "C",
-      "description": "我的电视 电视直播软件，安装即可使用"
+      "description": "我的电视 电视直播软件，安装即可使用",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 31624,
       "forks": 18978,
       "language": "C",
-      "description": "Lean's LEDE source"
+      "description": "Lean's LEDE source",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 31600,
       "forks": 11663,
       "language": "C",
-      "description": "General purpose TLS and crypto library"
+      "description": "General purpose TLS and crypto library",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 30840,
       "forks": 3544,
       "language": "C",
-      "description": "How to create an OS from scratch"
+      "description": "How to create an OS from scratch",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 29880,
       "forks": 835,
       "language": "C",
-      "description": "A tiling window manager for macOS based on binary space partitioning"
+      "description": "A tiling window manager for macOS based on binary space partitioning",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 29790,
       "forks": 797,
       "language": "C",
-      "description": "ehviewer，用爱发电，快乐前行"
+      "description": "ehviewer，用爱发电，快乐前行",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 29441,
       "forks": 13580,
       "language": "C",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git."
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 28905,
       "forks": 2268,
       "language": "C",
-      "description": "GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)"
+      "description": "GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 28416,
       "forks": 2727,
       "language": "C",
-      "description": "Zstandard - Fast real-time compression algorithm"
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 27953,
       "forks": 1516,
       "language": "C",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads."
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 27454,
       "forks": 3648,
       "language": "C",
-      "description": "World's fastest and most advanced password recovery utility"
+      "description": "World's fastest and most advanced password recovery utility",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 27361,
       "forks": 4011,
       "language": "C",
-      "description": "Cross-platform asynchronous I/O"
+      "description": "Cross-platform asynchronous I/O",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 27122,
       "forks": 1431,
       "language": "C",
-      "description": "A code-searching tool similar to ack, but faster."
+      "description": "A code-searching tool similar to ack, but faster.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 26521,
       "forks": 20931,
       "language": "C",
-      "description": "Convolutional Neural Networks"
+      "description": "Convolutional Neural Networks",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 26201,
       "forks": 3250,
       "language": "C",
-      "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes."
+      "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 25554,
       "forks": 3472,
       "language": "C",
-      "description": "UNIX-like reverse engineering framework and command-line toolset"
+      "description": "UNIX-like reverse engineering framework and command-line toolset",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 25520,
       "forks": 966,
       "language": "C",
-      "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool."
+      "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 25303,
       "forks": 4471,
       "language": "C",
-      "description": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling."
+      "description": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 25217,
       "forks": 5013,
       "language": "C",
-      "description": "High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios"
+      "description": "High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 25204,
       "forks": 1775,
       "language": "C",
-      "description": "HandBrake's development repository"
+      "description": "HandBrake's development repository",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 25054,
       "forks": 5227,
       "language": "C",
-      "description": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at"
+      "description": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 24505,
       "forks": 2398,
       "language": "C",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 23916,
       "forks": 1190,
       "language": "C",
-      "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension"
+      "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 23894,
       "forks": 1421,
       "language": "C",
-      "description": "Open-source vector similarity search for Postgres"
+      "description": "Open-source vector similarity search for Postgres",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 23028,
       "forks": 6093,
       "language": "C",
-      "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch"
+      "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 22921,
       "forks": 2007,
       "language": "C",
-      "description": "Flipper Zero Unleashed Firmware"
+      "description": "Flipper Zero Unleashed Firmware",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 22773,
       "forks": 4098,
       "language": "C",
-      "description": "BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more"
+      "description": "BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 22688,
       "forks": 4815,
       "language": "C",
-      "description": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes."
+      "description": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 22392,
       "forks": 3434,
       "language": "C",
-      "description": "How to Make a Computer Operating System in C++"
+      "description": "How to Make a Computer Operating System in C++",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 22251,
       "forks": 9083,
       "language": "C",
-      "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems"
+      "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 22158,
       "forks": 837,
       "language": "C",
-      "description": "n³ The unorthodox terminal file manager"
+      "description": "n³ The unorthodox terminal file manager",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 22011,
       "forks": 4193,
       "language": "C",
-      "description": "A little tool to play with Windows security"
+      "description": "A little tool to play with Windows security",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 21727,
       "forks": 2295,
       "language": "C",
-      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput"
+      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 21500,
       "forks": 6932,
       "language": "C",
-      "description": "本项目曾冲到全球第一，干货集锦见本页面最底部，另完整精致的纸质版《编程之法：面试和算法心得》已在京东/当当上销售"
+      "description": "本项目曾冲到全球第一，干货集锦见本页面最底部，另完整精致的纸质版《编程之法：面试和算法心得》已在京东/当当上销售",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 21468,
       "forks": 791,
       "language": "C",
-      "description": "build-once run-anywhere c library"
+      "description": "build-once run-anywhere c library",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 21174,
       "forks": 1214,
       "language": "C",
-      "description": "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser."
+      "description": "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 20844,
       "forks": 44410,
       "language": "C",
-      "description": "Open-source keyboard firmware for Atmel AVR and Arm USB families"
+      "description": "Open-source keyboard firmware for Atmel AVR and Arm USB families",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 20824,
       "forks": 1648,
       "language": "C",
-      "description": "Linux shell for iOS"
+      "description": "Linux shell for iOS",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 20674,
       "forks": 6487,
       "language": "C",
-      "description": "VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc"
+      "description": "VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 20494,
       "forks": 2694,
       "language": "C",
-      "description": "Inference Llama 2 in one file of pure C"
+      "description": "Inference Llama 2 in one file of pure C",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 20314,
       "forks": 2074,
       "language": "C",
-      "description": "Android application for running Windows applications with Wine and Box86/Box64"
+      "description": "Android application for running Windows applications with Wine and Box86/Box64",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 20141,
       "forks": 857,
       "language": "C",
-      "description": "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency."
+      "description": "BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 20046,
       "forks": 3249,
       "language": "C",
-      "description": "A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。"
+      "description": "A curated list of awesome things related to HarmonyOS. 华为鸿蒙操作系统。",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 19655,
       "forks": 8632,
       "language": "C",
-      "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs."
+      "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 18609,
       "forks": 2385,
       "language": "C",
-      "description": "A free Windows-compatible Operating System"
+      "description": "A free Windows-compatible Operating System",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 18508,
       "forks": 749,
       "language": "C",
-      "description": "High performance UI layout library in C."
+      "description": "High performance UI layout library in C.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 18129,
       "forks": 1233,
       "language": "C",
-      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code."
+      "description": "Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 18111,
       "forks": 2113,
       "language": "C",
-      "description": "SumatraPDF reader"
+      "description": "SumatraPDF reader",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 18009,
       "forks": 1132,
       "language": "C",
-      "description": "FFmpeg for browser, powered by WebAssembly"
+      "description": "FFmpeg for browser, powered by WebAssembly",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 17985,
       "forks": 1722,
       "language": "C",
-      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms."
+      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 17909,
       "forks": 3944,
       "language": "C",
-      "description": "Playground (and dump) of stuff I make or modify for the Flipper Zero"
+      "description": "Playground (and dump) of stuff I make or modify for the Flipper Zero",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 17729,
       "forks": 1328,
       "language": "C",
-      "description": "DPI bypass multi platform"
+      "description": "DPI bypass multi platform",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 17678,
       "forks": 2027,
       "language": "C",
-      "description": "NVIDIA Linux open GPU kernel module source"
+      "description": "NVIDIA Linux open GPU kernel module source",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 17577,
       "forks": 1339,
       "language": "C",
-      "description": "i3-compatible Wayland compositor"
+      "description": "i3-compatible Wayland compositor",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 17430,
       "forks": 571,
       "language": "C",
-      "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions."
+      "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 17230,
       "forks": 10625,
       "language": "C",
-      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures."
+      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 17112,
       "forks": 3197,
       "language": "C",
-      "description": "Simple DirectMedia Layer"
+      "description": "Simple DirectMedia Layer",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 17090,
       "forks": 377,
       "language": "C",
-      "description": "A very compact representation of a placeholder for an image."
+      "description": "A very compact representation of a placeholder for an image.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 17079,
       "forks": 4877,
       "language": "C",
-      "description": "The systemd System and Service Manager"
+      "description": "The systemd System and Service Manager",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 17074,
       "forks": 3571,
       "language": "C",
-      "description": "Flipper Zero firmware source code"
+      "description": "Flipper Zero firmware source code",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 16978,
       "forks": 2629,
       "language": "C",
-      "description": ":zap: KCP - A Fast and Reliable ARQ Protocol"
+      "description": ":zap: KCP - A Fast and Reliable ARQ Protocol",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 16634,
       "forks": 1840,
       "language": "C",
-      "description": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com"
+      "description": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 16579,
       "forks": 707,
       "language": "C",
-      "description": "Rofi: A window switcher, application launcher and dmenu replacement"
+      "description": "Rofi: A window switcher, application launcher and dmenu replacement",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 16525,
       "forks": 2826,
       "language": "C",
-      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning."
+      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 15860,
       "forks": 3219,
       "language": "C",
-      "description": "我的超迷你机械臂机器人项目。"
+      "description": "我的超迷你机械臂机器人项目。",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 15715,
       "forks": 2322,
       "language": "C",
-      "description": "OpenCore bootloader"
+      "description": "OpenCore bootloader",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 15595,
       "forks": 1664,
       "language": "C",
-      "description": "Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\\arm64 and loong64."
+      "description": "Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\\arm64 and loong64.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 15508,
       "forks": 1681,
       "language": "C",
-      "description": "Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views"
+      "description": "Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 15487,
       "forks": 5991,
       "language": "C",
-      "description": "A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input"
+      "description": "A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 15145,
       "forks": 2775,
       "language": "C",
-      "description": "Affordable WiFi hacking platform for testing and learning"
+      "description": "Affordable WiFi hacking platform for testing and learning",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 14901,
       "forks": 3444,
       "language": "C",
-      "description": "OpenVPN  is  an open source VPN daemon"
+      "description": "OpenVPN  is  an open source VPN daemon",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 14760,
       "forks": 2402,
       "language": "C",
-      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3."
+      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 14608,
       "forks": 2288,
       "language": "C",
-      "description": "coturn TURN server project"
+      "description": "coturn TURN server project",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 14316,
       "forks": 3350,
       "language": "C",
-      "description": "memcached development tree"
+      "description": "memcached development tree",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 14221,
       "forks": 4274,
       "language": "C",
-      "description": "A lightweight online game framework"
+      "description": "A lightweight online game framework",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 14191,
       "forks": 1654,
       "language": "C",
-      "description": "High Performance Web Platform Based on Nginx and LuaJIT"
+      "description": "High Performance Web Platform Based on Nginx and LuaJIT",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 14167,
       "forks": 3009,
       "language": "C",
-      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository."
+      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
+      "size": 0
     }
   ]
 }

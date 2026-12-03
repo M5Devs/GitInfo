@@ -3,7 +3,7 @@
   "label": "Ruby",
   "title": "Top 100 Ruby Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Ruby.md",
-  "lastUpdated": "2026-12-02T23:22:38.604Z",
+  "lastUpdated": "2026-12-02T23:42:57.246Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 59161,
       "forks": 22955,
       "language": "Ruby",
-      "description": "Ruby on Rails"
+      "description": "Ruby on Rails",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 54180,
       "forks": 5660,
       "language": "Ruby",
-      "description": "The personal finance app for everyone"
+      "description": "The personal finance app for everyone",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 51807,
       "forks": 10303,
       "language": "Ruby",
-      "description": ":globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby"
+      "description": ":globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 50683,
       "forks": 4371,
       "language": "Ruby",
-      "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!"
+      "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 50639,
       "forks": 7550,
       "language": "Ruby",
-      "description": "Your self-hosted, globally interconnected microblogging community"
+      "description": "Your self-hosted, globally interconnected microblogging community",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 50501,
       "forks": 11459,
       "language": "Ruby",
-      "description": "🍺 The Package Manager for Everywhere"
+      "description": "🍺 The Package Manager for Everywhere",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 48147,
       "forks": 9059,
       "language": "Ruby",
-      "description": "A platform for community discussion. Free, open, simple."
+      "description": "A platform for community discussion. Free, open, simple.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 42553,
       "forks": 6067,
       "language": "Ruby",
-      "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps"
+      "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 40890,
       "forks": 9973,
       "language": "Ruby",
-      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬"
+      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 39729,
       "forks": 15072,
       "language": "Ruby",
-      "description": "Metasploit Framework"
+      "description": "Metasploit Framework",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 39683,
       "forks": 2658,
       "language": "Ruby",
-      "description": "API Documentation Browser"
+      "description": "API Documentation Browser",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 39072,
       "forks": 2079,
       "language": "Ruby",
-      "description": "A curated list of engineering blogs"
+      "description": "A curated list of engineering blogs",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 33819,
       "forks": 3596,
       "language": "Ruby",
-      "description": "A curated list of awesome awesomeness"
+      "description": "A curated list of awesome awesomeness",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 27244,
       "forks": 4422,
       "language": "Ruby",
-      "description": "Vagrant is a tool for building and distributing development environments."
+      "description": "Vagrant is a tool for building and distributing development environments.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 26408,
       "forks": 3162,
       "language": "Ruby",
-      "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!"
+      "description": "A collaborative list of awesome Swift libraries and resources. Feel free to contribute!",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 24574,
       "forks": 5921,
       "language": "Ruby",
-      "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com"
+      "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 24346,
       "forks": 5461,
       "language": "Ruby",
-      "description": "Flexible authentication solution for Rails with Warden."
+      "description": "Flexible authentication solution for Rails with Warden.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 23887,
       "forks": 5716,
       "language": "Ruby",
-      "description": "The Ruby Programming Language"
+      "description": "The Ruby Programming Language",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 22839,
       "forks": 4246,
       "language": "Ruby",
-      "description": "For empowering community 🌱"
+      "description": "For empowering community 🌱",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 22335,
       "forks": 12168,
       "language": "Ruby",
-      "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere"
+      "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 19679,
       "forks": 1561,
       "language": "Ruby",
-      "description": "Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp"
+      "description": "Setup instructions for Le Wagon's students on their first day of AI Software Development Bootcamp",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 19210,
       "forks": 1991,
       "language": "Ruby",
-      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️"
+      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 18738,
       "forks": 1608,
       "language": "Ruby",
-      "description": "The personal finance app for everyone (by everyone)"
+      "description": "The personal finance app for everyone (by everyone)",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 17913,
       "forks": 3870,
       "language": "Ruby",
-      "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub"
+      "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 16993,
       "forks": 1328,
       "language": "Ruby",
-      "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail"
+      "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 15865,
       "forks": 5326,
       "language": "Ruby",
-      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees."
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 15707,
       "forks": 13997,
       "language": "Ruby",
-      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere"
+      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 14897,
       "forks": 844,
       "language": "Ruby",
-      "description": ":city_sunrise: A collection of links for free stock photography, video and Illustration websites"
+      "description": ":city_sunrise: A collection of links for free stock photography, video and Illustration websites",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 14832,
       "forks": 2684,
       "language": "Ruby",
-      "description": "The Cocoa Dependency Manager."
+      "description": "The Cocoa Dependency Manager.",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 14779,
       "forks": 775,
       "language": "Ruby",
-      "description": "Deploy web apps anywhere."
+      "description": "Deploy web apps anywhere.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 14632,
       "forks": 566,
       "language": "Ruby",
-      "description": "An uroboros program with 100+ programming languages"
+      "description": "An uroboros program with 100+ programming languages",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 14356,
       "forks": 1557,
       "language": "Ruby",
-      "description": "A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content."
+      "description": "A simple, Git-powered wiki with a local frontend and support for many kinds of markup and content.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 13819,
       "forks": 5553,
       "language": "Ruby",
-      "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!"
+      "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 13742,
       "forks": 628,
       "language": "Ruby",
-      "description": "Manage complex tmux sessions easily"
+      "description": "Manage complex tmux sessions easily",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 13652,
       "forks": 2861,
       "language": "Ruby",
-      "description": "A privacy-aware, distributed, open source social network."
+      "description": "A privacy-aware, distributed, open source social network.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 13631,
       "forks": 1423,
       "language": "Ruby",
-      "description": "Fluentd: Unified Logging Layer (project under CNCF)"
+      "description": "Fluentd: Unified Logging Layer (project under CNCF)",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 13572,
       "forks": 2474,
       "language": "Ruby",
-      "description": "Simple, efficient background processing for Ruby"
+      "description": "Simple, efficient background processing for Ruby",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 13011,
       "forks": 1737,
       "language": "Ruby",
-      "description": "A deployment automation tool built on Ruby, Rake, and SSH."
+      "description": "A deployment automation tool built on Ruby, Rake, and SSH.",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 12927,
       "forks": 3165,
       "language": "Ruby",
-      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide."
+      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 12457,
       "forks": 2078,
       "language": "Ruby",
-      "description": "Classy web-development dressed in a DSL (official / canonical repo)"
+      "description": "Classy web-development dressed in a DSL (official / canonical repo)",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 12441,
       "forks": 600,
       "language": "Ruby",
-      "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services."
+      "description": "Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 11942,
       "forks": 3197,
       "language": "Ruby",
-      "description": "A library for generating fake data such as names, addresses, and phone numbers."
+      "description": "A library for generating fake data such as names, addresses, and phone numbers.",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 11925,
       "forks": 1555,
       "language": "Ruby",
-      "description": "Liquid markup language. Safe, customer facing template language for flexible web apps."
+      "description": "Liquid markup language. Safe, customer facing template language for flexible web apps.",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 11833,
       "forks": 898,
       "language": "Ruby",
-      "description": "收集整理远程工作相关的资料"
+      "description": "收集整理远程工作相关的资料",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 11523,
       "forks": 1065,
       "language": "Ruby",
-      "description": "Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity."
+      "description": "Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 11306,
       "forks": 1520,
       "language": "Ruby",
-      "description": "MIT视频公开课《计算机程序的构造和解释》中文化项目及课程学习资料搜集。"
+      "description": "MIT视频公开课《计算机程序的构造和解释》中文化项目及课程学习资料搜集。",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 11063,
       "forks": 429,
       "language": "Ruby",
-      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)"
+      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 10249,
       "forks": 2141,
       "language": "Ruby",
-      "description": "See what sticks"
+      "description": "See what sticks",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 10176,
       "forks": 1478,
       "language": "Ruby",
-      "description": "Acceptance test framework for web applications"
+      "description": "Acceptance test framework for web applications",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 10009,
       "forks": 1232,
       "language": "Ruby",
-      "description": "An opinionated framework for creating REST-like APIs in Ruby."
+      "description": "An opinionated framework for creating REST-like APIs in Ruby.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 9876,
       "forks": 1353,
       "language": "Ruby",
-      "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com"
+      "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 9712,
       "forks": 3312,
       "language": "Ruby",
-      "description": "The administration framework for Ruby on Rails applications."
+      "description": "The administration framework for Ruby on Rails applications.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 9565,
       "forks": 1344,
       "language": "Ruby",
-      "description": "A guide for programming in style."
+      "description": "A guide for programming in style.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 9464,
       "forks": 1658,
       "language": "Ruby",
-      "description": "Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing them later."
+      "description": "Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing them later.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 9355,
       "forks": 1866,
       "language": "Ruby",
-      "description": "A guide to contributing to open source"
+      "description": "A guide to contributing to open source",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 9227,
       "forks": 2540,
       "language": "Ruby",
-      "description": "Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet huh?"
+      "description": "Octopress is an obsessively designed framework for Jekyll blogging. It’s easy to configure and easy to deploy. Sweet huh?",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 9014,
       "forks": 2400,
       "language": "Ruby",
-      "description": "Easy file attachment management for ActiveRecord"
+      "description": "Easy file attachment management for ActiveRecord",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 8989,
       "forks": 4869,
       "language": "Ruby",
-      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!"
+      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 8982,
       "forks": 854,
       "language": "Ruby",
-      "description": "A Lightweight Sass Tool Set"
+      "description": "A Lightweight Sass Tool Set",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 8961,
       "forks": 484,
       "language": "Ruby",
-      "description": "A performance dashboard for Postgres"
+      "description": "A performance dashboard for Postgres",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 8845,
       "forks": 714,
       "language": "Ruby",
-      "description": "Cron jobs in Ruby"
+      "description": "Cron jobs in Ruby",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 8762,
       "forks": 1639,
       "language": "Ruby",
-      "description": "Classier solution for file uploads for Rails, Sinatra and other Ruby web frameworks"
+      "description": "Classier solution for file uploads for Rails, Sinatra and other Ruby web frameworks",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 8663,
       "forks": 1080,
       "language": "Ruby",
-      "description": "⚡ A Scope & Engine based, clean, powerful, customizable and sophisticated paginator for Ruby webapps"
+      "description": "⚡ A Scope & Engine based, clean, powerful, customizable and sophisticated paginator for Ruby webapps",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 8516,
       "forks": 645,
       "language": "Ruby",
-      "description": "Minimal authorization through OO design and pure Ruby classes"
+      "description": "Minimal authorization through OO design and pure Ruby classes",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 8325,
       "forks": 1210,
       "language": "Ruby",
-      "description": "Kanban as it should be. Not as it has been."
+      "description": "Kanban as it should be. Not as it has been.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 8276,
       "forks": 2518,
       "language": "Ruby",
-      "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale"
+      "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 8224,
       "forks": 1290,
       "language": "Ruby",
-      "description": "Forms made easy for Rails! It's tied to a simple DSL, with no opinion on markup."
+      "description": "Forms made easy for Rails! It's tied to a simple DSL, with no opinion on markup.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 8161,
       "forks": 2546,
       "language": "Ruby",
-      "description": "A library for setting up Ruby objects as test data."
+      "description": "A library for setting up Ruby objects as test data.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 8103,
       "forks": 974,
       "language": "Ruby",
-      "description": "OmniAuth is a flexible authentication system utilizing Rack middleware."
+      "description": "OmniAuth is a flexible authentication system utilizing Rack middleware.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 7988,
       "forks": 2201,
       "language": "Ruby",
-      "description": "Server automation framework and application"
+      "description": "Server automation framework and application",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 7954,
       "forks": 2217,
       "language": "Ruby",
-      "description": "RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data"
+      "description": "RailsAdmin is a Rails engine that provides an easy-to-use interface for managing your data",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 7934,
       "forks": 1532,
       "language": "Ruby",
-      "description": "A Ruby/Rack web server built for parallelism"
+      "description": "A Ruby/Rack web server built for parallelism",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 7801,
       "forks": 508,
       "language": "Ruby",
-      "description": ":microscope: A Ruby library for carefully refactoring critical paths."
+      "description": ":microscope: A Ruby library for carefully refactoring critical paths.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 7541,
       "forks": 838,
       "language": "Ruby",
-      "description": "Automatically generate change log from your tags, issues, labels and pull requests on GitHub."
+      "description": "Automatically generate change log from your tags, issues, labels and pull requests on GitHub.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 7385,
       "forks": 413,
       "language": "Ruby",
-      "description": "Soulful docs for Swift & Objective-C"
+      "description": "Soulful docs for Swift & Objective-C",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 7349,
       "forks": 458,
       "language": "Ruby",
-      "description": "help to kill N+1 queries and unused eager loading"
+      "description": "help to kill N+1 queries and unused eager loading",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 7294,
       "forks": 786,
       "language": "Ruby",
-      "description": "A static analysis security vulnerability scanner for Ruby on Rails applications"
+      "description": "A static analysis security vulnerability scanner for Ruby on Rails applications",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 7112,
       "forks": 751,
       "language": "Ruby",
-      "description": "Hand-crafted frontend development"
+      "description": "Hand-crafted frontend development",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 7043,
       "forks": 1027,
       "language": "Ruby",
-      "description": "Next generation web scanner"
+      "description": "Next generation web scanner",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 7029,
       "forks": 907,
       "language": "Ruby",
-      "description": "Track changes to your rails models"
+      "description": "Track changes to your rails models",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 7023,
       "forks": 634,
       "language": "Ruby",
-      "description": "One command. Your entire AI skill stack. Installed."
+      "description": "One command. Your entire AI skill stack. Installed.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 6965,
       "forks": 1346,
       "language": "Ruby",
-      "description": "YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen"
+      "description": "YADR - The best vim,git,zsh plugins and the cleanest vimrc you've ever seen",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 6934,
       "forks": 3068,
       "language": "Ruby",
-      "description": "The open LMS by Instructure, Inc."
+      "description": "The open LMS by Instructure, Inc.",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 6859,
       "forks": 1194,
       "language": "Ruby",
-      "description": "Nodejs学习笔记以及经验总结，公众号\"程序猿小卡\""
+      "description": "Nodejs学习笔记以及经验总结，公众号\"程序猿小卡\"",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 6855,
       "forks": 430,
       "language": "Ruby",
-      "description": "Better error page for Rack apps"
+      "description": "Better error page for Rack apps",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 6839,
       "forks": 610,
       "language": "Ruby",
-      "description": "A runtime developer console and IRB alternative with powerful introspection capabilities."
+      "description": "A runtime developer console and IRB alternative with powerful introspection capabilities.",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 6785,
       "forks": 603,
       "language": "Ruby",
-      "description": "Catches mail and serves it through a dream."
+      "description": "Catches mail and serves it through a dream.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 6769,
       "forks": 515,
       "language": "Ruby",
-      "description": "A Ruby gem to load environment variables from `.env`."
+      "description": "A Ruby gem to load environment variables from `.env`.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 6718,
       "forks": 759,
       "language": "Ruby",
-      "description": "Intelligent search made easy"
+      "description": "Intelligent search made easy",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 6602,
       "forks": 231,
       "language": "Ruby",
-      "description": "Rainbows and unicorns!"
+      "description": "Rainbows and unicorns!",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 6571,
       "forks": 261,
       "language": "Ruby",
-      "description": "A truly monstrous async web chat using no JS whatsoever on the frontend"
+      "description": "A truly monstrous async web chat using no JS whatsoever on the frontend",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 6526,
       "forks": 560,
       "language": "Ruby",
-      "description": "Create beautiful JavaScript charts with one line of Ruby"
+      "description": "Create beautiful JavaScript charts with one line of Ruby",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 6449,
       "forks": 1198,
       "language": "Ruby",
-      "description": "Complete Ruby geocoding solution."
+      "description": "Complete Ruby geocoding solution.",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 6431,
       "forks": 554,
       "language": "Ruby",
-      "description": "A flexible framework for maintainable Ruby apps"
+      "description": "A flexible framework for maintainable Ruby apps",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 6424,
       "forks": 496,
       "language": "Ruby",
-      "description": "Guard is a command line tool to easily handle events on file system modifications."
+      "description": "Guard is a command line tool to easily handle events on file system modifications.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 6218,
       "forks": 590,
       "language": "Ruby",
-      "description": "FriendlyId is the “Swiss Army bulldozer” of slugging and permalink plugins for ActiveRecord. It allows you to create pretty URL’s and work with human-friendly strings as if they were numeric ids for ActiveRecord models."
+      "description": "FriendlyId is the “Swiss Army bulldozer” of slugging and permalink plugins for ActiveRecord. It allows you to create pretty URL’s and work with human-friendly strings as if they were numeric ids for ActiveRecord models.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 6197,
       "forks": 770,
       "language": "Ruby",
-      "description": "Authorization Gem for Ruby on Rails."
+      "description": "Authorization Gem for Ruby on Rails.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 6166,
       "forks": 626,
       "language": "Ruby",
-      "description": "Manage Procfile-based applications"
+      "description": "Manage Procfile-based applications",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 6163,
       "forks": 1120,
       "language": "Ruby",
-      "description": "Zammad is a web based open source helpdesk/customer support system."
+      "description": "Zammad is a web based open source helpdesk/customer support system.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 6154,
       "forks": 953,
       "language": "Ruby",
-      "description": "Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes."
+      "description": "Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes.",
+      "size": 0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "label": "HTML",
   "title": "Top 100 HTML Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/HTML.md",
-  "lastUpdated": "2026-12-02T23:22:38.224Z",
+  "lastUpdated": "2026-12-02T23:42:57.173Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 211741,
       "forks": 26177,
       "language": "HTML",
-      "description": "🎓 Path to a free self-taught education in Computer Science!"
+      "description": "🎓 Path to a free self-taught education in Computer Science!",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 144612,
       "forks": 15652,
       "language": "HTML",
-      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 78227,
       "forks": 6930,
       "language": "HTML",
-      "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。"
+      "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 77275,
       "forks": 5393,
       "language": "HTML",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 76943,
       "forks": 8038,
       "language": "HTML",
-      "description": "计算机自学指南"
+      "description": "计算机自学指南",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 69600,
       "forks": 6900,
       "language": "HTML",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 46797,
       "forks": 8358,
       "language": "HTML",
-      "description": "Awesome Docker Compose samples"
+      "description": "Awesome Docker Compose samples",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 41460,
       "forks": 9571,
       "language": "HTML",
-      "description": "浙江大学课程攻略共享计划"
+      "description": "浙江大学课程攻略共享计划",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 41339,
       "forks": 5526,
       "language": "HTML",
-      "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀"
+      "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 38173,
       "forks": 11158,
       "language": "HTML",
-      "description": "吴恩达老师的机器学习课程个人笔记"
+      "description": "吴恩达老师的机器学习课程个人笔记",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 38146,
       "forks": 7850,
       "language": "HTML",
-      "description": "清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University"
+      "description": "清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 36353,
       "forks": 2427,
       "language": "HTML",
-      "description": "A Programmer’s Guide to Longevity | Helping everyone live a longer, healthier, happier life. Available in 8 languages."
+      "description": "A Programmer’s Guide to Longevity | Helping everyone live a longer, healthier, happier life. Available in 8 languages.",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 35539,
       "forks": 1016,
       "language": "HTML",
-      "description": "The OpenTF Manifesto expresses concern over HashiCorp's switch of the Terraform license from open-source to the Business Source License (BSL) and calls for the tool's return to a truly open-source license."
+      "description": "The OpenTF Manifesto expresses concern over HashiCorp's switch of the Terraform license from open-source to the Business Source License (BSL) and calls for the tool's return to a truly open-source license.",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 32194,
       "forks": 4874,
       "language": "HTML",
-      "description": "Material Design Components in HTML/CSS/JS"
+      "description": "Material Design Components in HTML/CSS/JS",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 32052,
       "forks": 1537,
       "language": "HTML",
-      "description": "A rugged, minimal framework for composing JavaScript behavior in your markup."
+      "description": "A rugged, minimal framework for composing JavaScript behavior in your markup.",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 31426,
       "forks": 3315,
       "language": "HTML",
-      "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent"
+      "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 30731,
       "forks": 2109,
       "language": "HTML",
-      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime."
+      "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 30465,
       "forks": 6098,
       "language": "HTML",
-      "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!"
+      "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 29316,
       "forks": 42376,
       "language": "HTML",
-      "description": "30 Day Vanilla JS Challenge"
+      "description": "30 Day Vanilla JS Challenge",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 27796,
       "forks": 1585,
       "language": "HTML",
-      "description": "🧠 Laws, Theories, Principles and Patterns for developers and technologists."
+      "description": "🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 27448,
       "forks": 6258,
       "language": "HTML",
-      "description": "A UI library by WeChat official design team, includes the most useful widgets/modules in mobile web applications."
+      "description": "A UI library by WeChat official design team, includes the most useful widgets/modules in mobile web applications.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 26922,
       "forks": 2293,
       "language": "HTML",
-      "description": "A curated list of awesome warez and piracy links"
+      "description": "A curated list of awesome warez and piracy links",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 26497,
       "forks": 4835,
       "language": "HTML",
-      "description": "Library for fast text representation and classification."
+      "description": "Library for fast text representation and classification.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 25677,
       "forks": 2317,
       "language": "HTML",
-      "description": "🐧 A list of awesome Linux softwares"
+      "description": "🐧 A list of awesome Linux softwares",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 25547,
       "forks": 3990,
       "language": "HTML",
-      "description": "Modern JavaScript Tutorial"
+      "description": "Modern JavaScript Tutorial",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 25368,
       "forks": 6155,
       "language": "HTML",
-      "description": "Mastering Bitcoin 3rd Edition - Programming the Open Blockchain"
+      "description": "Mastering Bitcoin 3rd Edition - Programming the Open Blockchain",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 25311,
       "forks": 2859,
       "language": "HTML",
-      "description": "本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）"
+      "description": "本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 24264,
       "forks": 3120,
       "language": "HTML",
-      "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app."
+      "description": "1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 22729,
       "forks": 2938,
       "language": "HTML",
-      "description": "你管这破玩意叫操作系统源码 — 像小说一样品读 Linux 0.11 核心代码"
+      "description": "你管这破玩意叫操作系统源码 — 像小说一样品读 Linux 0.11 核心代码",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 22079,
       "forks": 4380,
       "language": "HTML",
-      "description": "程序员技能图谱"
+      "description": "程序员技能图谱",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 21996,
       "forks": 1953,
       "language": "HTML",
-      "description": "Our original Web Component library."
+      "description": "Our original Web Component library.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 21907,
       "forks": 3984,
       "language": "HTML",
-      "description": "Deprecated - Chosen is a library for making long, unwieldy select boxes more friendly."
+      "description": "Deprecated - Chosen is a library for making long, unwieldy select boxes more friendly.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 21583,
       "forks": 6814,
       "language": "HTML",
-      "description": "Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery."
+      "description": "Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 21542,
       "forks": 690,
       "language": "HTML",
-      "description": "Create graphics with a hand-drawn, sketchy, appearance"
+      "description": "Create graphics with a hand-drawn, sketchy, appearance",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 21288,
       "forks": 6137,
       "language": "HTML",
-      "description": "deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）"
+      "description": "deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 20876,
       "forks": 1243,
       "language": "HTML",
-      "description": "Dism++ Multi-language Support & BUG Report"
+      "description": "Dism++ Multi-language Support & BUG Report",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 20831,
       "forks": 2970,
       "language": "HTML",
-      "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts"
+      "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 20779,
       "forks": 4719,
       "language": "HTML",
-      "description": "互联网公司技术架构，微信/淘宝/微博/腾讯/阿里/美团点评/百度/OpenAI/Google/Facebook/Amazon/eBay的架构，欢迎PR补充"
+      "description": "互联网公司技术架构，微信/淘宝/微博/腾讯/阿里/美团点评/百度/OpenAI/Google/Facebook/Amazon/eBay的架构，欢迎PR补充",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 20579,
       "forks": 1492,
       "language": "HTML",
-      "description": "CSS is powerful, you can do a lot of things without JS."
+      "description": "CSS is powerful, you can do a lot of things without JS.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 20306,
       "forks": 2045,
       "language": "HTML",
-      "description": "全国各省市停贷通知汇总"
+      "description": "全国各省市停贷通知汇总",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 18539,
       "forks": 2282,
       "language": "HTML",
-      "description": "A lightweight and modular front-end framework for developing fast and powerful web interfaces"
+      "description": "A lightweight and modular front-end framework for developing fast and powerful web interfaces",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 18480,
       "forks": 3104,
       "language": "HTML",
-      "description": "Polyfill to remove click delays on browsers with touch UIs"
+      "description": "Polyfill to remove click delays on browsers with touch UIs",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 18381,
       "forks": 3370,
       "language": "HTML",
-      "description": "Stand-alone parallax scrolling library for mobile (Android + iOS) and desktop. No jQuery. Just plain JavaScript (and some love)."
+      "description": "Stand-alone parallax scrolling library for mobile (Android + iOS) and desktop. No jQuery. Just plain JavaScript (and some love).",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 18249,
       "forks": 2896,
       "language": "HTML",
-      "description": "Web Starter Kit - a workflow for multi-device websites"
+      "description": "Web Starter Kit - a workflow for multi-device websites",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 17854,
       "forks": 1205,
       "language": "HTML",
-      "description": "Writing an OS in Rust"
+      "description": "Writing an OS in Rust",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 17829,
       "forks": 1887,
       "language": "HTML",
-      "description": "Emoji for everyone. https://twemoji.twitter.com/"
+      "description": "Emoji for everyone. https://twemoji.twitter.com/",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 17424,
       "forks": 6476,
       "language": "HTML",
-      "description": "An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be responsible for any misuse of this toolkit !"
+      "description": "An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be responsible for any misuse of this toolkit !",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 17317,
       "forks": 2548,
       "language": "HTML",
-      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis."
+      "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 16676,
       "forks": 2059,
       "language": "HTML",
-      "description": ":love_hotel: Cascading grid layout plugin"
+      "description": ":love_hotel: Cascading grid layout plugin",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 16663,
       "forks": 3894,
       "language": "HTML",
-      "description": "Curso de HTML5 e CSS3"
+      "description": "Curso de HTML5 e CSS3",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 16539,
       "forks": 1537,
       "language": "HTML",
-      "description": "A neural network that transforms a design mock-up into a static website."
+      "description": "A neural network that transforms a design mock-up into a static website.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 16420,
       "forks": 8313,
       "language": "HTML",
-      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app"
+      "description": "Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 16402,
       "forks": 13003,
       "language": "HTML",
-      "description": "A beautiful, simple, clean, and responsive Jekyll theme for academics"
+      "description": "A beautiful, simple, clean, and responsive Jekyll theme for academics",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 16345,
       "forks": 1135,
       "language": "HTML",
-      "description": "Modern C++ Programming Course (C++03/11/14/17/20/23/26)"
+      "description": "Modern C++ Programming Course (C++03/11/14/17/20/23/26)",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 15827,
       "forks": 15593,
       "language": "HTML",
-      "description": "📚 Community guides for open source creators"
+      "description": "📚 Community guides for open source creators",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 15811,
       "forks": 1414,
       "language": "HTML",
-      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding."
+      "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 15767,
       "forks": 2189,
       "language": "HTML",
-      "description": "Efficient Augmented Reality for the Web - 60fps on mobile!"
+      "description": "Efficient Augmented Reality for the Web - 60fps on mobile!",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 15712,
       "forks": 1424,
       "language": "HTML",
-      "description": "Status, process, and documents for ECMA-262"
+      "description": "Status, process, and documents for ECMA-262",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 15710,
       "forks": 1369,
       "language": "HTML",
-      "description": "Extension repository for Mihon and variants"
+      "description": "Extension repository for Mihon and variants",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 15679,
       "forks": 1033,
       "language": "HTML",
-      "description": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources."
+      "description": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 15475,
       "forks": 2435,
       "language": "HTML",
-      "description": "📚 Biblioteca de livros essenciais da área da programação."
+      "description": "📚 Biblioteca de livros essenciais da área da programação.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 15467,
       "forks": 1080,
       "language": "HTML",
-      "description": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind."
+      "description": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 15436,
       "forks": 1491,
       "language": "HTML",
-      "description": "主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题"
+      "description": "主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 15226,
       "forks": 1128,
       "language": "HTML",
-      "description": "《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线"
+      "description": "《高性价比人生指南》全书 528 条的在线单页阅读版：手机可读、可搜索、零依赖、支持离线",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 15126,
       "forks": 2232,
       "language": "HTML",
-      "description": "This repo is the official home of .NET on GitHub. It's a great starting point to find many .NET OSS projects from Microsoft and the community, including many that are part of the .NET Foundation."
+      "description": "This repo is the official home of .NET on GitHub. It's a great starting point to find many .NET OSS projects from Microsoft and the community, including many that are part of the .NET Foundation.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 15052,
       "forks": 3817,
       "language": "HTML",
-      "description": "Zepto.js is a minimalist JavaScript library for modern browsers, with a jQuery-compatible API"
+      "description": "Zepto.js is a minimalist JavaScript library for modern browsers, with a jQuery-compatible API",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 14985,
       "forks": 381,
       "language": "HTML",
-      "description": "得意黑 Smiley Sans：一款在人文观感和几何特征中寻找平衡的中文黑体"
+      "description": "得意黑 Smiley Sans：一款在人文观感和几何特征中寻找平衡的中文黑体",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 14712,
       "forks": 3740,
       "language": "HTML",
-      "description": "一些非常有趣的python爬虫例子,对新手比较友好,主要爬取淘宝、天猫、微信、微信读书、豆瓣、QQ等网站。(Some interesting examples of python crawlers that are friendly to beginners. )"
+      "description": "一些非常有趣的python爬虫例子,对新手比较友好,主要爬取淘宝、天猫、微信、微信读书、豆瓣、QQ等网站。(Some interesting examples of python crawlers that are friendly to beginners. )",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 14597,
       "forks": 1158,
       "language": "HTML",
-      "description": "GraphQL is a query language and execution engine tied to any backend service."
+      "description": "GraphQL is a query language and execution engine tied to any backend service.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 14258,
       "forks": 161872,
       "language": "HTML",
-      "description": "This repo is for demonstration purposes only."
+      "description": "This repo is for demonstration purposes only.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 14149,
       "forks": 2925,
       "language": "HTML",
-      "description": "AI education materials for Chinese students, teachers and IT professionals."
+      "description": "AI education materials for Chinese students, teachers and IT professionals.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 14068,
       "forks": 3423,
       "language": "HTML",
-      "description": "A fast, clean, responsive Hugo theme."
+      "description": "A fast, clean, responsive Hugo theme.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 13717,
       "forks": 4245,
       "language": "HTML",
-      "description": "A free simple responsive HTML email template"
+      "description": "A free simple responsive HTML email template",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 13607,
       "forks": 27026,
       "language": "HTML",
-      "description": ":triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio."
+      "description": ":triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 13200,
       "forks": 1236,
       "language": "HTML",
-      "description": "A collection of resources on modern C++"
+      "description": "A collection of resources on modern C++",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 13119,
       "forks": 1250,
       "language": "HTML",
-      "description": "Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardware crypto."
+      "description": "Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardware crypto.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 13047,
       "forks": 1167,
       "language": "HTML",
-      "description": "Free cross-platform password manager compatible with KeePass"
+      "description": "Free cross-platform password manager compatible with KeePass",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 13003,
       "forks": 2978,
       "language": "HTML",
-      "description": "Drench yourself in Deep Learning, Reinforcement Learning, Machine Learning, Computer Vision, and NLP by learning from these exciting lectures!!"
+      "description": "Drench yourself in Deep Learning, Reinforcement Learning, Machine Learning, Computer Vision, and NLP by learning from these exciting lectures!!",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 12821,
       "forks": 356,
       "language": "HTML",
-      "description": "FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similarity Evader. Bypass Turnitin, iThenticate, GPTZero, CopyLeaks, Quillbot & ZeroGPT for LaTeX, DOCX, & Multi-Language Source Code."
+      "description": "FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similarity Evader. Bypass Turnitin, iThenticate, GPTZero, CopyLeaks, Quillbot & ZeroGPT for LaTeX, DOCX, & Multi-Language Source Code.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 12685,
       "forks": 593,
       "language": "HTML",
-      "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint."
+      "description": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 12565,
       "forks": 1950,
       "language": "HTML",
-      "description": ":flags: A curated collection of all country flags in SVG — plus the CSS for easier integration"
+      "description": ":flags: A curated collection of all country flags in SVG — plus the CSS for easier integration",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 12386,
       "forks": 1010,
       "language": "HTML",
-      "description": "A collection of resources and papers on Diffusion Models"
+      "description": "A collection of resources and papers on Diffusion Models",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 12274,
       "forks": 3108,
       "language": "HTML",
-      "description": "Free Bootstrap Admin & Dashboard Template Built for AI-Assisted Development"
+      "description": "Free Bootstrap Admin & Dashboard Template Built for AI-Assisted Development",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 11567,
       "forks": 200,
       "language": "HTML",
-      "description": "Resume template website for the LearnCS8 Lab 3"
+      "description": "Resume template website for the LearnCS8 Lab 3",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 11280,
       "forks": 1663,
       "language": "HTML",
-      "description": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI."
+      "description": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 11275,
       "forks": 537,
       "language": "HTML",
-      "description": "A collection of composable React components for building interactive data visualizations"
+      "description": "A collection of composable React components for building interactive data visualizations",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 11200,
       "forks": 1320,
       "language": "HTML",
-      "description": "Repository for the book \"Crafting Interpreters\""
+      "description": "Repository for the book \"Crafting Interpreters\"",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 11074,
       "forks": 1363,
       "language": "HTML",
-      "description": ":revolving_hearts: Filter & sort magical layouts"
+      "description": ":revolving_hearts: Filter & sort magical layouts",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 11030,
       "forks": 1384,
       "language": "HTML",
-      "description": "Responsive dashboard templates 📊✨"
+      "description": "Responsive dashboard templates 📊✨",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 11024,
       "forks": 820,
       "language": "HTML",
-      "description": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft."
+      "description": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 10932,
       "forks": 1560,
       "language": "HTML",
-      "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。"
+      "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 10874,
       "forks": 1451,
       "language": "HTML",
-      "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge."
+      "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 10818,
       "forks": 1205,
       "language": "HTML",
-      "description": "现代 JavaScript 教程（The Modern JavaScript Tutorial），以最新的 ECMAScript 规范为基准，通过简单但足够详细的内容，为你讲解从基础到高阶的 JavaScript 相关知识。"
+      "description": "现代 JavaScript 教程（The Modern JavaScript Tutorial），以最新的 ECMAScript 规范为基准，通过简单但足够详细的内容，为你讲解从基础到高阶的 JavaScript 相关知识。",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 10769,
       "forks": 1015,
       "language": "HTML",
-      "description": "Main Web Site (Online Books)"
+      "description": "Main Web Site (Online Books)",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 10751,
       "forks": 1649,
       "language": "HTML",
-      "description": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-book`"
+      "description": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-book`",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 10597,
       "forks": 1830,
       "language": "HTML",
-      "description": "Convert PDF to HTML without losing text or format."
+      "description": "Convert PDF to HTML without losing text or format.",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 10585,
       "forks": 830,
       "language": "HTML",
-      "description": "A set of Ansible playbooks to build and maintain your own private cloud: email, calendar, contacts, file sync, IRC bouncer, VPN, and more."
+      "description": "A set of Ansible playbooks to build and maintain your own private cloud: email, calendar, contacts, file sync, IRC bouncer, VPN, and more.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 10573,
       "forks": 400,
       "language": "HTML",
-      "description": "Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications"
+      "description": "Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 10463,
       "forks": 1532,
       "language": "HTML",
-      "description": "How to pass the Node.js interview of ElemeFE."
+      "description": "How to pass the Node.js interview of ElemeFE.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 10414,
       "forks": 835,
       "language": "HTML",
-      "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows."
+      "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
+      "size": 0
     }
   ]
 }

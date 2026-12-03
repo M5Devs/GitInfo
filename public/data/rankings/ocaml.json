@@ -3,7 +3,7 @@
   "label": "OCaml",
   "title": "Top 100 OCaml Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AOCaml&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:24:05.605Z",
+  "lastUpdated": "2026-12-02T23:44:19.688Z",
   "repos": [
     {
       "rank": 1,
@@ -16,6 +16,7 @@
       "forks": 2108,
       "language": "OCaml",
       "description": "A static analyzer for Java, C, C++, and Objective-C",
+      "size": 253131,
       "sizeFormatted": "247.20 MB",
       "weightTier": "heavy"
     },
@@ -30,6 +31,7 @@
       "forks": 438,
       "language": "OCaml",
       "description": "Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems",
+      "size": 25697,
       "sizeFormatted": "25.09 MB",
       "weightTier": "medium"
     },
@@ -44,6 +46,7 @@
       "forks": 487,
       "language": "OCaml",
       "description": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
+      "size": 1939111,
       "sizeFormatted": "1.85 GB",
       "weightTier": "titan"
     },
@@ -58,6 +61,7 @@
       "forks": 448,
       "language": "OCaml",
       "description": "Performant type-checking for python.",
+      "size": 595554,
       "sizeFormatted": "581.60 MB",
       "weightTier": "heavy"
     },
@@ -72,6 +76,7 @@
       "forks": 1393,
       "language": "OCaml",
       "description": "The core OCaml system: compilers, runtime system, base libraries",
+      "size": 425005,
       "sizeFormatted": "415.04 MB",
       "weightTier": "heavy"
     },
@@ -86,6 +91,7 @@
       "forks": 245,
       "language": "OCaml",
       "description": "magic-trace collects and displays high-resolution traces of what a process is doing",
+      "size": 37042,
       "sizeFormatted": "36.17 MB",
       "weightTier": "medium"
     },
@@ -100,6 +106,7 @@
       "forks": 366,
       "language": "OCaml",
       "description": "FUSE filesystem over Google Drive",
+      "size": 2537,
       "sizeFormatted": "2.48 MB",
       "weightTier": "light"
     },
@@ -114,6 +121,7 @@
       "forks": 780,
       "language": "OCaml",
       "description": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+      "size": 219840,
       "sizeFormatted": "214.69 MB",
       "weightTier": "heavy"
     },
@@ -128,6 +136,7 @@
       "forks": 278,
       "language": "OCaml",
       "description": "Unison file synchronizer",
+      "size": 19820,
       "sizeFormatted": "19.36 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 166,
       "language": "OCaml",
       "description": "A language that compiles to Bash and Windows Batch",
+      "size": 531,
       "sizeFormatted": "531 KB",
       "weightTier": "feather"
     },
@@ -156,6 +166,7 @@
       "forks": 301,
       "language": "OCaml",
       "description": "🔎 Static code analysis engine to find security issues in code.",
+      "size": 100798,
       "sizeFormatted": "98.44 MB",
       "weightTier": "medium"
     },
@@ -170,6 +181,7 @@
       "forks": 281,
       "language": "OCaml",
       "description": "MirageOS is a library operating system that constructs unikernels",
+      "size": 31413,
       "sizeFormatted": "30.68 MB",
       "weightTier": "medium"
     },
@@ -184,6 +196,7 @@
       "forks": 76,
       "language": "OCaml",
       "description": "A code rewrite tool for structural search and replace that supports ~every language.",
+      "size": 2026,
       "sizeFormatted": "1.98 MB",
       "weightTier": "light"
     },
@@ -198,6 +211,7 @@
       "forks": 151,
       "language": "OCaml",
       "description": "Public quant internship repository, maintained by NUFT but available for everyone. ",
+      "size": 384,
       "sizeFormatted": "384 KB",
       "weightTier": "feather"
     },
@@ -212,6 +226,7 @@
       "forks": 129,
       "language": "OCaml",
       "description": "Programming language for literate programming law specification",
+      "size": 70530,
       "sizeFormatted": "68.88 MB",
       "weightTier": "medium"
     },
@@ -226,6 +241,7 @@
       "forks": 203,
       "language": "OCaml",
       "description": "Tools for code analysis, visualizations, or style-preserving source transformation.",
+      "size": 35304,
       "sizeFormatted": "34.48 MB",
       "weightTier": "medium"
     },
@@ -240,6 +256,7 @@
       "forks": 286,
       "language": "OCaml",
       "description": "Binary Analysis Platform",
+      "size": 7949,
       "sizeFormatted": "7.76 MB",
       "weightTier": "light"
     },
@@ -254,6 +271,7 @@
       "forks": 39,
       "language": "OCaml",
       "description": "Pack JS code fast & easy",
+      "size": 7761,
       "sizeFormatted": "7.58 MB",
       "weightTier": "light"
     },
@@ -268,6 +286,7 @@
       "forks": 586,
       "language": "OCaml",
       "description": "Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralization and security.",
+      "size": 1439173,
       "sizeFormatted": "1.37 GB",
       "weightTier": "titan"
     },
@@ -282,6 +301,7 @@
       "forks": 170,
       "language": "OCaml",
       "description": "Irmin is a distributed database that follows the same design principles as Git",
+      "size": 61888,
       "sizeFormatted": "60.44 MB",
       "weightTier": "medium"
     },
@@ -296,6 +316,7 @@
       "forks": 514,
       "language": "OCaml",
       "description": "A composable build system for OCaml.",
+      "size": 315504,
       "sizeFormatted": "308.11 MB",
       "weightTier": "heavy"
     },
@@ -310,6 +331,7 @@
       "forks": 163,
       "language": "OCaml",
       "description": "Tidy, feature-complete Web framework",
+      "size": 4047,
       "sizeFormatted": "3.95 MB",
       "weightTier": "light"
     },
@@ -324,6 +346,7 @@
       "forks": 166,
       "language": "OCaml",
       "description": "Binary code static analyser, with IDA integration. Performs value and taint analysis, type reconstruction, use-after-free and double-free detection",
+      "size": 9692,
       "sizeFormatted": "9.46 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 166,
       "language": "OCaml",
       "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
+      "size": 48873,
       "sizeFormatted": "47.73 MB",
       "weightTier": "medium"
     },
@@ -352,6 +376,7 @@
       "forks": 261,
       "language": "OCaml",
       "description": "Context sensitive completion for OCaml in Vim and Emacs",
+      "size": 54369,
       "sizeFormatted": "53.09 MB",
       "weightTier": "medium"
     },
@@ -366,6 +391,7 @@
       "forks": 63,
       "language": "OCaml",
       "description": "Systems language with linear types and capability-based security.",
+      "size": 4829,
       "sizeFormatted": "4.72 MB",
       "weightTier": "light"
     },
@@ -380,6 +406,7 @@
       "forks": 75,
       "language": "OCaml",
       "description": "Implementations of various type systems in OCaml.",
+      "size": 451,
       "sizeFormatted": "451 KB",
       "weightTier": "feather"
     },
@@ -394,6 +421,7 @@
       "forks": 104,
       "language": "OCaml",
       "description": "Programming Languages Zoo",
+      "size": 361,
       "sizeFormatted": "361 KB",
       "weightTier": "feather"
     },
@@ -408,6 +436,7 @@
       "forks": 78,
       "language": "OCaml",
       "description": "A library for incremental computations",
+      "size": 886,
       "sizeFormatted": "886 KB",
       "weightTier": "feather"
     },
@@ -422,6 +451,7 @@
       "forks": 58,
       "language": "OCaml",
       "description": "A library for building dynamic webapps, using Js_of_ocaml",
+      "size": 5709,
       "sizeFormatted": "5.58 MB",
       "weightTier": "light"
     },
@@ -436,6 +466,7 @@
       "forks": 142,
       "language": "OCaml",
       "description": "Jane Street Capital's standard library overlay",
+      "size": 8546,
       "sizeFormatted": "8.35 MB",
       "weightTier": "light"
     },
@@ -450,6 +481,7 @@
       "forks": 415,
       "language": "OCaml",
       "description": "opam is a source-based package manager. It supports multiple simultaneous compiler installations, flexible package constraints, and a Git-friendly development workflow.",
+      "size": 43566,
       "sizeFormatted": "42.54 MB",
       "weightTier": "medium"
     },
@@ -464,6 +496,7 @@
       "forks": 132,
       "language": "OCaml",
       "description": "Owl - OCaml Scientific Computing @ https://ocaml.xyz",
+      "size": 28479,
       "sizeFormatted": "27.81 MB",
       "weightTier": "medium"
     },
@@ -478,6 +511,7 @@
       "forks": 84,
       "language": "OCaml",
       "description": "Open source Terraform and OpenTofu pull request automation",
+      "size": 78113,
       "sizeFormatted": "76.28 MB",
       "weightTier": "medium"
     },
@@ -492,6 +526,7 @@
       "forks": 174,
       "language": "OCaml",
       "description": "A verification toolchain for Rust programs",
+      "size": 22068,
       "sizeFormatted": "21.55 MB",
       "weightTier": "medium"
     },
@@ -506,6 +541,7 @@
       "forks": 178,
       "language": "OCaml",
       "description": "V2 of Real World OCaml",
+      "size": 236430,
       "sizeFormatted": "230.89 MB",
       "weightTier": "heavy"
     },
@@ -520,6 +556,7 @@
       "forks": 127,
       "language": "OCaml",
       "description": "The Opa Language for Web Application Development",
+      "size": 41621,
       "sizeFormatted": "40.65 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 87,
       "language": "OCaml",
       "description": "A statically-typed, functional typesetting system",
+      "size": 8167,
       "sizeFormatted": "7.98 MB",
       "weightTier": "light"
     },
@@ -548,6 +586,7 @@
       "forks": 213,
       "language": "OCaml",
       "description": "A toolkit for embedding VPN capabilities in your application",
+      "size": 19175,
       "sizeFormatted": "18.73 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 70,
       "language": "OCaml",
       "description": "Hardcaml is an OCaml library for designing hardware.",
+      "size": 2311,
       "sizeFormatted": "2.26 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 205,
       "language": "OCaml",
       "description": "Compiler from OCaml to Javascript.",
+      "size": 4097296,
       "sizeFormatted": "3.91 GB",
       "weightTier": "titan"
     },
@@ -590,6 +631,7 @@
       "forks": 187,
       "language": "OCaml",
       "description": "Standard library for OCaml",
+      "size": 7192,
       "sizeFormatted": "7.02 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 155,
       "language": "OCaml",
       "description": "Connect processes into powerful data pipelines with a simple git-like filesystem interface",
+      "size": 3910,
       "sizeFormatted": "3.82 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 25,
       "language": "OCaml",
       "description": ":candy: a functional language for building type-safe, scalable, and maintainable applications",
+      "size": 15034,
       "sizeFormatted": "14.68 MB",
       "weightTier": "light"
     },
@@ -632,6 +676,7 @@
       "forks": 64,
       "language": "OCaml",
       "description": "A mixture of tooling combined to produce JavaScript from OCaml & Reason",
+      "size": 863262,
       "sizeFormatted": "843.03 MB",
       "weightTier": "heavy"
     },
@@ -646,6 +691,7 @@
       "forks": 207,
       "language": "OCaml",
       "description": "OCaml - Oxidized!",
+      "size": 777525,
       "sizeFormatted": "759.30 MB",
       "weightTier": "heavy"
     },
@@ -660,6 +706,7 @@
       "forks": 157,
       "language": "OCaml",
       "description": "The CS 3110 Textbook, \"OCaml Programming: Correct + Efficient + Beautiful\"",
+      "size": 140667,
       "sizeFormatted": "137.37 MB",
       "weightTier": "heavy"
     },
@@ -674,6 +721,7 @@
       "forks": 122,
       "language": "OCaml",
       "description": "Universal toplevel for OCaml",
+      "size": 2190,
       "sizeFormatted": "2.14 MB",
       "weightTier": "light"
     },
@@ -688,6 +736,7 @@
       "forks": 47,
       "language": "OCaml",
       "description": "A functional programming language based on algebraic effect handlers",
+      "size": 15205,
       "sizeFormatted": "14.85 MB",
       "weightTier": "light"
     },
@@ -702,6 +751,7 @@
       "forks": 168,
       "language": "OCaml",
       "description": "OCaml Language Server Protocol implementation",
+      "size": 9399,
       "sizeFormatted": "9.18 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 28,
       "language": "OCaml",
       "description": "An engine for displaying slips, the next-gen version of slides",
+      "size": 563751,
       "sizeFormatted": "550.54 MB",
       "weightTier": "heavy"
     },
@@ -730,6 +781,7 @@
       "forks": 120,
       "language": "OCaml",
       "description": "Source code of the Coccinelle project (mirror of the main Coccinelle repository located at Inria)",
+      "size": 51317,
       "sizeFormatted": "50.11 MB",
       "weightTier": "medium"
     },
@@ -744,6 +796,7 @@
       "forks": 185,
       "language": "OCaml",
       "description": "OCaml promises and concurrent I/O",
+      "size": 32055,
       "sizeFormatted": "31.30 MB",
       "weightTier": "medium"
     },
@@ -758,6 +811,7 @@
       "forks": 189,
       "language": "OCaml",
       "description": "An OCaml library for HTTP clients and servers using Lwt or Async",
+      "size": 8042,
       "sizeFormatted": "7.85 MB",
       "weightTier": "light"
     },
@@ -772,6 +826,7 @@
       "forks": 77,
       "language": "OCaml",
       "description": "Sinatra like web toolkit for OCaml",
+      "size": 1197,
       "sizeFormatted": "1.17 MB",
       "weightTier": "light"
     },
@@ -786,6 +841,7 @@
       "forks": 71,
       "language": "OCaml",
       "description": "Multicore OCaml",
+      "size": 179413,
       "sizeFormatted": "175.21 MB",
       "weightTier": "heavy"
     },
@@ -800,6 +856,7 @@
       "forks": 44,
       "language": "OCaml",
       "description": "Auto generation of idiomatic bindings between Reason and JavaScript: either vanilla or typed with TypeScript/FlowType.",
+      "size": 44693,
       "sizeFormatted": "43.65 MB",
       "weightTier": "medium"
     },
@@ -814,6 +871,7 @@
       "forks": 92,
       "language": "OCaml",
       "description": "Effects-based direct-style IO for multicore OCaml",
+      "size": 5935,
       "sizeFormatted": "5.80 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 180,
       "language": "OCaml",
       "description": "Exercises and projects for Jane Street's OCaml Workshop",
+      "size": 3062,
       "sizeFormatted": "2.99 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 39,
       "language": "OCaml",
       "description": "Concurrent Programming with Effect Handlers",
+      "size": 170,
       "sizeFormatted": "170 KB",
       "weightTier": "feather"
     },
@@ -856,6 +916,7 @@
       "forks": 229,
       "language": "OCaml",
       "description": "Auto-formatter for OCaml code",
+      "size": 20797,
       "sizeFormatted": "20.31 MB",
       "weightTier": "medium"
     },
@@ -870,6 +931,7 @@
       "forks": 55,
       "language": "OCaml",
       "description": "",
+      "size": 3506,
       "sizeFormatted": "3.42 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 74,
       "language": "OCaml",
       "description": "Parser combinators built for speed and memory efficiency",
+      "size": 632,
       "sizeFormatted": "632 KB",
       "weightTier": "feather"
     },
@@ -898,6 +961,7 @@
       "forks": 44,
       "language": "OCaml",
       "description": "An actor-model multi-core scheduler for OCaml 5 🐫",
+      "size": 605,
       "sizeFormatted": "605 KB",
       "weightTier": "feather"
     },
@@ -912,6 +976,7 @@
       "forks": 84,
       "language": "OCaml",
       "description": "A language server for reason, in reason",
+      "size": 410032,
       "sizeFormatted": "400.42 MB",
       "weightTier": "heavy"
     },
@@ -926,6 +991,7 @@
       "forks": 11,
       "language": "OCaml",
       "description": "Faster, simpler and more portable implementation of jq-inspired language in OCaml",
+      "size": 68386,
       "sizeFormatted": "66.78 MB",
       "weightTier": "medium"
     },
@@ -940,6 +1006,7 @@
       "forks": 43,
       "language": "OCaml",
       "description": "A Game Boy emulator written in OCaml that runs in your browser 🐫 🎮",
+      "size": 151552,
       "sizeFormatted": "148.00 MB",
       "weightTier": "heavy"
     },
@@ -954,6 +1021,7 @@
       "forks": 24,
       "language": "OCaml",
       "description": "🏞 an OCaml compiler for an untyped lisp",
+      "size": 2147,
       "sizeFormatted": "2.10 MB",
       "weightTier": "light"
     },
@@ -968,6 +1036,7 @@
       "forks": 40,
       "language": "OCaml",
       "description": "",
+      "size": 217,
       "sizeFormatted": "217 KB",
       "weightTier": "feather"
     },
@@ -982,6 +1051,7 @@
       "forks": 60,
       "language": "OCaml",
       "description": "GraphQL servers in OCaml",
+      "size": 683,
       "sizeFormatted": "683 KB",
       "weightTier": "feather"
     },
@@ -996,6 +1066,7 @@
       "forks": 53,
       "language": "OCaml",
       "description": "Bolt is a language with in-built data-race freedom!",
+      "size": 1302,
       "sizeFormatted": "1.27 MB",
       "weightTier": "light"
     },
@@ -1010,6 +1081,7 @@
       "forks": 132,
       "language": "OCaml",
       "description": "Simple high-level language for writing Internet Computer canisters",
+      "size": 52820,
       "sizeFormatted": "51.58 MB",
       "weightTier": "medium"
     },
@@ -1024,6 +1096,7 @@
       "forks": 50,
       "language": "OCaml",
       "description": "the core 0install package",
+      "size": 13840,
       "sizeFormatted": "13.52 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 103,
       "language": "OCaml",
       "description": "The HOL Light theorem prover",
+      "size": 42529,
       "sizeFormatted": "41.53 MB",
       "weightTier": "medium"
     },
@@ -1052,6 +1126,7 @@
       "forks": 8,
       "language": "OCaml",
       "description": "✨Cross-platform set of tools for building native UIs with Reason/OCaml",
+      "size": 25586,
       "sizeFormatted": "24.99 MB",
       "weightTier": "medium"
     },
@@ -1066,6 +1141,7 @@
       "forks": 110,
       "language": "OCaml",
       "description": "HTML 5 canvas implementation of Mario written in Ocaml",
+      "size": 6687,
       "sizeFormatted": "6.53 MB",
       "weightTier": "light"
     },
@@ -1080,6 +1156,7 @@
       "forks": 30,
       "language": "OCaml",
       "description": "Vult is a transcompiler well suited to write high-performance DSP code",
+      "size": 20239,
       "sizeFormatted": "19.76 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 42,
       "language": "OCaml",
       "description": "A high performance, memory efficient, and scalable web server written in OCaml",
+      "size": 782,
       "sizeFormatted": "782 KB",
       "weightTier": "feather"
     },
@@ -1108,6 +1186,7 @@
       "forks": 129,
       "language": "OCaml",
       "description": "moved from https://sourceforge.net/p/min-caml/code/",
+      "size": 6652,
       "sizeFormatted": "6.50 MB",
       "weightTier": "light"
     },
@@ -1122,6 +1201,7 @@
       "forks": 77,
       "language": "OCaml",
       "description": "KaRaMeL is a tool for extracting low-level F* programs to readable C code",
+      "size": 13912,
       "sizeFormatted": "13.59 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 108,
       "language": "OCaml",
       "description": "Batteries Included project",
+      "size": 25691,
       "sizeFormatted": "25.09 MB",
       "weightTier": "medium"
     },
@@ -1150,6 +1231,7 @@
       "forks": 93,
       "language": "OCaml",
       "description": "A lightweight, modular standard library extension, string library, and interfaces to various libraries (unix, threads, etc.) BSD license.",
+      "size": 26415,
       "sizeFormatted": "25.80 MB",
       "weightTier": "medium"
     },
@@ -1164,6 +1246,7 @@
       "forks": 98,
       "language": "OCaml",
       "description": "Type-driven code generation for OCaml",
+      "size": 1715,
       "sizeFormatted": "1.67 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 94,
       "language": "OCaml",
       "description": "A lightweight and colourful test framework",
+      "size": 4141,
       "sizeFormatted": "4.04 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 23,
       "language": "OCaml",
       "description": ":diamond_shape_with_a_dot_inside: Converts Flow and TypeScript definitions to Reason interfaces",
+      "size": 12229,
       "sizeFormatted": "11.94 MB",
       "weightTier": "light"
     },
@@ -1206,6 +1291,7 @@
       "forks": 24,
       "language": "OCaml",
       "description": "KernelScript is a modern, type-safe, domain-specific programming language for eBPF-centric kernel customization",
+      "size": 2964,
       "sizeFormatted": "2.89 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 84,
       "language": "OCaml",
       "description": "OCaml DSL for verifiable computation",
+      "size": 19240,
       "sizeFormatted": "18.79 MB",
       "weightTier": "light"
     },
@@ -1234,6 +1321,7 @@
       "forks": 17,
       "language": "OCaml",
       "description": "a little game",
+      "size": 19932,
       "sizeFormatted": "19.46 MB",
       "weightTier": "light"
     },
@@ -1248,6 +1336,7 @@
       "forks": 11,
       "language": "OCaml",
       "description": "A modern supercompiler for call-by-value functional languages",
+      "size": 749,
       "sizeFormatted": "749 KB",
       "weightTier": "feather"
     },
@@ -1262,6 +1351,7 @@
       "forks": 32,
       "language": "OCaml",
       "description": "A fun little TUI framework for OCaml",
+      "size": 29744,
       "sizeFormatted": "29.05 MB",
       "weightTier": "medium"
     },
@@ -1276,6 +1366,7 @@
       "forks": 15,
       "language": "OCaml",
       "description": "A compile time transformation from JavaScript to OCaml, along with an OCaml implementation of the JavaScript builtin library.",
+      "size": 108,
       "sizeFormatted": "108 KB",
       "weightTier": "feather"
     },
@@ -1290,6 +1381,7 @@
       "forks": 36,
       "language": "OCaml",
       "description": "Examples to illustrate the use of algebraic effects in Multicore OCaml",
+      "size": 195,
       "sizeFormatted": "195 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 40,
       "language": "OCaml",
       "description": "OCaml bindings for PyTorch",
+      "size": 9301,
       "sizeFormatted": "9.08 MB",
       "weightTier": "light"
     },
@@ -1318,6 +1411,7 @@
       "forks": 45,
       "language": "OCaml",
       "description": "BINSEC binary-level open-source platform",
+      "size": 3725,
       "sizeFormatted": "3.64 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 38,
       "language": "OCaml",
       "description": "Functional language for parallel programming",
+      "size": 1334,
       "sizeFormatted": "1.30 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 21,
       "language": "OCaml",
       "description": "Static website generator based on HTML element tree rewriting",
+      "size": 965,
       "sizeFormatted": "965 KB",
       "weightTier": "feather"
     },
@@ -1360,6 +1456,7 @@
       "forks": 58,
       "language": "OCaml",
       "description": "The Ott tool for writing definitions of programming languages and calculi",
+      "size": 31780,
       "sizeFormatted": "31.04 MB",
       "weightTier": "medium"
     },
@@ -1374,6 +1471,7 @@
       "forks": 68,
       "language": "OCaml",
       "description": "EasyCrypt: Computer-Aided Cryptographic Proofs",
+      "size": 34215,
       "sizeFormatted": "33.41 MB",
       "weightTier": "medium"
     },
@@ -1388,6 +1486,7 @@
       "forks": 28,
       "language": "OCaml",
       "description": "🔎🐞 A language-agnostic linting platform ",
+      "size": 1842,
       "sizeFormatted": "1.80 MB",
       "weightTier": "light"
     },
@@ -1402,6 +1501,7 @@
       "forks": 60,
       "language": "OCaml",
       "description": "Modern scientific computing for OCaml",
+      "size": 230781,
       "sizeFormatted": "225.37 MB",
       "weightTier": "heavy"
     }

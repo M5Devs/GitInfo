@@ -3,7 +3,7 @@
   "label": "Julia",
   "title": "Top 100 Julia Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Julia.md",
-  "lastUpdated": "2026-12-02T23:22:39.215Z",
+  "lastUpdated": "2026-12-02T23:42:57.369Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 49318,
       "forks": 5971,
       "language": "Julia",
-      "description": "The Julia Programming Language"
+      "description": "The Julia Programming Language",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 4757,
       "forks": 630,
       "language": "Julia",
-      "description": "Relax! Flux is the ML library that doesn't make you tensor"
+      "description": "Relax! Flux is the ML library that doesn't make you tensor",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 3187,
       "forks": 259,
       "language": "Julia",
-      "description": "Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components. Ordinary differential equations (ODEs), stochastic differential equations (SDEs), delay differential equations (DDEs), differential-algebraic equations (DAEs), and more in Julia."
+      "description": "Multi-language suite for high-performance solvers of differential equations and scientific machine learning (SciML) components. Ordinary differential equations (ODEs), stochastic differential equations (SDEs), delay differential equations (DDEs), differential-algebraic equations (DAEs), and more in Julia.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 2912,
       "forks": 426,
       "language": "Julia",
-      "description": "Julia kernel for Jupyter"
+      "description": "Julia kernel for Jupyter",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 2853,
       "forks": 505,
       "language": "Julia",
-      "description": "Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia"
+      "description": "Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 2843,
       "forks": 402,
       "language": "Julia",
-      "description": "Interactive data visualizations and plotting in Julia"
+      "description": "Interactive data visualizations and plotting in Julia",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 2492,
       "forks": 429,
       "language": "Julia",
-      "description": "Modeling language for Mathematical Optimization (linear, mixed-integer, conic, semidefinite, nonlinear)"
+      "description": "Modeling language for Mathematical Optimization (linear, mixed-integer, conic, semidefinite, nonlinear)",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 2426,
       "forks": 187,
       "language": "Julia",
-      "description": "🧞The highly productive Julia web framework"
+      "description": "🧞The highly productive Julia web framework",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 2263,
       "forks": 253,
       "language": "Julia",
-      "description": "Bayesian inference with probabilistic programming."
+      "description": "Bayesian inference with probabilistic programming.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 1965,
       "forks": 389,
       "language": "Julia",
-      "description": "Powerful convenience for Julia visualizations and data analysis"
+      "description": "Powerful convenience for Julia visualizations and data analysis",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 1948,
       "forks": 160,
       "language": "Julia",
-      "description": "A Julia machine learning framework"
+      "description": "A Julia machine learning framework",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 1932,
       "forks": 247,
       "language": "Julia",
-      "description": "Crafty statistical graphics for Julia."
+      "description": "Crafty statistical graphics for Julia.",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 1856,
       "forks": 164,
       "language": "Julia",
-      "description": "A general-purpose probabilistic programming system with programmable inference"
+      "description": "A general-purpose probabilistic programming system with programmable inference",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 1845,
       "forks": 373,
       "language": "Julia",
-      "description": "In-memory tabular data in Julia"
+      "description": "In-memory tabular data in Julia",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 1703,
       "forks": 282,
       "language": "Julia",
-      "description": "An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations"
+      "description": "An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 1585,
       "forks": 223,
       "language": "Julia",
-      "description": "21st century AD"
+      "description": "21st century AD",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 1566,
       "forks": 207,
       "language": "Julia",
-      "description": "Compile your Julia Package"
+      "description": "Compile your Julia Package",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 1556,
       "forks": 87,
       "language": "Julia",
-      "description": "Unicode-based scientific plotting for working in the terminal"
+      "description": "Unicode-based scientific plotting for working in the terminal",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 1546,
       "forks": 199,
       "language": "Julia",
-      "description": "Symbolic programming for the next generation of numerical software"
+      "description": "Symbolic programming for the next generation of numerical software",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 1520,
       "forks": 207,
       "language": "Julia",
-      "description": "Curated decibans of Julia programming language."
+      "description": "Curated decibans of Julia programming language.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 1515,
       "forks": 186,
       "language": "Julia",
-      "description": "Package to call Python functions from the Julia language"
+      "description": "Package to call Python functions from the Julia language",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 1457,
       "forks": 315,
       "language": "Julia",
-      "description": "🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs"
+      "description": "🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 1442,
       "forks": 288,
       "language": "Julia",
-      "description": "CUDA programming in Julia."
+      "description": "CUDA programming in Julia.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 1429,
       "forks": 96,
       "language": "Julia",
-      "description": "Concise and beautiful algorithms written in Julia"
+      "description": "Concise and beautiful algorithms written in Julia",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 1427,
       "forks": 33,
       "language": "Julia",
-      "description": "Penumbra Color Theme"
+      "description": "Penumbra Color Theme",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 1366,
       "forks": 123,
       "language": "Julia",
-      "description": "Automatically update function definitions in a running Julia session"
+      "description": "Automatically update function definitions in a running Julia session",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 1340,
       "forks": 149,
       "language": "Julia",
-      "description": "A generic, simple and fast implementation of Deepmind's AlphaZero algorithm."
+      "description": "A generic, simple and fast implementation of Deepmind's AlphaZero algorithm.",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 1283,
       "forks": 244,
       "language": "Julia",
-      "description": "Deep Learning framework for Julia"
+      "description": "Deep Learning framework for Julia",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 1242,
       "forks": 259,
       "language": "Julia",
-      "description": "Physics-Informed Neural Networks (PINN) Solvers of (Partial) Differential Equations for Scientific Machine Learning (SciML) accelerated simulation"
+      "description": "Physics-Informed Neural Networks (PINN) Solvers of (Partial) Differential Equations for Scientific Machine Learning (SciML) accelerated simulation",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 1237,
       "forks": 13,
       "language": "Julia",
-      "description": "Exiting VIM is hard; sometimes we need to take drastic measures"
+      "description": "Exiting VIM is hard; sometimes we need to take drastic measures",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 1208,
       "forks": 239,
       "language": "Julia",
-      "description": "Optimization functions for Julia"
+      "description": "Optimization functions for Julia",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 1205,
       "forks": 450,
       "language": "Julia",
-      "description": "A Julia package for probability distributions and associated functions."
+      "description": "A Julia package for probability distributions and associated functions.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 1088,
       "forks": 272,
       "language": "Julia",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 1083,
       "forks": 90,
       "language": "Julia",
-      "description": "Python and Julia in harmony."
+      "description": "Python and Julia in harmony.",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 1078,
       "forks": 119,
       "language": "Julia",
-      "description": "(yet another) static site generator. Simple, customisable, fast, maths with KaTeX, code evaluation, optional pre-rendering, in Julia."
+      "description": "(yet another) static site generator. Simple, customisable, fast, maths with KaTeX, code evaluation, optional pre-rendering, in Julia.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 1053,
       "forks": 199,
       "language": "Julia",
-      "description": "Curated decibans of scientific programming resources in Python."
+      "description": "Curated decibans of scientific programming resources in Python.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 1050,
       "forks": 130,
       "language": "Julia",
-      "description": "Extensible, Efficient Quantum Algorithm Design for Humans."
+      "description": "Extensible, Efficient Quantum Algorithm Design for Humans.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 1010,
       "forks": 167,
       "language": "Julia",
-      "description": "Forward Mode Automatic Differentiation for Julia"
+      "description": "Forward Mode Automatic Differentiation for Julia",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 1005,
       "forks": 226,
       "language": "Julia",
-      "description": "Additional exercises and data for EE364a. No solutions; for public consumption."
+      "description": "Additional exercises and data for EE364a. No solutions; for public consumption.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 968,
       "forks": 242,
       "language": "Julia",
-      "description": "Solve and estimate Dynamic Stochastic General Equilibrium models (including the New York Fed DSGE)"
+      "description": "Solve and estimate Dynamic Stochastic General Equilibrium models (including the New York Fed DSGE)",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 964,
       "forks": 108,
       "language": "Julia",
-      "description": "Award winning software library for nonlinear dynamics and nonlinear timeseries analysis"
+      "description": "Award winning software library for nonlinear dynamics and nonlinear timeseries analysis",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 940,
       "forks": 98,
       "language": "Julia",
-      "description": "The perfect sidekick to your scientific inquiries"
+      "description": "The perfect sidekick to your scientific inquiries",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 937,
       "forks": 326,
       "language": "Julia",
-      "description": "Please do not feed the models"
+      "description": "Please do not feed the models",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 930,
       "forks": 149,
       "language": "Julia",
-      "description": "Agent-based modeling framework in Julia"
+      "description": "Agent-based modeling framework in Julia",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 930,
       "forks": 166,
       "language": "Julia",
-      "description": "Pre-built implicit layer architectures with O(1) backprop, GPUs, and stiff+non-stiff DE solvers, demonstrating scientific machine learning (SciML) and physics-informed machine learning methods"
+      "description": "Pre-built implicit layer architectures with O(1) backprop, GPUs, and stiff+non-stiff DE solvers, demonstrating scientific machine learning (SciML) and physics-informed machine learning methods",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 924,
       "forks": 520,
       "language": "Julia",
-      "description": "A documentation generator for Julia."
+      "description": "A documentation generator for Julia.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 901,
       "forks": 67,
       "language": "Julia",
-      "description": "⚡ Single-pass algorithms for statistics"
+      "description": "⚡ Single-pass algorithms for statistics",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 891,
       "forks": 122,
       "language": "Julia",
-      "description": "Grid-based approximation of partial differential equations in Julia"
+      "description": "Grid-based approximation of partial differential equations in Julia",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 884,
       "forks": 45,
       "language": "Julia",
-      "description": "A code analyzer for Julia. No need for additional type annotations."
+      "description": "A code analyzer for Julia. No need for additional type annotations.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 883,
       "forks": 109,
       "language": "Julia",
-      "description": "A Julia wrapper for TensorFlow"
+      "description": "A Julia wrapper for TensorFlow",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 862,
       "forks": 117,
       "language": "Julia",
-      "description": "Fast and simple fluid simulator in Julia"
+      "description": "Fast and simple fluid simulator in Julia",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 853,
       "forks": 109,
       "language": "Julia",
-      "description": "Mathematical Optimization in Julia. Local, global, gradient-based and derivative-free. Linear, Quadratic, Convex, Mixed-Integer, and Nonlinear Optimization in one simple, fast, and differentiable interface."
+      "description": "Mathematical Optimization in Julia. Local, global, gradient-based and derivative-free. Linear, Quadratic, Convex, Mixed-Integer, and Nonlinear Optimization in one simple, fast, and differentiable interface.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 852,
       "forks": 100,
       "language": "Julia",
-      "description": "Scientific reports/literate programming for Julia"
+      "description": "Scientific reports/literate programming for Julia",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 851,
       "forks": 168,
       "language": "Julia",
-      "description": "Statically sized arrays for Julia"
+      "description": "Statically sized arrays for Julia",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 849,
       "forks": 52,
       "language": "Julia",
-      "description": "Julia Animations and Visualizations"
+      "description": "Julia Animations and Visualizations",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 828,
       "forks": 61,
       "language": "Julia",
-      "description": "Syntax highlighting and other enhancements for the Julia REPL"
+      "description": "Syntax highlighting and other enhancements for the Julia REPL",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 823,
       "forks": 137,
       "language": "Julia",
-      "description": "Distributed High-Performance Symbolic Regression in Julia"
+      "description": "Distributed High-Performance Symbolic Regression in Julia",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 794,
       "forks": 75,
       "language": "Julia",
-      "description": "Macro(s) for vectorizing loops."
+      "description": "Macro(s) for vectorizing loops.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 790,
       "forks": 92,
       "language": "Julia",
-      "description": "Progress meter for long-running computations"
+      "description": "Progress meter for long-running computations",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 777,
       "forks": 61,
       "language": "Julia",
-      "description": "Differentiation for Hackers"
+      "description": "Differentiation for Hackers",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 771,
       "forks": 106,
       "language": "Julia",
-      "description": "MDPs and POMDPs in Julia - An interface for defining, solving, and simulating fully and partially observable Markov decision processes on discrete and continuous spaces."
+      "description": "MDPs and POMDPs in Julia - An interface for defining, solving, and simulating fully and partially observable Markov decision processes on discrete and continuous spaces.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 764,
       "forks": 58,
       "language": "Julia",
-      "description": "Parallel analytical database in pure Julia"
+      "description": "Parallel analytical database in pure Julia",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 761,
       "forks": 106,
       "language": "Julia",
-      "description": "The Julia C++ Interface"
+      "description": "The Julia C++ Interface",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 747,
       "forks": 263,
       "language": "Julia",
-      "description": "Julia implementation of Data structures"
+      "description": "Julia implementation of Data structures",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 744,
       "forks": 96,
       "language": "Julia",
-      "description": "Elegant and Performant Deep Learning"
+      "description": "Elegant and Performant Deep Learning",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 740,
       "forks": 174,
       "language": "Julia",
-      "description": "Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia"
+      "description": "Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 740,
       "forks": 633,
       "language": "Julia",
-      "description": "The official registry of general Julia packages"
+      "description": "The official registry of general Julia packages",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 736,
       "forks": 94,
       "language": "Julia",
-      "description": "A framework for out-of-core and parallel execution"
+      "description": "A framework for out-of-core and parallel execution",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 736,
       "forks": 74,
       "language": "Julia",
-      "description": "A framework for applied category theory in the Julia language"
+      "description": "A framework for applied category theory in the Julia language",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 725,
       "forks": 59,
       "language": "Julia",
-      "description": "Formatted output of timed sections in Julia"
+      "description": "Formatted output of timed sections in Julia",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 714,
       "forks": 48,
       "language": "Julia",
-      "description": "The slow descent into madness"
+      "description": "The slow descent into madness",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 704,
       "forks": 114,
       "language": "Julia",
-      "description": "Create new Julia packages, the easy way"
+      "description": "Create new Julia packages, the easy way",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 703,
       "forks": 306,
       "language": "Julia",
-      "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)"
+      "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 697,
       "forks": 172,
       "language": "Julia",
-      "description": "A JSON representation of Webster's Unabridged Dictionary"
+      "description": "A JSON representation of Webster's Unabridged Dictionary",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 691,
       "forks": 197,
       "language": "Julia",
-      "description": "HTTP for Julia"
+      "description": "HTTP for Julia",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 688,
       "forks": 149,
       "language": "Julia",
-      "description": "A Julia library for efficient tensor computations and tensor network calculations. ITensors.jl is supported by the Simons Foundation's Flatiron Institute."
+      "description": "A Julia library for efficient tensor computations and tensor network calculations. ITensors.jl is supported by the Simons Foundation's Flatiron Institute.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 688,
       "forks": 109,
       "language": "Julia",
-      "description": "A benchmarking framework for the Julia language"
+      "description": "A benchmarking framework for the Julia language",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 680,
       "forks": 308,
       "language": "Julia",
-      "description": "Pkg - Package manager for the Julia programming language"
+      "description": "Pkg - Package manager for the Julia programming language",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 678,
       "forks": 129,
       "language": "Julia",
-      "description": "Physical quantities with arbitrary units"
+      "description": "Physical quantities with arbitrary units",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 674,
       "forks": 49,
       "language": "Julia",
-      "description": "An unofficial collection of Plugins for ChatGPT, in any programming language!"
+      "description": "An unofficial collection of Plugins for ChatGPT, in any programming language!",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 672,
       "forks": 30,
       "language": "Julia",
-      "description": "⅀"
+      "description": "⅀",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 665,
       "forks": 181,
       "language": "Julia",
-      "description": "An optimized graphs package for the Julia programming language"
+      "description": "An optimized graphs package for the Julia programming language",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 655,
       "forks": 108,
       "language": "Julia",
-      "description": "A reinforcement learning package for Julia"
+      "description": "A reinforcement learning package for Julia",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 652,
       "forks": 82,
       "language": "Julia",
-      "description": "An opinionated code formatter for Julia. Plot twist - the opinion is your own."
+      "description": "An opinionated code formatter for Julia. Plot twist - the opinion is your own.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 642,
       "forks": 94,
       "language": "Julia",
-      "description": "HDF5-compatible file format in pure Julia"
+      "description": "HDF5-compatible file format in pure Julia",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 637,
       "forks": 114,
       "language": "Julia",
-      "description": "Generalized linear models in Julia"
+      "description": "Generalized linear models in Julia",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 631,
       "forks": 71,
       "language": "Julia",
-      "description": "Simple drawings using vector graphics; Cairo \"for tourists!\""
+      "description": "Simple drawings using vector graphics; Cairo \"for tourists!\"",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 628,
       "forks": 144,
       "language": "Julia",
-      "description": "Library for the numerical simulation of closed as well as open quantum systems."
+      "description": "Library for the numerical simulation of closed as well as open quantum systems.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 615,
       "forks": 199,
       "language": "Julia",
-      "description": "Basic statistics for Julia"
+      "description": "Basic statistics for Julia",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 607,
       "forks": 15,
       "language": "Julia",
-      "description": "Meta-package for data analysis in Julia, modeled after the R tidyverse."
+      "description": "Meta-package for data analysis in Julia, modeled after the R tidyverse.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 601,
       "forks": 122,
       "language": "Julia",
-      "description": "A Julia package for disciplined convex programming"
+      "description": "A Julia package for disciplined convex programming",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 600,
       "forks": 58,
       "language": "Julia",
-      "description": "Convert julia objects to LaTeX equations, arrays or other environments."
+      "description": "Convert julia objects to LaTeX equations, arrays or other environments.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 596,
       "forks": 117,
       "language": "Julia",
-      "description": "Julia bindings for the Enzyme automatic differentiator"
+      "description": "Julia bindings for the Enzyme automatic differentiator",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 595,
       "forks": 67,
       "language": "Julia",
-      "description": "An extensible framework for geospatial data science and geostatistical modeling fully written in Julia"
+      "description": "An extensible framework for geospatial data science and geostatistical modeling fully written in Julia",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 593,
       "forks": 49,
       "language": "Julia",
-      "description": "Repository of best practices for deep learning in Julia, inspired by fastai"
+      "description": "Repository of best practices for deep learning in Julia, inspired by fastai",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 592,
       "forks": 69,
       "language": "Julia",
-      "description": "Simple package for literate programming in Julia"
+      "description": "Simple package for literate programming in Julia",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 586,
       "forks": 94,
       "language": "Julia",
-      "description": "A Control Systems Toolbox for Julia"
+      "description": "A Control Systems Toolbox for Julia",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 585,
       "forks": 74,
       "language": "Julia",
-      "description": "Julia package for tensor contractions and related operations"
+      "description": "Julia package for tensor contractions and related operations",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 584,
       "forks": 76,
       "language": "Julia",
-      "description": "An atmospheric model for research: friendly, interactive, extensible, and built for speed"
+      "description": "An atmospheric model for research: friendly, interactive, extensible, and built for speed",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 576,
       "forks": 143,
       "language": "Julia",
-      "description": "Port of the book Think Python to the Julia programming language"
+      "description": "Port of the book Think Python to the Julia programming language",
+      "size": 0
     }
   ]
 }

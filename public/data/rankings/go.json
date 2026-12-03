@@ -3,7 +3,7 @@
   "label": "Go",
   "title": "Top 100 Go Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Go.md",
-  "lastUpdated": "2026-12-02T23:22:37.790Z",
+  "lastUpdated": "2026-12-02T23:42:57.077Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 197110,
       "forks": 13792,
       "language": "Go",
-      "description": "A curated list of awesome Go frameworks, libraries and software"
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 188784,
       "forks": 19325,
       "language": "Go",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 140053,
       "forks": 20089,
       "language": "Go",
-      "description": "The Go programming language"
+      "description": "The Go programming language",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 129480,
       "forks": 45044,
       "language": "Go",
-      "description": "Production-Grade Container Scheduling and Management"
+      "description": "Production-Grade Container Scheduling and Management",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 124259,
       "forks": 7284,
       "language": "Go",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 111971,
       "forks": 14522,
       "language": "Go",
-      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 110930,
       "forks": 15340,
       "language": "Go",
-      "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet."
+      "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 95028,
       "forks": 11464,
       "language": "Go",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 91138,
       "forks": 5633,
       "language": "Go",
-      "description": "Open Source Continuous File Synchronization"
+      "description": "Open Source Continuous File Synchronization",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 90614,
       "forks": 8593,
       "language": "Go",
-      "description": "The world’s fastest framework for building websites."
+      "description": "The world’s fastest framework for building websites.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 89651,
       "forks": 8840,
       "language": "Go",
-      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices."
+      "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 84715,
       "forks": 3470,
       "language": "Go",
-      "description": ":cherry_blossom: A command-line fuzzy finder"
+      "description": ":cherry_blossom: A command-line fuzzy finder",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 84231,
       "forks": 3234,
       "language": "Go",
-      "description": "simple terminal UI for git commands"
+      "description": "simple terminal UI for git commands",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 81735,
       "forks": 6746,
       "language": "Go",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations"
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 79829,
       "forks": 5368,
       "language": "Go",
-      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 78393,
       "forks": 15061,
       "language": "Go",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more."
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 72853,
       "forks": 2128,
       "language": "Go",
-      "description": "Run your GitHub Actions locally 🚀"
+      "description": "Run your GitHub Actions locally 🚀",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 72339,
       "forks": 19393,
       "language": "Go",
-      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 68088,
       "forks": 11079,
       "language": "Go",
-      "description": "The Prometheus monitoring system and time series database."
+      "description": "The Prometheus monitoring system and time series database.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 65885,
       "forks": 6331,
       "language": "Go",
-      "description": "The Cloud Native Application Proxy"
+      "description": "The Cloud Native Application Proxy",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 61619,
       "forks": 3769,
       "language": "Go",
-      "description": "Open Source realtime backend in 1 file"
+      "description": "Open Source realtime backend in 1 file",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 61450,
       "forks": 5787,
       "language": "Go",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files"
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 61291,
       "forks": 8391,
       "language": "Go",
-      "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license."
+      "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 59979,
       "forks": 3191,
       "language": "Go",
-      "description": "A simple zero-config tool to make locally trusted development certificates with any names you'd like."
+      "description": "A simple zero-config tool to make locally trusted development certificates with any names you'd like.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 59857,
       "forks": 9188,
       "language": "Go",
-      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API"
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 59408,
       "forks": 7463,
       "language": "Go",
-      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD"
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 58728,
       "forks": 7730,
       "language": "Go",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable."
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 57748,
       "forks": 4667,
       "language": "Go",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 54785,
       "forks": 2013,
       "language": "Go",
-      "description": "A tool for exploring each layer in a docker image"
+      "description": "A tool for exploring each layer in a docker image",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 53507,
       "forks": 1780,
       "language": "Go",
-      "description": "The lazier way to manage everything docker"
+      "description": "The lazier way to manage everything docker",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 52866,
       "forks": 12958,
       "language": "Go",
-      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting."
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 52690,
       "forks": 10645,
       "language": "Go",
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system"
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 51489,
       "forks": 22111,
       "language": "Go",
-      "description": "Go implementation of the Ethereum protocol"
+      "description": "Go implementation of the Ethereum protocol",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 51080,
       "forks": 13013,
       "language": "Go",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)"
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 50649,
       "forks": 4669,
       "language": "Go",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required."
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 50505,
       "forks": 7872,
       "language": "Go",
-      "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。"
+      "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 50445,
       "forks": 10602,
       "language": "Go",
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned."
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 48021,
       "forks": 5076,
       "language": "Go",
-      "description": "The painless way to host your own Git service"
+      "description": "The painless way to host your own Git service",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 47404,
       "forks": 9519,
       "language": "Go",
-      "description": "GitHub’s official command line tool"
+      "description": "GitHub’s official command line tool",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 46908,
       "forks": 8750,
       "language": "Go",
-      "description": "A platform for building proxies to bypass network restrictions."
+      "description": "A platform for building proxies to bypass network restrictions.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 46898,
       "forks": 10220,
       "language": "Go",
-      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。"
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 46782,
       "forks": 4352,
       "language": "Go",
-      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 46323,
       "forks": 2688,
       "language": "Go",
-      "description": "An open source, self-hosted implementation of the Tailscale control server"
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 45959,
       "forks": 1855,
       "language": "Go",
-      "description": "A powerful little TUI framework 🏗"
+      "description": "A powerful little TUI framework 🏗",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 44905,
       "forks": 3720,
       "language": "Go",
-      "description": "A Commander for modern Go CLI interactions"
+      "description": "A Commander for modern Go CLI interactions",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 44823,
       "forks": 4380,
       "language": "Go",
-      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere."
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 44477,
       "forks": 4094,
       "language": "Go",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over."
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 43838,
       "forks": 10362,
       "language": "Go",
-      "description": "A golang ebook intro how to build a web with golang"
+      "description": "A golang ebook intro how to build a web with golang",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 43283,
       "forks": 6222,
       "language": "Go",
-      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses."
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 41095,
       "forks": 1671,
       "language": "Go",
-      "description": "Easily and securely send things from one computer to another :crocodile: :package:"
+      "description": "Easily and securely send things from one computer to another :crocodile: :package:",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 40798,
       "forks": 6323,
       "language": "Go",
-      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling."
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 40507,
       "forks": 5029,
       "language": "Go",
-      "description": "The universal proxy platform"
+      "description": "The universal proxy platform",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 40503,
       "forks": 2346,
       "language": "Go",
-      "description": "AI-Powered Photos App 🌈💎✨"
+      "description": "AI-Powered Photos App 🌈💎✨",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 40380,
       "forks": 2251,
       "language": "Go",
-      "description": "⚡️ Express inspired web framework written in Go"
+      "description": "⚡️ Express inspired web framework written in Go",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 40228,
       "forks": 1547,
       "language": "Go",
-      "description": "An extremely fast bundler for the web"
+      "description": "An extremely fast bundler for the web",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 40040,
       "forks": 3605,
       "language": "Go",
-      "description": "The easiest, most secure way to use WireGuard and 2FA."
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 40009,
       "forks": 4253,
       "language": "Go",
-      "description": "The fantastic ORM library for Golang, aims to be developer friendly"
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 39948,
       "forks": 984,
       "language": "Go",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 39667,
       "forks": 3726,
       "language": "Go",
-      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules."
+      "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 39185,
       "forks": 6096,
       "language": "Go",
-      "description": "Define and run multi-container applications with Docker"
+      "description": "Define and run multi-container applications with Docker",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 39006,
       "forks": 3469,
       "language": "Go",
-      "description": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries."
+      "description": "Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 38608,
       "forks": 5449,
       "language": "Go",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki."
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 38549,
       "forks": 8468,
       "language": "Go",
-      "description": "Connect, secure, control, and observe services."
+      "description": "Connect, secure, control, and observe services.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 38456,
       "forks": 1539,
       "language": "Go",
-      "description": "A self-hosted dashboard that puts all your feeds in one place"
+      "description": "A self-hosted dashboard that puts all your feeds in one place",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 37771,
       "forks": 2229,
       "language": "Go",
-      "description": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system."
+      "description": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 37614,
       "forks": 2011,
       "language": "Go",
-      "description": "Fast, secure, efficient backup program"
+      "description": "Fast, secure, efficient backup program",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 37571,
       "forks": 3426,
       "language": "Go",
-      "description": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。"
+      "description": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 37246,
       "forks": 1951,
       "language": "Go",
-      "description": "Create beautiful applications using Go"
+      "description": "Create beautiful applications using Go",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 36582,
       "forks": 4838,
       "language": "Go",
-      "description": "A tool for secrets management, encryption as a service, and privileged access management"
+      "description": "A tool for secrets management, encryption as a service, and privileged access management",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 36358,
       "forks": 3151,
       "language": "Go",
-      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling."
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 36046,
       "forks": 2636,
       "language": "Go",
-      "description": "A reliable coding agent for complex software engineering tasks."
+      "description": "A reliable coding agent for complex software engineering tasks.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 35856,
       "forks": 1772,
       "language": "Go",
-      "description": "Send push notifications to your phone or desktop using PUT/POST"
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 35818,
       "forks": 4214,
       "language": "Go",
-      "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files."
+      "description": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 35457,
       "forks": 5762,
       "language": "Go",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks"
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 35137,
       "forks": 2381,
       "language": "Go",
-      "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!"
+      "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 34982,
       "forks": 8426,
       "language": "Go",
-      "description": "《The Way to Go》中文译本，中文正式名《Go 入门指南》"
+      "description": "《The Way to Go》中文译本，中文正式名《Go 入门指南》",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 34906,
       "forks": 5461,
       "language": "Go",
-      "description": "GitHub's official MCP Server"
+      "description": "GitHub's official MCP Server",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 34824,
       "forks": 5078,
       "language": "Go",
-      "description": "A platform for building proxies to bypass network restrictions."
+      "description": "A platform for building proxies to bypass network restrictions.",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 34598,
       "forks": 2798,
       "language": "Go",
-      "description": "Lightweight Kubernetes"
+      "description": "Lightweight Kubernetes",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 34260,
       "forks": 6063,
       "language": "Go",
-      "description": "一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal."
+      "description": "一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 33799,
       "forks": 5676,
       "language": "Go",
-      "description": "✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% | LeetCode 题解"
+      "description": "✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% | LeetCode 题解",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 33492,
       "forks": 4101,
       "language": "Go",
-      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations."
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 33451,
       "forks": 4335,
       "language": "Go",
-      "description": "A cloud-native Go microservices framework with cli tool for productivity."
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 33442,
       "forks": 3494,
       "language": "Go",
-      "description": "Podman: A tool for managing OCI containers and pods."
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 32867,
       "forks": 2897,
       "language": "Go",
-      "description": "High performance, minimalist Go web framework"
+      "description": "High performance, minimalist Go web framework",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 32652,
       "forks": 4180,
       "language": "Go",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement."
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 32456,
       "forks": 1755,
       "language": "Go",
-      "description": "A modern load testing tool, using Go and JavaScript"
+      "description": "A modern load testing tool, using Go and JavaScript",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 32437,
       "forks": 5556,
       "language": "Go",
-      "description": "beego is an open-source, high-performance web framework for the Go programming language."
+      "description": "beego is an open-source, high-performance web framework for the Go programming language.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 32283,
       "forks": 5411,
       "language": "Go",
-      "description": "Run Kubernetes locally"
+      "description": "Run Kubernetes locally",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 32246,
       "forks": 2097,
       "language": "Go",
-      "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications"
+      "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 31896,
       "forks": 648,
       "language": "Go",
-      "description": "Container runtimes on macOS (and Linux) with minimal setup"
+      "description": "Container runtimes on macOS (and Linux) with minimal setup",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 31869,
       "forks": 3336,
       "language": "Go",
-      "description": "👾 Fast and simple video download library and CLI tool written in Go"
+      "description": "👾 Fast and simple video download library and CLI tool written in Go",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 31484,
       "forks": 2429,
       "language": "Go",
-      "description": "Find secrets with Gitleaks 🔑"
+      "description": "Find secrets with Gitleaks 🔑",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 31444,
       "forks": 1900,
       "language": "Go",
-      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®"
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 31058,
       "forks": 1456,
       "language": "Go",
-      "description": "OpenTofu lets you declaratively manage your cloud infrastructure."
+      "description": "OpenTofu lets you declaratively manage your cloud infrastructure.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 30847,
       "forks": 1282,
       "language": "Go",
-      "description": ":partly_sunny: The right way to check the weather"
+      "description": ":partly_sunny: The right way to check the weather",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 30585,
       "forks": 2360,
       "language": "Go",
-      "description": "Go configuration with fangs"
+      "description": "Go configuration with fangs",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 30547,
       "forks": 7944,
       "language": "Go",
-      "description": "The Kubernetes Package Manager"
+      "description": "The Kubernetes Package Manager",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 30413,
       "forks": 5593,
       "language": "Go",
-      "description": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~"
+      "description": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 30179,
       "forks": 4394,
       "language": "Go",
-      "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity"
+      "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
+      "size": 0
     }
   ]
 }

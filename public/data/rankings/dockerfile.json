@@ -3,7 +3,7 @@
   "label": "Dockerfile",
   "title": "Top 100 Dockerfile Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ADockerfile&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:24:32.006Z",
+  "lastUpdated": "2026-12-02T23:44:46.381Z",
   "repos": [
     {
       "rank": 1,
@@ -12,10 +12,11 @@
       "owner": "goldbergyoni",
       "avatar_url": "https://avatars.githubusercontent.com/u/8571500?v=4",
       "html_url": "https://github.com/goldbergyoni/nodebestpractices",
-      "stars": 105794,
+      "stars": 105793,
       "forks": 10707,
       "language": "Dockerfile",
       "description": "✅ The Node.js best practices list (July 2026)",
+      "size": 69590,
       "sizeFormatted": "67.96 MB",
       "weightTier": "medium"
     },
@@ -26,10 +27,11 @@
       "owner": "kelseyhightower",
       "avatar_url": "https://avatars.githubusercontent.com/u/1123322?v=4",
       "html_url": "https://github.com/kelseyhightower/nocode",
-      "stars": 66246,
+      "stars": 66247,
       "forks": 4833,
       "language": "Dockerfile",
       "description": "The best way to write secure and reliable applications. Write nothing; deploy nowhere.",
+      "size": 5,
       "sizeFormatted": "5 KB",
       "weightTier": "feather"
     },
@@ -44,6 +46,7 @@
       "forks": 1178,
       "language": "Dockerfile",
       "description": "Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
+      "size": 3958,
       "sizeFormatted": "3.87 MB",
       "weightTier": "light"
     },
@@ -58,6 +61,7 @@
       "forks": 4820,
       "language": "Dockerfile",
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
+      "size": 187053,
       "sizeFormatted": "182.67 MB",
       "weightTier": "heavy"
     },
@@ -72,6 +76,7 @@
       "forks": 1146,
       "language": "Dockerfile",
       "description": "Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖",
+      "size": 1905,
       "sizeFormatted": "1.86 MB",
       "weightTier": "light"
     },
@@ -86,6 +91,7 @@
       "forks": 2216,
       "language": "Dockerfile",
       "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
+      "size": 371762,
       "sizeFormatted": "363.05 MB",
       "weightTier": "heavy"
     },
@@ -100,6 +106,7 @@
       "forks": 2486,
       "language": "Dockerfile",
       "description": "Various Dockerfiles I use on the desktop and on servers.",
+      "size": 74063,
       "sizeFormatted": "72.33 MB",
       "weightTier": "medium"
     },
@@ -114,6 +121,7 @@
       "forks": 4300,
       "language": "Dockerfile",
       "description": "Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch & more.",
+      "size": 100951,
       "sizeFormatted": "98.58 MB",
       "weightTier": "medium"
     },
@@ -128,6 +136,7 @@
       "forks": 3757,
       "language": "Dockerfile",
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
+      "size": 2493,
       "sizeFormatted": "2.43 MB",
       "weightTier": "light"
     },
@@ -142,6 +151,7 @@
       "forks": 1977,
       "language": "Dockerfile",
       "description": "Official Docker Images for Node.js :whale: :turtle: :rocket: ",
+      "size": 3274,
       "sizeFormatted": "3.20 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 21335,
       "language": "Dockerfile",
       "description": "The tool can install v2ray on the Doprax, including VMess and VLess protocols, it will automatically switch IP, you need to fork this projects, read readme.md and run it. Create By ifeng.",
+      "size": 102,
       "sizeFormatted": "102 KB",
       "weightTier": "feather"
     },
@@ -170,6 +181,7 @@
       "forks": 504,
       "language": "Dockerfile",
       "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn   ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
+      "size": 415206,
       "sizeFormatted": "405.47 MB",
       "weightTier": "heavy"
     },
@@ -184,6 +196,7 @@
       "forks": 494,
       "language": "Dockerfile",
       "description": "Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SSH and take advantage of VS Code's full feature set.",
+      "size": 102790,
       "sizeFormatted": "100.38 MB",
       "weightTier": "heavy"
     },
@@ -198,6 +211,7 @@
       "forks": 2042,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for PHP",
+      "size": 4437,
       "sizeFormatted": "4.33 MB",
       "weightTier": "light"
     },
@@ -212,6 +226,7 @@
       "forks": 154,
       "language": "Dockerfile",
       "description": "Dockerfile best-practices for writing production-worthy Docker images.",
+      "size": 72,
       "sizeFormatted": "72 KB",
       "weightTier": "feather"
     },
@@ -226,6 +241,7 @@
       "forks": 276,
       "language": "Dockerfile",
       "description": "Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fail2ban for intrusion prevention.",
+      "size": 1168,
       "sizeFormatted": "1.14 MB",
       "weightTier": "light"
     },
@@ -240,6 +256,7 @@
       "forks": 402,
       "language": "Dockerfile",
       "description": "Aria2 Pro | A perfect Aria2 Docker image | 更好用的 Aria2 Docker 容器镜像",
+      "size": 84,
       "sizeFormatted": "84 KB",
       "weightTier": "feather"
     },
@@ -254,6 +271,7 @@
       "forks": 439,
       "language": "Dockerfile",
       "description": "",
+      "size": 811,
       "sizeFormatted": "811 KB",
       "weightTier": "feather"
     },
@@ -268,6 +286,7 @@
       "forks": 840,
       "language": "Dockerfile",
       "description": ":key: :unlock:免费开源的科学上网工具",
+      "size": 13891,
       "sizeFormatted": "13.57 MB",
       "weightTier": "light"
     },
@@ -282,6 +301,7 @@
       "forks": 436,
       "language": "Dockerfile",
       "description": "每日分享免费的ss、vmess、vless、trojan、hysteria2等各类节点",
+      "size": 4559,
       "sizeFormatted": "4.45 MB",
       "weightTier": "light"
     },
@@ -296,6 +316,7 @@
       "forks": 771,
       "language": "Dockerfile",
       "description": ":whale: A curated list of delicious docker recipes 🇺🇦🇮🇱 (Let's Fight Against Dictatorship)",
+      "size": 215942,
       "sizeFormatted": "210.88 MB",
       "weightTier": "heavy"
     },
@@ -310,6 +331,7 @@
       "forks": 867,
       "language": "Dockerfile",
       "description": "A Docker-based installer and runtime for Symfony. Install: download and `docker compose up`.",
+      "size": 925,
       "sizeFormatted": "925 KB",
       "weightTier": "feather"
     },
@@ -324,6 +346,7 @@
       "forks": 7841,
       "language": "Dockerfile",
       "description": "𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.",
+      "size": 4675,
       "sizeFormatted": "4.57 MB",
       "weightTier": "light"
     },
@@ -338,6 +361,7 @@
       "forks": 1429,
       "language": "Dockerfile",
       "description": "Official Zabbix Dockerfiles",
+      "size": 48549,
       "sizeFormatted": "47.41 MB",
       "weightTier": "medium"
     },
@@ -352,6 +376,7 @@
       "forks": 1454,
       "language": "Dockerfile",
       "description": "A basic LAMP stack environment built using Docker Compose.",
+      "size": 258,
       "sizeFormatted": "258 KB",
       "weightTier": "feather"
     },
@@ -366,6 +391,7 @@
       "forks": 504,
       "language": "Dockerfile",
       "description": "An encyclopedia for offensive and defensive security knowledge in cloud native technologies.",
+      "size": 123294,
       "sizeFormatted": "120.40 MB",
       "weightTier": "heavy"
     },
@@ -380,6 +406,7 @@
       "forks": 1115,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for Python",
+      "size": 2217,
       "sizeFormatted": "2.17 MB",
       "weightTier": "light"
     },
@@ -394,6 +421,7 @@
       "forks": 689,
       "language": "Dockerfile",
       "description": "This is the playbook for \"code-with\" customer or partner engagements",
+      "size": 93055,
       "sizeFormatted": "90.87 MB",
       "weightTier": "medium"
     },
@@ -408,6 +436,7 @@
       "forks": 784,
       "language": "Dockerfile",
       "description": "The Compose specification",
+      "size": 1020,
       "sizeFormatted": "1020 KB",
       "weightTier": "feather"
     },
@@ -422,6 +451,7 @@
       "forks": 220,
       "language": "Dockerfile",
       "description": "Run Obsidian.md in a browser via a docker container.",
+      "size": 286,
       "sizeFormatted": "286 KB",
       "weightTier": "feather"
     },
@@ -436,6 +466,7 @@
       "forks": 1126,
       "language": "Dockerfile",
       "description": "A docker-compose workflow for local Laravel development",
+      "size": 83,
       "sizeFormatted": "83 KB",
       "weightTier": "feather"
     },
@@ -450,6 +481,7 @@
       "forks": 287,
       "language": "Dockerfile",
       "description": "Minimal Node.js Docker Images built on Alpine Linux",
+      "size": 416,
       "sizeFormatted": "416 KB",
       "weightTier": "feather"
     },
@@ -464,6 +496,7 @@
       "forks": 186,
       "language": "Dockerfile",
       "description": "Awesome Nginx configuration template",
+      "size": 324,
       "sizeFormatted": "324 KB",
       "weightTier": "feather"
     },
@@ -478,6 +511,7 @@
       "forks": 432,
       "language": "Dockerfile",
       "description": "OWASP API Security Project",
+      "size": 48227,
       "sizeFormatted": "47.10 MB",
       "weightTier": "medium"
     },
@@ -492,6 +526,7 @@
       "forks": 600,
       "language": "Dockerfile",
       "description": "Angular and Meteor - The perfect stack",
+      "size": 16130,
       "sizeFormatted": "15.75 MB",
       "weightTier": "light"
     },
@@ -506,6 +541,7 @@
       "forks": 203,
       "language": "Dockerfile",
       "description": "Activate any version of Windows and Office, forever",
+      "size": 736,
       "sizeFormatted": "736 KB",
       "weightTier": "feather"
     },
@@ -520,6 +556,7 @@
       "forks": 140,
       "language": "Dockerfile",
       "description": " Hangover runs Win64 and Win32 applications on arm64 Linux",
+      "size": 10819,
       "sizeFormatted": "10.57 MB",
       "weightTier": "light"
     },
@@ -534,6 +571,7 @@
       "forks": 336,
       "language": "Dockerfile",
       "description": "🐳  Elastic Stack (ELK) v9+ on Docker with Compose. Pre-configured out of the box to enable Logging, Metrics, APM, Alerting, ML, and SIEM features. Up with a Single Command.",
+      "size": 291,
       "sizeFormatted": "291 KB",
       "weightTier": "feather"
     },
@@ -548,6 +586,7 @@
       "forks": 217,
       "language": "Dockerfile",
       "description": "A Virtualised Raspberry Pi inside a Docker image",
+      "size": 87,
       "sizeFormatted": "87 KB",
       "weightTier": "feather"
     },
@@ -562,6 +601,7 @@
       "forks": 188,
       "language": "Dockerfile",
       "description": "✨ archlinux 简明指南 | 本指南包含从 archlinux 安装、显卡驱动、日常软件配置、多媒体制作、编程等你可能需要的全部内容 | 提供在线文档 ✨",
+      "size": 336193,
       "sizeFormatted": "328.31 MB",
       "weightTier": "heavy"
     },
@@ -576,6 +616,7 @@
       "forks": 367,
       "language": "Dockerfile",
       "description": "",
+      "size": 671,
       "sizeFormatted": "671 KB",
       "weightTier": "feather"
     },
@@ -590,6 +631,7 @@
       "forks": 214,
       "language": "Dockerfile",
       "description": "Awesome list of step by step techniques  to achieve Remote Code Execution on various apps!",
+      "size": 12990,
       "sizeFormatted": "12.69 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 521,
       "language": "Dockerfile",
       "description": "Docker files for running a basic Laravel application.",
+      "size": 723,
       "sizeFormatted": "723 KB",
       "weightTier": "feather"
     },
@@ -618,6 +661,7 @@
       "forks": 1256,
       "language": "Dockerfile",
       "description": "",
+      "size": 3939,
       "sizeFormatted": "3.85 MB",
       "weightTier": "light"
     },
@@ -632,6 +676,7 @@
       "forks": 766,
       "language": "Dockerfile",
       "description": "Official Microsoft repository for SQL Server in Docker resources",
+      "size": 362,
       "sizeFormatted": "362 KB",
       "weightTier": "feather"
     },
@@ -646,6 +691,7 @@
       "forks": 573,
       "language": "Dockerfile",
       "description": "《从Docker到Kubernetes进阶课程》在线文档",
+      "size": 105057,
       "sizeFormatted": "102.59 MB",
       "weightTier": "heavy"
     },
@@ -660,6 +706,7 @@
       "forks": 313,
       "language": "Dockerfile",
       "description": "A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops to practice on ) for learning Threat modeling and initial phases of security review.",
+      "size": 284,
       "sizeFormatted": "284 KB",
       "weightTier": "feather"
     },
@@ -674,6 +721,7 @@
       "forks": 204,
       "language": "Dockerfile",
       "description": "",
+      "size": 1050,
       "sizeFormatted": "1.03 MB",
       "weightTier": "light"
     },
@@ -688,6 +736,7 @@
       "forks": 488,
       "language": "Dockerfile",
       "description": "A collection of quick starters for ansible, kubernetes, docker, linux, windows, and more.  Great for HomeLabs!",
+      "size": 249,
       "sizeFormatted": "249 KB",
       "weightTier": "feather"
     },
@@ -702,6 +751,7 @@
       "forks": 374,
       "language": "Dockerfile",
       "description": "JetBrains License Server Docker image",
+      "size": 363,
       "sizeFormatted": "363 KB",
       "weightTier": "feather"
     },
@@ -716,6 +766,7 @@
       "forks": 236,
       "language": "Dockerfile",
       "description": "🐳Dockerfile for 🎨ComfyUI. | 容器镜像与启动脚本",
+      "size": 1330,
       "sizeFormatted": "1.30 MB",
       "weightTier": "light"
     },
@@ -730,6 +781,7 @@
       "forks": 207,
       "language": "Dockerfile",
       "description": "Collect JS Frameworks, Web components library and Admin Template.",
+      "size": 17675,
       "sizeFormatted": "17.26 MB",
       "weightTier": "light"
     },
@@ -744,6 +796,7 @@
       "forks": 484,
       "language": "Dockerfile",
       "description": "Docker image for PostGIS",
+      "size": 632,
       "sizeFormatted": "632 KB",
       "weightTier": "feather"
     },
@@ -758,6 +811,7 @@
       "forks": 191,
       "language": "Dockerfile",
       "description": "Docker images for compiling static Rust binaries using musl-libc and musl-gcc, with static versions of useful C libraries. Supports openssl and diesel crates.",
+      "size": 147,
       "sizeFormatted": "147 KB",
       "weightTier": "feather"
     },
@@ -772,6 +826,7 @@
       "forks": 754,
       "language": "Dockerfile",
       "description": "Docker image with PHP-FPM 8.5 & Nginx 1.30 on Alpine Linux",
+      "size": 184,
       "sizeFormatted": "184 KB",
       "weightTier": "feather"
     },
@@ -786,6 +841,7 @@
       "forks": 74,
       "language": "Dockerfile",
       "description": "PSLab Documentation and Experiments https://docs.pslab.io",
+      "size": 12022,
       "sizeFormatted": "11.74 MB",
       "weightTier": "light"
     },
@@ -797,9 +853,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
       "html_url": "https://github.com/linuxserver/docker-plex",
       "stars": 1447,
-      "forks": 224,
+      "forks": 223,
       "language": "Dockerfile",
       "description": "",
+      "size": 701,
       "sizeFormatted": "701 KB",
       "weightTier": "feather"
     },
@@ -814,6 +871,7 @@
       "forks": 170,
       "language": "Dockerfile",
       "description": "",
+      "size": 1151,
       "sizeFormatted": "1.12 MB",
       "weightTier": "light"
     },
@@ -828,6 +886,7 @@
       "forks": 234,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for Swift",
+      "size": 1093,
       "sizeFormatted": "1.07 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 218,
       "language": "Dockerfile",
       "description": "🐳 Full-fledged Android SDK Docker Image",
+      "size": 3481,
       "sizeFormatted": "3.40 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 113,
       "language": "Dockerfile",
       "description": "Docker Android - Run QEMU Android in a Docker! X11 Forwarding! CI/CD for Android!",
+      "size": 35923,
       "sizeFormatted": "35.08 MB",
       "weightTier": "medium"
     },
@@ -870,6 +931,7 @@
       "forks": 333,
       "language": "Dockerfile",
       "description": "Docker版本的E5调用API续订服务：Microsoft 365 E5 Renew X",
+      "size": 509,
       "sizeFormatted": "509 KB",
       "weightTier": "feather"
     },
@@ -884,6 +946,7 @@
       "forks": 120,
       "language": "Dockerfile",
       "description": ":fireworks: Flexible and extendable containerized workspaces. Now. with free offline chat GPT!!!  🚀🚀🚀",
+      "size": 375244,
       "sizeFormatted": "366.45 MB",
       "weightTier": "heavy"
     },
@@ -898,6 +961,7 @@
       "forks": 254,
       "language": "Dockerfile",
       "description": "Full stack tools for monitoring containers and other stuff. ;)",
+      "size": 129,
       "sizeFormatted": "129 KB",
       "weightTier": "feather"
     },
@@ -912,6 +976,7 @@
       "forks": 67,
       "language": "Dockerfile",
       "description": "Docker image that provides static analysis tools for PHP",
+      "size": 1359,
       "sizeFormatted": "1.33 MB",
       "weightTier": "light"
     },
@@ -926,6 +991,7 @@
       "forks": 162,
       "language": "Dockerfile",
       "description": "Deploy 170+ open-source web apps with one Docker command",
+      "size": 2592,
       "sizeFormatted": "2.53 MB",
       "weightTier": "light"
     },
@@ -940,6 +1006,7 @@
       "forks": 61,
       "language": "Dockerfile",
       "description": "Running Rails from Docker for easy start to development",
+      "size": 43,
       "sizeFormatted": "43 KB",
       "weightTier": "feather"
     },
@@ -954,6 +1021,7 @@
       "forks": 444,
       "language": "Dockerfile",
       "description": ":whale: A docker multicontainer with NGINX, PHP7-FPM, MySQL and ELK (Elasticsearch Logstash and Kibana)",
+      "size": 681,
       "sizeFormatted": "681 KB",
       "weightTier": "feather"
     },
@@ -968,6 +1036,7 @@
       "forks": 440,
       "language": "Dockerfile",
       "description": "Run a Symfony application using Docker & docker-compose",
+      "size": 161,
       "sizeFormatted": "161 KB",
       "weightTier": "feather"
     },
@@ -982,6 +1051,7 @@
       "forks": 55,
       "language": "Dockerfile",
       "description": "Secure multi-arch (amd64/arm64) Docker image for Telemt — a fast Rust-based MTProxy (MTProto) server, shipped as a static binary in a distroless non-root container.",
+      "size": 87,
       "sizeFormatted": "87 KB",
       "weightTier": "feather"
     },
@@ -996,6 +1066,7 @@
       "forks": 2048,
       "language": "Dockerfile",
       "description": "This repository contains the notes and code snippets of the CKA 2025 YouTube Playlist. The content is based on the latest 2025 curriculum and includes hands-on demos, assignments, and exam-based scenarios. I will be covering everything from the basics to the advanced level.",
+      "size": 415,
       "sizeFormatted": "415 KB",
       "weightTier": "feather"
     },
@@ -1010,6 +1081,7 @@
       "forks": 1697,
       "language": "Dockerfile",
       "description": "",
+      "size": 372,
       "sizeFormatted": "372 KB",
       "weightTier": "feather"
     },
@@ -1024,6 +1096,7 @@
       "forks": 27,
       "language": "Dockerfile",
       "description": "Curated list of awesome Template Literal Types examples",
+      "size": 12760,
       "sizeFormatted": "12.46 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 543,
       "language": "Dockerfile",
       "description": "Hadoop docker image",
+      "size": 84,
       "sizeFormatted": "84 KB",
       "weightTier": "feather"
     },
@@ -1052,6 +1126,7 @@
       "forks": 279,
       "language": "Dockerfile",
       "description": "A multi-platform bug bounty toolkit that can be installed on Debian/Ubuntu or set up with Docker.",
+      "size": 97,
       "sizeFormatted": "97 KB",
       "weightTier": "feather"
     },
@@ -1066,6 +1141,7 @@
       "forks": 96,
       "language": "Dockerfile",
       "description": "",
+      "size": 335,
       "sizeFormatted": "335 KB",
       "weightTier": "feather"
     },
@@ -1080,6 +1156,7 @@
       "forks": 466,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for EA builds of OpenJDK from Oracle",
+      "size": 1871,
       "sizeFormatted": "1.83 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 972,
       "language": "Dockerfile",
       "description": "Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html",
+      "size": 968,
       "sizeFormatted": "968 KB",
       "weightTier": "feather"
     },
@@ -1108,6 +1186,7 @@
       "forks": 168,
       "language": "Dockerfile",
       "description": "Docker image to export Godot Engine games. Templates for Gitlab CI and GitHub Actions to deploy to GitLab Pages/GitHub Pages/Itch.io.",
+      "size": 20533,
       "sizeFormatted": "20.05 MB",
       "weightTier": "medium"
     },
@@ -1122,6 +1201,7 @@
       "forks": 149,
       "language": "Dockerfile",
       "description": "",
+      "size": 1249,
       "sizeFormatted": "1.22 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 479,
       "language": "Dockerfile",
       "description": "Docker image with StatsD, Graphite, Grafana 2 and a Kamon Dashboard",
+      "size": 101,
       "sizeFormatted": "101 KB",
       "weightTier": "feather"
     },
@@ -1150,6 +1231,7 @@
       "forks": 330,
       "language": "Dockerfile",
       "description": "PostDock - Postgres & Docker - Postgres streaming replication cluster for any docker environment",
+      "size": 3778,
       "sizeFormatted": "3.69 MB",
       "weightTier": "light"
     },
@@ -1164,6 +1246,7 @@
       "forks": 64,
       "language": "Dockerfile",
       "description": "Monolithic (Single) Docker Container for Immich",
+      "size": 3037,
       "sizeFormatted": "2.97 MB",
       "weightTier": "light"
     },
@@ -1178,6 +1261,7 @@
       "forks": 224,
       "language": "Dockerfile",
       "description": "A semi-random collection of odds and ends.",
+      "size": 7775,
       "sizeFormatted": "7.59 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 279,
       "language": "Dockerfile",
       "description": "Base docker image used in Codex environments",
+      "size": 56,
       "sizeFormatted": "56 KB",
       "weightTier": "feather"
     },
@@ -1206,6 +1291,7 @@
       "forks": 92,
       "language": "Dockerfile",
       "description": "Docker environment for building musl based static rust binaries",
+      "size": 313,
       "sizeFormatted": "313 KB",
       "weightTier": "feather"
     },
@@ -1220,6 +1306,7 @@
       "forks": 387,
       "language": "Dockerfile",
       "description": "Docker images with Cypress dependencies and browsers",
+      "size": 2801,
       "sizeFormatted": "2.74 MB",
       "weightTier": "light"
     },
@@ -1234,6 +1321,7 @@
       "forks": 145,
       "language": "Dockerfile",
       "description": "T Wiki 云安全知识文库，可能是国内首个云安全知识文库？",
+      "size": 191657,
       "sizeFormatted": "187.17 MB",
       "weightTier": "heavy"
     },
@@ -1248,6 +1336,7 @@
       "forks": 216,
       "language": "Dockerfile",
       "description": "PagerDuty's Incident Response Documentation.",
+      "size": 169211,
       "sizeFormatted": "165.25 MB",
       "weightTier": "heavy"
     },
@@ -1262,6 +1351,7 @@
       "forks": 1933,
       "language": "Dockerfile",
       "description": "Learn how to troubleshoot the most common Kubernetes Issues",
+      "size": 19,
       "sizeFormatted": "19 KB",
       "weightTier": "feather"
     },
@@ -1276,6 +1366,7 @@
       "forks": 534,
       "language": "Dockerfile",
       "description": "Docker tooling for OpenResty",
+      "size": 613,
       "sizeFormatted": "613 KB",
       "weightTier": "feather"
     },
@@ -1290,6 +1381,7 @@
       "forks": 331,
       "language": "Dockerfile",
       "description": "Theia applications examples - docker images, desktop apps, packagings",
+      "size": 544,
       "sizeFormatted": "544 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 322,
       "language": "Dockerfile",
       "description": "Finally some real world examples on getting started with Docker Compose and Nodejs.",
+      "size": 91,
       "sizeFormatted": "91 KB",
       "weightTier": "feather"
     },
@@ -1318,6 +1411,7 @@
       "forks": 169,
       "language": "Dockerfile",
       "description": "The open-source ebook of Understand Linux Process",
+      "size": 7274,
       "sizeFormatted": "7.10 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 131,
       "language": "Dockerfile",
       "description": "GitHub Action that sends a Telegram message.",
+      "size": 2159,
       "sizeFormatted": "2.11 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 141,
       "language": "Dockerfile",
       "description": "A Docker container for the BookStack documentation wiki",
+      "size": 3412,
       "sizeFormatted": "3.33 MB",
       "weightTier": "light"
     },
@@ -1360,6 +1456,7 @@
       "forks": 117,
       "language": "Dockerfile",
       "description": "Latest dockerfiles and images for Deno - alpine, centos, debian, ubuntu",
+      "size": 13505,
       "sizeFormatted": "13.19 MB",
       "weightTier": "light"
     },
@@ -1374,6 +1471,7 @@
       "forks": 92,
       "language": "Dockerfile",
       "description": "A very small Docker image (~80KB) to run any static website",
+      "size": 38,
       "sizeFormatted": "38 KB",
       "weightTier": "feather"
     },
@@ -1388,6 +1486,7 @@
       "forks": 97,
       "language": "Dockerfile",
       "description": "在docker里运行wechat，可以通过web或者VNC访问wechat",
+      "size": 25,
       "sizeFormatted": "25 KB",
       "weightTier": "feather"
     },
@@ -1402,6 +1501,7 @@
       "forks": 412,
       "language": "Dockerfile",
       "description": "Docker image for Airbnb's Superset",
+      "size": 1741,
       "sizeFormatted": "1.70 MB",
       "weightTier": "light"
     }

@@ -3,7 +3,7 @@
   "label": "Kotlin",
   "title": "Top 100 Kotlin Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Kotlin.md",
-  "lastUpdated": "2026-12-02T23:22:38.526Z",
+  "lastUpdated": "2026-12-02T23:42:57.231Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 66949,
       "forks": 8816,
       "language": "Kotlin",
-      "description": "A V2Ray client for Android, support Xray core and v2fly core"
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 64461,
       "forks": 19632,
       "language": "Kotlin",
-      "description": "The Magic Mask for Android"
+      "description": "The Magic Mask for Android",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 58412,
       "forks": 8873,
       "language": "Kotlin",
-      "description": "翻墙-科学上网"
+      "description": "翻墙-科学上网",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 53745,
       "forks": 6491,
       "language": "Kotlin",
-      "description": "The Kotlin Programming Language."
+      "description": "The Kotlin Programming Language.",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 51077,
       "forks": 2437,
       "language": "Kotlin",
-      "description": "🎧 Open source music streaming app! Available for both desktop & mobile!"
+      "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 47327,
       "forks": 5636,
       "language": "Kotlin",
-      "description": "Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。"
+      "description": "Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 47126,
       "forks": 9285,
       "language": "Kotlin",
-      "description": "A meticulous HTTP client for the JVM, Android, and GraalVM."
+      "description": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 45917,
       "forks": 11842,
       "language": "Kotlin",
-      "description": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps."
+      "description": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 45737,
       "forks": 2169,
       "language": "Kotlin",
-      "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules"
+      "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 38185,
       "forks": 8958,
       "language": "Kotlin",
-      "description": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations."
+      "description": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 36860,
       "forks": 11372,
       "language": "Kotlin",
-      "description": "A shadowsocks client for Android"
+      "description": "A shadowsocks client for Android",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 35307,
       "forks": 3852,
       "language": "Kotlin",
-      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process."
+      "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 31228,
       "forks": 1614,
       "language": "Kotlin",
-      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp"
+      "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 31057,
       "forks": 1917,
       "language": "Kotlin",
-      "description": "AirPods liberated from Apple's ecosystem."
+      "description": "AirPods liberated from Apple's ecosystem.",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 30859,
       "forks": 7936,
       "language": "Kotlin",
-      "description": "Alibaba Java Coding Guidelines pmd implements and IDE plugin"
+      "description": "Alibaba Java Coding Guidelines pmd implements and IDE plugin",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 30305,
       "forks": 1196,
       "language": "Kotlin",
-      "description": "💊 Application to use ReVanced on Android"
+      "description": "💊 Application to use ReVanced on Android",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 30018,
       "forks": 3987,
       "language": "Kotlin",
-      "description": "A memory leak detection library for Android."
+      "description": "A memory leak detection library for Android.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 29726,
       "forks": 6966,
       "language": "Kotlin",
-      "description": "A private messenger for Android."
+      "description": "A private messenger for Android.",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 29179,
       "forks": 3553,
       "language": "Kotlin",
-      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正"
+      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 25831,
       "forks": 1895,
       "language": "Kotlin",
-      "description": "Free and open source manga reader for Android"
+      "description": "Free and open source manga reader for Android",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 25543,
       "forks": 2869,
       "language": "Kotlin",
-      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally."
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 24554,
       "forks": 5159,
       "language": "Kotlin",
-      "description": "BRVAH:Powerful and flexible RecyclerAdapter"
+      "description": "BRVAH:Powerful and flexible RecyclerAdapter",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 23671,
       "forks": 1997,
       "language": "Kotlin",
-      "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android"
+      "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 23595,
       "forks": 5500,
       "language": "Kotlin",
-      "description": "Official Jetpack Compose samples."
+      "description": "Official Jetpack Compose samples.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 23139,
       "forks": 852,
       "language": "Kotlin",
-      "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store."
+      "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 22950,
       "forks": 1177,
       "language": "Kotlin",
-      "description": "DroidDeck brings the SteamOS experience to Android"
+      "description": "DroidDeck brings the SteamOS experience to Android",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 22272,
       "forks": 678,
       "language": "Kotlin",
-      "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform"
+      "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 22160,
       "forks": 4738,
       "language": "Kotlin",
-      "description": "A fully functional Android app built entirely with Kotlin and Jetpack Compose"
+      "description": "A fully functional Android app built entirely with Kotlin and Jetpack Compose",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 21616,
       "forks": 6041,
       "language": "Kotlin",
-      "description": "The Google I/O Android App"
+      "description": "The Google I/O Android App",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 21288,
       "forks": 5360,
       "language": "Kotlin",
-      "description": "A Kernel based root solution for Android"
+      "description": "A Kernel based root solution for Android",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 19671,
       "forks": 1047,
       "language": "Kotlin",
-      "description": "A Download Manager that speeds up your downloads"
+      "description": "A Download Manager that speeds up your downloads",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 19523,
       "forks": 3062,
       "language": "Kotlin",
-      "description": "😍 A beautiful, fluid, and extensible dialogs API for Kotlin & Android."
+      "description": "😍 A beautiful, fluid, and extensible dialogs API for Kotlin & Android.",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 19506,
       "forks": 1441,
       "language": "Kotlin",
-      "description": "Compose Multiplatform, a modern UI framework for Kotlin that makes building performant and beautiful user interfaces easy and enjoyable."
+      "description": "Compose Multiplatform, a modern UI framework for Kotlin that makes building performant and beautiful user interfaces easy and enjoyable.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 18753,
       "forks": 3917,
       "language": "Kotlin",
-      "description": "A powerful image downloading and caching library for Android"
+      "description": "A powerful image downloading and caching library for Android",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 18265,
       "forks": 1794,
       "language": "Kotlin",
-      "description": "Flexbox for Android"
+      "description": "Flexbox for Android",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 17725,
       "forks": 4748,
       "language": "Kotlin",
-      "description": "A gardening app illustrating Android development best practices with migrating a View-based app to Jetpack Compose."
+      "description": "A gardening app illustrating Android development best practices with migrating a View-based app to Jetpack Compose.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 17167,
       "forks": 3733,
       "language": "Kotlin",
-      "description": "An Android library for managing images and the memory they use."
+      "description": "An Android library for managing images and the memory they use.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 16577,
       "forks": 1039,
       "language": "Kotlin",
-      "description": "Painless E2E Automation for Mobile and Web"
+      "description": "Painless E2E Automation for Mobile and Web",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 16422,
       "forks": 525,
       "language": "Kotlin",
-      "description": "🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases."
+      "description": "🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 16152,
       "forks": 3063,
       "language": "Kotlin",
-      "description": "An Android app which provides design news & inspiration as well as being an example of implementing material design."
+      "description": "An Android app which provides design news & inspiration as well as being an example of implementing material design.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 15883,
       "forks": 699,
       "language": "Kotlin",
-      "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options"
+      "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 15752,
       "forks": 1261,
       "language": "Kotlin",
-      "description": "Pleasant Android application development"
+      "description": "Pleasant Android application development",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 15533,
       "forks": 1493,
       "language": "Kotlin",
-      "description": "Material Design YouTube Music client for Android, iOS and desktop"
+      "description": "Material Design YouTube Music client for Android, iOS and desktop",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 14754,
       "forks": 2458,
       "language": "Kotlin",
-      "description": "高效率 QQ 机器人支持库"
+      "description": "高效率 QQ 机器人支持库",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 14587,
       "forks": 1336,
       "language": "Kotlin",
-      "description": "Framework for quickly creating connected applications in Kotlin with minimal effort"
+      "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 14400,
       "forks": 1852,
       "language": "Kotlin",
-      "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview."
+      "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 14328,
       "forks": 2927,
       "language": "Kotlin",
-      "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)"
+      "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 14126,
       "forks": 836,
       "language": "Kotlin",
-      "description": "A cross-platform music app using YouTube Music for backend"
+      "description": "A cross-platform music app using YouTube Music for backend",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 13824,
       "forks": 2114,
       "language": "Kotlin",
-      "description": "✔️ Simple, pretty and powerful logger for android"
+      "description": "✔️ Simple, pretty and powerful logger for android",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 13819,
       "forks": 1954,
       "language": "Kotlin",
-      "description": "Library support for Kotlin coroutines"
+      "description": "Library support for Kotlin coroutines",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 13810,
       "forks": 1200,
       "language": "Kotlin",
-      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs."
+      "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 13416,
       "forks": 922,
       "language": "Kotlin",
-      "description": "Modern Xposed Framework"
+      "description": "Modern Xposed Framework",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 13154,
       "forks": 3736,
       "language": "Kotlin",
-      "description": "A sample audio app for Android"
+      "description": "A sample audio app for Android",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 13113,
       "forks": 726,
       "language": "Kotlin",
-      "description": "An alternative frontend for YouTube, for Android."
+      "description": "An alternative frontend for YouTube, for Android.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 12372,
       "forks": 3083,
       "language": "Kotlin",
-      "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention."
+      "description": "AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 12284,
       "forks": 2829,
       "language": "Kotlin",
-      "description": "Android开发人员不得不收集的工具类集合 | 支付宝支付 | 微信支付（统一下单） | 微信分享 | Zip4j压缩（支持分卷压缩与加密） | 一键集成UCrop选择圆形头像 | 一键集成二维码和条形码的扫描与生成 | 常用Dialog | WebView的封装可播放视频 | 仿斗鱼滑动验证码 | Toast封装 | 震动 | GPS | Location定位 | 图片缩放 | Exif 图片添加地理位置信息（经纬度） | 蛛网等级 | 颜色选择器 | ArcGis | VTPK | 编译运行一下说不定会找到惊喜"
+      "description": "Android开发人员不得不收集的工具类集合 | 支付宝支付 | 微信支付（统一下单） | 微信分享 | Zip4j压缩（支持分卷压缩与加密） | 一键集成UCrop选择圆形头像 | 一键集成二维码和条形码的扫描与生成 | 常用Dialog | WebView的封装可播放视频 | 仿斗鱼滑动验证码 | Toast封装 | 震动 | GPS | Location定位 | 图片缩放 | Exif 图片添加地理位置信息（经纬度） | 蛛网等级 | 颜色选择器 | ArcGis | VTPK | 编译运行一下说不定会找到惊喜",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 12197,
       "forks": 449,
       "language": "Kotlin",
-      "description": "A feature-rich weather app with good visualizations and more than 50 sources."
+      "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 12181,
       "forks": 536,
       "language": "Kotlin",
-      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android"
+      "description": "Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 11968,
       "forks": 801,
       "language": "Kotlin",
-      "description": "Image loading for Android and Compose Multiplatform."
+      "description": "Image loading for Android and Compose Multiplatform.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 11868,
       "forks": 814,
       "language": "Kotlin",
-      "description": "Translation plugin for IntelliJ-based IDEs/Android Studio."
+      "description": "Translation plugin for IntelliJ-based IDEs/Android Studio.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 11687,
       "forks": 2112,
       "language": "Kotlin",
-      "description": "Open-source Android/Desktop remake of Civ V"
+      "description": "Open-source Android/Desktop remake of Civ V",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 11646,
       "forks": 2008,
       "language": "Kotlin",
-      "description": "The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design."
+      "description": "The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 11524,
       "forks": 1943,
       "language": "Kotlin",
-      "description": "An Android Animation library which easily add itemanimator to RecyclerView items."
+      "description": "An Android Animation library which easily add itemanimator to RecyclerView items.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 11517,
       "forks": 775,
       "language": "Kotlin",
-      "description": "哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous features."
+      "description": "哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous features.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 11484,
       "forks": 1256,
       "language": "Kotlin",
-      "description": "Android app for streaming and downloading media."
+      "description": "Android app for streaming and downloading media.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 11423,
       "forks": 1320,
       "language": "Kotlin",
-      "description": "A curated list of awesome Kotlin related stuff Inspired by awesome-java."
+      "description": "A curated list of awesome Kotlin related stuff Inspired by awesome-java.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 11410,
       "forks": 550,
       "language": "Kotlin",
-      "description": "Full-featured audio/video downloader for Android using yt-dlp"
+      "description": "Full-featured audio/video downloader for Android using yt-dlp",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 11336,
       "forks": 819,
       "language": "Kotlin",
-      "description": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud."
+      "description": "Kotlin Multiplatform Music Downloader, Supports Spotify /   Gaana / Youtube Music / Jio Saavn / SoundCloud.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 11088,
       "forks": 303,
       "language": "Kotlin",
-      "description": "Morphe app patcher for Android"
+      "description": "Morphe app patcher for Android",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 10856,
       "forks": 994,
       "language": "Kotlin",
-      "description": "A logger with a small, extensible API which provides utility on top of Android's normal Log class."
+      "description": "A logger with a small, extensible API which provides utility on top of Android's normal Log class.",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 10829,
       "forks": 713,
       "language": "Kotlin",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 10590,
       "forks": 2349,
       "language": "Kotlin",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you."
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 10567,
       "forks": 1760,
       "language": "Kotlin",
-      "description": "Make a cool intro for your Android app."
+      "description": "Make a cool intro for your Android app.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 10476,
       "forks": 1308,
       "language": "Kotlin",
-      "description": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits"
+      "description": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 10295,
       "forks": 817,
       "language": "Kotlin",
-      "description": "IdeaVim – A Vim engine for JetBrains IDEs"
+      "description": "IdeaVim – A Vim engine for JetBrains IDEs",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 10168,
       "forks": 823,
       "language": "Kotlin",
-      "description": "A modern JSON library for Kotlin and Java."
+      "description": "A modern JSON library for Kotlin and Java.",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 10029,
       "forks": 795,
       "language": "Kotlin",
-      "description": "Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin."
+      "description": "Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 9974,
       "forks": 893,
       "language": "Kotlin",
-      "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent"
+      "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 9835,
       "forks": 8300,
       "language": "Kotlin",
-      "description": "provides metadata for chains"
+      "description": "provides metadata for chains",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 9820,
       "forks": 492,
       "language": "Kotlin",
-      "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨"
+      "description": "YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 9786,
       "forks": 710,
       "language": "Kotlin",
-      "description": "🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制"
+      "description": "🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化体验，解锁运营商限制，突破区域限制",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 9733,
       "forks": 1193,
       "language": "Kotlin",
-      "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android."
+      "description": "Bitwarden mobile apps (Password Manager and Authenticator) for Android.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 9602,
       "forks": 809,
       "language": "Kotlin",
-      "description": "Material Design file manager for Android"
+      "description": "Material Design file manager for Android",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 9555,
       "forks": 974,
       "language": "Kotlin",
-      "description": "RxJava binding APIs for Android's UI widgets."
+      "description": "RxJava binding APIs for Android's UI widgets.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 9466,
       "forks": 1351,
       "language": "Kotlin",
-      "description": "An Android application for streaming music from YouTube Music"
+      "description": "An Android application for streaming music from YouTube Music",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 9345,
       "forks": 7383,
       "language": "Kotlin",
-      "description": "Firebase Quickstart Samples for Android"
+      "description": "Firebase Quickstart Samples for Android",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 9335,
       "forks": 955,
       "language": "Kotlin",
-      "description": "RikkaHub is an Android APP that supports for multiple LLM providers."
+      "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 9304,
       "forks": 812,
       "language": "Kotlin",
-      "description": "Kotlin SQL Framework"
+      "description": "Kotlin SQL Framework",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 9058,
       "forks": 387,
       "language": "Kotlin",
-      "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!"
+      "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 9054,
       "forks": 1240,
       "language": "Kotlin",
-      "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform."
+      "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 9003,
       "forks": 1012,
       "language": "Kotlin",
-      "description": "Manga reader for Android"
+      "description": "Manga reader for Android",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 8978,
       "forks": 1245,
       "language": "Kotlin",
-      "description": "Fast, reliable download accelerator and video downloader since 2013"
+      "description": "Fast, reliable download accelerator and video downloader since 2013",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 8819,
       "forks": 780,
       "language": "Kotlin",
-      "description": "An open-source keyboard for Android which respects your privacy. Currently in beta."
+      "description": "An open-source keyboard for Android which respects your privacy. Currently in beta.",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 8637,
       "forks": 669,
       "language": "Kotlin",
-      "description": "YunX（云析）的官方 windows 桌面端"
+      "description": "YunX（云析）的官方 windows 桌面端",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 8562,
       "forks": 1357,
       "language": "Kotlin",
-      "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。"
+      "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 8493,
       "forks": 280,
       "language": "Kotlin",
-      "description": "Pixiv第三方Android客户端"
+      "description": "Pixiv第三方Android客户端",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 8393,
       "forks": 1108,
       "language": "Kotlin",
-      "description": "🗡️ Pokedex demonstrates modern Android development with Hilt, Material Motion, Coroutines, Flow, Jetpack (Room, ViewModel) based on MVVM architecture."
+      "description": "🗡️ Pokedex demonstrates modern Android development with Hilt, Material Motion, Coroutines, Flow, Jetpack (Room, ViewModel) based on MVVM architecture.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 8381,
       "forks": 662,
       "language": "Kotlin",
-      "description": "A simple and modern Java and Kotlin web framework"
+      "description": "A simple and modern Java and Kotlin web framework",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 8343,
       "forks": 846,
       "language": "Kotlin",
-      "description": "SD Maid 2/SE is Android's most thorough cleaning tool."
+      "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 8269,
       "forks": 818,
       "language": "Kotlin",
-      "description": "The patching of Android kernel and Android system"
+      "description": "The patching of Android kernel and Android system",
+      "size": 0
     }
   ]
 }

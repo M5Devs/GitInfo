@@ -1,7 +1,8 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import {
   DEFAULT_CATEGORY,
-  QUICK_PICK_SLUGS,
+  PILLAR_CATEGORIES,
+  PILLAR_SLUGS,
   RANKING_CATEGORIES,
   resolveCategorySlug,
   getCategoryMeta,
@@ -58,12 +59,14 @@ describe('Explore Rankings Engine - Categories', () => {
   it('registers every required category with a unique slug', () => {
     const slugs = RANKING_CATEGORIES.map((entry) => entry.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
-    expect(RANKING_CATEGORIES).toHaveLength(2 + LANGUAGE_CATALOG.length);
+    expect(RANKING_CATEGORIES).toHaveLength(4 + LANGUAGE_CATALOG.length);
     expect(LANGUAGE_CATALOG.length).toBeGreaterThanOrEqual(40);
 
     [
       'top-100-stars',
       'top-100-forks',
+      'heaviest',
+      'lightest',
       'typescript',
       'javascript',
       'python',
@@ -103,15 +106,18 @@ describe('Explore Rankings Engine - Categories', () => {
     ].forEach((slug) => expect(slugs).toContain(slug));
   });
 
-  it('keeps a focused quick-pick set and a comprehensive language catalog', () => {
-    expect(QUICK_PICK_SLUGS).toEqual([
+  it('keeps four metric pillars separate from the language catalog', () => {
+    expect(PILLAR_SLUGS).toEqual([
       DEFAULT_CATEGORY,
-      'typescript',
-      'python',
-      'rust',
-      'go',
-      'cpp',
-      'zig',
+      'top-100-forks',
+      'heaviest',
+      'lightest',
+    ]);
+    expect(PILLAR_CATEGORIES.map((entry) => entry.label)).toEqual([
+      '⭐ Most Starred',
+      '🍴 Most Forked',
+      '🕳️ Heaviest Titans',
+      '🪶 Featherweight',
     ]);
     expect(LANGUAGE_CATALOG.some((entry) => entry.name === 'Zig')).toBe(true);
     expect(LANGUAGE_CATALOG.some((entry) => entry.name === 'Vim-script')).toBe(true);
@@ -129,6 +135,8 @@ describe('Explore Rankings Engine - Categories', () => {
     expect(getCategoryMeta('actionscript').title).toBe('Top 100 ActionScript Repositories');
     expect(getCategoryMeta('cpp').title).toBe('Top 100 C++ Repositories');
     expect(getCategoryMeta('top-100-forks').title).toBe('Top 100 Forked Repositories');
+    expect(getCategoryMeta('heaviest').title).toBe('Top 100 Heaviest Repositories');
+    expect(getCategoryMeta('lightest').title).toBe('Top 100 Featherweight Repositories');
     expect(getCategoryMeta('elm').title).toBe('Top 100 Elm Repositories');
   });
 
@@ -200,6 +208,10 @@ describe('Explore Rankings Engine - Data loading', () => {
     const rewritten = await fetchCategoryRankings('zig');
     expect(rewritten?.repos).toEqual([]);
     expect(rewritten?.label).toBe('Zig');
+
+    const heaviest = await fetchCategoryRankings('heaviest');
+    expect(heaviest?.repos).toEqual([]);
+    expect(heaviest?.label).toBe('🕳️ Heaviest Titans');
   });
 
   it('returns null when the category file is missing or the request fails', async () => {
@@ -225,30 +237,60 @@ describe('Explore Rankings Engine - Rendering', () => {
 
     updateDocumentTitle('zig');
     expect(document.title).toBe('Top 100 Zig Repositories — GitInfo');
+
+    updateDocumentTitle('heaviest');
+    expect(document.title).toBe('Top 100 Heaviest Repositories — GitInfo');
+
+    updateDocumentTitle('lightest');
+    expect(document.title).toBe('Top 100 Featherweight Repositories — GitInfo');
   });
 
-  it('renders quick picks plus a searchable all-languages menu', () => {
+  it('renders four pillar tabs plus a searchable language selector', () => {
     const container = document.createElement('div');
     container.innerHTML = renderExploreHTML('rust');
 
-    const chips = container.querySelectorAll('.category-chip');
-    expect(chips).toHaveLength(QUICK_PICK_SLUGS.length);
-
-    const active = container.querySelector('[data-category="rust"]');
-    expect(active?.getAttribute('aria-current')).toBe('page');
-    expect(active?.getAttribute('href')).toBe('/explore/rust');
-
-    const allChip = container.querySelector('[data-category="top-100-stars"]');
-    expect(allChip?.getAttribute('href')).toBe('/explore');
+    const tabs = container.querySelectorAll('.pillar-tab');
+    expect(tabs).toHaveLength(PILLAR_CATEGORIES.length);
+    expect(container.querySelector('[data-pillar="top-100-stars"]')?.getAttribute('href')).toBe(
+      '/explore',
+    );
+    expect(container.querySelector('[data-pillar="top-100-forks"]')?.getAttribute('href')).toBe(
+      '/explore/top-100-forks',
+    );
+    expect(container.querySelector('[data-pillar="heaviest"]')?.getAttribute('href')).toBe(
+      '/explore/heaviest',
+    );
+    expect(container.querySelector('[data-pillar="lightest"]')?.getAttribute('href')).toBe(
+      '/explore/lightest',
+    );
+    expect(container.textContent).toContain('⭐ Most Starred');
+    expect(container.textContent).toContain('🍴 Most Forked');
+    expect(container.textContent).toContain('🕳️ Heaviest Titans');
+    expect(container.textContent).toContain('🪶 Featherweight');
 
     const options = container.querySelectorAll('.language-option');
     expect(options).toHaveLength(LANGUAGE_CATALOG.length);
-    expect(container.querySelector('#language-menu-btn')?.textContent).toContain(
-      `All Languages (${LANGUAGE_CATALOG.length})`,
+    expect(container.querySelector('#language-menu-btn')?.textContent).toContain('Rust');
+    expect(container.querySelector('#language-menu-btn')?.getAttribute('aria-current')).toBe(
+      'true',
     );
     expect(container.querySelector('#language-search-input')).not.toBeNull();
     expect(container.querySelector('[data-language="zig"]')).not.toBeNull();
     expect(container.textContent).toContain('Top 100 Rust Repositories');
+  });
+
+  it('marks a pillar active and resets the language selector to all languages', () => {
+    const container = document.createElement('div');
+    container.innerHTML = renderExploreHTML('heaviest');
+
+    expect(container.querySelector('[data-pillar="heaviest"]')?.getAttribute('aria-current')).toBe(
+      'page',
+    );
+    expect(
+      container.querySelector('#language-menu-btn')?.textContent,
+    ).toContain(`All Languages (${LANGUAGE_CATALOG.length})`);
+    expect(container.querySelector('#language-menu-btn')?.getAttribute('aria-current')).toBeNull();
+    expect(container.textContent).toContain('Top 100 Heaviest Repositories');
   });
 
   it('renders the ranking table columns and loading spinner', () => {

@@ -3,7 +3,7 @@
   "label": "C#",
   "title": "Top 100 C# Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CSharp.md",
-  "lastUpdated": "2026-12-02T23:22:38.007Z",
+  "lastUpdated": "2026-12-02T23:42:57.123Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 121913,
       "forks": 16455,
       "language": "C#",
-      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others"
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 59979,
       "forks": 5910,
       "language": "C#",
-      "description": "The Free Software Media System - Server Backend & API"
+      "description": "The Free Software Media System - Server Backend & API",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 59483,
       "forks": 16088,
       "language": "C#",
-      "description": "A C# port of shadowsocks"
+      "description": "A C# port of shadowsocks",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 56385,
       "forks": 8576,
       "language": "C#",
-      "description": "PowerShell for every system!"
+      "description": "PowerShell for every system!",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 46933,
       "forks": 3069,
       "language": "C#",
-      "description": "A modern file manager that helps users organize their files and folders."
+      "description": "A modern file manager that helps users organize their files and folders.",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 41586,
       "forks": 4124,
       "language": "C#",
-      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations."
+      "description": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 39494,
       "forks": 4126,
       "language": "C#",
-      "description": ":trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）"
+      "description": ":trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 38552,
       "forks": 11434,
       "language": "C#",
-      "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux."
+      "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux.",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 33718,
       "forks": 2314,
       "language": "C#",
-      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required."
+      "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 33670,
       "forks": 1714,
       "language": "C#",
-      "description": "Advanced UX and interoperability extension for Wand (WeMod) app"
+      "description": "Advanced UX and interoperability extension for Wand (WeMod) app",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 33165,
       "forks": 1905,
       "language": "C#",
-      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed."
+      "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 32341,
       "forks": 1802,
       "language": "C#",
-      "description": "A Swiss Army knife for developers."
+      "description": "A Swiss Army knife for developers.",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 31905,
       "forks": 2919,
       "language": "C#",
-      "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI"
+      "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 31104,
       "forks": 5838,
       "language": "C#",
-      "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows"
+      "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 29653,
       "forks": 5739,
       "language": "C#",
-      "description": ".NET debugger and assembly editor"
+      "description": ".NET debugger and assembly editor",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 28821,
       "forks": 4903,
       "language": "C#",
-      "description": "Integrate cutting-edge LLM technology quickly and easily into your apps"
+      "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 28024,
       "forks": 2397,
       "language": "C#",
-      "description": "🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video."
+      "description": "🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video.",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 27932,
       "forks": 1778,
       "language": "C#",
-      "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。"
+      "description": "🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 27387,
       "forks": 1000,
       "language": "C#",
-      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers"
+      "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 27236,
       "forks": 3855,
       "language": "C#",
-      "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!"
+      "description": ".NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 25992,
       "forks": 1389,
       "language": "C#",
-      "description": "Bring macOS “Quick Look” feature to Windows"
+      "description": "Bring macOS “Quick Look” feature to Windows",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 25589,
       "forks": 1374,
       "language": "C#",
-      "description": "Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics"
+      "description": "Bitmap & tilemap generation from a single example with the help of ideas from quantum mechanics",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 24264,
       "forks": 9995,
       "language": "C#",
-      "description": "Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powered by .NET 7, Docker Containers and Azure Kubernetes Services. Supports Visual Studio, VS for Mac and CLI based environments with Docker CLI, dotnet CLI, VS Code or any other code editor. Moved to https://github.com/dotnet/eShop."
+      "description": "Cross-platform .NET sample microservices and container based application that runs on Linux Windows and macOS. Powered by .NET 7, Docker Containers and Azure Kubernetes Services. Supports Visual Studio, VS for Mac and CLI based environments with Docker CLI, dotnet CLI, VS Code or any other code editor. Moved to https://github.com/dotnet/eShop.",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 23320,
       "forks": 2005,
       "language": "C#",
-      "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop."
+      "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 22897,
       "forks": 994,
       "language": "C#",
-      "description": "Remove large amounts of unwanted applications quickly."
+      "description": "Remove large amounts of unwanted applications quickly.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 22823,
       "forks": 5484,
       "language": "C#",
-      "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)"
+      "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 22741,
       "forks": 1717,
       "language": "C#",
-      "description": "WinUI app for building smaller, customized Windows 11 images."
+      "description": "WinUI app for building smaller, customized Windows 11 images.",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 22536,
       "forks": 606,
       "language": "C#",
-      "description": "CodeHub is an iOS application written using Xamarin"
+      "description": "CodeHub is an iOS application written using Xamarin",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 21470,
       "forks": 2946,
       "language": "C#",
-      "description": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software"
+      "description": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 20921,
       "forks": 3415,
       "language": "C#",
-      "description": "PEASS - Privilege Escalation Awesome Scripts SUITE (with colors)"
+      "description": "PEASS - Privilege Escalation Awesome Scripts SUITE (with colors)",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 20807,
       "forks": 4392,
       "language": "C#",
-      "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs."
+      "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 20769,
       "forks": 1850,
       "language": "C#",
-      "description": "Bitwarden infrastructure/backend (API, database, Docker, etc)."
+      "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 20750,
       "forks": 4299,
       "language": "C#",
-      "description": "Clean Architecture Solution Template for ASP.NET Core"
+      "description": "Clean Architecture Solution Template for ASP.NET Core",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 20522,
       "forks": 906,
       "language": "C#",
-      "description": "🖱️ 纯粹的Windows右键菜单管理程序"
+      "description": "🖱️ 纯粹的Windows右键菜单管理程序",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 20269,
       "forks": 1435,
       "language": "C#",
-      "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3."
+      "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 19924,
       "forks": 4519,
       "language": "C#",
-      "description": "The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning."
+      "description": "The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning.",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 19794,
       "forks": 2200,
       "language": "C#",
-      "description": "CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！"
+      "description": "CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 19616,
       "forks": 2934,
       "language": "C#",
-      "description": "rhythm is just a *click* away!"
+      "description": "rhythm is just a *click* away!",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 18556,
       "forks": 3143,
       "language": "C#",
-      "description": "Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 10"
+      "description": "Clean Architecture Solution Template: A proven Clean Architecture Template for ASP.NET Core 10",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 18482,
       "forks": 5784,
       "language": "C#",
-      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps."
+      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 18464,
       "forks": 1384,
       "language": "C#",
-      "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact"
+      "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 18418,
       "forks": 3648,
       "language": "C#",
-      "description": "Dapper - a simple object mapper for .Net"
+      "description": "Dapper - a simple object mapper for .Net",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 18403,
       "forks": 1239,
       "language": "C#",
-      "description": "The finest Windows Optimizer"
+      "description": "The finest Windows Optimizer",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 17967,
       "forks": 2844,
       "language": "C#",
-      "description": "A simple proxy client"
+      "description": "A simple proxy client",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 17916,
       "forks": 2105,
       "language": "C#",
-      "description": "Smart PVR for newsgroup and bittorrent users."
+      "description": "Smart PVR for newsgroup and bittorrent users.",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 17890,
       "forks": 3128,
       "language": "C#",
-      "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X."
+      "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 16837,
       "forks": 2120,
       "language": "C#",
-      "description": "Downloads videos and playlists from YouTube"
+      "description": "Downloads videos and playlists from YouTube",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 16477,
       "forks": 1616,
       "language": "C#",
-      "description": "API Support for your favorite torrent trackers"
+      "description": "API Support for your favorite torrent trackers",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 16341,
       "forks": 1662,
       "language": "C#",
-      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity."
+      "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 16313,
       "forks": 3485,
       "language": "C#",
-      "description": "Google's Material Design in XAML & WPF, for C# & VB.Net."
+      "description": "Google's Material Design in XAML & WPF, for C# & VB.Net.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 16277,
       "forks": 712,
       "language": "C#",
-      "description": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more."
+      "description": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 16165,
       "forks": 2273,
       "language": "C#",
-      "description": "[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported."
+      "description": "[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 16142,
       "forks": 696,
       "language": "C#",
-      "description": ":mag: Quick file search & app launcher for Windows with community-made plugins"
+      "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 15833,
       "forks": 970,
       "language": "C#",
-      "description": "File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer."
+      "description": "File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer.",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 15594,
       "forks": 3002,
       "language": "C#",
-      "description": "AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles."
+      "description": "AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles.",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 15260,
       "forks": 713,
       "language": "C#",
-      "description": "Application designed to optimize, customize and enhance your Windows experience."
+      "description": "Application designed to optimize, customize and enhance your Windows experience.",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 15235,
       "forks": 1096,
       "language": "C#",
-      "description": "Store securely encrypted backups in the cloud!"
+      "description": "Store securely encrypted backups in the cloud!",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 15192,
       "forks": 1409,
       "language": "C#",
-      "description": "the subtitle editor :)"
+      "description": "the subtitle editor :)",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 15164,
       "forks": 574,
       "language": "C#",
-      "description": "Everything integration for the Windows taskbar."
+      "description": "Everything integration for the Windows taskbar.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 15115,
       "forks": 777,
       "language": "C#",
-      "description": "🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux."
+      "description": "🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux.",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 14930,
       "forks": 1274,
       "language": "C#",
-      "description": "Movie organizer/manager for usenet and torrent users."
+      "description": "Movie organizer/manager for usenet and torrent users.",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 14828,
       "forks": 3468,
       "language": "C#",
-      "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations."
+      "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 14695,
       "forks": 3122,
       "language": "C#",
-      "description": "One framework for creating powerful cross-platform games."
+      "description": "One framework for creating powerful cross-platform games.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 14653,
       "forks": 722,
       "language": "C#",
-      "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games."
+      "description": "Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one unified interface for your games.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 14475,
       "forks": 1719,
       "language": "C#",
-      "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license."
+      "description": "A wrapper executable that can run any executable as a Windows service, in a permissive license.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 14474,
       "forks": 3703,
       "language": "C#",
-      "description": "Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise software solutions with best practices on top of the .NET. Provides the fundamental infrastructure, cross-cutting-concern implementations, startup templates, application modules, UI themes, tooling and documentation."
+      "description": "Open-source web application framework for ASP.NET Core! Offers an opinionated architecture to build enterprise software solutions with best practices on top of the .NET. Provides the fundamental infrastructure, cross-cutting-concern implementations, startup templates, application modules, UI themes, tooling and documentation.",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 14261,
       "forks": 1305,
       "language": "C#",
-      "description": "Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Retry, Circuit Breaker, Timeout, Bulkhead Isolation, and Fallback in a fluent and thread-safe manner. From version 6.0.1, Polly targets .NET Standard 1.1 and 2.0+."
+      "description": "Polly is a .NET resilience and transient-fault-handling library that allows developers to express policies such as Retry, Circuit Breaker, Timeout, Bulkhead Isolation, and Fallback in a fluent and thread-safe manner. From version 6.0.1, Polly targets .NET Standard 1.1 and 2.0+.",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 14237,
       "forks": 778,
       "language": "C#",
-      "description": "QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clean, readable code. Create documents using a flexible, component-based approach."
+      "description": "QuestPDF is a modern library for PDF document generation. Its fluent C# API lets you design complex layouts with clean, readable code. Create documents using a flexible, component-based approach.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 14166,
       "forks": 2197,
       "language": "C#",
-      "description": "Full Modular Monolith application with Domain-Driven Design approach."
+      "description": "Full Modular Monolith application with Domain-Driven Design approach.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 13939,
       "forks": 1216,
       "language": "C#",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 13861,
       "forks": 1126,
       "language": "C#",
-      "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously."
+      "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 13817,
       "forks": 1771,
       "language": "C#",
-      "description": "Bilibili Downloader. 一个命令行式哔哩哔哩下载器."
+      "description": "Bilibili Downloader. 一个命令行式哔哩哔哩下载器.",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 13767,
       "forks": 612,
       "language": "C#",
-      "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity."
+      "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 13157,
       "forks": 24464,
       "language": "C#",
-      "description": "Documentation for ASP.NET Core"
+      "description": "Documentation for ASP.NET Core",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 13093,
       "forks": 2544,
       "language": "C#",
-      "description": "Unity C# reference source code."
+      "description": "Unity C# reference source code.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 13074,
       "forks": 1249,
       "language": "C#",
-      "description": "一键自动化 下载、安装、激活 Office 的利器。"
+      "description": "一键自动化 下载、安装、激活 Office 的利器。",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 12792,
       "forks": 1585,
       "language": "C#",
-      "description": "PDF补丁丁——PDF工具箱，可以编辑书签、剪裁旋转页面、解除限制、提取或合并文档，探查文档结构，提取图片、转成图片等等"
+      "description": "PDF补丁丁——PDF工具箱，可以编辑书签、剪裁旋转页面、解除限制、提取或合并文档，探查文档结构，提取图片、转成图片等等",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 12745,
       "forks": 1078,
       "language": "C#",
-      "description": "The official repo for the design of the C# programming language"
+      "description": "The official repo for the design of the C# programming language",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 12492,
       "forks": 1057,
       "language": "C#",
-      "description": "Saves Discord chat logs to a file"
+      "description": "Saves Discord chat logs to a file",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 12266,
       "forks": 573,
       "language": "C#",
-      "description": "Driver Store Explorer"
+      "description": "Driver Store Explorer",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 12223,
       "forks": 713,
       "language": "C#",
-      "description": "Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family."
+      "description": "Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and family.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 12106,
       "forks": 731,
       "language": "C#",
-      "description": "Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients."
+      "description": "Garnet is a remote cache-store from Microsoft Research that offers strong performance (throughput and latency), scalability, storage, recovery, cluster sharding, key migration, and replication features. Garnet can work with existing Redis clients.",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 12003,
       "forks": 3794,
       "language": "C#",
-      "description": "ASP.NET Boilerplate - Web Application Framework"
+      "description": "ASP.NET Boilerplate - Web Application Framework",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 11976,
       "forks": 958,
       "language": "C#",
-      "description": "A rewrite of the old legacy software \"depends.exe\" in C# for Windows devs to troubleshoot dll load dependencies issues."
+      "description": "A rewrite of the old legacy software \"depends.exe\" in C# for Windows devs to troubleshoot dll load dependencies issues.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 11848,
       "forks": 2173,
       "language": "C#",
-      "description": "Simple, unambitious mediator implementation in .NET"
+      "description": "Simple, unambitious mediator implementation in .NET",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 11730,
       "forks": 697,
       "language": "C#",
-      "description": "A .NET library that makes it easier to create beautiful console applications."
+      "description": "A .NET library that makes it easier to create beautiful console applications.",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 11667,
       "forks": 855,
       "language": "C#",
-      "description": "Yet Another System Region and Language Simulator"
+      "description": "Yet Another System Region and Language Simulator",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 11617,
       "forks": 618,
       "language": "C#",
-      "description": "EarTrumpet - Volume Control for Windows"
+      "description": "EarTrumpet - Volume Control for Windows",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 11583,
       "forks": 966,
       "language": "C#",
-      "description": "Chocolatey - the package manager for Windows"
+      "description": "Chocolatey - the package manager for Windows",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 11538,
       "forks": 1082,
       "language": "C#",
-      "description": "Powerful .NET library for benchmarking"
+      "description": "Powerful .NET library for benchmarking",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 11475,
       "forks": 3805,
       "language": "C#",
-      "description": "Mono open source ECMA CLI, C# and .NET implementation."
+      "description": "Mono open source ECMA CLI, C# and .NET implementation.",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 11333,
       "forks": 1019,
       "language": "C#",
-      "description": "Provides an efficient allocation free async/await integration for Unity."
+      "description": "Provides an efficient allocation free async/await integration for Unity.",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 11326,
       "forks": 795,
       "language": "C#",
-      "description": "Cross Platform Terminal UI toolkit for .NET"
+      "description": "Cross Platform Terminal UI toolkit for .NET",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 11325,
       "forks": 3293,
       "language": "C#",
-      "description": "Json.NET is a popular high-performance JSON framework for .NET"
+      "description": "Json.NET is a popular high-performance JSON framework for .NET",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 11252,
       "forks": 1650,
       "language": "C#",
-      "description": "mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager."
+      "description": "mRemoteNG is the next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager.",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 11203,
       "forks": 439,
       "language": "C#",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 11187,
       "forks": 2323,
       "language": "C#",
-      "description": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options)."
+      "description": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 11179,
       "forks": 1522,
       "language": "C#",
-      "description": "🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。"
+      "description": "🌈【C#/.NET/.NET Core学习、工作、面试指南】记录、收集和总结C#/.NET/.NET Core基础知识、学习路线、开发实战、编程技巧练习、学习视频、文章、书籍、项目框架、社区组织、开发必备工具、技术前沿周刊、常见面试题、面试须知、简历模板、人才招聘、以及自己在学习和工作中的一些微薄见解。希望能和大家一起学习，共同进步。如果本知识库能为您提供帮助，别忘了给予支持哦(关注、点赞、分享)💖。",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 11091,
       "forks": 1340,
       "language": "C#",
-      "description": "An updated version of the classic \"Basic Computer Games\" book, with well-written examples in a variety of common MEMORY SAFE, SCRIPTING programming languages. See https://coding-horror.github.io/basic-computer-games/"
+      "description": "An updated version of the classic \"Basic Computer Games\" book, with well-written examples in a variety of common MEMORY SAFE, SCRIPTING programming languages. See https://coding-horror.github.io/basic-computer-games/",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 11050,
       "forks": 3930,
       "language": "C#",
-      "description": "A reference .NET application implementing an eCommerce site"
+      "description": "A reference .NET application implementing an eCommerce site",
+      "size": 0
     }
   ]
 }

@@ -3,7 +3,7 @@
   "label": "Zig",
   "title": "Top 100 Zig Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AZig&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-02T23:22:47.647Z",
+  "lastUpdated": "2026-12-02T23:43:05.373Z",
   "repos": [
     {
       "rank": 1,
@@ -12,10 +12,11 @@
       "owner": "ghostty-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/169223740?v=4",
       "html_url": "https://github.com/ghostty-org/ghostty",
-      "stars": 64733,
+      "stars": 64734,
       "forks": 3998,
       "language": "Zig",
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+      "size": 96354,
       "sizeFormatted": "94.10 MB",
       "weightTier": "medium"
     },
@@ -30,6 +31,7 @@
       "forks": 3108,
       "language": "Zig",
       "description": "Moved to Codeberg",
+      "size": 379756,
       "sizeFormatted": "370.86 MB",
       "weightTier": "heavy"
     },
@@ -40,10 +42,11 @@
       "owner": "lightpanda-io",
       "avatar_url": "https://avatars.githubusercontent.com/u/145980012?v=4",
       "html_url": "https://github.com/lightpanda-io/browser",
-      "stars": 42845,
+      "stars": 42846,
       "forks": 2169,
       "language": "Zig",
       "description": "Lightpanda: the headless browser designed for AI and automation",
+      "size": 50855,
       "sizeFormatted": "49.66 MB",
       "weightTier": "medium"
     },
@@ -58,6 +61,7 @@
       "forks": 949,
       "language": "Zig",
       "description": "The financial transactions database designed for mission critical safety and performance.",
+      "size": 58779,
       "sizeFormatted": "57.40 MB",
       "weightTier": "medium"
     },
@@ -72,6 +76,7 @@
       "forks": 387,
       "language": "Zig",
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
+      "size": 158629,
       "sizeFormatted": "154.91 MB",
       "weightTier": "heavy"
     },
@@ -86,6 +91,7 @@
       "forks": 967,
       "language": "Zig",
       "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
+      "size": 14255,
       "sizeFormatted": "13.92 MB",
       "weightTier": "light"
     },
@@ -100,6 +106,7 @@
       "forks": 335,
       "language": "Zig",
       "description": "Toolkit for building native desktop apps",
+      "size": 72968,
       "sizeFormatted": "71.26 MB",
       "weightTier": "medium"
     },
@@ -114,6 +121,7 @@
       "forks": 363,
       "language": "Zig",
       "description": "A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).",
+      "size": 1762,
       "sizeFormatted": "1.72 MB",
       "weightTier": "light"
     },
@@ -128,6 +136,7 @@
       "forks": 431,
       "language": "Zig",
       "description": "A fast, friendly, functional language.",
+      "size": 739949,
       "sizeFormatted": "722.61 MB",
       "weightTier": "heavy"
     },
@@ -138,10 +147,11 @@
       "owner": "zigtools",
       "avatar_url": "https://avatars.githubusercontent.com/u/65322356?v=4",
       "html_url": "https://github.com/zigtools/zls",
-      "stars": 5419,
+      "stars": 5420,
       "forks": 488,
       "language": "Zig",
       "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
+      "size": 10031,
       "sizeFormatted": "9.80 MB",
       "weightTier": "light"
     },
@@ -156,6 +166,7 @@
       "forks": 125,
       "language": "Zig",
       "description": "container image to single executable compiler",
+      "size": 23678,
       "sizeFormatted": "23.12 MB",
       "weightTier": "medium"
     },
@@ -170,6 +181,7 @@
       "forks": 207,
       "language": "Zig",
       "description": "zig game engine & graphics toolkit - mirror of https://code.hexops.com/hexops/mach",
+      "size": 11075,
       "sizeFormatted": "10.82 MB",
       "weightTier": "light"
     },
@@ -184,7 +196,8 @@
       "forks": 225,
       "language": "Zig",
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "sizeFormatted": "80.77 MB",
+      "size": 82728,
+      "sizeFormatted": "80.79 MB",
       "weightTier": "medium"
     },
     {
@@ -198,6 +211,7 @@
       "forks": 171,
       "language": "Zig",
       "description": "[mirror] A non-monolithic Wayland compositor",
+      "size": 4034,
       "sizeFormatted": "3.94 MB",
       "weightTier": "light"
     },
@@ -212,7 +226,8 @@
       "forks": 480,
       "language": "Zig",
       "description": "Unix like coding agent",
-      "sizeFormatted": "173.52 MB",
+      "size": 178715,
+      "sizeFormatted": "174.53 MB",
       "weightTier": "heavy"
     },
     {
@@ -226,6 +241,7 @@
       "forks": 253,
       "language": "Zig",
       "description": "Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.",
+      "size": 110548,
       "sizeFormatted": "107.96 MB",
       "weightTier": "heavy"
     },
@@ -240,6 +256,7 @@
       "forks": 267,
       "language": "Zig",
       "description": "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.",
+      "size": 1234,
       "sizeFormatted": "1.21 MB",
       "weightTier": "light"
     },
@@ -254,6 +271,7 @@
       "forks": 820,
       "language": "Zig",
       "description": "Better GitHub statistics images for your profile, with stats from private repos too",
+      "size": 2850,
       "sizeFormatted": "2.78 MB",
       "weightTier": "light"
     },
@@ -268,6 +286,7 @@
       "forks": 120,
       "language": "Zig",
       "description": "A very fast SIMD-first image comparison library (with nodejs API)",
+      "size": 142751,
       "sizeFormatted": "139.41 MB",
       "weightTier": "heavy"
     },
@@ -282,6 +301,7 @@
       "forks": 346,
       "language": "Zig",
       "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
+      "size": 1788,
       "sizeFormatted": "1.75 MB",
       "weightTier": "light"
     },
@@ -296,6 +316,7 @@
       "forks": 168,
       "language": "Zig",
       "description": "A CLI tool to switch and manage Codex accounts",
+      "size": 1310,
       "sizeFormatted": "1.28 MB",
       "weightTier": "light"
     },
@@ -310,6 +331,7 @@
       "forks": 198,
       "language": "Zig",
       "description": "Dev repo for @zig-gamedev libs and sample applications",
+      "size": 63111,
       "sizeFormatted": "61.63 MB",
       "weightTier": "medium"
     },
@@ -324,6 +346,7 @@
       "forks": 171,
       "language": "Zig",
       "description": "An open, technical and introductory book for the Zig programming language 📚📖",
+      "size": 39022,
       "sizeFormatted": "38.11 MB",
       "weightTier": "medium"
     },
@@ -338,6 +361,7 @@
       "forks": 104,
       "language": "Zig",
       "description": "💻Build one codebase and get native UI on Windows, Linux and Web",
+      "size": 18238,
       "sizeFormatted": "17.81 MB",
       "weightTier": "light"
     },
@@ -352,6 +376,7 @@
       "forks": 317,
       "language": "Zig",
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+      "size": 167965,
       "sizeFormatted": "164.03 MB",
       "weightTier": "heavy"
     },
@@ -363,9 +388,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/71890694?v=4",
       "html_url": "https://github.com/ashhart/TensorFold",
       "stars": 2585,
-      "forks": 564,
+      "forks": 566,
       "language": "Zig",
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "size": 112211,
       "sizeFormatted": "109.58 MB",
       "weightTier": "heavy"
     },
@@ -380,6 +406,7 @@
       "forks": 135,
       "language": "Zig",
       "description": "Flow Control: a programmer's text editor",
+      "size": 9615,
       "sizeFormatted": "9.39 MB",
       "weightTier": "light"
     },
@@ -394,6 +421,7 @@
       "forks": 221,
       "language": "Zig",
       "description": "MicroZig is a toolbox for building embedded applications in Zig.",
+      "size": 32297,
       "sizeFormatted": "31.54 MB",
       "weightTier": "medium"
     },
@@ -408,6 +436,7 @@
       "forks": 191,
       "language": "Zig",
       "description": "Session attach/detach for the terminal",
+      "size": 4089,
       "sizeFormatted": "3.99 MB",
       "weightTier": "light"
     },
@@ -422,6 +451,7 @@
       "forks": 176,
       "language": "Zig",
       "description": "a modern tui library written in zig",
+      "size": 6660,
       "sizeFormatted": "6.50 MB",
       "weightTier": "light"
     },
@@ -436,6 +466,7 @@
       "forks": 96,
       "language": "Zig",
       "description": "Performance Optimizer Observation Platform",
+      "size": 46,
       "sizeFormatted": "46 KB",
       "weightTier": "feather"
     },
@@ -450,6 +481,7 @@
       "forks": 71,
       "language": "Zig",
       "description": "Keep the people you love connected — a tiny self-hosted Telegram proxy that hides in plain HTTPS",
+      "size": 5012,
       "sizeFormatted": "4.89 MB",
       "weightTier": "light"
     },
@@ -464,6 +496,7 @@
       "forks": 275,
       "language": "Zig",
       "description": "Manually tweaked, auto-generated raylib bindings for zig. https://github.com/raysan5/raylib",
+      "size": 12991,
       "sizeFormatted": "12.69 MB",
       "weightTier": "light"
     },
@@ -478,6 +511,7 @@
       "forks": 133,
       "language": "Zig",
       "description": "A modern fully featured C compiler.",
+      "size": 7683,
       "sizeFormatted": "7.50 MB",
       "weightTier": "light"
     },
@@ -492,6 +526,7 @@
       "forks": 94,
       "language": "Zig",
       "description": "The owls are not what they seem.",
+      "size": 75944,
       "sizeFormatted": "74.16 MB",
       "weightTier": "medium"
     },
@@ -506,6 +541,7 @@
       "forks": 161,
       "language": "Zig",
       "description": "Immediate Zig GUI for Apps and Games",
+      "size": 27387,
       "sizeFormatted": "26.75 MB",
       "weightTier": "medium"
     },
@@ -520,6 +556,7 @@
       "forks": 119,
       "language": "Zig",
       "description": "Fast, Scalable, Flexible Static Site Generator (SSG)",
+      "size": 25530,
       "sizeFormatted": "24.93 MB",
       "weightTier": "medium"
     },
@@ -534,6 +571,7 @@
       "forks": 101,
       "language": "Zig",
       "description": "Command line argument parsing library",
+      "size": 422,
       "sizeFormatted": "422 KB",
       "weightTier": "feather"
     },
@@ -548,6 +586,7 @@
       "forks": 140,
       "language": "Zig",
       "description": "An HTTP/1.1 server for zig",
+      "size": 1040,
       "sizeFormatted": "1.02 MB",
       "weightTier": "light"
     },
@@ -562,6 +601,7 @@
       "forks": 88,
       "language": "Zig",
       "description": "Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task pipelines, and system health",
+      "size": 2285,
       "sizeFormatted": "2.23 MB",
       "weightTier": "light"
     },
@@ -576,6 +616,7 @@
       "forks": 40,
       "language": "Zig",
       "description": "👨‍🚀  buzz, A small/lightweight statically typed scripting language",
+      "size": 8862,
       "sizeFormatted": "8.65 MB",
       "weightTier": "light"
     },
@@ -590,6 +631,7 @@
       "forks": 60,
       "language": "Zig",
       "description": "Fast and concurrent scripting.",
+      "size": 13025,
       "sizeFormatted": "12.72 MB",
       "weightTier": "light"
     },
@@ -604,6 +646,7 @@
       "forks": 62,
       "language": "Zig",
       "description": "Jetzig is a web framework written in Zig",
+      "size": 1115,
       "sizeFormatted": "1.09 MB",
       "weightTier": "light"
     },
@@ -618,6 +661,7 @@
       "forks": 44,
       "language": "Zig",
       "description": "Application and plugin framework written in Zig",
+      "size": 46023,
       "sizeFormatted": "44.94 MB",
       "weightTier": "medium"
     },
@@ -632,6 +676,7 @@
       "forks": 77,
       "language": "Zig",
       "description": "HTML Validator, Formatter, LSP, and Templating Language Library",
+      "size": 5361,
       "sizeFormatted": "5.24 MB",
       "weightTier": "light"
     },
@@ -646,6 +691,7 @@
       "forks": 91,
       "language": "Zig",
       "description": "Zig code intelligence server and MCP toolset for AI agents. Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.",
+      "size": 27050,
       "sizeFormatted": "26.42 MB",
       "weightTier": "medium"
     },
@@ -660,6 +706,7 @@
       "forks": 204,
       "language": "Zig",
       "description": "chinadns 重构增强版，支持域名分流、ipset/nftset、UDP/TCP/DoT",
+      "size": 2583,
       "sizeFormatted": "2.52 MB",
       "weightTier": "light"
     },
@@ -674,6 +721,7 @@
       "forks": 131,
       "language": "Zig",
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
+      "size": 27608,
       "sizeFormatted": "26.96 MB",
       "weightTier": "medium"
     },
@@ -688,6 +736,7 @@
       "forks": 50,
       "language": "Zig",
       "description": "Simple Zig programs that demonstrate good practices to accomplish common programming tasks.",
+      "size": 1186,
       "sizeFormatted": "1.16 MB",
       "weightTier": "light"
     },
@@ -702,6 +751,7 @@
       "forks": 23,
       "language": "Zig",
       "description": "The fastest macOS package manager. Written in Zig. 3ms warm installs.",
+      "size": 16404,
       "sizeFormatted": "16.02 MB",
       "weightTier": "light"
     },
@@ -716,6 +766,7 @@
       "forks": 70,
       "language": "Zig",
       "description": "Download and manage zig compilers.",
+      "size": 167,
       "sizeFormatted": "167 KB",
       "weightTier": "feather"
     },
@@ -730,6 +781,7 @@
       "forks": 72,
       "language": "Zig",
       "description": "zig nifs in elixir",
+      "size": 3188,
       "sizeFormatted": "3.11 MB",
       "weightTier": "light"
     },
@@ -744,6 +796,7 @@
       "forks": 84,
       "language": "Zig",
       "description": "",
+      "size": 29885,
       "sizeFormatted": "29.18 MB",
       "weightTier": "medium"
     },
@@ -758,6 +811,7 @@
       "forks": 58,
       "language": "Zig",
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
+      "size": 26687,
       "sizeFormatted": "26.06 MB",
       "weightTier": "medium"
     },
@@ -772,6 +826,7 @@
       "forks": 29,
       "language": "Zig",
       "description": "FastAPI-compatible Python framework with Zig HTTP core; 7x faster, free-threading native",
+      "size": 295525,
       "sizeFormatted": "288.60 MB",
       "weightTier": "heavy"
     },
@@ -786,6 +841,7 @@
       "forks": 34,
       "language": "Zig",
       "description": "A correct, efficient compiler toolchain for JavaScript and TypeScript.",
+      "size": 22547,
       "sizeFormatted": "22.02 MB",
       "weightTier": "medium"
     },
@@ -800,6 +856,7 @@
       "forks": 32,
       "language": "Zig",
       "description": "Fine-grained parallelism with sub-nanosecond overhead in Zig",
+      "size": 89,
       "sizeFormatted": "89 KB",
       "weightTier": "feather"
     },
@@ -814,6 +871,7 @@
       "forks": 37,
       "language": "Zig",
       "description": "📦 A package manager for the Zig programming language.",
+      "size": 849,
       "sizeFormatted": "849 KB",
       "weightTier": "feather"
     },
@@ -828,6 +886,7 @@
       "forks": 119,
       "language": "Zig",
       "description": "Vulkan binding generator for Zig",
+      "size": 1083,
       "sizeFormatted": "1.06 MB",
       "weightTier": "light"
     },
@@ -842,6 +901,7 @@
       "forks": 18,
       "language": "Zig",
       "description": "HTML/CSS engine for node.js and deno.",
+      "size": 4720,
       "sizeFormatted": "4.61 MB",
       "weightTier": "light"
     },
@@ -856,6 +916,7 @@
       "forks": 48,
       "language": "Zig",
       "description": "Zero-copy PDF text extraction library written in Zig. High-performance, memory-mapped parsing with SIMD acceleration.",
+      "size": 636,
       "sizeFormatted": "636 KB",
       "weightTier": "feather"
     },
@@ -870,6 +931,7 @@
       "forks": 160,
       "language": "Zig",
       "description": "Zig library for reading and writing different image formats",
+      "size": 1738,
       "sizeFormatted": "1.70 MB",
       "weightTier": "light"
     },
@@ -884,6 +946,7 @@
       "forks": 38,
       "language": "Zig",
       "description": "Use any web browser or WebView as GUI, with Zig in the backend and modern web technologies in the frontend, all in a lightweight portable library.",
+      "size": 2067,
       "sizeFormatted": "2.02 MB",
       "weightTier": "light"
     },
@@ -898,6 +961,7 @@
       "forks": 55,
       "language": "Zig",
       "description": "A framework for writing performant and reliable networked services.",
+      "size": 1173,
       "sizeFormatted": "1.15 MB",
       "weightTier": "light"
     },
@@ -912,6 +976,7 @@
       "forks": 49,
       "language": "Zig",
       "description": "A toolkit for building Python extensions in Zig.",
+      "size": 72569,
       "sizeFormatted": "70.87 MB",
       "weightTier": "medium"
     },
@@ -926,6 +991,7 @@
       "forks": 30,
       "language": "Zig",
       "description": "A GNU screen style terminal multiplexer built on libghostty.",
+      "size": 275,
       "sizeFormatted": "275 KB",
       "weightTier": "feather"
     },
@@ -940,6 +1006,7 @@
       "forks": 40,
       "language": "Zig",
       "description": "Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps",
+      "size": 7084,
       "sizeFormatted": "6.92 MB",
       "weightTier": "light"
     },
@@ -954,6 +1021,7 @@
       "forks": 28,
       "language": "Zig",
       "description": "a git alternative written in zig",
+      "size": 8086,
       "sizeFormatted": "7.90 MB",
       "weightTier": "light"
     },
@@ -968,6 +1036,7 @@
       "forks": 33,
       "language": "Zig",
       "description": "An x86 kernel written in Zig",
+      "size": 2907,
       "sizeFormatted": "2.84 MB",
       "weightTier": "light"
     },
@@ -982,6 +1051,7 @@
       "forks": 179,
       "language": "Zig",
       "description": "Super secret 100% practical EVM course. Please do not share",
+      "size": 940,
       "sizeFormatted": "940 KB",
       "weightTier": "feather"
     },
@@ -996,6 +1066,7 @@
       "forks": 56,
       "language": "Zig",
       "description": "Async I/O framework for Zig",
+      "size": 5336,
       "sizeFormatted": "5.21 MB",
       "weightTier": "light"
     },
@@ -1010,6 +1081,7 @@
       "forks": 15,
       "language": "Zig",
       "description": "Gooey is a hybrid immediate/retained mode UI library designed for building fast, GPU-rendered applications on macOS/Metal, WebAssembly/WebGPU, Linux (Wayland/Vulkan), and Windows (Win32/Vulkan)",
+      "size": 20688,
       "sizeFormatted": "20.20 MB",
       "weightTier": "medium"
     },
@@ -1024,6 +1096,7 @@
       "forks": 19,
       "language": "Zig",
       "description": "A unikernel designed specifically for running Wasm applications and compatible with WASI",
+      "size": 1353,
       "sizeFormatted": "1.32 MB",
       "weightTier": "light"
     },
@@ -1038,6 +1111,7 @@
       "forks": 31,
       "language": "Zig",
       "description": "Simple Hotkey Daemon for macOS, ported from skhd by asmvik",
+      "size": 1758,
       "sizeFormatted": "1.72 MB",
       "weightTier": "light"
     },
@@ -1052,6 +1126,7 @@
       "forks": 32,
       "language": "Zig",
       "description": "Generate music from the entropy of Linux 🐧🎵",
+      "size": 585,
       "sizeFormatted": "585 KB",
       "weightTier": "feather"
     },
@@ -1066,6 +1141,7 @@
       "forks": 42,
       "language": "Zig",
       "description": "the 💀 cursed programming language: programming, but make it gen z",
+      "size": 454916,
       "sizeFormatted": "444.25 MB",
       "weightTier": "heavy"
     },
@@ -1080,6 +1156,7 @@
       "forks": 41,
       "language": "Zig",
       "description": "Web framework for Zig that leverages dependency injection for clean, modular application development.",
+      "size": 1121,
       "sizeFormatted": "1.09 MB",
       "weightTier": "light"
     },
@@ -1094,6 +1171,7 @@
       "forks": 74,
       "language": "Zig",
       "description": "A smallest-common-subset of socket functions for crossplatform networking, TCP & UDP",
+      "size": 154,
       "sizeFormatted": "154 KB",
       "weightTier": "feather"
     },
@@ -1108,6 +1186,7 @@
       "forks": 69,
       "language": "Zig",
       "description": "Zig OpenGL Wrapper",
+      "size": 291,
       "sizeFormatted": "291 KB",
       "weightTier": "feather"
     },
@@ -1122,6 +1201,7 @@
       "forks": 48,
       "language": "Zig",
       "description": "A data serialization language for expressing clear API messages, config files, etc.",
+      "size": 1733,
       "sizeFormatted": "1.69 MB",
       "weightTier": "light"
     },
@@ -1136,6 +1216,7 @@
       "forks": 39,
       "language": "Zig",
       "description": "a commandline fuzzy finder and zig module designed for filtering filepaths",
+      "size": 375,
       "sizeFormatted": "375 KB",
       "weightTier": "feather"
     },
@@ -1150,6 +1231,7 @@
       "forks": 32,
       "language": "Zig",
       "description": "A parser combinator library for Zig",
+      "size": 131,
       "sizeFormatted": "131 KB",
       "weightTier": "feather"
     },
@@ -1164,6 +1246,7 @@
       "forks": 76,
       "language": "Zig",
       "description": "Native PostgreSQL driver / client for Zig",
+      "size": 565,
       "sizeFormatted": "565 KB",
       "weightTier": "feather"
     },
@@ -1178,6 +1261,7 @@
       "forks": 27,
       "language": "Zig",
       "description": "Toy language for experimentation and fun.",
+      "size": 1274,
       "sizeFormatted": "1.24 MB",
       "weightTier": "light"
     },
@@ -1192,6 +1276,7 @@
       "forks": 23,
       "language": "Zig",
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
+      "size": 342290,
       "sizeFormatted": "334.27 MB",
       "weightTier": "heavy"
     },
@@ -1206,6 +1291,7 @@
       "forks": 39,
       "language": "Zig",
       "description": "A Terminal UI framework for Zig",
+      "size": 5508,
       "sizeFormatted": "5.38 MB",
       "weightTier": "light"
     },
@@ -1220,6 +1306,7 @@
       "forks": 42,
       "language": "Zig",
       "description": "PDF reader for terminal emulators using the Kitty image protocol",
+      "size": 180,
       "sizeFormatted": "180 KB",
       "weightTier": "feather"
     },
@@ -1234,6 +1321,7 @@
       "forks": 43,
       "language": "Zig",
       "description": "A String Library made for Zig",
+      "size": 127,
       "sizeFormatted": "127 KB",
       "weightTier": "feather"
     },
@@ -1248,6 +1336,7 @@
       "forks": 25,
       "language": "Zig",
       "description": "a dynamic language for the joy of programming",
+      "size": 4583,
       "sizeFormatted": "4.48 MB",
       "weightTier": "light"
     },
@@ -1262,6 +1351,7 @@
       "forks": 24,
       "language": "Zig",
       "description": "Create PostgreSQL extensions using Zig.",
+      "size": 9128,
       "sizeFormatted": "8.91 MB",
       "weightTier": "light"
     },
@@ -1272,10 +1362,11 @@
       "owner": "beamivalice",
       "avatar_url": "https://avatars.githubusercontent.com/u/197176783?v=4",
       "html_url": "https://github.com/beamivalice/sushi",
-      "stars": 566,
+      "stars": 567,
       "forks": 51,
       "language": "Zig",
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression. ",
+      "size": 123719,
       "sizeFormatted": "120.82 MB",
       "weightTier": "heavy"
     },
@@ -1290,6 +1381,7 @@
       "forks": 42,
       "language": "Zig",
       "description": "One zig to rule them all.",
+      "size": 301,
       "sizeFormatted": "301 KB",
       "weightTier": "feather"
     },
@@ -1304,6 +1396,7 @@
       "forks": 24,
       "language": "Zig",
       "description": "An experimental bytecode interpreter / type-checker for type-level Typescript",
+      "size": 33308,
       "sizeFormatted": "32.53 MB",
       "weightTier": "medium"
     },
@@ -1315,9 +1408,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/7967463?v=4",
       "html_url": "https://github.com/natecraddock/ziglua",
       "stars": 553,
-      "forks": 145,
+      "forks": 144,
       "language": "Zig",
       "description": "Zig bindings for the Lua C API",
+      "size": 2013,
       "sizeFormatted": "1.97 MB",
       "weightTier": "light"
     },
@@ -1332,6 +1426,7 @@
       "forks": 39,
       "language": "Zig",
       "description": "An asynchronous runtime with a focus on performance and resource efficiency.",
+      "size": 8598,
       "sizeFormatted": "8.40 MB",
       "weightTier": "light"
     },
@@ -1346,6 +1441,7 @@
       "forks": 83,
       "language": "Zig",
       "description": "Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon",
+      "size": 53027,
       "sizeFormatted": "51.78 MB",
       "weightTier": "medium"
     },
@@ -1360,6 +1456,7 @@
       "forks": 103,
       "language": "Zig",
       "description": "Experimental operating system written in Zig",
+      "size": 305,
       "sizeFormatted": "305 KB",
       "weightTier": "feather"
     },
@@ -1374,6 +1471,7 @@
       "forks": 83,
       "language": "Zig",
       "description": "ZigStrike, a powerful Payload Delivery Pipeline developed in Zig, offering a variety of injection techniques and anti-sandbox features.",
+      "size": 43358,
       "sizeFormatted": "42.34 MB",
       "weightTier": "medium"
     },
@@ -1388,6 +1486,7 @@
       "forks": 49,
       "language": "Zig",
       "description": "",
+      "size": 1932328,
       "sizeFormatted": "1.84 GB",
       "weightTier": "titan"
     },
@@ -1402,6 +1501,7 @@
       "forks": 81,
       "language": "Zig",
       "description": "convert images, video to ascii!",
+      "size": 469,
       "sizeFormatted": "469 KB",
       "weightTier": "feather"
     }

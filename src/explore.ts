@@ -13,6 +13,7 @@ export interface RankingRepo {
   forks: number;
   language: string | null;
   description: string;
+  size?: number;
   sizeFormatted?: string;
   weightTier?: string;
 }
@@ -41,31 +42,39 @@ const category = (slug: string, label: string): RankingCategory => ({
 
 export const DEFAULT_CATEGORY = 'top-100-stars';
 
-export const QUICK_PICK_SLUGS = [
-  DEFAULT_CATEGORY,
-  'typescript',
-  'python',
-  'rust',
-  'go',
-  'cpp',
-  'zig',
-];
-
-export const RANKING_CATEGORIES: RankingCategory[] = [
+export const PILLAR_CATEGORIES: RankingCategory[] = [
   {
     slug: DEFAULT_CATEGORY,
-    label: 'Top 100 Stars',
+    label: '⭐ Most Starred',
     title: 'Top 100 Starred Repositories',
   },
   {
     slug: 'top-100-forks',
-    label: 'Top 100 Forks',
+    label: '🍴 Most Forked',
     title: 'Top 100 Forked Repositories',
   },
+  {
+    slug: 'heaviest',
+    label: '🕳️ Heaviest Titans',
+    title: 'Top 100 Heaviest Repositories',
+  },
+  {
+    slug: 'lightest',
+    label: '🪶 Featherweight',
+    title: 'Top 100 Featherweight Repositories',
+  },
+];
+
+export const PILLAR_SLUGS = PILLAR_CATEGORIES.map((entry) => entry.slug);
+export const QUICK_PICK_SLUGS = PILLAR_SLUGS;
+
+export const RANKING_CATEGORIES: RankingCategory[] = [
+  ...PILLAR_CATEGORIES,
   ...LANGUAGE_CATALOG.map((entry) => category(entry.slug, entry.name)),
 ];
 
 const LANGUAGE_SLUGS = new Set(LANGUAGE_CATALOG.map((entry) => entry.slug));
+const CORE_SLUGS = new Set(PILLAR_SLUGS);
 
 const SLUG_LABELS: Record<string, string> = Object.fromEntries(
   LANGUAGE_CATALOG.map((entry) => [entry.slug, entry.name]),
@@ -73,6 +82,10 @@ const SLUG_LABELS: Record<string, string> = Object.fromEntries(
 
 export function isLanguageCategory(slug?: string | null): boolean {
   return LANGUAGE_SLUGS.has(resolveCategorySlug(slug));
+}
+
+export function isCoreCategory(slug?: string | null): boolean {
+  return CORE_SLUGS.has(resolveCategorySlug(slug));
 }
 
 export function resolveCategorySlug(slug?: string | null): string {
@@ -152,6 +165,7 @@ function normalizeRepo(raw: Record<string, unknown>, index: number): RankingRepo
     forks: Number(raw.forks ?? raw.forks_count ?? 0),
     language: raw.language ? String(raw.language) : null,
     description: String(raw.description || ''),
+    size: raw.size !== undefined ? Number(raw.size) : undefined,
     sizeFormatted: raw.sizeFormatted ? String(raw.sizeFormatted) : undefined,
     weightTier: raw.weightTier ? String(raw.weightTier) : undefined,
   };
@@ -176,7 +190,7 @@ export async function fetchCategoryRankings(slug: string): Promise<CategoryRanki
   try {
     const response = await fetch(getRankingsUrl(normalized));
     if (!response.ok) {
-      if (response.status === 404 && isLanguageCategory(normalized)) {
+      if (response.status === 404 && (isLanguageCategory(normalized) || isCoreCategory(normalized))) {
         return emptyCatalogPayload(normalized, meta);
       }
       return null;
@@ -186,12 +200,16 @@ export async function fetchCategoryRankings(slug: string): Promise<CategoryRanki
     try {
       data = await response.json();
     } catch {
-      return isLanguageCategory(normalized) ? emptyCatalogPayload(normalized, meta) : null;
+      return isLanguageCategory(normalized) || isCoreCategory(normalized)
+        ? emptyCatalogPayload(normalized, meta)
+        : null;
     }
 
     const rawRepos = Array.isArray(data) ? data : data?.repos;
     if (!Array.isArray(rawRepos)) {
-      return isLanguageCategory(normalized) ? emptyCatalogPayload(normalized, meta) : null;
+      return isLanguageCategory(normalized) || isCoreCategory(normalized)
+        ? emptyCatalogPayload(normalized, meta)
+        : null;
     }
 
     return {
@@ -210,14 +228,20 @@ export async function fetchCategoryRankings(slug: string): Promise<CategoryRanki
   }
 }
 
-function getQuickPicks(): RankingCategory[] {
-  return QUICK_PICK_SLUGS.map((slug) => {
-    const entry = getCategoryMeta(slug);
-    return slug === DEFAULT_CATEGORY ? { ...entry, label: 'All' } : entry;
-  });
+function getCategoryDescription(slug: string): string {
+  switch (slug) {
+    case 'top-100-forks':
+      return 'Ranked by GitHub forks from live repository data. Inspect any repository with one click.';
+    case 'heaviest':
+      return 'Ranked by repository size from the largest synced projects across every language.';
+    case 'lightest':
+      return 'Top-starred repositories under 1 MB. Small footprint, big impact.';
+    default:
+      return 'Ranked by GitHub stars from live repository data. Inspect any repository with one click.';
+  }
 }
 
-function renderQuickPickChip(entry: RankingCategory, activeSlug: string): string {
+function renderPillarTab(entry: RankingCategory, activeSlug: string): string {
   const isActive = entry.slug === activeSlug;
   const classes = isActive
     ? 'bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-600/30'
@@ -228,8 +252,8 @@ function renderQuickPickChip(entry: RankingCategory, activeSlug: string): string
     <a
       href="${href}"
       data-link
-      data-category="${entry.slug}"
-      class="category-chip shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all ${classes}"
+      data-pillar="${entry.slug}"
+      class="pillar-tab shrink-0 px-3 py-2 rounded-xl text-xs font-bold border transition-all ${classes}"
       ${isActive ? 'aria-current="page"' : ''}
     >${escapeHtml(entry.label)}</a>
   `;
@@ -261,7 +285,16 @@ function renderLanguageOption(entry: (typeof LANGUAGE_CATALOG)[number], activeSl
 export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
   const activeSlug = resolveCategorySlug(slug);
   const meta = getCategoryMeta(activeSlug);
-  const quickPicks = getQuickPicks();
+  const activeLanguage = LANGUAGE_CATALOG.find((entry) => entry.slug === activeSlug);
+  const languageButtonLabel = activeLanguage
+    ? activeLanguage.name
+    : `All Languages (${LANGUAGE_CATALOG.length})`;
+  const languageButtonClasses = activeLanguage
+    ? 'border-indigo-500/60 bg-indigo-500/15 text-white'
+    : 'border-slate-700 bg-slate-800/80 text-slate-200 hover:bg-slate-700 hover:text-white';
+  const languageIndicator = activeLanguage
+    ? `<span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background-color: ${activeLanguage.color}"></span>`
+    : '<span aria-hidden="true">🌐</span>';
 
   return `
     <div class="flex flex-col gap-5 sm:gap-7 max-w-full">
@@ -270,33 +303,43 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
           🏆 ${escapeHtml(meta.title)}
         </h1>
         <p class="text-xs sm:text-base text-slate-400">
-          Ranked by GitHub stars from live repository data. Inspect any repository's size and health with one click.
+          ${escapeHtml(getCategoryDescription(activeSlug))}
         </p>
       </div>
 
       <div class="bg-slate-900/70 border border-slate-800/80 rounded-2xl p-3 sm:p-4 shadow-xl">
-        <div class="flex flex-col lg:flex-row lg:items-center gap-3">
-          <div
-            id="category-chips"
-            class="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:thin]"
-            aria-label="Quick language picks"
-          >
-            ${quickPicks.map((entry) => renderQuickPickChip(entry, activeSlug)).join('')}
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-end">
+          <div class="flex min-w-0 flex-col gap-1.5">
+            <span class="px-1 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+              Rankings
+            </span>
+            <div
+              id="pillar-tabs"
+              class="flex items-center gap-1.5 overflow-x-auto pb-1 [scrollbar-width:thin]"
+              aria-label="Ranking metric"
+            >
+              ${PILLAR_CATEGORIES.map((entry) => renderPillarTab(entry, activeSlug)).join('')}
+            </div>
           </div>
 
-          <div id="language-menu-wrap" class="relative shrink-0 lg:ml-auto">
-            <button
-              id="language-menu-btn"
-              type="button"
-              class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-3 py-2 text-xs font-bold text-slate-200 transition-colors hover:bg-slate-700 hover:text-white lg:w-auto"
-              aria-haspopup="listbox"
-              aria-expanded="false"
-              aria-controls="language-menu"
-            >
-              <span aria-hidden="true">🌐</span>
-              <span>All Languages (${LANGUAGE_CATALOG.length})</span>
-              <span aria-hidden="true" class="text-slate-400">▾</span>
-            </button>
+          <div class="flex min-w-0 flex-col gap-1.5 lg:ml-auto lg:items-end">
+            <span class="px-1 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+              Language Filter
+            </span>
+            <div id="language-menu-wrap" class="relative w-full shrink-0 lg:w-auto">
+              <button
+                id="language-menu-btn"
+                type="button"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-bold transition-colors lg:w-auto ${languageButtonClasses}"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="language-menu"
+                ${activeLanguage ? 'aria-current="true"' : ''}
+              >
+                ${languageIndicator}
+                <span>${escapeHtml(languageButtonLabel)}</span>
+                <span aria-hidden="true" class="text-slate-400">▾</span>
+              </button>
 
             <div
               id="language-menu"
@@ -324,6 +367,7 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
               <p id="language-empty" class="hidden py-3 text-center text-xs text-slate-500">
                 No languages match your search.
               </p>
+            </div>
             </div>
           </div>
         </div>
@@ -502,11 +546,11 @@ function bindInspectButtons(root: ParentNode): void {
   });
 }
 
-function bindCategoryChips(root: HTMLElement): void {
-  root.querySelectorAll<HTMLAnchorElement>('.category-chip').forEach((chip) => {
-    chip.addEventListener('click', (event) => {
+function bindPillarTabs(root: HTMLElement): void {
+  root.querySelectorAll<HTMLAnchorElement>('.pillar-tab').forEach((tab) => {
+    tab.addEventListener('click', (event) => {
       event.preventDefault();
-      const href = chip.getAttribute('href');
+      const href = tab.getAttribute('href');
       if (href) navigateTo(href);
     });
   });
@@ -615,7 +659,7 @@ export async function initExploreEvents(
 
   container.dataset.category = activeSlug;
   updateDocumentTitle(activeSlug);
-  bindCategoryChips(container);
+  bindPillarTabs(container);
   bindLanguageMenu(container);
 
   const tableBody = container.querySelector('#rankings-table-body') as HTMLElement | null;

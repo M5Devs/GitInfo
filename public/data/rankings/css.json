@@ -3,7 +3,7 @@
   "label": "CSS",
   "title": "Top 100 CSS Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CSS.md",
-  "lastUpdated": "2026-12-02T23:22:38.299Z",
+  "lastUpdated": "2026-12-02T23:42:57.188Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 83092,
       "forks": 15988,
       "language": "CSS",
-      "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing."
+      "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 65359,
       "forks": 3984,
       "language": "CSS",
-      "description": "Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more"
+      "description": "Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 64452,
       "forks": 3588,
       "language": "CSS",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 53476,
       "forks": 10239,
       "language": "CSS",
-      "description": "A modern alternative to CSS resets"
+      "description": "A modern alternative to CSS resets",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 50027,
       "forks": 3850,
       "language": "CSS",
-      "description": "Modern CSS framework based on Flexbox"
+      "description": "Modern CSS framework based on Flexbox",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 45511,
       "forks": 5552,
       "language": "CSS",
-      "description": "The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++"
+      "description": "The C++ Core Guidelines are a set of tried-and-true guidelines, rules, and best practices about coding in C++",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 40630,
       "forks": 9691,
       "language": "CSS",
-      "description": "50+ mini web projects using HTML, CSS & JS"
+      "description": "50+ mini web projects using HTML, CSS & JS",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 40081,
       "forks": 3341,
       "language": "CSS",
-      "description": "经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新"
+      "description": "经济学人(含音频)、纽约客、卫报、连线、大西洋月刊等英语杂志免费下载,支持epub、mobi、pdf格式, 每周更新",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 37786,
       "forks": 1413,
       "language": "CSS",
-      "description": "FCC China open source codebase and curriculum. Learn to code and help nonprofits."
+      "description": "FCC China open source codebase and curriculum. Learn to code and help nonprofits.",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 26843,
       "forks": 5145,
       "language": "CSS",
-      "description": "2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the experience at hangzhou in 2017 to all the people. It's not easy to buy a own house, so I hope that it would be useful to everyone."
+      "description": "2017年买房经历总结出来的买房购房知识分享给大家，希望对大家有所帮助。买房不易，且买且珍惜。Sharing the knowledge of buy an own house that according  to the experience at hangzhou in 2017 to all the people. It's not easy to buy a own house, so I hope that it would be useful to everyone.",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 21752,
       "forks": 917,
       "language": "CSS",
-      "description": "Codex登陆助手：安全地在本地导出您的已登录 ChatGPT 会话配置，生成符合 Codex 规范的 auth.json 本地备份文件。"
+      "description": "Codex登陆助手：安全地在本地导出您的已登录 ChatGPT 会话配置，生成符合 Codex 规范的 auth.json 本地备份文件。",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 20466,
       "forks": 1640,
       "language": "CSS",
-      "description": "Monospaced font family for user interface and coding environments"
+      "description": "Monospaced font family for user interface and coding environments",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 19668,
       "forks": 560,
       "language": "CSS",
-      "description": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support and collaboration."
+      "description": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support and collaboration.",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 19329,
       "forks": 3043,
       "language": "CSS",
-      "description": "Skeleton: A Dead Simple, Responsive Boilerplate for Mobile-Friendly Development"
+      "description": "Skeleton: A Dead Simple, Responsive Boilerplate for Mobile-Friendly Development",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 19306,
       "forks": 1751,
       "language": "CSS",
-      "description": "A collection of loading indicators animated with CSS"
+      "description": "A collection of loading indicators animated with CSS",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 17567,
       "forks": 2829,
       "language": "CSS",
-      "description": "Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation"
+      "description": "Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 16798,
       "forks": 517,
       "language": "CSS",
-      "description": "Minimal CSS Framework for semantic HTML"
+      "description": "Minimal CSS Framework for semantic HTML",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 15956,
       "forks": 989,
       "language": "CSS",
-      "description": "Short CSS code snippets for all your development needs"
+      "description": "Short CSS code snippets for all your development needs",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 14718,
       "forks": 1403,
       "language": "CSS",
-      "description": "Build mobile apps with simple HTML, CSS, and JavaScript components."
+      "description": "Build mobile apps with simple HTML, CSS, and JavaScript components.",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 13976,
       "forks": 3077,
       "language": "CSS",
-      "description": "Tomorrow Theme"
+      "description": "Tomorrow Theme",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 12900,
       "forks": 974,
       "language": "CSS",
-      "description": "A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox."
+      "description": "A showcase of problems once hard or impossible to solve with CSS alone, now made trivially easy with Flexbox.",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 12854,
       "forks": 1303,
       "language": "CSS",
-      "description": "The simplest way to run LLaMA on your local machine"
+      "description": "The simplest way to run LLaMA on your local machine",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 11885,
       "forks": 2446,
       "language": "CSS",
-      "description": "Set of icons representing programming languages, designing & development tools"
+      "description": "Set of icons representing programming languages, designing & development tools",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 11818,
       "forks": 623,
       "language": "CSS",
-      "description": "The package of IBM’s typeface, IBM Plex."
+      "description": "The package of IBM’s typeface, IBM Plex.",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 11729,
       "forks": 659,
       "language": "CSS",
-      "description": "Functional css for humans"
+      "description": "Functional css for humans",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 11651,
       "forks": 383,
       "language": "CSS",
-      "description": "A design system for building faithful recreations of old UIs"
+      "description": "A design system for building faithful recreations of old UIs",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 11301,
       "forks": 775,
       "language": "CSS",
-      "description": "Spectre.css - A Lightweight, Responsive and Modern CSS Framework"
+      "description": "Spectre.css - A Lightweight, Responsive and Modern CSS Framework",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 10942,
       "forks": 2974,
       "language": "CSS",
-      "description": "Inactive project – please visit https://themeshaper.com/block-themes/ to learn more about the future of WordPress themes with Block Themes."
+      "description": "Inactive project – please visit https://themeshaper.com/block-themes/ to learn more about the future of WordPress themes with Block Themes.",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 10831,
       "forks": 991,
       "language": "CSS",
-      "description": "CSS Inspiration，在这里找到写 CSS 的灵感！"
+      "description": "CSS Inspiration，在这里找到写 CSS 的灵感！",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 10799,
       "forks": 1337,
       "language": "CSS",
-      "description": "This repo is archived. Thanks!"
+      "description": "This repo is archived. Thanks!",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 10554,
       "forks": 1764,
       "language": "CSS",
-      "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services."
+      "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 10403,
       "forks": 2338,
       "language": "CSS",
-      "description": "Accurately Locate Smartphones using Social Engineering"
+      "description": "Accurately Locate Smartphones using Social Engineering",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 10214,
       "forks": 1181,
       "language": "CSS",
-      "description": "Delightful, performance-focused pure css loading animations."
+      "description": "Delightful, performance-focused pure css loading animations.",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 10114,
       "forks": 565,
       "language": "CSS",
-      "description": "The fastest way to build beautiful Electron apps using simple HTML and CSS"
+      "description": "The fastest way to build beautiful Electron apps using simple HTML and CSS",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 10022,
       "forks": 640,
       "language": "CSS",
-      "description": ":octocat: Dark GitHub style with custom syntax themes for code, editors and notebooks"
+      "description": ":octocat: Dark GitHub style with custom syntax themes for code, editors and notebooks",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 9815,
       "forks": 1018,
       "language": "CSS",
-      "description": "Custom Jupyter Notebook Themes"
+      "description": "Custom Jupyter Notebook Themes",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 9690,
       "forks": 31317,
       "language": "CSS",
-      "description": "A sample Spring-based application"
+      "description": "A sample Spring-based application",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 9606,
       "forks": 499,
       "language": "CSS",
-      "description": "List of awesome CSS frameworks in 2026"
+      "description": "List of awesome CSS frameworks in 2026",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 9571,
       "forks": 419,
       "language": "CSS",
-      "description": "🕶️ Awesome stuff for Obsidian"
+      "description": "🕶️ Awesome stuff for Obsidian",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 9479,
       "forks": 739,
       "language": "CSS",
-      "description": "MacOS like theme for all gtk based desktops"
+      "description": "MacOS like theme for all gtk based desktops",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 9439,
       "forks": 508,
       "language": "CSS",
-      "description": "Smarter defaults for colors on the web."
+      "description": "Smarter defaults for colors on the web.",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 9241,
       "forks": 3166,
       "language": "CSS",
-      "description": "An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web"
+      "description": "An easy-to-read, quick reference for PHP best practices, accepted coding standards, and links to authoritative tutorials around the Web",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 9231,
       "forks": 994,
       "language": "CSS",
-      "description": "A spinning activity indicator"
+      "description": "A spinning activity indicator",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 9027,
       "forks": 3366,
       "language": "CSS",
-      "description": "🏗 forkable Ethereum dev stack focused on fast product iterations"
+      "description": "🏗 forkable Ethereum dev stack focused on fast product iterations",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 8957,
       "forks": 2061,
       "language": "CSS",
-      "description": "The minimal amount of CSS to replicate the GitHub Markdown style"
+      "description": "The minimal amount of CSS to replicate the GitHub Markdown style",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 8736,
       "forks": 697,
       "language": "CSS",
-      "description": "Easing Functions Cheat Sheet"
+      "description": "Easing Functions Cheat Sheet",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 8655,
       "forks": 494,
       "language": "CSS",
-      "description": "A drop-in collection of CSS styles to make simple websites just a little nicer"
+      "description": "A drop-in collection of CSS styles to make simple websites just a little nicer",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 8552,
       "forks": 816,
       "language": "CSS",
-      "description": "Automatically display online/offline indication to your users"
+      "description": "Automatically display online/offline indication to your users",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 8541,
       "forks": 819,
       "language": "CSS",
-      "description": "A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards."
+      "description": "A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards.",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 8499,
       "forks": 794,
       "language": "CSS",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 8412,
       "forks": 678,
       "language": "CSS",
-      "description": "A CSS only tooltip library for your lovely websites."
+      "description": "A CSS only tooltip library for your lovely websites.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 8401,
       "forks": 34594,
       "language": "CSS",
-      "description": "Build a Jekyll blog in minutes, without touching the command line."
+      "description": "Build a Jekyll blog in minutes, without touching the command line.",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 8310,
       "forks": 1234,
       "language": "CSS",
-      "description": "The Most Complete React UI Component Library"
+      "description": "The Most Complete React UI Component Library",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 8229,
       "forks": 603,
       "language": "CSS",
-      "description": "A flat theme with transparent elements"
+      "description": "A flat theme with transparent elements",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 7878,
       "forks": 784,
       "language": "CSS",
-      "description": "The JavaScript Way book"
+      "description": "The JavaScript Way book",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 7845,
       "forks": 1499,
       "language": "CSS",
-      "description": "Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著"
+      "description": "Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 7755,
       "forks": 492,
       "language": "CSS",
-      "description": "HTML/CSS drawing in the style of an 18th-century oil painting. Hand-coded entirely in HTML & CSS."
+      "description": "HTML/CSS drawing in the style of an 18th-century oil painting. Hand-coded entirely in HTML & CSS.",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 7715,
       "forks": 952,
       "language": "CSS",
-      "description": "A specification for building JSON APIs"
+      "description": "A specification for building JSON APIs",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 7504,
       "forks": 699,
       "language": "CSS",
-      "description": "Tabula is a tool for liberating data tables trapped inside PDF files"
+      "description": "Tabula is a tool for liberating data tables trapped inside PDF files",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 7388,
       "forks": 2084,
       "language": "CSS",
-      "description": "DataTables - legacy repo"
+      "description": "DataTables - legacy repo",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 7365,
       "forks": 2154,
       "language": "CSS",
-      "description": "❤️静态响应式网址导航网站 - webstack.cc"
+      "description": "❤️静态响应式网址导航网站 - webstack.cc",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 7285,
       "forks": 691,
       "language": "CSS",
-      "description": "Smoothly transitions numbers with ease. #hubspot-open-source"
+      "description": "Smoothly transitions numbers with ease. #hubspot-open-source",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 7274,
       "forks": 1572,
       "language": "CSS",
-      "description": "Highly customizable checkboxes and radio buttons (jQuery & Zepto)"
+      "description": "Highly customizable checkboxes and radio buttons (jQuery & Zepto)",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 7271,
       "forks": 767,
       "language": "CSS",
-      "description": "Rails Girls Guides"
+      "description": "Rails Girls Guides",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 7178,
       "forks": 847,
       "language": "CSS",
-      "description": "215 Weather Themed Icons and CSS"
+      "description": "215 Weather Themed Icons and CSS",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 7043,
       "forks": 997,
       "language": "CSS",
-      "description": "A collection of loading spinners animated with CSS"
+      "description": "A collection of loading spinners animated with CSS",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 6859,
       "forks": 479,
       "language": "CSS",
-      "description": "A modern dialog library which is highly configurable and easy to style. #hubspot-open-source"
+      "description": "A modern dialog library which is highly configurable and easy to style. #hubspot-open-source",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 6676,
       "forks": 400,
       "language": "CSS",
-      "description": "A CSS course to turn you into a magician."
+      "description": "A CSS course to turn you into a magician.",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 6649,
       "forks": 1154,
       "language": "CSS",
-      "description": "Compass is no longer actively maintained. Compass is a Stylesheet Authoring Environment that makes your website design simpler to implement and easier to maintain."
+      "description": "Compass is no longer actively maintained. Compass is a Stylesheet Authoring Environment that makes your website design simpler to implement and easier to maintain.",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 6639,
       "forks": 2139,
       "language": "CSS",
-      "description": "Pro Git 2nd Edition"
+      "description": "Pro Git 2nd Edition",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 6466,
       "forks": 1300,
       "language": "CSS",
-      "description": "📘《Python进阶》（Intermediate Python - Chinese Version）"
+      "description": "📘《Python进阶》（Intermediate Python - Chinese Version）",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 6405,
       "forks": 651,
       "language": "CSS",
-      "description": "A maintained collection of useful & free unity scripts / library's / plugins and extensions"
+      "description": "A maintained collection of useful & free unity scripts / library's / plugins and extensions",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 6399,
       "forks": 764,
       "language": "CSS",
-      "description": "在线制作`sorry 为所欲为`的gif"
+      "description": "在线制作`sorry 为所欲为`的gif",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 6260,
       "forks": 643,
       "language": "CSS",
-      "description": "A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架"
+      "description": "A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 6245,
       "forks": 1530,
       "language": "CSS",
-      "description": "The Missing Semester of Your CS Education 📚"
+      "description": "The Missing Semester of Your CS Education 📚",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 6244,
       "forks": 297,
       "language": "CSS",
-      "description": "High-quality PNGs for logos I made for fun"
+      "description": "High-quality PNGs for logos I made for fun",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 6168,
       "forks": 1339,
       "language": "CSS",
-      "description": "A community-driven collection of themes for customizing Spotify through Spicetify - https://github.com/spicetify/cli"
+      "description": "A community-driven collection of themes for customizing Spotify through Spicetify - https://github.com/spicetify/cli",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 6143,
       "forks": 1143,
       "language": "CSS",
-      "description": "http://learnopengl.com 系列教程的简体中文翻译"
+      "description": "http://learnopengl.com 系列教程的简体中文翻译",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 6141,
       "forks": 403,
       "language": "CSS",
-      "description": "Create beautiful CSS3 powered animations in no time."
+      "description": "Create beautiful CSS3 powered animations in no time.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 6128,
       "forks": 2228,
       "language": "CSS",
-      "description": ":dolphin: A comprehensive tutorial on getting started with Docker!"
+      "description": ":dolphin: A comprehensive tutorial on getting started with Docker!",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 6127,
       "forks": 429,
       "language": "CSS",
-      "description": "程序员工作中常见的英语词汇"
+      "description": "程序员工作中常见的英语词汇",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 6065,
       "forks": 601,
       "language": "CSS",
-      "description": "更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/"
+      "description": "更新2008年版本的《上海交通大学生存手册》gitbook发布于https://survivesjtu.gitbook.io/survivesjtumanual/",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 5896,
       "forks": 293,
       "language": "CSS",
-      "description": "Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library"
+      "description": "Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 5861,
       "forks": 324,
       "language": "CSS",
-      "description": "A distraction-free and highly customizable theme for Obsidian."
+      "description": "A distraction-free and highly customizable theme for Obsidian.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 5841,
       "forks": 576,
       "language": "CSS",
-      "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders."
+      "description": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 5768,
       "forks": 903,
       "language": "CSS",
-      "description": "A courseware built on the belief that anyone can learn foundational cloud engineering skills with the right guide and discipline"
+      "description": "A courseware built on the belief that anyone can learn foundational cloud engineering skills with the right guide and discipline",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 5689,
       "forks": 270,
       "language": "CSS",
-      "description": "Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz."
+      "description": "Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 5671,
       "forks": 957,
       "language": "CSS",
-      "description": "Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos.   It also supports automatic and manual switching between light and dark modes."
+      "description": "Argon is a clean and tidy OpenWrt LuCI theme that allows users to customize their login interface with images or videos.   It also supports automatic and manual switching between light and dark modes.",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 5441,
       "forks": 616,
       "language": "CSS",
-      "description": "💄CSS tricks for web developers~"
+      "description": "💄CSS tricks for web developers~",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 5392,
       "forks": 4,
       "language": "CSS",
-      "description": "The next generation Javascript WYSIWYG HTML Editor."
+      "description": "The next generation Javascript WYSIWYG HTML Editor.",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 5372,
       "forks": 344,
       "language": "CSS",
-      "description": "Programming Language Theory λΠ"
+      "description": "Programming Language Theory λΠ",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 5361,
       "forks": 1268,
       "language": "CSS",
-      "description": "Javascript tutorial book"
+      "description": "Javascript tutorial book",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 5312,
       "forks": 295,
       "language": "CSS",
-      "description": "A best-practices CSS foundation"
+      "description": "A best-practices CSS foundation",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 5300,
       "forks": 390,
       "language": "CSS",
-      "description": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!"
+      "description": "Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 5298,
       "forks": 1175,
       "language": "CSS",
-      "description": "Synthwave inspired colour theme for VS Code 🌅🕶"
+      "description": "Synthwave inspired colour theme for VS Code 🌅🕶",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 5268,
       "forks": 579,
       "language": "CSS",
-      "description": "A CSS framework that aims to cut down on your CSS development time"
+      "description": "A CSS framework that aims to cut down on your CSS development time",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 5238,
       "forks": 5429,
       "language": "CSS",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 5231,
       "forks": 1448,
       "language": "CSS",
-      "description": ":book: [译] scikit-learn（sklearn） 中文文档"
+      "description": ":book: [译] scikit-learn（sklearn） 中文文档",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 5211,
       "forks": 662,
       "language": "CSS",
-      "description": "✨ A different take on designing a Lovelace UI (Dashboard)"
+      "description": "✨ A different take on designing a Lovelace UI (Dashboard)",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 5185,
       "forks": 1216,
       "language": "CSS",
-      "description": "剖析vue实现原理，自己动手实现mvvm"
+      "description": "剖析vue实现原理，自己动手实现mvvm",
+      "size": 0
     }
   ]
 }

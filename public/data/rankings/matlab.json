@@ -3,7 +3,7 @@
   "label": "MATLAB",
   "title": "Top 100 MATLAB Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/MATLAB.md",
-  "lastUpdated": "2026-12-02T23:22:39.371Z",
+  "lastUpdated": "2026-12-02T23:42:57.399Z",
   "repos": [
     {
       "rank": 1,
@@ -15,7 +15,8 @@
       "stars": 18632,
       "forks": 1746,
       "language": "MATLAB",
-      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\""
+      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of Reinforcement Learning.\"",
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,7 +28,8 @@
       "stars": 9977,
       "forks": 1360,
       "language": "MATLAB",
-      "description": "Code and data for paper \"Deep Photo Style Transfer\": https://arxiv.org/abs/1703.07511"
+      "description": "Code and data for paper \"Deep Photo Style Transfer\": https://arxiv.org/abs/1703.07511",
+      "size": 0
     },
     {
       "rank": 3,
@@ -39,7 +41,8 @@
       "stars": 7809,
       "forks": 1909,
       "language": "MATLAB",
-      "description": "OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation."
+      "description": "OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation.",
+      "size": 0
     },
     {
       "rank": 4,
@@ -51,7 +54,8 @@
       "stars": 6203,
       "forks": 2117,
       "language": "MATLAB",
-      "description": "Matlab code of machine learning algorithms in book PRML"
+      "description": "Matlab code of machine learning algorithms in book PRML",
+      "size": 0
     },
     {
       "rank": 5,
@@ -63,7 +67,8 @@
       "stars": 5407,
       "forks": 788,
       "language": "MATLAB",
-      "description": "数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学建模书籍、常用matlab算法、国赛评阅要点、软件模型算法汇总、智能算法、优化算法、现代的算法"
+      "description": "数学建模、美赛、美国大学生数学建模竞赛、全国大学生数学建模竞赛、华为杯研究生数学建模、国赛LaTeX模板、美赛LaTeX模板、mathorcup、电工杯、华中赛、APMCM、深圳杯、中青杯、华东杯、数维杯、东三省数学建模、认证杯、数学建模书籍、常用matlab算法、国赛评阅要点、软件模型算法汇总、智能算法、优化算法、现代的算法",
+      "size": 0
     },
     {
       "rank": 6,
@@ -75,7 +80,8 @@
       "stars": 4522,
       "forks": 738,
       "language": "MATLAB",
-      "description": ":man:  Code for \"Large Pose 3D Face Reconstruction from a Single Image via Direct Volumetric CNN Regression\""
+      "description": ":man:  Code for \"Large Pose 3D Face Reconstruction from a Single Image via Direct Volumetric CNN Regression\"",
+      "size": 0
     },
     {
       "rank": 7,
@@ -87,7 +93,8 @@
       "stars": 3869,
       "forks": 2250,
       "language": "MATLAB",
-      "description": "Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, Convolutional Autoencoders and vanilla Neural Nets. Each method has examples to get you started."
+      "description": "Matlab/Octave toolbox for deep learning. Includes Deep Belief Nets, Stacked Autoencoders, Convolutional Neural Nets, Convolutional Autoencoders and vanilla Neural Nets. Each method has examples to get you started.",
+      "size": 0
     },
     {
       "rank": 8,
@@ -99,7 +106,8 @@
       "stars": 3465,
       "forks": 848,
       "language": "MATLAB",
-      "description": "A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译"
+      "description": "A Chinese Translation of Stanford CS229 notes 斯坦福机器学习CS229课程讲义的中文翻译",
+      "size": 0
     },
     {
       "rank": 9,
@@ -111,7 +119,8 @@
       "stars": 2859,
       "forks": 978,
       "language": "MATLAB",
-      "description": "Joint Face Detection and Alignment using Multi-task Cascaded Convolutional Neural Networks"
+      "description": "Joint Face Detection and Alignment using Multi-task Cascaded Convolutional Neural Networks",
+      "size": 0
     },
     {
       "rank": 10,
@@ -123,7 +132,8 @@
       "stars": 2836,
       "forks": 1215,
       "language": "MATLAB",
-      "description": "Faster R-CNN"
+      "description": "Faster R-CNN",
+      "size": 0
     },
     {
       "rank": 11,
@@ -135,7 +145,8 @@
       "stars": 2599,
       "forks": 477,
       "language": "MATLAB",
-      "description": "Transport coordinate between earth(WGS-84) and mars in china(GCJ-02)."
+      "description": "Transport coordinate between earth(WGS-84) and mars in china(GCJ-02).",
+      "size": 0
     },
     {
       "rank": 12,
@@ -147,7 +158,8 @@
       "stars": 2456,
       "forks": 532,
       "language": "MATLAB",
-      "description": "【国赛】【美赛】数学建模相关算法 MATLAB实现（2018年初整理）"
+      "description": "【国赛】【美赛】数学建模相关算法 MATLAB实现（2018年初整理）",
+      "size": 0
     },
     {
       "rank": 13,
@@ -159,7 +171,8 @@
       "stars": 2415,
       "forks": 968,
       "language": "MATLAB",
-      "description": "R-CNN: Regions with Convolutional Neural Network Features"
+      "description": "R-CNN: Regions with Convolutional Neural Network Features",
+      "size": 0
     },
     {
       "rank": 14,
@@ -171,7 +184,8 @@
       "stars": 2363,
       "forks": 390,
       "language": "MATLAB",
-      "description": "2004-2020美赛O奖论文"
+      "description": "2004-2020美赛O奖论文",
+      "size": 0
     },
     {
       "rank": 15,
@@ -183,7 +197,8 @@
       "stars": 2235,
       "forks": 531,
       "language": "MATLAB",
-      "description": "Evolutionary multi-objective optimization platform"
+      "description": "Evolutionary multi-objective optimization platform",
+      "size": 0
     },
     {
       "rank": 16,
@@ -195,7 +210,8 @@
       "stars": 2098,
       "forks": 1250,
       "language": "MATLAB",
-      "description": "OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no longer under development. For latest version see: http://www.tldvision.com/tld2.html"
+      "description": "OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no longer under development. For latest version see: http://www.tldvision.com/tld2.html",
+      "size": 0
     },
     {
       "rank": 17,
@@ -207,7 +223,8 @@
       "stars": 2028,
       "forks": 654,
       "language": "MATLAB",
-      "description": "Matlab Coding homework for Machine Learning"
+      "description": "Matlab Coding homework for Machine Learning",
+      "size": 0
     },
     {
       "rank": 18,
@@ -219,7 +236,8 @@
       "stars": 1881,
       "forks": 458,
       "language": "MATLAB",
-      "description": "Class Activation Mapping"
+      "description": "Class Activation Mapping",
+      "size": 0
     },
     {
       "rank": 19,
@@ -231,7 +249,8 @@
       "stars": 1860,
       "forks": 238,
       "language": "MATLAB",
-      "description": "This is a resouce list for low light image enhancement"
+      "description": "This is a resouce list for low light image enhancement",
+      "size": 0
     },
     {
       "rank": 20,
@@ -243,7 +262,8 @@
       "stars": 1772,
       "forks": 339,
       "language": "MATLAB",
-      "description": "This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX."
+      "description": "This program converts MATLAB®/Octave figures to TikZ/pgfplots figures for smooth integration into LaTeX.",
+      "size": 0
     },
     {
       "rank": 21,
@@ -255,7 +275,8 @@
       "stars": 1746,
       "forks": 550,
       "language": "MATLAB",
-      "description": "Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017)"
+      "description": "Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising (TIP, 2017)",
+      "size": 0
     },
     {
       "rank": 22,
@@ -267,7 +288,8 @@
       "stars": 1591,
       "forks": 463,
       "language": "MATLAB",
-      "description": "Robotics Toolbox for MATLAB"
+      "description": "Robotics Toolbox for MATLAB",
+      "size": 0
     },
     {
       "rank": 23,
@@ -279,7 +301,8 @@
       "stars": 1452,
       "forks": 180,
       "language": "MATLAB",
-      "description": "自己随手记录的东西"
+      "description": "自己随手记录的东西",
+      "size": 0
     },
     {
       "rank": 24,
@@ -291,7 +314,8 @@
       "stars": 1425,
       "forks": 351,
       "language": "MATLAB",
-      "description": "Omniglot data set for one-shot learning"
+      "description": "Omniglot data set for one-shot learning",
+      "size": 0
     },
     {
       "rank": 25,
@@ -303,7 +327,8 @@
       "stars": 1398,
       "forks": 156,
       "language": "MATLAB",
-      "description": "The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready."
+      "description": "The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.",
+      "size": 0
     },
     {
       "rank": 26,
@@ -315,7 +340,8 @@
       "stars": 1386,
       "forks": 61,
       "language": "MATLAB",
-      "description": "Smartphone based on the Raspberry Pi CM 5."
+      "description": "Smartphone based on the Raspberry Pi CM 5.",
+      "size": 0
     },
     {
       "rank": 27,
@@ -327,7 +353,8 @@
       "stars": 1356,
       "forks": 365,
       "language": "MATLAB",
-      "description": "A MATLAB toolbox for exporting publication quality figures"
+      "description": "A MATLAB toolbox for exporting publication quality figures",
+      "size": 0
     },
     {
       "rank": 28,
@@ -339,7 +366,8 @@
       "stars": 1344,
       "forks": 191,
       "language": "MATLAB",
-      "description": "经济学相关专业资料集"
+      "description": "经济学相关专业资料集",
+      "size": 0
     },
     {
       "rank": 29,
@@ -351,7 +379,8 @@
       "stars": 1332,
       "forks": 453,
       "language": "MATLAB",
-      "description": "This repository contains the source code for the semantic image segmentation method described in the ICCV 2015 paper: Conditional Random Fields as Recurrent Neural Networks. http://crfasrnn.torr.vision/"
+      "description": "This repository contains the source code for the semantic image segmentation method described in the ICCV 2015 paper: Conditional Random Fields as Recurrent Neural Networks. http://crfasrnn.torr.vision/",
+      "size": 0
     },
     {
       "rank": 30,
@@ -363,7 +392,8 @@
       "stars": 1257,
       "forks": 270,
       "language": "MATLAB",
-      "description": "Apply and save color schemes in MATLAB with ease."
+      "description": "Apply and save color schemes in MATLAB with ease.",
+      "size": 0
     },
     {
       "rank": 31,
@@ -375,7 +405,8 @@
       "stars": 1246,
       "forks": 532,
       "language": "MATLAB",
-      "description": "R-FCN: Object Detection via Region-based Fully Convolutional Networks"
+      "description": "R-FCN: Object Detection via Region-based Fully Convolutional Networks",
+      "size": 0
     },
     {
       "rank": 32,
@@ -387,7 +418,8 @@
       "stars": 1225,
       "forks": 158,
       "language": "MATLAB",
-      "description": "Deep Learning-based Image Fusion: A Survey"
+      "description": "Deep Learning-based Image Fusion: A Survey",
+      "size": 0
     },
     {
       "rank": 33,
@@ -399,7 +431,8 @@
       "stars": 1186,
       "forks": 742,
       "language": "MATLAB",
-      "description": "Machine learning-Stanford University"
+      "description": "Machine learning-Stanford University",
+      "size": 0
     },
     {
       "rank": 34,
@@ -411,7 +444,8 @@
       "stars": 1157,
       "forks": 204,
       "language": "MATLAB",
-      "description": "浙江大学信电学院2022信号与系统课程资料"
+      "description": "浙江大学信电学院2022信号与系统课程资料",
+      "size": 0
     },
     {
       "rank": 35,
@@ -423,7 +457,8 @@
       "stars": 1145,
       "forks": 310,
       "language": "MATLAB",
-      "description": "Tiny Face Detector, CVPR 2017"
+      "description": "Tiny Face Detector, CVPR 2017",
+      "size": 0
     },
     {
       "rank": 36,
@@ -435,7 +470,8 @@
       "stars": 1130,
       "forks": 300,
       "language": "MATLAB",
-      "description": "Quadrotor control, path planning and trajectory optimization"
+      "description": "Quadrotor control, path planning and trajectory optimization",
+      "size": 0
     },
     {
       "rank": 37,
@@ -447,7 +483,8 @@
       "stars": 1113,
       "forks": 884,
       "language": "MATLAB",
-      "description": "This repo is specially created for all the work done my me as a part of Coursera's Machine Learning Course."
+      "description": "This repo is specially created for all the work done my me as a part of Coursera's Machine Learning Course.",
+      "size": 0
     },
     {
       "rank": 38,
@@ -459,7 +496,8 @@
       "stars": 1079,
       "forks": 420,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 39,
@@ -471,7 +509,8 @@
       "stars": 1070,
       "forks": 285,
       "language": "MATLAB",
-      "description": "合成孔径雷达 相关。研究生期间学习 SAR/InSAR/PolSAR 相关的代码和总结，毕业后已经离开这个领域了。分享出来，仅此纪念。1）SAR: 成像算法，RD，CS，Radarsat-1数据成像处理。2）InSAR: 人造场景原始回波仿真、成像及干涉处理。包括平地场景和圆锥形场景。3）PolSAR: 极化定标算法，Whitt, PARC, Quegan, Ainsworth。详见 readme.md"
+      "description": "合成孔径雷达 相关。研究生期间学习 SAR/InSAR/PolSAR 相关的代码和总结，毕业后已经离开这个领域了。分享出来，仅此纪念。1）SAR: 成像算法，RD，CS，Radarsat-1数据成像处理。2）InSAR: 人造场景原始回波仿真、成像及干涉处理。包括平地场景和圆锥形场景。3）PolSAR: 极化定标算法，Whitt, PARC, Quegan, Ainsworth。详见 readme.md",
+      "size": 0
     },
     {
       "rank": 40,
@@ -483,7 +522,8 @@
       "stars": 994,
       "forks": 297,
       "language": "MATLAB",
-      "description": "《MIMO-OFDM无线通信技术及MATLAB实现》随书源码"
+      "description": "《MIMO-OFDM无线通信技术及MATLAB实现》随书源码",
+      "size": 0
     },
     {
       "rank": 41,
@@ -495,7 +535,8 @@
       "stars": 994,
       "forks": 770,
       "language": "MATLAB",
-      "description": "The MATLAB toolbox for MEG, EEG and iEEG analysis"
+      "description": "The MATLAB toolbox for MEG, EEG and iEEG analysis",
+      "size": 0
     },
     {
       "rank": 42,
@@ -507,7 +548,8 @@
       "stars": 987,
       "forks": 303,
       "language": "MATLAB",
-      "description": "Bayesian Program Learning model for one-shot learning"
+      "description": "Bayesian Program Learning model for one-shot learning",
+      "size": 0
     },
     {
       "rank": 43,
@@ -519,7 +561,8 @@
       "stars": 958,
       "forks": 178,
       "language": "MATLAB",
-      "description": "Must Reading Papers, Research Library, Open-Source Code on Integrated Sensing and Communications (aka. Joint Radar and Communications, Joint Sensing and Communications, Dual-Functional Radar Communications)"
+      "description": "Must Reading Papers, Research Library, Open-Source Code on Integrated Sensing and Communications (aka. Joint Radar and Communications, Joint Sensing and Communications, Dual-Functional Radar Communications)",
+      "size": 0
     },
     {
       "rank": 44,
@@ -531,7 +574,8 @@
       "stars": 929,
       "forks": 345,
       "language": "MATLAB",
-      "description": "Resources about activity recognition-行为识别资料"
+      "description": "Resources about activity recognition-行为识别资料",
+      "size": 0
     },
     {
       "rank": 45,
@@ -543,7 +587,8 @@
       "stars": 929,
       "forks": 112,
       "language": "MATLAB",
-      "description": "Memory consumption and FLOP count estimates for convnets"
+      "description": "Memory consumption and FLOP count estimates for convnets",
+      "size": 0
     },
     {
       "rank": 46,
@@ -555,7 +600,8 @@
       "stars": 911,
       "forks": 163,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 47,
@@ -567,7 +613,8 @@
       "stars": 901,
       "forks": 250,
       "language": "MATLAB",
-      "description": "🤖 MatLab/Octave examples of popular machine learning algorithms with code examples and mathematics being explained"
+      "description": "🤖 MatLab/Octave examples of popular machine learning algorithms with code examples and mathematics being explained",
+      "size": 0
     },
     {
       "rank": 48,
@@ -579,7 +626,8 @@
       "stars": 888,
       "forks": 377,
       "language": "MATLAB",
-      "description": "Low-Rank and Sparse Tools for Background Modeling and Subtraction in Videos"
+      "description": "Low-Rank and Sparse Tools for Background Modeling and Subtraction in Videos",
+      "size": 0
     },
     {
       "rank": 49,
@@ -591,7 +639,8 @@
       "stars": 888,
       "forks": 178,
       "language": "MATLAB",
-      "description": "Info and sample codes for \"NTU RGB+D Action Recognition Dataset\""
+      "description": "Info and sample codes for \"NTU RGB+D Action Recognition Dataset\"",
+      "size": 0
     },
     {
       "rank": 50,
@@ -603,7 +652,8 @@
       "stars": 869,
       "forks": 368,
       "language": "MATLAB",
-      "description": "Highly comparative time-series analysis"
+      "description": "Highly comparative time-series analysis",
+      "size": 0
     },
     {
       "rank": 51,
@@ -615,7 +665,8 @@
       "stars": 866,
       "forks": 231,
       "language": "MATLAB",
-      "description": "Voice activity detection (VAD) toolkit including DNN, bDNN, LSTM and ACAM based VAD. We also provide our directly recorded dataset."
+      "description": "Voice activity detection (VAD) toolkit including DNN, bDNN, LSTM and ACAM based VAD. We also provide our directly recorded dataset.",
+      "size": 0
     },
     {
       "rank": 52,
@@ -627,7 +678,8 @@
       "stars": 861,
       "forks": 493,
       "language": "MATLAB",
-      "description": "Piotr's Image & Video Matlab Toolbox"
+      "description": "Piotr's Image & Video Matlab Toolbox",
+      "size": 0
     },
     {
       "rank": 53,
@@ -639,7 +691,8 @@
       "stars": 842,
       "forks": 151,
       "language": "MATLAB",
-      "description": "A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s resources for speech enhancement and make them universally accessible and useful."
+      "description": "A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the world’s resources for speech enhancement and make them universally accessible and useful.",
+      "size": 0
     },
     {
       "rank": 54,
@@ -651,7 +704,8 @@
       "stars": 841,
       "forks": 155,
       "language": "MATLAB",
-      "description": "智能算法-遗传算法、蚁群算法、粒子群算法实现。实现版本Java,Python,MatLab多版本实现"
+      "description": "智能算法-遗传算法、蚁群算法、粒子群算法实现。实现版本Java,Python,MatLab多版本实现",
+      "size": 0
     },
     {
       "rank": 55,
@@ -663,7 +717,8 @@
       "stars": 837,
       "forks": 359,
       "language": "MATLAB",
-      "description": "Structured Edge Detection Toolbox"
+      "description": "Structured Edge Detection Toolbox",
+      "size": 0
     },
     {
       "rank": 56,
@@ -675,7 +730,8 @@
       "stars": 833,
       "forks": 278,
       "language": "MATLAB",
-      "description": "TIGRE: Tomographic Iterative GPU-based Reconstruction Toolbox"
+      "description": "TIGRE: Tomographic Iterative GPU-based Reconstruction Toolbox",
+      "size": 0
     },
     {
       "rank": 57,
@@ -687,7 +743,8 @@
       "stars": 830,
       "forks": 491,
       "language": "MATLAB",
-      "description": "my octave exercises for 2011 stanford machine learning class, posted after the due date of course"
+      "description": "my octave exercises for 2011 stanford machine learning class, posted after the due date of course",
+      "size": 0
     },
     {
       "rank": 58,
@@ -699,7 +756,8 @@
       "stars": 827,
       "forks": 223,
       "language": "MATLAB",
-      "description": "Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to produce publication-quality plots of complex data with varied statistical visualizations. Gramm is inspired by R's ggplot2 library."
+      "description": "Gramm is a complete data visualization toolbox for Matlab. It provides an easy to use and high-level interface to produce publication-quality plots of complex data with varied statistical visualizations. Gramm is inspired by R's ggplot2 library.",
+      "size": 0
     },
     {
       "rank": 59,
@@ -711,7 +769,8 @@
       "stars": 813,
       "forks": 96,
       "language": "MATLAB",
-      "description": "[CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper \"DoveNet: Deep Image Harmonization via Domain Verification\", CVPR2020. Useful for image harmonization, image composition, etc."
+      "description": "[CVPR 2020] The first large-scale public benchmark dataset for image harmonization. The code used in our paper \"DoveNet: Deep Image Harmonization via Domain Verification\", CVPR2020. Useful for image harmonization, image composition, etc.",
+      "size": 0
     },
     {
       "rank": 60,
@@ -723,7 +782,8 @@
       "stars": 813,
       "forks": 280,
       "language": "MATLAB",
-      "description": "EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and developed at the SCCN/UCSD"
+      "description": "EEGLAB is an open source signal processing environment for electrophysiological signals running on Matlab and developed at the SCCN/UCSD",
+      "size": 0
     },
     {
       "rank": 61,
@@ -735,7 +795,8 @@
       "stars": 798,
       "forks": 311,
       "language": "MATLAB",
-      "description": "Coursera Machine Learning By Prof. Andrew Ng"
+      "description": "Coursera Machine Learning By Prof. Andrew Ng",
+      "size": 0
     },
     {
       "rank": 62,
@@ -747,7 +808,8 @@
       "stars": 793,
       "forks": 262,
       "language": "MATLAB",
-      "description": "calibration for Imu and show gesture"
+      "description": "calibration for Imu and show gesture",
+      "size": 0
     },
     {
       "rank": 63,
@@ -759,7 +821,8 @@
       "stars": 791,
       "forks": 209,
       "language": "MATLAB",
-      "description": "The Marine Systems Simulator (MSS) is software that supplements the textbook \"Handbook of Marine Craft Hydrodynamics and Motion Control,\" 3rd Edition, by T. I. Fossen, published in 2027 (in progress) by John Wiley & Sons Ltd."
+      "description": "The Marine Systems Simulator (MSS) is software that supplements the textbook \"Handbook of Marine Craft Hydrodynamics and Motion Control,\" 3rd Edition, by T. I. Fossen, published in 2027 (in progress) by John Wiley & Sons Ltd.",
+      "size": 0
     },
     {
       "rank": 64,
@@ -771,7 +834,8 @@
       "stars": 783,
       "forks": 89,
       "language": "MATLAB",
-      "description": "An awesome list of helpful resources for students learning MATLAB & Simulink. List includes tips & tricks, tutorials, videos, cheat sheets, and opportunities to learn MATLAB & Simulink."
+      "description": "An awesome list of helpful resources for students learning MATLAB & Simulink. List includes tips & tricks, tutorials, videos, cheat sheets, and opportunities to learn MATLAB & Simulink.",
+      "size": 0
     },
     {
       "rank": 65,
@@ -783,7 +847,8 @@
       "stars": 768,
       "forks": 138,
       "language": "MATLAB",
-      "description": "Total Text Dataset. It consists of 1555 images with more than 3 different text orientations: Horizontal, Multi-Oriented, and Curved, one of a kind."
+      "description": "Total Text Dataset. It consists of 1555 images with more than 3 different text orientations: Horizontal, Multi-Oriented, and Curved, one of a kind.",
+      "size": 0
     },
     {
       "rank": 66,
@@ -795,7 +860,8 @@
       "stars": 765,
       "forks": 422,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 67,
@@ -807,7 +873,8 @@
       "stars": 760,
       "forks": 266,
       "language": "MATLAB",
-      "description": "数学知识点滴积累  矩阵 数值优化 神经网络反向传播 图优化 概率论 随机过程 卡尔曼滤波 粒子滤波 数学函数拟合"
+      "description": "数学知识点滴积累  矩阵 数值优化 神经网络反向传播 图优化 概率论 随机过程 卡尔曼滤波 粒子滤波 数学函数拟合",
+      "size": 0
     },
     {
       "rank": 68,
@@ -819,7 +886,8 @@
       "stars": 759,
       "forks": 62,
       "language": "MATLAB",
-      "description": "灰狼优化算法(GWO)路径规划/轨迹规划/轨迹优化、多智能体/多无人机航迹规划"
+      "description": "灰狼优化算法(GWO)路径规划/轨迹规划/轨迹优化、多智能体/多无人机航迹规划",
+      "size": 0
     },
     {
       "rank": 69,
@@ -831,7 +899,8 @@
       "stars": 720,
       "forks": 320,
       "language": "MATLAB",
-      "description": "Original Caffe Version for LightCNN-9. Highly recommend to use PyTorch Version (https://github.com/AlfredXiangWu/LightCNN)"
+      "description": "Original Caffe Version for LightCNN-9. Highly recommend to use PyTorch Version (https://github.com/AlfredXiangWu/LightCNN)",
+      "size": 0
     },
     {
       "rank": 70,
@@ -843,7 +912,8 @@
       "stars": 711,
       "forks": 116,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 71,
@@ -855,7 +925,8 @@
       "stars": 708,
       "forks": 220,
       "language": "MATLAB",
-      "description": "A trajectory optimization library for Matlab"
+      "description": "A trajectory optimization library for Matlab",
+      "size": 0
     },
     {
       "rank": 72,
@@ -867,7 +938,8 @@
       "stars": 698,
       "forks": 328,
       "language": "MATLAB",
-      "description": "MATLAB sample codes for mobile robot navigation"
+      "description": "MATLAB sample codes for mobile robot navigation",
+      "size": 0
     },
     {
       "rank": 73,
@@ -879,7 +951,8 @@
       "stars": 687,
       "forks": 304,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 74,
@@ -891,7 +964,8 @@
       "stars": 685,
       "forks": 162,
       "language": "MATLAB",
-      "description": "Chebfun:  numerical computing with functions."
+      "description": "Chebfun:  numerical computing with functions.",
+      "size": 0
     },
     {
       "rank": 75,
@@ -903,7 +977,8 @@
       "stars": 683,
       "forks": 170,
       "language": "MATLAB",
-      "description": "Matlab toolbox for Geometry Processing."
+      "description": "Matlab toolbox for Geometry Processing.",
+      "size": 0
     },
     {
       "rank": 76,
@@ -915,7 +990,8 @@
       "stars": 667,
       "forks": 152,
       "language": "MATLAB",
-      "description": "Betting Strategy to Beat the Bookies at Football Games"
+      "description": "Betting Strategy to Beat the Bookies at Football Games",
+      "size": 0
     },
     {
       "rank": 77,
@@ -927,7 +1003,8 @@
       "stars": 665,
       "forks": 220,
       "language": "MATLAB",
-      "description": "IMU Allan standard deviation charts for use with Kalibr and inertial kalman filters."
+      "description": "IMU Allan standard deviation charts for use with Kalibr and inertial kalman filters.",
+      "size": 0
     },
     {
       "rank": 78,
@@ -939,7 +1016,8 @@
       "stars": 660,
       "forks": 316,
       "language": "MATLAB",
-      "description": "Collection and a development kit of matlab mex functions for OpenCV library"
+      "description": "Collection and a development kit of matlab mex functions for OpenCV library",
+      "size": 0
     },
     {
       "rank": 79,
@@ -951,7 +1029,8 @@
       "stars": 657,
       "forks": 116,
       "language": "MATLAB",
-      "description": "Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images taken in very low-light environments to twilight (i.e 10 different conditions) to-date with image class and object level annotations."
+      "description": "Exclusively Dark (ExDARK) dataset which to the best of our knowledge, is the largest collection of low-light images taken in very low-light environments to twilight (i.e 10 different conditions) to-date with image class and object level annotations.",
+      "size": 0
     },
     {
       "rank": 80,
@@ -963,7 +1042,8 @@
       "stars": 655,
       "forks": 92,
       "language": "MATLAB",
-      "description": "Motion planning and Navigation of AGV/AMR：matlab implementation of Dijkstra, A*, Theta*, JPS, D*, LPA*, D* Lite, RRT, RRT*, RRT-Connect, Informed RRT*, ACO, Voronoi, PID, LQR, MPC, APF, RPP, DWA, DDPG, Bezier, B-spline, Dubins, Reeds-Shepp etc."
+      "description": "Motion planning and Navigation of AGV/AMR：matlab implementation of Dijkstra, A*, Theta*, JPS, D*, LPA*, D* Lite, RRT, RRT*, RRT-Connect, Informed RRT*, ACO, Voronoi, PID, LQR, MPC, APF, RPP, DWA, DDPG, Bezier, B-spline, Dubins, Reeds-Shepp etc.",
+      "size": 0
     },
     {
       "rank": 81,
@@ -975,7 +1055,8 @@
       "stars": 645,
       "forks": 223,
       "language": "MATLAB",
-      "description": "NaveGo: an open-source MATLAB/GNU Octave toolbox for processing integrated navigation systems and performing inertial sensors analysis."
+      "description": "NaveGo: an open-source MATLAB/GNU Octave toolbox for processing integrated navigation systems and performing inertial sensors analysis.",
+      "size": 0
     },
     {
       "rank": 82,
@@ -987,7 +1068,8 @@
       "stars": 641,
       "forks": 272,
       "language": "MATLAB",
-      "description": "Single Image Super-Resolution from Transformed Self-Exemplars (CVPR 2015)"
+      "description": "Single Image Super-Resolution from Transformed Self-Exemplars (CVPR 2015)",
+      "size": 0
     },
     {
       "rank": 83,
@@ -999,7 +1081,8 @@
       "stars": 638,
       "forks": 267,
       "language": "MATLAB",
-      "description": "Matlab codes for feature learning"
+      "description": "Matlab codes for feature learning",
+      "size": 0
     },
     {
       "rank": 84,
@@ -1011,7 +1094,8 @@
       "stars": 628,
       "forks": 217,
       "language": "MATLAB",
-      "description": "Arbitrary object tracking at 50-100 FPS with Fully Convolutional Siamese networks."
+      "description": "Arbitrary object tracking at 50-100 FPS with Fully Convolutional Siamese networks.",
+      "size": 0
     },
     {
       "rank": 85,
@@ -1023,7 +1107,8 @@
       "stars": 628,
       "forks": 223,
       "language": "MATLAB",
-      "description": ":sunrise:The code of post \"Image retrieval using MatconvNet and pre-trained imageNet\""
+      "description": ":sunrise:The code of post \"Image retrieval using MatconvNet and pre-trained imageNet\"",
+      "size": 0
     },
     {
       "rank": 86,
@@ -1035,7 +1120,8 @@
       "stars": 628,
       "forks": 250,
       "language": "MATLAB",
-      "description": ":octocat:Various hashing methods for image retrieval and serves as the baselines"
+      "description": ":octocat:Various hashing methods for image retrieval and serves as the baselines",
+      "size": 0
     },
     {
       "rank": 87,
@@ -1047,7 +1133,8 @@
       "stars": 625,
       "forks": 240,
       "language": "MATLAB",
-      "description": "Matlab implementation of the ECO tracker."
+      "description": "Matlab implementation of the ECO tracker.",
+      "size": 0
     },
     {
       "rank": 88,
@@ -1059,7 +1146,8 @@
       "stars": 622,
       "forks": 247,
       "language": "MATLAB",
-      "description": "None"
+      "description": "None",
+      "size": 0
     },
     {
       "rank": 89,
@@ -1071,7 +1159,8 @@
       "stars": 616,
       "forks": 110,
       "language": "MATLAB",
-      "description": "Example implementation for robust model predictive control using tube"
+      "description": "Example implementation for robust model predictive control using tube",
+      "size": 0
     },
     {
       "rank": 90,
@@ -1083,7 +1172,8 @@
       "stars": 614,
       "forks": 118,
       "language": "MATLAB",
-      "description": "NetVLAD: CNN architecture for weakly supervised place recognition"
+      "description": "NetVLAD: CNN architecture for weakly supervised place recognition",
+      "size": 0
     },
     {
       "rank": 91,
@@ -1095,7 +1185,8 @@
       "stars": 612,
       "forks": 170,
       "language": "MATLAB",
-      "description": "Learning Deep CNN Denoiser Prior for Image Restoration (CVPR, 2017) (Matlab)"
+      "description": "Learning Deep CNN Denoiser Prior for Image Restoration (CVPR, 2017) (Matlab)",
+      "size": 0
     },
     {
       "rank": 92,
@@ -1107,7 +1198,8 @@
       "stars": 609,
       "forks": 192,
       "language": "MATLAB",
-      "description": "ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018"
+      "description": "ICNet for Real-Time Semantic Segmentation on High-Resolution Images, ECCV2018",
+      "size": 0
     },
     {
       "rank": 93,
@@ -1119,7 +1211,8 @@
       "stars": 609,
       "forks": 186,
       "language": "MATLAB",
-      "description": "MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave"
+      "description": "MATPOWER – steady state power flow simulation and optimization for MATLAB and Octave",
+      "size": 0
     },
     {
       "rank": 94,
@@ -1131,7 +1224,8 @@
       "stars": 607,
       "forks": 157,
       "language": "MATLAB",
-      "description": "RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation"
+      "description": "RefineNet: Multi-Path Refinement Networks for High-Resolution Semantic Segmentation",
+      "size": 0
     },
     {
       "rank": 95,
@@ -1143,7 +1237,8 @@
       "stars": 595,
       "forks": 70,
       "language": "MATLAB",
-      "description": "Project page of the paper \"Learning Multi-Scale Photo Exposure Correction\" (CVPR 2021)."
+      "description": "Project page of the paper \"Learning Multi-Scale Photo Exposure Correction\" (CVPR 2021).",
+      "size": 0
     },
     {
       "rank": 96,
@@ -1155,7 +1250,8 @@
       "stars": 577,
       "forks": 68,
       "language": "MATLAB",
-      "description": "数学建模算法学习"
+      "description": "数学建模算法学习",
+      "size": 0
     },
     {
       "rank": 97,
@@ -1167,7 +1263,8 @@
       "stars": 576,
       "forks": 301,
       "language": "MATLAB",
-      "description": "Object detection system using deformable part models (DPMs) and latent SVM (voc-release5). You may want to use the latest tarball on my website. The github code may include code changes that have not been tested as thoroughly and will not necessarily reproduce the results on the website."
+      "description": "Object detection system using deformable part models (DPMs) and latent SVM (voc-release5). You may want to use the latest tarball on my website. The github code may include code changes that have not been tested as thoroughly and will not necessarily reproduce the results on the website.",
+      "size": 0
     },
     {
       "rank": 98,
@@ -1179,7 +1276,8 @@
       "stars": 574,
       "forks": 161,
       "language": "MATLAB",
-      "description": "Coursera吴恩达机器学习课程笔记及资源整理"
+      "description": "Coursera吴恩达机器学习课程笔记及资源整理",
+      "size": 0
     },
     {
       "rank": 99,
@@ -1191,7 +1289,8 @@
       "stars": 569,
       "forks": 150,
       "language": "MATLAB",
-      "description": "MATLAB toolbox for optimization modeling"
+      "description": "MATLAB toolbox for optimization modeling",
+      "size": 0
     },
     {
       "rank": 100,
@@ -1203,7 +1302,8 @@
       "stars": 567,
       "forks": 134,
       "language": "MATLAB",
-      "description": "FFDNet: Toward a Fast and Flexible Solution for CNN based Image Denoising (TIP, 2018)"
+      "description": "FFDNet: Toward a Fast and Flexible Solution for CNN based Image Denoising (TIP, 2018)",
+      "size": 0
     }
   ]
 }
