@@ -3,7 +3,7 @@
   "label": "Top 100 Forks",
   "title": "Top 100 Forked Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Top-100-forks.md",
-  "lastUpdated": "2026-12-02T23:42:52.717Z",
+  "lastUpdated": "2026-12-04T00:19:04.732Z",
   "repos": [
     {
       "rank": 1,
@@ -12,13 +12,11 @@
       "owner": "jtleek",
       "avatar_url": "https://github.com/jtleek.png?size=80",
       "html_url": "https://github.com/jtleek/datasharing",
-      "stars": 6804,
-      "forks": 241303,
+      "stars": 6805,
+      "forks": 241295,
       "language": null,
       "description": "The Leek group guide to data sharing",
-      "size": 590,
-      "sizeFormatted": "590 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 2,
@@ -27,13 +25,11 @@
       "owner": "octocat",
       "avatar_url": "https://github.com/octocat.png?size=80",
       "html_url": "https://github.com/octocat/Spoon-Knife",
-      "stars": 14258,
-      "forks": 161872,
+      "stars": 14256,
+      "forks": 161916,
       "language": "HTML",
       "description": "This repo is for demonstration purposes only.",
-      "size": 2,
-      "sizeFormatted": "2 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 3,
@@ -43,12 +39,10 @@
       "avatar_url": "https://github.com/rdpeng.png?size=80",
       "html_url": "https://github.com/rdpeng/ProgrammingAssignment2",
       "stars": 898,
-      "forks": 143060,
+      "forks": 143063,
       "language": "R",
       "description": "Repository for Programming Assignment 2 for R Programming on Coursera",
-      "size": 6670,
-      "sizeFormatted": "6.51 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 4,
@@ -57,13 +51,11 @@
       "owner": "morluto",
       "avatar_url": "https://github.com/morluto.png?size=80",
       "html_url": "https://github.com/morluto/rea",
-      "stars": 486277,
-      "forks": 117784,
+      "stars": 487511,
+      "forks": 117987,
       "language": "TypeScript",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "size": 254320,
-      "sizeFormatted": "248.36 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 5,
@@ -72,13 +64,11 @@
       "owner": "firstcontributions",
       "avatar_url": "https://github.com/firstcontributions.png?size=80",
       "html_url": "https://github.com/firstcontributions/first-contributions",
-      "stars": 57068,
-      "forks": 113539,
+      "stars": 57075,
+      "forks": 113585,
       "language": null,
       "description": "🚀✨ Help beginners to contribute to open source projects",
-      "size": 58249,
-      "sizeFormatted": "56.88 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 6,
@@ -87,13 +77,11 @@
       "owner": "ultraworkers",
       "avatar_url": "https://github.com/ultraworkers.png?size=80",
       "html_url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194681,
-      "forks": 106953,
+      "stars": 194679,
+      "forks": 106929,
       "language": "Rust",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "size": 26827,
-      "sizeFormatted": "26.20 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 7,
@@ -102,13 +90,11 @@
       "owner": "TheOdinProject",
       "avatar_url": "https://github.com/TheOdinProject.png?size=80",
       "html_url": "https://github.com/TheOdinProject/css-exercises",
-      "stars": 2750,
-      "forks": 94745,
+      "stars": 2749,
+      "forks": 94762,
       "language": "HTML",
       "description": "None",
-      "size": 7242,
-      "sizeFormatted": "7.07 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 8,
@@ -117,13 +103,11 @@
       "owner": "Pierian-Data",
       "avatar_url": "https://github.com/Pierian-Data.png?size=80",
       "html_url": "https://github.com/Pierian-Data/Complete-Python-3-Bootcamp",
-      "stars": 29848,
-      "forks": 86970,
+      "stars": 29850,
+      "forks": 86963,
       "language": "Jupyter Notebook",
       "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
-      "size": 52492,
-      "sizeFormatted": "51.26 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 9,
@@ -133,12 +117,10 @@
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
       "stars": 2673,
-      "forks": 85766,
+      "forks": 85757,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
-      "size": 21066,
-      "sizeFormatted": "20.57 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 10,
@@ -147,13 +129,11 @@
       "owner": "jwasham",
       "avatar_url": "https://github.com/jwasham.png?size=80",
       "html_url": "https://github.com/jwasham/coding-interview-university",
-      "stars": 365295,
-      "forks": 85293,
+      "stars": 365337,
+      "forks": 85303,
       "language": null,
       "description": "A complete computer science study plan to become a software engineer.",
-      "size": 24629,
-      "sizeFormatted": "24.05 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 11,
@@ -162,13 +142,11 @@
       "owner": "openclaw",
       "avatar_url": "https://github.com/openclaw.png?size=80",
       "html_url": "https://github.com/openclaw/openclaw",
-      "stars": 395529,
-      "forks": 83061,
+      "stars": 395587,
+      "forks": 83072,
       "language": "TypeScript",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-      "size": 19883250,
-      "sizeFormatted": "18.96 GB",
-      "weightTier": "blackHole"
+      "size": 0
     },
     {
       "rank": 12,
@@ -177,13 +155,11 @@
       "owner": "github",
       "avatar_url": "https://github.com/github.png?size=80",
       "html_url": "https://github.com/github/gitignore",
-      "stars": 176497,
-      "forks": 81971,
+      "stars": 176493,
+      "forks": 81968,
       "language": null,
       "description": "A collection of useful .gitignore templates",
-      "size": 3284,
-      "sizeFormatted": "3.21 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 13,
@@ -192,13 +168,11 @@
       "owner": "twbs",
       "avatar_url": "https://github.com/twbs.png?size=80",
       "html_url": "https://github.com/twbs/bootstrap",
-      "stars": 175128,
-      "forks": 78922,
+      "stars": 175130,
+      "forks": 78933,
       "language": "JavaScript",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "size": 333135,
-      "sizeFormatted": "325.33 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 14,
@@ -208,12 +182,10 @@
       "avatar_url": "https://github.com/RikkaApps.png?size=80",
       "html_url": "https://github.com/RikkaApps/websites",
       "stars": 485,
-      "forks": 78348,
+      "forks": 78491,
       "language": "Vue",
       "description": "Websites for Rikka apps.",
-      "size": 4247,
-      "sizeFormatted": "4.15 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 15,
@@ -222,13 +194,11 @@
       "owner": "tensorflow",
       "avatar_url": "https://github.com/tensorflow.png?size=80",
       "html_url": "https://github.com/tensorflow/tensorflow",
-      "stars": 201949,
-      "forks": 77310,
+      "stars": 201647,
+      "forks": 77308,
       "language": "C++",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "size": 1462905,
-      "sizeFormatted": "1.40 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 16,
@@ -241,9 +211,7 @@
       "forks": 73406,
       "language": "JavaScript",
       "description": "nightscout web monitor",
-      "size": 61156,
-      "sizeFormatted": "59.72 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 17,
@@ -252,13 +220,11 @@
       "owner": "github",
       "avatar_url": "https://github.com/github.png?size=80",
       "html_url": "https://github.com/github/docs",
-      "stars": 21602,
-      "forks": 69835,
+      "stars": 21613,
+      "forks": 69846,
       "language": "TypeScript",
       "description": "The open-source repo for docs.github.com",
-      "size": 2377599,
-      "sizeFormatted": "2.27 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 18,
@@ -267,13 +233,11 @@
       "owner": "microsoft",
       "avatar_url": "https://github.com/microsoft.png?size=80",
       "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 124689,
-      "forks": 67349,
+      "stars": 124741,
+      "forks": 67400,
       "language": "Jupyter Notebook",
       "description": "21 Lessons, Get Started Building with Generative AI",
-      "size": 6650936,
-      "sizeFormatted": "6.34 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 19,
@@ -282,13 +246,11 @@
       "owner": "EbookFoundation",
       "avatar_url": "https://github.com/EbookFoundation.png?size=80",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
-      "stars": 402974,
-      "forks": 67345,
+      "stars": 403085,
+      "forks": 67368,
       "language": "Python",
       "description": ":books: Freely available programming books",
-      "size": 22357,
-      "sizeFormatted": "21.83 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 20,
@@ -297,13 +259,11 @@
       "owner": "torvalds",
       "avatar_url": "https://github.com/torvalds.png?size=80",
       "html_url": "https://github.com/torvalds/linux",
-      "stars": 257489,
-      "forks": 66879,
+      "stars": 257289,
+      "forks": 66935,
       "language": "C",
       "description": "Linux kernel source tree",
-      "size": 6484416,
-      "sizeFormatted": "6.18 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 21,
@@ -312,13 +272,11 @@
       "owner": "n8n-io",
       "avatar_url": "https://github.com/n8n-io.png?size=80",
       "html_url": "https://github.com/n8n-io/n8n",
-      "stars": 212797,
-      "forks": 61723,
+      "stars": 212913,
+      "forks": 61734,
       "language": "TypeScript",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "size": 925442,
-      "sizeFormatted": "903.75 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 22,
@@ -327,13 +285,11 @@
       "owner": "NousResearch",
       "avatar_url": "https://github.com/NousResearch.png?size=80",
       "html_url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 267559,
-      "forks": 60904,
+      "stars": 267846,
+      "forks": 61009,
       "language": "Python",
       "description": "The agent that grows with you",
-      "size": 1583587,
-      "sizeFormatted": "1.51 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 23,
@@ -342,13 +298,11 @@
       "owner": "digitalinnovationone",
       "avatar_url": "https://github.com/digitalinnovationone.png?size=80",
       "html_url": "https://github.com/digitalinnovationone/dio-lab-open-source",
-      "stars": 8716,
-      "forks": 59711,
+      "stars": 8719,
+      "forks": 59707,
       "language": "Jupyter Notebook",
       "description": "Repositório do lab \"Contribuindo em um Projeto Open Source no GitHub\" da Digital Innovation One.",
-      "size": 4651134,
-      "sizeFormatted": "4.44 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 24,
@@ -357,13 +311,11 @@
       "owner": "donnemartin",
       "avatar_url": "https://github.com/donnemartin.png?size=80",
       "html_url": "https://github.com/donnemartin/system-design-primer",
-      "stars": 379983,
-      "forks": 59435,
+      "stars": 380129,
+      "forks": 59450,
       "language": "Python",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-      "size": 11273,
-      "sizeFormatted": "11.01 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 25,
@@ -372,13 +324,11 @@
       "owner": "ZhuLinsen",
       "avatar_url": "https://github.com/ZhuLinsen.png?size=80",
       "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "stars": 75647,
-      "forks": 59294,
+      "stars": 75753,
+      "forks": 59353,
       "language": "Python",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "size": 127312,
-      "sizeFormatted": "124.33 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 26,
@@ -387,13 +337,11 @@
       "owner": "ChatGPTNextWeb",
       "avatar_url": "https://github.com/ChatGPTNextWeb.png?size=80",
       "html_url": "https://github.com/ChatGPTNextWeb/NextChat",
-      "stars": 88997,
-      "forks": 58386,
+      "stars": 88998,
+      "forks": 58376,
       "language": "TypeScript",
       "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-      "size": 23969,
-      "sizeFormatted": "23.41 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 27,
@@ -402,13 +350,11 @@
       "owner": "opencv",
       "avatar_url": "https://github.com/opencv.png?size=80",
       "html_url": "https://github.com/opencv/opencv",
-      "stars": 91803,
+      "stars": 91819,
       "forks": 57141,
       "language": "C++",
       "description": "Open Source Computer Vision Library",
-      "size": 574526,
-      "sizeFormatted": "561.06 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 28,
@@ -417,13 +363,11 @@
       "owner": "public-apis",
       "avatar_url": "https://github.com/public-apis.png?size=80",
       "html_url": "https://github.com/public-apis/public-apis",
-      "stars": 502474,
-      "forks": 56666,
+      "stars": 502679,
+      "forks": 56720,
       "language": "Python",
       "description": "A collective list of free APIs",
-      "size": 25183,
-      "sizeFormatted": "24.59 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 29,
@@ -436,9 +380,7 @@
       "forks": 56087,
       "language": null,
       "description": "Plotting Assignment 1 for Exploratory Data Analysis",
-      "size": 61643,
-      "sizeFormatted": "60.20 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 30,
@@ -447,13 +389,11 @@
       "owner": "jackfrued",
       "avatar_url": "https://github.com/jackfrued.png?size=80",
       "html_url": "https://github.com/jackfrued/Python-100-Days",
-      "stars": 188097,
-      "forks": 55652,
+      "stars": 188105,
+      "forks": 55647,
       "language": "Jupyter Notebook",
       "description": "Python - 100天从新手到大师",
-      "size": 405586,
-      "sizeFormatted": "396.08 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 31,
@@ -462,13 +402,11 @@
       "owner": "ant-design",
       "avatar_url": "https://github.com/ant-design.png?size=80",
       "html_url": "https://github.com/ant-design/ant-design",
-      "stars": 100453,
-      "forks": 54605,
+      "stars": 100466,
+      "forks": 54604,
       "language": "TypeScript",
       "description": "An enterprise-class UI design language and React UI library",
-      "size": 281577,
-      "sizeFormatted": "274.98 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 32,
@@ -477,13 +415,11 @@
       "owner": "zizifn",
       "avatar_url": "https://github.com/zizifn.png?size=80",
       "html_url": "https://github.com/zizifn/edgetunnel",
-      "stars": 9355,
-      "forks": 53021,
+      "stars": 9358,
+      "forks": 53047,
       "language": "JavaScript",
       "description": "Running V2ray inside edge/serverless runtime",
-      "size": 9032,
-      "sizeFormatted": "8.82 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 33,
@@ -493,12 +429,10 @@
       "avatar_url": "https://github.com/eugenp.png?size=80",
       "html_url": "https://github.com/eugenp/tutorials",
       "stars": 37306,
-      "forks": 52994,
+      "forks": 52993,
       "language": "Java",
       "description": "Getting Started with Spring Boot 3:",
-      "size": 133561,
-      "sizeFormatted": "130.43 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 34,
@@ -507,13 +441,11 @@
       "owner": "codecrafters-io",
       "avatar_url": "https://github.com/codecrafters-io.png?size=80",
       "html_url": "https://github.com/codecrafters-io/build-your-own-x",
-      "stars": 566845,
-      "forks": 52949,
+      "stars": 567077,
+      "forks": 52971,
       "language": "Markdown",
       "description": "Master programming by recreating your favorite technologies from scratch.",
-      "size": 1182,
-      "sizeFormatted": "1.15 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 35,
@@ -522,13 +454,11 @@
       "owner": "react",
       "avatar_url": "https://github.com/react.png?size=80",
       "html_url": "https://github.com/react/react",
-      "stars": 253025,
-      "forks": 51921,
+      "stars": 252691,
+      "forks": 51964,
       "language": "JavaScript",
       "description": "The library for web and native user interfaces.",
-      "size": 1161736,
-      "sizeFormatted": "1.11 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 36,
@@ -537,13 +467,11 @@
       "owner": "TheAlgorithms",
       "avatar_url": "https://github.com/TheAlgorithms.png?size=80",
       "html_url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226597,
-      "forks": 51374,
+      "stars": 226614,
+      "forks": 51372,
       "language": "Python",
       "description": "All Algorithms implemented in Python",
-      "size": 18385,
-      "sizeFormatted": "17.95 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 37,
@@ -552,13 +480,11 @@
       "owner": "CyC2018",
       "avatar_url": "https://github.com/CyC2018.png?size=80",
       "html_url": "https://github.com/CyC2018/CS-Notes",
-      "stars": 186633,
-      "forks": 50571,
+      "stars": 186639,
+      "forks": 50565,
       "language": "JavaScript",
       "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-      "size": 260298,
-      "sizeFormatted": "254.20 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 38,
@@ -568,12 +494,10 @@
       "avatar_url": "https://github.com/TheOdinProject.png?size=80",
       "html_url": "https://github.com/TheOdinProject/javascript-exercises",
       "stars": 1676,
-      "forks": 49252,
+      "forks": 49258,
       "language": "JavaScript",
       "description": "None",
-      "size": 5766,
-      "sizeFormatted": "5.63 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 39,
@@ -582,13 +506,11 @@
       "owner": "freeCodeCamp",
       "avatar_url": "https://github.com/freeCodeCamp.png?size=80",
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 459829,
-      "forks": 47356,
+      "stars": 459877,
+      "forks": 47357,
       "language": "TypeScript",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "size": 587179,
-      "sizeFormatted": "573.42 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 40,
@@ -597,13 +519,11 @@
       "owner": "google",
       "avatar_url": "https://github.com/google.png?size=80",
       "html_url": "https://github.com/google/it-cert-automation-practice",
-      "stars": 1048,
-      "forks": 46857,
+      "stars": 1047,
+      "forks": 46859,
       "language": "Python",
       "description": "Google IT Automation with Python Professional Certificate - Practice files",
-      "size": 16,
-      "sizeFormatted": "16 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 41,
@@ -612,13 +532,11 @@
       "owner": "affaan-m",
       "avatar_url": "https://github.com/affaan-m.png?size=80",
       "html_url": "https://github.com/affaan-m/ECC",
-      "stars": 314649,
-      "forks": 46152,
+      "stars": 315405,
+      "forks": 46223,
       "language": "JavaScript",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "size": 64962,
-      "sizeFormatted": "63.44 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 42,
@@ -627,13 +545,11 @@
       "owner": "nvim-lua",
       "avatar_url": "https://github.com/nvim-lua.png?size=80",
       "html_url": "https://github.com/nvim-lua/kickstart.nvim",
-      "stars": 31729,
-      "forks": 46125,
+      "stars": 31731,
+      "forks": 46119,
       "language": "Lua",
       "description": "A launch point for your personal nvim configuration",
-      "size": 997,
-      "sizeFormatted": "997 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 43,
@@ -642,13 +558,11 @@
       "owner": "Snailclimb",
       "avatar_url": "https://github.com/Snailclimb.png?size=80",
       "html_url": "https://github.com/Snailclimb/JavaGuide",
-      "stars": 159759,
-      "forks": 46084,
+      "stars": 159775,
+      "forks": 46082,
       "language": "JavaScript",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "size": 183870,
-      "sizeFormatted": "179.56 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 44,
@@ -657,13 +571,11 @@
       "owner": "Significant-Gravitas",
       "avatar_url": "https://github.com/Significant-Gravitas.png?size=80",
       "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188250,
-      "forks": 45810,
+      "stars": 188252,
+      "forks": 45808,
       "language": "Python",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "size": 705200,
-      "sizeFormatted": "688.67 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 45,
@@ -672,13 +584,11 @@
       "owner": "nilbuild",
       "avatar_url": "https://github.com/nilbuild.png?size=80",
       "html_url": "https://github.com/nilbuild/developer-roadmap",
-      "stars": 373174,
-      "forks": 45564,
+      "stars": 373229,
+      "forks": 45600,
       "language": "TypeScript",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "size": 365481,
-      "sizeFormatted": "356.92 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 46,
@@ -687,58 +597,50 @@
       "owner": "kubernetes",
       "avatar_url": "https://github.com/kubernetes.png?size=80",
       "html_url": "https://github.com/kubernetes/kubernetes",
-      "stars": 129480,
-      "forks": 45044,
+      "stars": 129169,
+      "forks": 45046,
       "language": "Go",
       "description": "Production-Grade Container Scheduling and Management",
-      "size": 1568461,
-      "sizeFormatted": "1.50 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 47,
-      "name": "vscode",
-      "full_name": "microsoft/vscode",
-      "owner": "microsoft",
-      "avatar_url": "https://github.com/microsoft.png?size=80",
-      "html_url": "https://github.com/microsoft/vscode",
-      "stars": 195986,
-      "forks": 44738,
-      "language": "TypeScript",
-      "description": "Visual Studio Code",
-      "size": 1771043,
-      "sizeFormatted": "1.69 GB",
-      "weightTier": "titan"
-    },
-    {
-      "rank": 48,
       "name": "models",
       "full_name": "tensorflow/models",
       "owner": "tensorflow",
       "avatar_url": "https://github.com/tensorflow.png?size=80",
       "html_url": "https://github.com/tensorflow/models",
-      "stars": 77632,
-      "forks": 44692,
+      "stars": 77629,
+      "forks": 44691,
       "language": "Python",
       "description": "Models and examples built with TensorFlow",
-      "size": 660072,
-      "sizeFormatted": "644.60 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "qmk_firmware",
       "full_name": "qmk/qmk_firmware",
       "owner": "qmk",
       "avatar_url": "https://github.com/qmk.png?size=80",
       "html_url": "https://github.com/qmk/qmk_firmware",
-      "stars": 20844,
-      "forks": 44410,
+      "stars": 20848,
+      "forks": 44407,
       "language": "C",
       "description": "Open-source keyboard firmware for Atmel AVR and Arm USB families",
-      "size": 545240,
-      "sizeFormatted": "532.46 MB",
-      "weightTier": "heavy"
+      "size": 0
+    },
+    {
+      "rank": 49,
+      "name": "vscode",
+      "full_name": "microsoft/vscode",
+      "owner": "microsoft",
+      "avatar_url": "https://github.com/microsoft.png?size=80",
+      "html_url": "https://github.com/microsoft/vscode",
+      "stars": 195703,
+      "forks": 43888,
+      "language": "TypeScript",
+      "description": "Visual Studio Code",
+      "size": 0
     },
     {
       "rank": 50,
@@ -747,13 +649,11 @@
       "owner": "spring-projects",
       "avatar_url": "https://github.com/spring-projects.png?size=80",
       "html_url": "https://github.com/spring-projects/spring-boot",
-      "stars": 81952,
-      "forks": 42590,
+      "stars": 81971,
+      "forks": 42595,
       "language": "Java",
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-      "size": 227726,
-      "sizeFormatted": "222.39 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 51,
@@ -762,13 +662,11 @@
       "owner": "wesbos",
       "avatar_url": "https://github.com/wesbos.png?size=80",
       "html_url": "https://github.com/wesbos/JavaScript30",
-      "stars": 29316,
-      "forks": 42376,
+      "stars": 29318,
+      "forks": 42374,
       "language": "HTML",
       "description": "30 Day Vanilla JS Challenge",
-      "size": 46998,
-      "sizeFormatted": "45.90 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 52,
@@ -778,12 +676,10 @@
       "avatar_url": "https://github.com/RedHatTraining.png?size=80",
       "html_url": "https://github.com/RedHatTraining/DO180-apps",
       "stars": 304,
-      "forks": 42201,
+      "forks": 42195,
       "language": "JavaScript",
       "description": "DO180 Repository for Sample Applications",
-      "size": 224,
-      "sizeFormatted": "224 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 53,
@@ -793,12 +689,10 @@
       "avatar_url": "https://github.com/jlord.png?size=80",
       "html_url": "https://github.com/jlord/patchwork",
       "stars": 1171,
-      "forks": 41766,
+      "forks": 41757,
       "language": "Rich Text Format",
       "description": "All the Git-it Workshop completers!",
-      "size": 192800,
-      "sizeFormatted": "188.28 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 54,
@@ -807,13 +701,11 @@
       "owner": "bitcoin",
       "avatar_url": "https://github.com/bitcoin.png?size=80",
       "html_url": "https://github.com/bitcoin/bitcoin",
-      "stars": 90789,
-      "forks": 39462,
+      "stars": 90806,
+      "forks": 39458,
       "language": "C++",
       "description": "Bitcoin Core integration/staging tree",
-      "size": 334213,
-      "sizeFormatted": "326.38 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 55,
@@ -822,13 +714,11 @@
       "owner": "home-assistant",
       "avatar_url": "https://github.com/home-assistant.png?size=80",
       "html_url": "https://github.com/home-assistant/core",
-      "stars": 92648,
-      "forks": 39414,
+      "stars": 92692,
+      "forks": 39432,
       "language": "Python",
       "description": ":house_with_garden: Open source home automation that puts local control and privacy first.",
-      "size": 960444,
-      "sizeFormatted": "937.93 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 56,
@@ -837,13 +727,11 @@
       "owner": "spring-projects",
       "avatar_url": "https://github.com/spring-projects.png?size=80",
       "html_url": "https://github.com/spring-projects/spring-framework",
-      "stars": 60346,
-      "forks": 38919,
+      "stars": 60347,
+      "forks": 39005,
       "language": "Java",
       "description": "Spring Framework",
-      "size": 253900,
-      "sizeFormatted": "247.95 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 57,
@@ -852,13 +740,11 @@
       "owner": "sindresorhus",
       "avatar_url": "https://github.com/sindresorhus.png?size=80",
       "html_url": "https://github.com/sindresorhus/awesome",
-      "stars": 546078,
-      "forks": 38796,
+      "stars": 546640,
+      "forks": 38814,
       "language": null,
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-      "size": 1566,
-      "sizeFormatted": "1.53 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 58,
@@ -867,13 +753,11 @@
       "owner": "anuraghazra",
       "avatar_url": "https://github.com/anuraghazra.png?size=80",
       "html_url": "https://github.com/anuraghazra/github-readme-stats",
-      "stars": 79845,
-      "forks": 38296,
+      "stars": 79844,
+      "forks": 38311,
       "language": "JavaScript",
       "description": ":zap: Dynamically generated stats for your github readmes",
-      "size": 7993,
-      "sizeFormatted": "7.81 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 59,
@@ -882,13 +766,11 @@
       "owner": "leereilly",
       "avatar_url": "https://github.com/leereilly.png?size=80",
       "html_url": "https://github.com/leereilly/swot",
-      "stars": 1183,
-      "forks": 38035,
+      "stars": 1182,
+      "forks": 38031,
       "language": "Ruby",
       "description": "Archived — SWOT delighted millions of students with GitHub discounts and saved bazillions of review hours. Follow JetBrains/swot  for future updates.",
-      "size": 2540,
-      "sizeFormatted": "2.48 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 60,
@@ -897,13 +779,11 @@
       "owner": "nodejs",
       "avatar_url": "https://github.com/nodejs.png?size=80",
       "html_url": "https://github.com/nodejs/node",
-      "stars": 124146,
-      "forks": 37938,
+      "stars": 123819,
+      "forks": 37936,
       "language": "JavaScript",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "size": 1713575,
-      "sizeFormatted": "1.63 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 61,
@@ -912,13 +792,11 @@
       "owner": "mrdoob",
       "avatar_url": "https://github.com/mrdoob.png?size=80",
       "html_url": "https://github.com/mrdoob/three.js",
-      "stars": 120017,
-      "forks": 37121,
+      "stars": 120113,
+      "forks": 37130,
       "language": "JavaScript",
       "description": "JavaScript 3D Library.",
-      "size": 1710585,
-      "sizeFormatted": "1.63 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 62,
@@ -927,13 +805,11 @@
       "owner": "is-a-dev",
       "avatar_url": "https://github.com/is-a-dev.png?size=80",
       "html_url": "https://github.com/is-a-dev/register",
-      "stars": 11962,
-      "forks": 36914,
+      "stars": 11970,
+      "forks": 37025,
       "language": "JavaScript",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "size": 366755,
-      "sizeFormatted": "358.16 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 63,
@@ -942,13 +818,11 @@
       "owner": "practical-tutorials",
       "avatar_url": "https://github.com/practical-tutorials.png?size=80",
       "html_url": "https://github.com/practical-tutorials/project-based-learning",
-      "stars": 290835,
-      "forks": 36892,
+      "stars": 290910,
+      "forks": 36893,
       "language": "Python",
       "description": "Curated list of project-based tutorials",
-      "size": 475,
-      "sizeFormatted": "475 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 64,
@@ -958,12 +832,10 @@
       "avatar_url": "https://github.com/rdpeng.png?size=80",
       "html_url": "https://github.com/rdpeng/RepData_PeerAssessment1",
       "stars": 110,
-      "forks": 36694,
+      "forks": 36695,
       "language": null,
       "description": "Peer Assessment 1 for Reproducible Research",
-      "size": 29349,
-      "sizeFormatted": "28.66 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 65,
@@ -972,13 +844,11 @@
       "owner": "python",
       "avatar_url": "https://github.com/python.png?size=80",
       "html_url": "https://github.com/python/cpython",
-      "stars": 78528,
-      "forks": 36498,
+      "stars": 78224,
+      "forks": 36494,
       "language": "Python",
       "description": "The Python programming language",
-      "size": 921399,
-      "sizeFormatted": "899.80 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 66,
@@ -987,13 +857,11 @@
       "owner": "deepseek-ai",
       "avatar_url": "https://github.com/deepseek-ai.png?size=80",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 289811,
-      "forks": 36301,
+      "stars": 290262,
+      "forks": 36376,
       "language": "TypeScript",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "size": 450653,
-      "sizeFormatted": "440.09 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 67,
@@ -1002,13 +870,11 @@
       "owner": "huggingface",
       "avatar_url": "https://github.com/huggingface.png?size=80",
       "html_url": "https://github.com/huggingface/transformers",
-      "stars": 169494,
-      "forks": 35364,
+      "stars": 169555,
+      "forks": 35381,
       "language": "Python",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "size": 587389,
-      "sizeFormatted": "573.62 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 68,
@@ -1017,13 +883,11 @@
       "owner": "django",
       "avatar_url": "https://github.com/django.png?size=80",
       "html_url": "https://github.com/django/django",
-      "stars": 91872,
+      "stars": 91555,
       "forks": 35014,
       "language": "Python",
       "description": "The Web framework for perfectionists with deadlines.",
-      "size": 285326,
-      "sizeFormatted": "278.64 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 69,
@@ -1032,13 +896,11 @@
       "owner": "x1xhlol",
       "avatar_url": "https://github.com/x1xhlol.png?size=80",
       "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
-      "stars": 144959,
-      "forks": 34609,
+      "stars": 144983,
+      "forks": 34603,
       "language": null,
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-      "size": 1725,
-      "sizeFormatted": "1.68 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 70,
@@ -1048,12 +910,10 @@
       "avatar_url": "https://github.com/barryclark.png?size=80",
       "html_url": "https://github.com/barryclark/jekyll-now",
       "stars": 8401,
-      "forks": 34594,
+      "forks": 34593,
       "language": "CSS",
       "description": "Build a Jekyll blog in minutes, without touching the command line.",
-      "size": 8406,
-      "sizeFormatted": "8.21 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 71,
@@ -1062,13 +922,11 @@
       "owner": "odoo",
       "avatar_url": "https://github.com/odoo.png?size=80",
       "html_url": "https://github.com/odoo/odoo",
-      "stars": 56255,
-      "forks": 34470,
+      "stars": 56280,
+      "forks": 34480,
       "language": "Python",
       "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "size": 18703389,
-      "sizeFormatted": "17.84 GB",
-      "weightTier": "blackHole"
+      "size": 0
     },
     {
       "rank": 72,
@@ -1077,13 +935,11 @@
       "owner": "jenkins-docs",
       "avatar_url": "https://github.com/jenkins-docs.png?size=80",
       "html_url": "https://github.com/jenkins-docs/simple-java-maven-app",
-      "stars": 544,
-      "forks": 33851,
+      "stars": 545,
+      "forks": 33852,
       "language": "Shell",
       "description": "For an introductory tutorial on how to use Jenkins to build a simple Java application with Maven.",
-      "size": 135,
-      "sizeFormatted": "135 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 73,
@@ -1092,13 +948,11 @@
       "owner": "vuejs",
       "avatar_url": "https://github.com/vuejs.png?size=80",
       "html_url": "https://github.com/vuejs/vue",
-      "stars": 212559,
-      "forks": 33658,
+      "stars": 212197,
+      "forks": 33667,
       "language": "TypeScript",
       "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-      "size": 32152,
-      "sizeFormatted": "31.40 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 74,
@@ -1107,13 +961,11 @@
       "owner": "getify",
       "avatar_url": "https://github.com/getify.png?size=80",
       "html_url": "https://github.com/getify/You-Dont-Know-JS",
-      "stars": 184856,
-      "forks": 33290,
+      "stars": 184848,
+      "forks": 33286,
       "language": null,
       "description": "A book series (2 published editions) on the JS language.",
-      "size": 15294,
-      "sizeFormatted": "14.94 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 75,
@@ -1122,13 +974,11 @@
       "owner": "vercel",
       "avatar_url": "https://github.com/vercel.png?size=80",
       "html_url": "https://github.com/vercel/next.js",
-      "stars": 143903,
-      "forks": 32666,
+      "stars": 143932,
+      "forks": 32662,
       "language": "JavaScript",
       "description": "The React Framework",
-      "size": 2653744,
-      "sizeFormatted": "2.53 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 76,
@@ -1137,43 +987,37 @@
       "owner": "mui",
       "avatar_url": "https://github.com/mui.png?size=80",
       "html_url": "https://github.com/mui/material-ui",
-      "stars": 99439,
-      "forks": 32446,
+      "stars": 99437,
+      "forks": 32444,
       "language": "JavaScript",
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-      "size": 750548,
-      "sizeFormatted": "732.96 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 77,
-      "name": "flutter",
-      "full_name": "flutter/flutter",
-      "owner": "flutter",
-      "avatar_url": "https://github.com/flutter.png?size=80",
-      "html_url": "https://github.com/flutter/flutter",
-      "stars": 181532,
-      "forks": 31979,
-      "language": "Dart",
-      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-      "size": 489509,
-      "sizeFormatted": "478.04 MB",
-      "weightTier": "heavy"
-    },
-    {
-      "rank": 78,
       "name": "LibreTV",
       "full_name": "LibreSpark/LibreTV",
       "owner": "LibreSpark",
       "avatar_url": "https://github.com/LibreSpark.png?size=80",
       "html_url": "https://github.com/LibreSpark/LibreTV",
-      "stars": 26581,
-      "forks": 31968,
+      "stars": 26758,
+      "forks": 32025,
       "language": "TypeScript",
       "description": "一分钟搭建影视站，支持Docker等部署方式",
-      "size": 4363,
-      "sizeFormatted": "4.26 MB",
-      "weightTier": "light"
+      "size": 0
+    },
+    {
+      "rank": 78,
+      "name": "flutter",
+      "full_name": "flutter/flutter",
+      "owner": "flutter",
+      "avatar_url": "https://github.com/flutter.png?size=80",
+      "html_url": "https://github.com/flutter/flutter",
+      "stars": 181573,
+      "forks": 31984,
+      "language": "Dart",
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "size": 0
     },
     {
       "rank": 79,
@@ -1182,13 +1026,11 @@
       "owner": "bia-pain-bache",
       "avatar_url": "https://github.com/bia-pain-bache.png?size=80",
       "html_url": "https://github.com/bia-pain-bache/BPB-Worker-Panel",
-      "stars": 13934,
+      "stars": 13937,
       "forks": 31529,
       "language": "TypeScript",
       "description": "A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores.",
-      "size": 66261,
-      "sizeFormatted": "64.71 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 80,
@@ -1197,13 +1039,11 @@
       "owner": "anomalyco",
       "avatar_url": "https://github.com/anomalyco.png?size=80",
       "html_url": "https://github.com/anomalyco/opencode",
-      "stars": 230510,
-      "forks": 31458,
+      "stars": 230709,
+      "forks": 31507,
       "language": "TypeScript",
       "description": "The open source coding agent.",
-      "size": 793396,
-      "sizeFormatted": "774.80 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 81,
@@ -1212,13 +1052,11 @@
       "owner": "spring-projects",
       "avatar_url": "https://github.com/spring-projects.png?size=80",
       "html_url": "https://github.com/spring-projects/spring-petclinic",
-      "stars": 9690,
-      "forks": 31317,
-      "language": "CSS",
+      "stars": 9693,
+      "forks": 31324,
+      "language": "Java",
       "description": "A sample Spring-based application",
-      "size": 11061,
-      "sizeFormatted": "10.80 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 82,
@@ -1227,13 +1065,11 @@
       "owner": "AUTOMATIC1111",
       "avatar_url": "https://github.com/AUTOMATIC1111.png?size=80",
       "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "stars": 165419,
-      "forks": 30978,
+      "stars": 165416,
+      "forks": 30973,
       "language": "Python",
       "description": "Stable Diffusion web UI",
-      "size": 36552,
-      "sizeFormatted": "35.70 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 83,
@@ -1242,13 +1078,11 @@
       "owner": "trekhleb",
       "avatar_url": "https://github.com/trekhleb.png?size=80",
       "html_url": "https://github.com/trekhleb/javascript-algorithms",
-      "stars": 196776,
-      "forks": 30956,
+      "stars": 196760,
+      "forks": 30954,
       "language": "JavaScript",
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "size": 14964,
-      "sizeFormatted": "14.61 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 84,
@@ -1258,12 +1092,10 @@
       "avatar_url": "https://github.com/DataScienceSpecialization.png?size=80",
       "html_url": "https://github.com/DataScienceSpecialization/courses",
       "stars": 4161,
-      "forks": 30853,
+      "forks": 30851,
       "language": "HTML",
       "description": "Course materials for the Data Science Specialization: https://www.coursera.org/specialization/jhudatascience/1",
-      "size": 1083379,
-      "sizeFormatted": "1.03 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 85,
@@ -1272,13 +1104,11 @@
       "owner": "pytorch",
       "avatar_url": "https://github.com/pytorch.png?size=80",
       "html_url": "https://github.com/pytorch/pytorch",
-      "stars": 105879,
-      "forks": 30660,
+      "stars": 105923,
+      "forks": 30671,
       "language": "Python",
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "size": 1758583,
-      "sizeFormatted": "1.68 GB",
-      "weightTier": "titan"
+      "size": 0
     },
     {
       "rank": 86,
@@ -1287,13 +1117,11 @@
       "owner": "DefinitelyTyped",
       "avatar_url": "https://github.com/DefinitelyTyped.png?size=80",
       "html_url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
-      "stars": 51494,
-      "forks": 30279,
+      "stars": 51497,
+      "forks": 30280,
       "language": "TypeScript",
       "description": "The repository for high quality TypeScript type definitions.",
-      "size": 836504,
-      "sizeFormatted": "816.90 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 87,
@@ -1302,13 +1130,11 @@
       "owner": "PanJiaChen",
       "avatar_url": "https://github.com/PanJiaChen.png?size=80",
       "html_url": "https://github.com/PanJiaChen/vue-element-admin",
-      "stars": 90079,
-      "forks": 30138,
+      "stars": 90077,
+      "forks": 30137,
       "language": "Vue",
       "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
-      "size": 15433,
-      "sizeFormatted": "15.07 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 88,
@@ -1317,13 +1143,11 @@
       "owner": "samqin123",
       "avatar_url": "https://github.com/samqin123.png?size=80",
       "html_url": "https://github.com/samqin123/MoonTV",
-      "stars": 2162,
-      "forks": 29840,
+      "stars": 2163,
+      "forks": 29835,
       "language": "TypeScript",
       "description": "None",
-      "size": 25490,
-      "sizeFormatted": "24.89 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 89,
@@ -1332,13 +1156,11 @@
       "owner": "macrozheng",
       "avatar_url": "https://github.com/macrozheng.png?size=80",
       "html_url": "https://github.com/macrozheng/mall",
-      "stars": 85091,
-      "forks": 29804,
+      "stars": 85093,
+      "forks": 29803,
       "language": "Java",
       "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
-      "size": 58744,
-      "sizeFormatted": "57.37 MB",
-      "weightTier": "medium"
+      "size": 0
     },
     {
       "rank": 90,
@@ -1347,13 +1169,11 @@
       "owner": "obra",
       "avatar_url": "https://github.com/obra.png?size=80",
       "html_url": "https://github.com/obra/superpowers",
-      "stars": 330702,
-      "forks": 29606,
+      "stars": 331572,
+      "forks": 29666,
       "language": "Shell",
       "description": "An agentic skills framework & software development methodology that works.",
-      "size": 8374,
-      "sizeFormatted": "8.18 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 91,
@@ -1362,13 +1182,11 @@
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/spark",
-      "stars": 44704,
-      "forks": 29548,
+      "stars": 44711,
+      "forks": 29547,
       "language": "Scala",
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
-      "size": 664256,
-      "sizeFormatted": "648.69 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 92,
@@ -1377,13 +1195,11 @@
       "owner": "vinta",
       "avatar_url": "https://github.com/vinta.png?size=80",
       "html_url": "https://github.com/vinta/awesome-python",
-      "stars": 338447,
-      "forks": 29173,
+      "stars": 338647,
+      "forks": 29179,
       "language": "Python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "size": 7276,
-      "sizeFormatted": "7.11 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 93,
@@ -1392,13 +1208,11 @@
       "owner": "lewagon",
       "avatar_url": "https://github.com/lewagon.png?size=80",
       "html_url": "https://github.com/lewagon/dotfiles",
-      "stars": 21896,
-      "forks": 29133,
+      "stars": 21895,
+      "forks": 29126,
       "language": "Shell",
       "description": "Default configuration for Le Wagon's students",
-      "size": 227,
-      "sizeFormatted": "227 KB",
-      "weightTier": "feather"
+      "size": 0
     },
     {
       "rank": 94,
@@ -1407,13 +1221,11 @@
       "owner": "git",
       "avatar_url": "https://github.com/git.png?size=80",
       "html_url": "https://github.com/git/git",
-      "stars": 64595,
-      "forks": 28716,
+      "stars": 64593,
+      "forks": 28723,
       "language": "C",
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
-      "size": 327086,
-      "sizeFormatted": "319.42 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 95,
@@ -1422,13 +1234,11 @@
       "owner": "mattpocock",
       "avatar_url": "https://github.com/mattpocock.png?size=80",
       "html_url": "https://github.com/mattpocock/skills",
-      "stars": 337274,
-      "forks": 28423,
+      "stars": 338008,
+      "forks": 28500,
       "language": "Shell",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "size": 2551,
-      "sizeFormatted": "2.49 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 96,
@@ -1437,43 +1247,37 @@
       "owner": "justjavac",
       "avatar_url": "https://github.com/justjavac.png?size=80",
       "html_url": "https://github.com/justjavac/free-programming-books-zh_CN",
-      "stars": 119745,
-      "forks": 28236,
+      "stars": 119749,
+      "forks": 28233,
       "language": null,
       "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
-      "size": 1168,
-      "sizeFormatted": "1.14 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 97,
+      "name": "agency-agents",
+      "full_name": "msitarzewski/agency-agents",
+      "owner": "msitarzewski",
+      "avatar_url": "https://github.com/msitarzewski.png?size=80",
+      "html_url": "https://github.com/msitarzewski/agency-agents",
+      "stars": 172819,
+      "forks": 28215,
+      "language": "Shell",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "size": 0
+    },
+    {
+      "rank": 98,
       "name": "jbbmo-Introduction-to-Git-and-GitHub",
       "full_name": "ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub",
       "owner": "ibm-developer-skills-network",
       "avatar_url": "https://github.com/ibm-developer-skills-network.png?size=80",
       "html_url": "https://github.com/ibm-developer-skills-network/jbbmo-Introduction-to-Git-and-GitHub",
       "stars": 86,
-      "forks": 28166,
+      "forks": 28164,
       "language": "Python",
       "description": "Introduction to Git and GitHub",
-      "size": 15,
-      "sizeFormatted": "15 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 98,
-      "name": "agency-agents",
-      "full_name": "msitarzewski/agency-agents",
-      "owner": "msitarzewski",
-      "avatar_url": "https://github.com/msitarzewski.png?size=80",
-      "html_url": "https://github.com/msitarzewski/agency-agents",
-      "stars": 172600,
-      "forks": 28131,
-      "language": "Shell",
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "size": 5343,
-      "sizeFormatted": "5.22 MB",
-      "weightTier": "light"
+      "size": 0
     },
     {
       "rank": 99,
@@ -1482,13 +1286,11 @@
       "owner": "angular",
       "avatar_url": "https://github.com/angular.png?size=80",
       "html_url": "https://github.com/angular/angular",
-      "stars": 101670,
-      "forks": 28060,
+      "stars": 101713,
+      "forks": 28058,
       "language": "TypeScript",
       "description": "Deliver web apps with confidence 🚀",
-      "size": 678785,
-      "sizeFormatted": "662.88 MB",
-      "weightTier": "heavy"
+      "size": 0
     },
     {
       "rank": 100,
@@ -1497,13 +1299,11 @@
       "owner": "godotengine",
       "avatar_url": "https://github.com/godotengine.png?size=80",
       "html_url": "https://github.com/godotengine/godot",
-      "stars": 121298,
-      "forks": 27748,
+      "stars": 121368,
+      "forks": 27763,
       "language": "C++",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-      "size": 1980973,
-      "sizeFormatted": "1.89 GB",
-      "weightTier": "titan"
+      "size": 0
     }
   ]
 }
