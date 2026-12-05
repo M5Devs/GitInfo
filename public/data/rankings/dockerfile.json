@@ -3,7 +3,7 @@
   "label": "Dockerfile",
   "title": "Top 100 Dockerfile Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ADockerfile&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-04T00:20:16.679Z",
+  "lastUpdated": "2026-12-05T06:43:30.188Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "goldbergyoni",
       "avatar_url": "https://avatars.githubusercontent.com/u/8571500?v=4",
       "html_url": "https://github.com/goldbergyoni/nodebestpractices",
-      "stars": 105790,
-      "forks": 10709,
+      "stars": 105799,
+      "forks": 10710,
       "language": "Dockerfile",
       "description": "✅ The Node.js best practices list (July 2026)",
       "size": 69590,
@@ -27,7 +27,7 @@
       "owner": "kelseyhightower",
       "avatar_url": "https://avatars.githubusercontent.com/u/1123322?v=4",
       "html_url": "https://github.com/kelseyhightower/nocode",
-      "stars": 66250,
+      "stars": 66249,
       "forks": 4832,
       "language": "Dockerfile",
       "description": "The best way to write secure and reliable applications. Write nothing; deploy nowhere.",
@@ -42,7 +42,7 @@
       "owner": "mikeroyal",
       "avatar_url": "https://avatars.githubusercontent.com/u/45159366?v=4",
       "html_url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-      "stars": 23718,
+      "stars": 23729,
       "forks": 1179,
       "language": "Dockerfile",
       "description": "Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
@@ -57,7 +57,7 @@
       "owner": "vulhub",
       "avatar_url": "https://avatars.githubusercontent.com/u/28655782?v=4",
       "html_url": "https://github.com/vulhub/vulhub",
-      "stars": 21554,
+      "stars": 21561,
       "forks": 4820,
       "language": "Dockerfile",
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
@@ -87,8 +87,8 @@
       "owner": "jaywcjlove",
       "avatar_url": "https://avatars.githubusercontent.com/u/1680273?v=4",
       "html_url": "https://github.com/jaywcjlove/reference",
-      "stars": 15249,
-      "forks": 2216,
+      "stars": 15248,
+      "forks": 2215,
       "language": "Dockerfile",
       "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
       "size": 371762,
@@ -102,7 +102,7 @@
       "owner": "jessfraz",
       "avatar_url": "https://avatars.githubusercontent.com/u/1445228?v=4",
       "html_url": "https://github.com/jessfraz/dockerfiles",
-      "stars": 13946,
+      "stars": 13944,
       "forks": 2486,
       "language": "Dockerfile",
       "description": "Various Dockerfiles I use on the desktop and on servers.",
@@ -117,7 +117,7 @@
       "owner": "laradock",
       "avatar_url": "https://avatars.githubusercontent.com/u/13902473?v=4",
       "html_url": "https://github.com/laradock/laradock",
-      "stars": 12679,
+      "stars": 12677,
       "forks": 4299,
       "language": "Dockerfile",
       "description": "Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch & more.",
@@ -132,8 +132,8 @@
       "owner": "autowarefoundation",
       "avatar_url": "https://avatars.githubusercontent.com/u/48420599?v=4",
       "html_url": "https://github.com/autowarefoundation/autoware",
-      "stars": 12299,
-      "forks": 3758,
+      "stars": 12302,
+      "forks": 3759,
       "language": "Dockerfile",
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "size": 2493,
@@ -147,11 +147,11 @@
       "owner": "nodejs",
       "avatar_url": "https://avatars.githubusercontent.com/u/9950313?v=4",
       "html_url": "https://github.com/nodejs/docker-node",
-      "stars": 8596,
+      "stars": 8597,
       "forks": 1977,
       "language": "Dockerfile",
       "description": "Official Docker Images for Node.js :whale: :turtle: :rocket: ",
-      "size": 3274,
+      "size": 3277,
       "sizeFormatted": "3.20 MB",
       "weightTier": "light"
     },
@@ -163,7 +163,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/84112641?v=4",
       "html_url": "https://github.com/hiifeng/V2ray-for-Doprax",
       "stars": 8299,
-      "forks": 21330,
+      "forks": 21328,
       "language": "Dockerfile",
       "description": "The tool can install v2ray on the Doprax, including VMess and VLess protocols, it will automatically switch IP, you need to fork this projects, read readme.md and run it. Create By ifeng.",
       "size": 102,
@@ -177,7 +177,7 @@
       "owner": "datawhalechina",
       "avatar_url": "https://avatars.githubusercontent.com/u/46047812?v=4",
       "html_url": "https://github.com/datawhalechina/vibe-vibe",
-      "stars": 6293,
+      "stars": 6296,
       "forks": 504,
       "language": "Dockerfile",
       "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn   ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
@@ -187,12 +187,27 @@
     },
     {
       "rank": 13,
+      "name": "docker-webtop",
+      "full_name": "linuxserver/docker-webtop",
+      "owner": "linuxserver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
+      "html_url": "https://github.com/linuxserver/docker-webtop",
+      "stars": 4538,
+      "forks": 394,
+      "language": "Dockerfile",
+      "description": "Ubuntu, Alpine, Arch, Debian, and Fedora based Webtop images, Linux in a web browser supporting popular desktop environments.",
+      "size": 19835,
+      "sizeFormatted": "19.37 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 14,
       "name": "vscode-remote-release",
       "full_name": "microsoft/vscode-remote-release",
       "owner": "microsoft",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "html_url": "https://github.com/microsoft/vscode-remote-release",
-      "stars": 4220,
+      "stars": 4219,
       "forks": 494,
       "language": "Dockerfile",
       "description": "Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SSH and take advantage of VS Code's full feature set.",
@@ -201,7 +216,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "php",
       "full_name": "docker-library/php",
       "owner": "docker-library",
@@ -211,18 +226,18 @@
       "forks": 2043,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for PHP",
-      "size": 4437,
-      "sizeFormatted": "4.33 MB",
+      "size": 4481,
+      "sizeFormatted": "4.38 MB",
       "weightTier": "light"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "dockerfile",
       "full_name": "hexops-graveyard/dockerfile",
       "owner": "hexops-graveyard",
       "avatar_url": "https://avatars.githubusercontent.com/u/121257957?v=4",
       "html_url": "https://github.com/hexops-graveyard/dockerfile",
-      "stars": 4077,
+      "stars": 4076,
       "forks": 154,
       "language": "Dockerfile",
       "description": "Dockerfile best-practices for writing production-worthy Docker images.",
@@ -231,13 +246,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "docker-swag",
       "full_name": "linuxserver/docker-swag",
       "owner": "linuxserver",
       "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
       "html_url": "https://github.com/linuxserver/docker-swag",
-      "stars": 3766,
+      "stars": 3768,
       "forks": 276,
       "language": "Dockerfile",
       "description": "Nginx webserver and reverse proxy with php support and a built-in Certbot (Let's Encrypt) client. It also contains fail2ban for intrusion prevention.",
@@ -246,14 +261,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Aria2-Pro-Docker",
       "full_name": "P3TERX/Aria2-Pro-Docker",
       "owner": "P3TERX",
       "avatar_url": "https://avatars.githubusercontent.com/u/25927179?v=4",
       "html_url": "https://github.com/P3TERX/Aria2-Pro-Docker",
-      "stars": 3738,
-      "forks": 402,
+      "stars": 3739,
+      "forks": 404,
       "language": "Dockerfile",
       "description": "Aria2 Pro | A perfect Aria2 Docker image | 更好用的 Aria2 Docker 容器镜像",
       "size": 84,
@@ -261,13 +276,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "docker-wireguard",
       "full_name": "linuxserver/docker-wireguard",
       "owner": "linuxserver",
       "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
       "html_url": "https://github.com/linuxserver/docker-wireguard",
-      "stars": 3661,
+      "stars": 3660,
       "forks": 439,
       "language": "Dockerfile",
       "description": "",
@@ -276,13 +291,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Free-VPN-for-Coursera",
       "full_name": "Y1ran/Free-VPN-for-Coursera",
       "owner": "Y1ran",
       "avatar_url": "https://avatars.githubusercontent.com/u/24304668?v=4",
       "html_url": "https://github.com/Y1ran/Free-VPN-for-Coursera",
-      "stars": 3570,
+      "stars": 3571,
       "forks": 840,
       "language": "Dockerfile",
       "description": ":key: :unlock:免费开源的科学上网工具",
@@ -291,7 +306,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Free-SS-SSR",
       "full_name": "ThinkDevelop/Free-SS-SSR",
       "owner": "ThinkDevelop",
@@ -306,7 +321,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "dockerfiles",
       "full_name": "vimagick/dockerfiles",
       "owner": "vimagick",
@@ -316,19 +331,19 @@
       "forks": 770,
       "language": "Dockerfile",
       "description": ":whale: A curated list of delicious docker recipes 🇺🇦🇮🇱 (Let's Fight Against Dictatorship)",
-      "size": 215942,
-      "sizeFormatted": "210.88 MB",
+      "size": 215969,
+      "sizeFormatted": "210.91 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "symfony-docker",
       "full_name": "dunglas/symfony-docker",
       "owner": "dunglas",
       "avatar_url": "https://avatars.githubusercontent.com/u/57224?v=4",
       "html_url": "https://github.com/dunglas/symfony-docker",
-      "stars": 3188,
-      "forks": 867,
+      "stars": 3189,
+      "forks": 868,
       "language": "Dockerfile",
       "description": "A Docker-based installer and runtime for Symfony. Install: download and `docker compose up`.",
       "size": 925,
@@ -336,14 +351,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "CypherX",
       "full_name": "Dark-Xploit/CypherX",
       "owner": "Dark-Xploit",
       "avatar_url": "https://avatars.githubusercontent.com/u/185170039?v=4",
       "html_url": "https://github.com/Dark-Xploit/CypherX",
-      "stars": 2980,
-      "forks": 7840,
+      "stars": 2981,
+      "forks": 7842,
       "language": "Dockerfile",
       "description": "𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.",
       "size": 4675,
@@ -351,7 +366,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "zabbix-docker",
       "full_name": "zabbix/zabbix-docker",
       "owner": "zabbix",
@@ -366,13 +381,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "docker-compose-lamp",
       "full_name": "sprintcube/docker-compose-lamp",
       "owner": "sprintcube",
       "avatar_url": "https://avatars.githubusercontent.com/u/33540895?v=4",
       "html_url": "https://github.com/sprintcube/docker-compose-lamp",
-      "stars": 2845,
+      "stars": 2844,
       "forks": 1454,
       "language": "Dockerfile",
       "description": "A basic LAMP stack environment built using Docker Compose.",
@@ -381,13 +396,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "hackingthe.cloud",
       "full_name": "Hacking-the-Cloud/hackingthe.cloud",
       "owner": "Hacking-the-Cloud",
       "avatar_url": "https://avatars.githubusercontent.com/u/68478288?v=4",
       "html_url": "https://github.com/Hacking-the-Cloud/hackingthe.cloud",
-      "stars": 2807,
+      "stars": 2808,
       "forks": 504,
       "language": "Dockerfile",
       "description": "An encyclopedia for offensive and defensive security knowledge in cloud native technologies.",
@@ -396,7 +411,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "python",
       "full_name": "docker-library/python",
       "owner": "docker-library",
@@ -406,18 +421,18 @@
       "forks": 1115,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for Python",
-      "size": 2217,
+      "size": 2225,
       "sizeFormatted": "2.17 MB",
       "weightTier": "light"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "code-with-engineering-playbook",
       "full_name": "microsoft/code-with-engineering-playbook",
       "owner": "microsoft",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "html_url": "https://github.com/microsoft/code-with-engineering-playbook",
-      "stars": 2764,
+      "stars": 2763,
       "forks": 689,
       "language": "Dockerfile",
       "description": "This is the playbook for \"code-with\" customer or partner engagements",
@@ -426,7 +441,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "compose-spec",
       "full_name": "compose-spec/compose-spec",
       "owner": "compose-spec",
@@ -441,7 +456,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "obsidian-remote",
       "full_name": "sytone/obsidian-remote",
       "owner": "sytone",
@@ -456,7 +471,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "docker-compose-laravel",
       "full_name": "aschmelyun/docker-compose-laravel",
       "owner": "aschmelyun",
@@ -471,7 +486,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "alpine-node",
       "full_name": "mhart/alpine-node",
       "owner": "mhart",
@@ -486,7 +501,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "nginx-boilerplate",
       "full_name": "nginx-boilerplate/nginx-boilerplate",
       "owner": "nginx-boilerplate",
@@ -501,13 +516,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "API-Security",
       "full_name": "OWASP/API-Security",
       "owner": "OWASP",
       "avatar_url": "https://avatars.githubusercontent.com/u/155815?v=4",
       "html_url": "https://github.com/OWASP/API-Security",
-      "stars": 2417,
+      "stars": 2418,
       "forks": 432,
       "language": "Dockerfile",
       "description": "OWASP API Security Project",
@@ -516,7 +531,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "angular-meteor",
       "full_name": "Urigo/angular-meteor",
       "owner": "Urigo",
@@ -531,7 +546,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "docker-kms",
       "full_name": "11notes/docker-kms",
       "owner": "11notes",
@@ -546,13 +561,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "hangover",
       "full_name": "AndreRH/hangover",
       "owner": "AndreRH",
       "avatar_url": "https://avatars.githubusercontent.com/u/882484?v=4",
       "html_url": "https://github.com/AndreRH/hangover",
-      "stars": 2076,
+      "stars": 2077,
       "forks": 140,
       "language": "Dockerfile",
       "description": " Hangover runs Win64 and Win32 applications on arm64 Linux",
@@ -561,22 +576,22 @@
       "weightTier": "light"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "elastdocker",
       "full_name": "sherifabdlnaby/elastdocker",
       "owner": "sherifabdlnaby",
       "avatar_url": "https://avatars.githubusercontent.com/u/16992394?v=4",
       "html_url": "https://github.com/sherifabdlnaby/elastdocker",
-      "stars": 2070,
+      "stars": 2069,
       "forks": 336,
       "language": "Dockerfile",
       "description": "🐳  Elastic Stack (ELK) v9+ on Docker with Compose. Pre-configured out of the box to enable Logging, Metrics, APM, Alerting, ML, and SIEM features. Up with a Single Command.",
-      "size": 291,
-      "sizeFormatted": "291 KB",
+      "size": 317,
+      "sizeFormatted": "317 KB",
       "weightTier": "feather"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "dockerpi",
       "full_name": "lukechilds/dockerpi",
       "owner": "lukechilds",
@@ -591,7 +606,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "arch-guide",
       "full_name": "nakanomikuorg/arch-guide",
       "owner": "nakanomikuorg",
@@ -606,7 +621,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "docker-code-server",
       "full_name": "linuxserver/docker-code-server",
       "owner": "linuxserver",
@@ -621,7 +636,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Awesome-RCE-techniques",
       "full_name": "p0dalirius/Awesome-RCE-techniques",
       "owner": "p0dalirius",
@@ -636,14 +651,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "sail",
       "full_name": "laravel/sail",
       "owner": "laravel",
       "avatar_url": "https://avatars.githubusercontent.com/u/958072?v=4",
       "html_url": "https://github.com/laravel/sail",
       "stars": 1922,
-      "forks": 522,
+      "forks": 523,
       "language": "Dockerfile",
       "description": "Docker files for running a basic Laravel application.",
       "size": 723,
@@ -651,28 +666,28 @@
       "weightTier": "feather"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "oss-scanner",
       "full_name": "anthropics/oss-scanner",
       "owner": "anthropics",
       "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "html_url": "https://github.com/anthropics/oss-scanner",
-      "stars": 1907,
-      "forks": 1260,
+      "stars": 1909,
+      "forks": 1264,
       "language": "Dockerfile",
       "description": "",
-      "size": 3626,
-      "sizeFormatted": "3.54 MB",
+      "size": 3722,
+      "sizeFormatted": "3.63 MB",
       "weightTier": "light"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "mssql-docker",
       "full_name": "microsoft/mssql-docker",
       "owner": "microsoft",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "html_url": "https://github.com/microsoft/mssql-docker",
-      "stars": 1895,
+      "stars": 1894,
       "forks": 766,
       "language": "Dockerfile",
       "description": "Official Microsoft repository for SQL Server in Docker resources",
@@ -681,7 +696,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "kubernetes-learning",
       "full_name": "cnych/kubernetes-learning",
       "owner": "cnych",
@@ -696,14 +711,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "awesome-threat-modelling",
       "full_name": "hysnsec/awesome-threat-modelling",
       "owner": "hysnsec",
       "avatar_url": "https://avatars.githubusercontent.com/u/55748120?v=4",
       "html_url": "https://github.com/hysnsec/awesome-threat-modelling",
-      "stars": 1844,
-      "forks": 313,
+      "stars": 1845,
+      "forks": 314,
       "language": "Dockerfile",
       "description": "A curated list of threat modeling resources (Books, courses - free and paid, videos, tools, tutorials and workshops to practice on ) for learning Threat modeling and initial phases of security review.",
       "size": 284,
@@ -711,13 +726,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "docker-qbittorrent",
       "full_name": "linuxserver/docker-qbittorrent",
       "owner": "linuxserver",
       "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
       "html_url": "https://github.com/linuxserver/docker-qbittorrent",
-      "stars": 1795,
+      "stars": 1796,
       "forks": 205,
       "language": "Dockerfile",
       "description": "",
@@ -726,33 +741,18 @@
       "weightTier": "light"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "launchpad",
       "full_name": "timothystewart6/launchpad",
       "owner": "timothystewart6",
       "avatar_url": "https://avatars.githubusercontent.com/u/1322205?v=4",
       "html_url": "https://github.com/timothystewart6/launchpad",
-      "stars": 1746,
-      "forks": 488,
+      "stars": 1745,
+      "forks": 487,
       "language": "Dockerfile",
       "description": "A collection of quick starters for ansible, kubernetes, docker, linux, windows, and more.  Great for HomeLabs!",
       "size": 249,
       "sizeFormatted": "249 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 50,
-      "name": "docker-jetbrains-license-server",
-      "full_name": "crazy-max/docker-jetbrains-license-server",
-      "owner": "crazy-max",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1951866?v=4",
-      "html_url": "https://github.com/crazy-max/docker-jetbrains-license-server",
-      "stars": 1709,
-      "forks": 374,
-      "language": "Dockerfile",
-      "description": "JetBrains License Server Docker image",
-      "size": 363,
-      "sizeFormatted": "363 KB",
       "weightTier": "feather"
     },
     {
@@ -762,7 +762,7 @@
       "owner": "YanWenKun",
       "avatar_url": "https://avatars.githubusercontent.com/u/58008456?v=4",
       "html_url": "https://github.com/YanWenKun/ComfyUI-Docker",
-      "stars": 1709,
+      "stars": 1710,
       "forks": 236,
       "language": "Dockerfile",
       "description": "🐳Dockerfile for 🎨ComfyUI. | 容器镜像与启动脚本",
@@ -772,6 +772,21 @@
     },
     {
       "rank": 52,
+      "name": "docker-jetbrains-license-server",
+      "full_name": "crazy-max/docker-jetbrains-license-server",
+      "owner": "crazy-max",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1951866?v=4",
+      "html_url": "https://github.com/crazy-max/docker-jetbrains-license-server",
+      "stars": 1708,
+      "forks": 374,
+      "language": "Dockerfile",
+      "description": "JetBrains License Server Docker image",
+      "size": 363,
+      "sizeFormatted": "363 KB",
+      "weightTier": "feather"
+    },
+    {
+      "rank": 53,
       "name": "awesome-uikit",
       "full_name": "jaywcjlove/awesome-uikit",
       "owner": "jaywcjlove",
@@ -786,7 +801,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "docker-postgis",
       "full_name": "postgis/docker-postgis",
       "owner": "postgis",
@@ -796,12 +811,12 @@
       "forks": 484,
       "language": "Dockerfile",
       "description": "Docker image for PostGIS",
-      "size": 632,
-      "sizeFormatted": "632 KB",
+      "size": 636,
+      "sizeFormatted": "636 KB",
       "weightTier": "feather"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "rust-musl-builder",
       "full_name": "emk/rust-musl-builder",
       "owner": "emk",
@@ -816,7 +831,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "docker-php-nginx",
       "full_name": "TrafeX/docker-php-nginx",
       "owner": "TrafeX",
@@ -831,7 +846,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "pslab-documentation",
       "full_name": "fossasia/pslab-documentation",
       "owner": "fossasia",
@@ -846,7 +861,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "docker-plex",
       "full_name": "linuxserver/docker-plex",
       "owner": "linuxserver",
@@ -861,7 +876,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "docker-calibre-web",
       "full_name": "linuxserver/docker-calibre-web",
       "owner": "linuxserver",
@@ -871,12 +886,12 @@
       "forks": 170,
       "language": "Dockerfile",
       "description": "",
-      "size": 1149,
-      "sizeFormatted": "1.12 MB",
+      "size": 1157,
+      "sizeFormatted": "1.13 MB",
       "weightTier": "light"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "swift-docker",
       "full_name": "swiftlang/swift-docker",
       "owner": "swiftlang",
@@ -891,7 +906,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "AndroidSDK",
       "full_name": "thyrlian/AndroidSDK",
       "owner": "thyrlian",
@@ -906,7 +921,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "dock-droid",
       "full_name": "sickcodes/dock-droid",
       "owner": "sickcodes",
@@ -921,13 +936,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "Docker_Microsoft365_E5_Renew_X",
       "full_name": "hongyonghan/Docker_Microsoft365_E5_Renew_X",
       "owner": "hongyonghan",
       "avatar_url": "https://avatars.githubusercontent.com/u/53131561?v=4",
       "html_url": "https://github.com/hongyonghan/Docker_Microsoft365_E5_Renew_X",
-      "stars": 1378,
+      "stars": 1377,
       "forks": 333,
       "language": "Dockerfile",
       "description": "Docker版本的E5调用API续订服务：Microsoft 365 E5 Renew X",
@@ -936,7 +951,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "alnoda-workspaces",
       "full_name": "bluxmit/alnoda-workspaces",
       "owner": "bluxmit",
@@ -951,7 +966,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "giropops-monitoring",
       "full_name": "badtuxx/giropops-monitoring",
       "owner": "badtuxx",
@@ -966,7 +981,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "phpqa",
       "full_name": "jakzal/phpqa",
       "owner": "jakzal",
@@ -981,22 +996,22 @@
       "weightTier": "light"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "awesome-stacks",
       "full_name": "ethibox/awesome-stacks",
       "owner": "ethibox",
       "avatar_url": "https://avatars.githubusercontent.com/u/30895909?v=4",
       "html_url": "https://github.com/ethibox/awesome-stacks",
-      "stars": 1317,
+      "stars": 1318,
       "forks": 162,
       "language": "Dockerfile",
       "description": "Deploy 170+ open-source web apps with one Docker command",
-      "size": 2616,
-      "sizeFormatted": "2.55 MB",
+      "size": 2690,
+      "sizeFormatted": "2.63 MB",
       "weightTier": "light"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "docked",
       "full_name": "rails/docked",
       "owner": "rails",
@@ -1011,7 +1026,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "docker-symfony",
       "full_name": "maxpou/docker-symfony",
       "owner": "maxpou",
@@ -1026,7 +1041,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "docker-symfony",
       "full_name": "eko/docker-symfony",
       "owner": "eko",
@@ -1041,14 +1056,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "CKA-2024",
       "full_name": "piyushsachdeva/CKA-2024",
       "owner": "piyushsachdeva",
       "avatar_url": "https://avatars.githubusercontent.com/u/40286378?v=4",
       "html_url": "https://github.com/piyushsachdeva/CKA-2024",
       "stars": 1235,
-      "forks": 2047,
+      "forks": 2048,
       "language": "Dockerfile",
       "description": "This repository contains the notes and code snippets of the CKA 2025 YouTube Playlist. The content is based on the latest 2025 curriculum and includes hands-on demos, assignments, and exam-based scenarios. I will be covering everything from the basics to the advanced level.",
       "size": 415,
@@ -1056,7 +1071,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "telemt-docker",
       "full_name": "4q4r/telemt-docker",
       "owner": "4q4r",
@@ -1071,7 +1086,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "docker",
       "full_name": "odoo/docker",
       "owner": "odoo",
@@ -1086,13 +1101,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "awesome-template-literal-types",
       "full_name": "ghoullier/awesome-template-literal-types",
       "owner": "ghoullier",
       "avatar_url": "https://avatars.githubusercontent.com/u/2315749?v=4",
       "html_url": "https://github.com/ghoullier/awesome-template-literal-types",
-      "stars": 1221,
+      "stars": 1220,
       "forks": 27,
       "language": "Dockerfile",
       "description": "Curated list of awesome Template Literal Types examples",
@@ -1101,7 +1116,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "hadoop-docker",
       "full_name": "sequenceiq/hadoop-docker",
       "owner": "sequenceiq",
@@ -1116,7 +1131,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 75,
+      "rank": 76,
+      "name": "docker-unifi-network-application",
+      "full_name": "linuxserver/docker-unifi-network-application",
+      "owner": "linuxserver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
+      "html_url": "https://github.com/linuxserver/docker-unifi-network-application",
+      "stars": 1195,
+      "forks": 96,
+      "language": "Dockerfile",
+      "description": "",
+      "size": 335,
+      "sizeFormatted": "335 KB",
+      "weightTier": "feather"
+    },
+    {
+      "rank": 77,
       "name": "BugBountyToolkit",
       "full_name": "AlexisAhmed/BugBountyToolkit",
       "owner": "AlexisAhmed",
@@ -1131,22 +1161,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 76,
-      "name": "docker-unifi-network-application",
-      "full_name": "linuxserver/docker-unifi-network-application",
-      "owner": "linuxserver",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12324908?v=4",
-      "html_url": "https://github.com/linuxserver/docker-unifi-network-application",
-      "stars": 1194,
-      "forks": 96,
-      "language": "Dockerfile",
-      "description": "",
-      "size": 335,
-      "sizeFormatted": "335 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 77,
+      "rank": 78,
       "name": "openjdk",
       "full_name": "docker-library/openjdk",
       "owner": "docker-library",
@@ -1156,18 +1171,18 @@
       "forks": 466,
       "language": "Dockerfile",
       "description": "Docker Official Image packaging for EA builds of OpenJDK from Oracle",
-      "size": 1871,
+      "size": 1875,
       "sizeFormatted": "1.83 MB",
       "weightTier": "light"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "godot-ci",
       "full_name": "abarichello/godot-ci",
       "owner": "abarichello",
       "avatar_url": "https://avatars.githubusercontent.com/u/16687318?v=4",
       "html_url": "https://github.com/abarichello/godot-ci",
-      "stars": 1164,
+      "stars": 1166,
       "forks": 168,
       "language": "Dockerfile",
       "description": "Docker image to export Godot Engine games. Templates for Gitlab CI and GitHub Actions to deploy to GitLab Pages/GitHub Pages/Itch.io.",
@@ -1176,13 +1191,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "aws-codebuild-docker-images",
       "full_name": "aws/aws-codebuild-docker-images",
       "owner": "aws",
       "avatar_url": "https://avatars.githubusercontent.com/u/2232217?v=4",
       "html_url": "https://github.com/aws/aws-codebuild-docker-images",
-      "stars": 1164,
+      "stars": 1163,
       "forks": 972,
       "language": "Dockerfile",
       "description": "Official AWS CodeBuild repository for managed Docker images http://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref.html",
@@ -1191,7 +1206,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "docker-sonarr",
       "full_name": "linuxserver/docker-sonarr",
       "owner": "linuxserver",
@@ -1201,19 +1216,19 @@
       "forks": 149,
       "language": "Dockerfile",
       "description": "",
-      "size": 1249,
-      "sizeFormatted": "1.22 MB",
+      "size": 1257,
+      "sizeFormatted": "1.23 MB",
       "weightTier": "light"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "docker-grafana-graphite",
       "full_name": "kamon-io/docker-grafana-graphite",
       "owner": "kamon-io",
       "avatar_url": "https://avatars.githubusercontent.com/u/5789105?v=4",
       "html_url": "https://github.com/kamon-io/docker-grafana-graphite",
       "stars": 1134,
-      "forks": 479,
+      "forks": 478,
       "language": "Dockerfile",
       "description": "Docker image with StatsD, Graphite, Grafana 2 and a Kamon Dashboard",
       "size": 101,
@@ -1221,7 +1236,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 82,
+      "rank": 83,
+      "name": "docker-immich",
+      "full_name": "imagegenius/docker-immich",
+      "owner": "imagegenius",
+      "avatar_url": "https://avatars.githubusercontent.com/u/121947548?v=4",
+      "html_url": "https://github.com/imagegenius/docker-immich",
+      "stars": 1125,
+      "forks": 64,
+      "language": "Dockerfile",
+      "description": "Monolithic (Single) Docker Container for Immich",
+      "size": 3039,
+      "sizeFormatted": "2.97 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 84,
       "name": "PostDock",
       "full_name": "paunin/PostDock",
       "owner": "paunin",
@@ -1236,22 +1266,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 83,
-      "name": "docker-immich",
-      "full_name": "imagegenius/docker-immich",
-      "owner": "imagegenius",
-      "avatar_url": "https://avatars.githubusercontent.com/u/121947548?v=4",
-      "html_url": "https://github.com/imagegenius/docker-immich",
-      "stars": 1124,
-      "forks": 64,
-      "language": "Dockerfile",
-      "description": "Monolithic (Single) Docker Container for Immich",
-      "size": 3037,
-      "sizeFormatted": "2.97 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 84,
+      "rank": 85,
       "name": "dockerfiles",
       "full_name": "tianon/dockerfiles",
       "owner": "tianon",
@@ -1261,18 +1276,18 @@
       "forks": 224,
       "language": "Dockerfile",
       "description": "A semi-random collection of odds and ends.",
-      "size": 7785,
-      "sizeFormatted": "7.60 MB",
+      "size": 7791,
+      "sizeFormatted": "7.61 MB",
       "weightTier": "light"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "codex-universal",
       "full_name": "openai/codex-universal",
       "owner": "openai",
       "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
       "html_url": "https://github.com/openai/codex-universal",
-      "stars": 1109,
+      "stars": 1108,
       "forks": 279,
       "language": "Dockerfile",
       "description": "Base docker image used in Codex environments",
@@ -1281,7 +1296,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "muslrust",
       "full_name": "clux/muslrust",
       "owner": "clux",
@@ -1296,7 +1311,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "twiki",
       "full_name": "teamssix/twiki",
       "owner": "teamssix",
@@ -1311,22 +1326,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "cypress-docker-images",
       "full_name": "cypress-io/cypress-docker-images",
       "owner": "cypress-io",
       "avatar_url": "https://avatars.githubusercontent.com/u/8908513?v=4",
       "html_url": "https://github.com/cypress-io/cypress-docker-images",
       "stars": 1058,
-      "forks": 388,
+      "forks": 390,
       "language": "Dockerfile",
       "description": "Docker images with Cypress dependencies and browsers",
-      "size": 2801,
+      "size": 2803,
       "sizeFormatted": "2.74 MB",
       "weightTier": "light"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "incident-response-docs",
       "full_name": "PagerDuty/incident-response-docs",
       "owner": "PagerDuty",
@@ -1341,14 +1356,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "kubernetes-troubleshooting-zero-to-hero",
       "full_name": "iam-veeramalla/kubernetes-troubleshooting-zero-to-hero",
       "owner": "iam-veeramalla",
       "avatar_url": "https://avatars.githubusercontent.com/u/43399466?v=4",
       "html_url": "https://github.com/iam-veeramalla/kubernetes-troubleshooting-zero-to-hero",
       "stars": 1048,
-      "forks": 1933,
+      "forks": 1935,
       "language": "Dockerfile",
       "description": "Learn how to troubleshoot the most common Kubernetes Issues",
       "size": 19,
@@ -1356,13 +1371,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "docker-openresty",
       "full_name": "openresty/docker-openresty",
       "owner": "openresty",
       "avatar_url": "https://avatars.githubusercontent.com/u/7390180?v=4",
       "html_url": "https://github.com/openresty/docker-openresty",
-      "stars": 1041,
+      "stars": 1040,
       "forks": 534,
       "language": "Dockerfile",
       "description": "Docker tooling for OpenResty",
@@ -1371,7 +1386,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "theia-apps",
       "full_name": "theia-ide/theia-apps",
       "owner": "theia-ide",
@@ -1386,7 +1401,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "docker-compose-nodejs-examples",
       "full_name": "geekcell/docker-compose-nodejs-examples",
       "owner": "geekcell",
@@ -1401,7 +1416,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "understand_linux_process",
       "full_name": "tobegit3hub/understand_linux_process",
       "owner": "tobegit3hub",
@@ -1416,7 +1431,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "telegram-action",
       "full_name": "appleboy/telegram-action",
       "owner": "appleboy",
@@ -1431,7 +1446,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "docker-bookstack",
       "full_name": "linuxserver/docker-bookstack",
       "owner": "linuxserver",
@@ -1446,7 +1461,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "deno_docker",
       "full_name": "denoland/deno_docker",
       "owner": "denoland",
@@ -1461,13 +1476,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "docker-static-website",
       "full_name": "lipanski/docker-static-website",
       "owner": "lipanski",
       "avatar_url": "https://avatars.githubusercontent.com/u/1537039?v=4",
       "html_url": "https://github.com/lipanski/docker-static-website",
-      "stars": 1008,
+      "stars": 1009,
       "forks": 92,
       "language": "Dockerfile",
       "description": "A very small Docker image (~80KB) to run any static website",
@@ -1476,7 +1491,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "docker-wechat",
       "full_name": "RICwang/docker-wechat",
       "owner": "RICwang",
@@ -1489,21 +1504,6 @@
       "size": 25,
       "sizeFormatted": "25 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 100,
-      "name": "docker-superset",
-      "full_name": "amancevice/docker-superset",
-      "owner": "amancevice",
-      "avatar_url": "https://avatars.githubusercontent.com/u/157711?v=4",
-      "html_url": "https://github.com/amancevice/docker-superset",
-      "stars": 993,
-      "forks": 412,
-      "language": "Dockerfile",
-      "description": "Docker image for Airbnb's Superset",
-      "size": 1741,
-      "sizeFormatted": "1.70 MB",
-      "weightTier": "light"
     }
   ]
 }
