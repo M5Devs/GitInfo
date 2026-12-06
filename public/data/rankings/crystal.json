@@ -3,7 +3,7 @@
   "label": "Crystal",
   "title": "Top 100 Crystal Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ACrystal&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-05T06:43:24.822Z",
+  "lastUpdated": "2026-12-06T06:30:26.871Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "iv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/68407447?v=4",
       "html_url": "https://github.com/iv-org/invidious",
-      "stars": 26323,
-      "forks": 2946,
+      "stars": 26332,
+      "forks": 2948,
       "language": "Crystal",
       "description": "Invidious is an alternative front-end to YouTube",
       "size": 26718,
@@ -27,12 +27,12 @@
       "owner": "crystal-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/crystal",
-      "stars": 20531,
-      "forks": 1775,
+      "stars": 20533,
+      "forks": 1776,
       "language": "Crystal",
       "description": "The Crystal Programming Language",
-      "size": 64994,
-      "sizeFormatted": "63.47 MB",
+      "size": 64871,
+      "sizeFormatted": "63.35 MB",
       "weightTier": "medium"
     },
     {
@@ -42,7 +42,7 @@
       "owner": "mint-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/36440196?v=4",
       "html_url": "https://github.com/mint-lang/mint",
-      "stars": 4269,
+      "stars": 4271,
       "forks": 152,
       "language": "Crystal",
       "description": "🍃 A refreshing programming language for the front-end web.",
@@ -72,12 +72,12 @@
       "owner": "vitobotta",
       "avatar_url": "https://avatars.githubusercontent.com/u/283811?v=4",
       "html_url": "https://github.com/vitobotta/hetzner-k3s",
-      "stars": 3741,
+      "stars": 3740,
       "forks": 230,
       "language": "Crystal",
       "description": "The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud",
-      "size": 15248,
-      "sizeFormatted": "14.89 MB",
+      "size": 15677,
+      "sizeFormatted": "15.31 MB",
       "weightTier": "light"
     },
     {
@@ -102,7 +102,7 @@
       "owner": "luckyframework",
       "avatar_url": "https://avatars.githubusercontent.com/u/24882045?v=4",
       "html_url": "https://github.com/luckyframework/lucky",
-      "stars": 2736,
+      "stars": 2735,
       "forks": 175,
       "language": "Crystal",
       "description": "A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that lasts.",
@@ -121,8 +121,8 @@
       "forks": 206,
       "language": "Crystal",
       "description": "A Crystal web framework that makes building applications fast, simple, and enjoyable. Get started with quick prototyping, less bugs, and blazing fast performance.",
-      "size": 110384,
-      "sizeFormatted": "107.80 MB",
+      "size": 118560,
+      "sizeFormatted": "115.78 MB",
       "weightTier": "heavy"
     },
     {
@@ -147,12 +147,12 @@
       "owner": "owasp-noir",
       "avatar_url": "https://avatars.githubusercontent.com/u/150104587?v=4",
       "html_url": "https://github.com/owasp-noir/noir",
-      "stars": 1526,
+      "stars": 1528,
       "forks": 204,
       "language": "Crystal",
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
-      "size": 189924,
-      "sizeFormatted": "185.47 MB",
+      "size": 188653,
+      "sizeFormatted": "184.23 MB",
       "weightTier": "heavy"
     },
     {
@@ -162,7 +162,7 @@
       "owner": "hendisantika",
       "avatar_url": "https://avatars.githubusercontent.com/u/3713580?v=4",
       "html_url": "https://github.com/hendisantika/List-All-Programming-Telegram-Group",
-      "stars": 1497,
+      "stars": 1496,
       "forks": 362,
       "language": "Crystal",
       "description": "List of All Programming Telegram Group",
@@ -211,8 +211,8 @@
       "forks": 68,
       "language": "Crystal",
       "description": "Ultra quick message queue and streaming server",
-      "size": 23225,
-      "sizeFormatted": "22.68 MB",
+      "size": 23397,
+      "sizeFormatted": "22.85 MB",
       "weightTier": "medium"
     },
     {
@@ -297,12 +297,12 @@
       "owner": "crystal-ameba",
       "avatar_url": "https://avatars.githubusercontent.com/u/50491450?v=4",
       "html_url": "https://github.com/crystal-ameba/ameba",
-      "stars": 572,
+      "stars": 573,
       "forks": 47,
       "language": "Crystal",
       "description": "A static code analysis tool for Crystal",
-      "size": 46527,
-      "sizeFormatted": "45.44 MB",
+      "size": 46523,
+      "sizeFormatted": "45.43 MB",
       "weightTier": "medium"
     },
     {
@@ -376,8 +376,8 @@
       "forks": 88,
       "language": "Crystal",
       "description": "a postgres driver for crystal",
-      "size": 525,
-      "sizeFormatted": "525 KB",
+      "size": 538,
+      "sizeFormatted": "538 KB",
       "weightTier": "feather"
     },
     {
@@ -391,8 +391,8 @@
       "forks": 22,
       "language": "Crystal",
       "description": "ActivityPub (https://www.w3.org/TR/activitypub/) server for individual users and small groups.",
-      "size": 27660,
-      "sizeFormatted": "27.01 MB",
+      "size": 27764,
+      "sizeFormatted": "27.11 MB",
       "weightTier": "medium"
     },
     {
@@ -1018,7 +1018,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/158371431?v=4",
       "html_url": "https://github.com/lfn-cnti/testsuite",
       "stars": 186,
-      "forks": 76,
+      "forks": 75,
       "language": "Crystal",
       "description": "📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8s + cloud native best practices in networking applications and platforms",
       "size": 41191,
@@ -1063,7 +1063,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/24882045?v=4",
       "html_url": "https://github.com/luckyframework/avram",
       "stars": 183,
-      "forks": 67,
+      "forks": 68,
       "language": "Crystal",
       "description": "A Crystal database wrapper for reading, writing, and migrating Postgres databases.",
       "size": 34393,
@@ -1243,7 +1243,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/crystal-sqlite3",
       "stars": 161,
-      "forks": 33,
+      "forks": 34,
       "language": "Crystal",
       "description": "SQLite3 bindings for Crystal",
       "size": 132,
@@ -1333,7 +1333,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/47380?v=4",
       "html_url": "https://github.com/ysbaddaden/minitest.cr",
       "stars": 153,
-      "forks": 16,
+      "forks": 17,
       "language": "Crystal",
       "description": "Test Unit for the Crystal programming language",
       "size": 147,
@@ -1381,9 +1381,9 @@
       "forks": 20,
       "language": "Crystal",
       "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
-      "size": 102282,
-      "sizeFormatted": "99.88 MB",
-      "weightTier": "medium"
+      "size": 103136,
+      "sizeFormatted": "100.72 MB",
+      "weightTier": "heavy"
     },
     {
       "rank": 93,
@@ -1447,6 +1447,21 @@
     },
     {
       "rank": 97,
+      "name": "iyi",
+      "full_name": "iyilang/iyi",
+      "owner": "iyilang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
+      "html_url": "https://github.com/iyilang/iyi",
+      "stars": 144,
+      "forks": 7,
+      "language": "Crystal",
+      "description": "A friendly, fast programming language for people and their agents.",
+      "size": 134005,
+      "sizeFormatted": "130.86 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 98,
       "name": "msgpack-crystal",
       "full_name": "crystal-community/msgpack-crystal",
       "owner": "crystal-community",
@@ -1461,7 +1476,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "admiral.cr",
       "full_name": "jwaldrip/admiral.cr",
       "owner": "jwaldrip",
@@ -1474,21 +1489,6 @@
       "size": 283,
       "sizeFormatted": "283 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 99,
-      "name": "iyi",
-      "full_name": "iyilang/iyi",
-      "owner": "iyilang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
-      "html_url": "https://github.com/iyilang/iyi",
-      "stars": 143,
-      "forks": 7,
-      "language": "Crystal",
-      "description": "A friendly, fast programming language for people and their agents.",
-      "size": 132628,
-      "sizeFormatted": "129.52 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 100,

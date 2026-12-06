@@ -3,7 +3,7 @@
   "label": "Svelte",
   "title": "Top 100 Svelte Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ASvelte&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-05T06:42:44.212Z",
+  "lastUpdated": "2026-12-06T06:29:42.391Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "open-webui",
       "avatar_url": "https://avatars.githubusercontent.com/u/158137808?v=4",
       "html_url": "https://github.com/open-webui/open-webui",
-      "stars": 160260,
-      "forks": 23251,
+      "stars": 160337,
+      "forks": 23270,
       "language": "Svelte",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "size": 814653,
-      "sizeFormatted": "795.56 MB",
+      "size": 824719,
+      "sizeFormatted": "805.39 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,8 +27,8 @@
       "owner": "imputnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/152056268?v=4",
       "html_url": "https://github.com/imputnet/cobalt",
-      "stars": 47754,
-      "forks": 4315,
+      "stars": 47773,
+      "forks": 4319,
       "language": "Svelte",
       "description": "best way to save what you love",
       "size": 18177,
@@ -42,8 +42,8 @@
       "owner": "Abdenasser",
       "avatar_url": "https://avatars.githubusercontent.com/u/8364240?v=4",
       "html_url": "https://github.com/Abdenasser/neohtop",
-      "stars": 9602,
-      "forks": 322,
+      "stars": 9607,
+      "forks": 323,
       "language": "Svelte",
       "description": "💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte)",
       "size": 15702,
@@ -57,7 +57,7 @@
       "owner": "serge-chat",
       "avatar_url": "https://avatars.githubusercontent.com/u/135821135?v=4",
       "html_url": "https://github.com/serge-chat/serge",
-      "stars": 5685,
+      "stars": 5684,
       "forks": 386,
       "language": "Svelte",
       "description": "A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, with an easy to use API.",
@@ -91,8 +91,8 @@
       "forks": 173,
       "language": "Svelte",
       "description": "3D framework for Svelte",
-      "size": 650215,
-      "sizeFormatted": "634.98 MB",
+      "size": 656631,
+      "sizeFormatted": "641.24 MB",
       "weightTier": "heavy"
     },
     {
@@ -102,7 +102,7 @@
       "owner": "open-webui",
       "avatar_url": "https://avatars.githubusercontent.com/u/158137808?v=4",
       "html_url": "https://github.com/open-webui/desktop",
-      "stars": 3310,
+      "stars": 3318,
       "forks": 307,
       "language": "Svelte",
       "description": "Open WebUI Desktop 🌐",
@@ -132,7 +132,7 @@
       "owner": "stemrollerapp",
       "avatar_url": "https://avatars.githubusercontent.com/u/109014363?v=4",
       "html_url": "https://github.com/stemrollerapp/stemroller",
-      "stars": 3205,
+      "stars": 3204,
       "forks": 158,
       "language": "Svelte",
       "description": "Isolate vocals, drums, bass, and other instrumental stems from any song",
@@ -177,7 +177,7 @@
       "owner": "gurucomputing",
       "avatar_url": "https://avatars.githubusercontent.com/u/98884106?v=4",
       "html_url": "https://github.com/gurucomputing/headscale-ui",
-      "stars": 2748,
+      "stars": 2749,
       "forks": 205,
       "language": "Svelte",
       "description": "A web frontend for the headscale Tailscale-compatible coordination server",
@@ -207,7 +207,7 @@
       "owner": "PuruVJ",
       "avatar_url": "https://avatars.githubusercontent.com/u/47742487?v=4",
       "html_url": "https://github.com/PuruVJ/macos-web",
-      "stars": 2689,
+      "stars": 2690,
       "forks": 353,
       "language": "Svelte",
       "description": "",
@@ -256,8 +256,8 @@
       "forks": 458,
       "language": "Svelte",
       "description": "ChatGPT web interface using the OpenAI API",
-      "size": 34610,
-      "sizeFormatted": "33.80 MB",
+      "size": 34651,
+      "sizeFormatted": "33.84 MB",
       "weightTier": "medium"
     },
     {
@@ -286,8 +286,8 @@
       "forks": 332,
       "language": "Svelte",
       "description": "Open-source headless SvelteKit storefront for 26 commerce backends — Medusa, Shopify, Saleor, Vendure, WooCommerce, Litekart and more — plus GoCommerce via an early connector.",
-      "size": 88464,
-      "sizeFormatted": "86.39 MB",
+      "size": 88486,
+      "sizeFormatted": "86.41 MB",
       "weightTier": "medium"
     },
     {
@@ -313,7 +313,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/3475509?v=4",
       "html_url": "https://github.com/rgossiaux/svelte-headlessui",
       "stars": 1789,
-      "forks": 89,
+      "forks": 88,
       "language": "Svelte",
       "description": "Unofficial Svelte port of the Headless UI component library",
       "size": 1760,
@@ -342,7 +342,7 @@
       "owner": "chroxify",
       "avatar_url": "https://avatars.githubusercontent.com/u/65873518?v=4",
       "html_url": "https://github.com/chroxify/haptic",
-      "stars": 1700,
+      "stars": 1698,
       "forks": 54,
       "language": "Svelte",
       "description": "A new local-first, privacy-focused and open-source home for your markdown notes",
@@ -387,7 +387,7 @@
       "owner": "cupcakearmy",
       "avatar_url": "https://avatars.githubusercontent.com/u/14948823?v=4",
       "html_url": "https://github.com/cupcakearmy/cryptgeon",
-      "stars": 1584,
+      "stars": 1586,
       "forks": 168,
       "language": "Svelte",
       "description": "cryptgeon is a secure, open source note / file sharing service inspired by PrivNote written in rust & svelte.",
@@ -397,6 +397,21 @@
     },
     {
       "rank": 27,
+      "name": "open-coreui",
+      "full_name": "xxnuo/open-coreui",
+      "owner": "xxnuo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54252779?v=4",
+      "html_url": "https://github.com/xxnuo/open-coreui",
+      "stars": 1545,
+      "forks": 112,
+      "language": "Svelte",
+      "description": "Open CoreUI - A rewritten Open WebUI in Rust, significantly reducing memory and resource usage, requiring no dependency services, no Docker, with both a server version and a Tauri-based desktop client. (formerly Open WebUI Lite)",
+      "size": 16869,
+      "sizeFormatted": "16.47 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 28,
       "name": "smelte",
       "full_name": "matyunya/smelte",
       "owner": "matyunya",
@@ -408,21 +423,6 @@
       "description": "UI framework with material components built with Svelte and Tailwind CSS",
       "size": 2290,
       "sizeFormatted": "2.24 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 28,
-      "name": "open-coreui",
-      "full_name": "xxnuo/open-coreui",
-      "owner": "xxnuo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/54252779?v=4",
-      "html_url": "https://github.com/xxnuo/open-coreui",
-      "stars": 1544,
-      "forks": 112,
-      "language": "Svelte",
-      "description": "Open CoreUI - A rewritten Open WebUI in Rust, significantly reducing memory and resource usage, requiring no dependency services, no Docker, with both a server version and a Tauri-based desktop client. (formerly Open WebUI Lite)",
-      "size": 16869,
-      "sizeFormatted": "16.47 MB",
       "weightTier": "light"
     },
     {
@@ -451,8 +451,8 @@
       "forks": 182,
       "language": "Svelte",
       "description": "OBS-web - the easiest way to control OBS remotely",
-      "size": 4639,
-      "sizeFormatted": "4.53 MB",
+      "size": 4843,
+      "sizeFormatted": "4.73 MB",
       "weightTier": "light"
     },
     {
@@ -507,7 +507,7 @@
       "owner": "huggingface",
       "avatar_url": "https://avatars.githubusercontent.com/u/25720743?v=4",
       "html_url": "https://github.com/huggingface/Mongoku",
-      "stars": 1427,
+      "stars": 1426,
       "forks": 113,
       "language": "Svelte",
       "description": "🔥The Web-scale GUI for MongoDB",
@@ -537,7 +537,7 @@
       "owner": "binimum",
       "avatar_url": "https://avatars.githubusercontent.com/u/61615730?v=4",
       "html_url": "https://github.com/binimum/tidal-ui",
-      "stars": 1331,
+      "stars": 1332,
       "forks": 124,
       "language": "Svelte",
       "description": "Simple Tidal frontend. Modified version on tidal.squid.wtf",
@@ -577,27 +577,12 @@
     },
     {
       "rank": 39,
-      "name": "Materialious",
-      "full_name": "Materialious/Materialious",
-      "owner": "Materialious",
-      "avatar_url": "https://avatars.githubusercontent.com/u/168734486?v=4",
-      "html_url": "https://github.com/Materialious/Materialious",
-      "stars": 1257,
-      "forks": 81,
-      "language": "Svelte",
-      "description": "Materialious is a modern material design frontend for YouTube & Invidious, focused on a clean, privacy-friendly YouTube experience. It supports local video fallback when Invidious fails and is available on Web, Desktop, Android, and Android TV.",
-      "size": 147280,
-      "sizeFormatted": "143.83 MB",
-      "weightTier": "heavy"
-    },
-    {
-      "rank": 40,
       "name": "svelte-animations",
       "full_name": "SikandarJODD/svelte-animations",
       "owner": "SikandarJODD",
       "avatar_url": "https://avatars.githubusercontent.com/u/93428946?v=4",
       "html_url": "https://github.com/SikandarJODD/svelte-animations",
-      "stars": 1244,
+      "stars": 1245,
       "forks": 57,
       "language": "Svelte",
       "description": "Svelte Magic UI, Svelte Aceternity UI, Svelte Components build using Tailwind CSS & Framer Motion",
@@ -606,7 +591,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "dotfyle",
       "full_name": "codicocodes/dotfyle",
       "owner": "codicocodes",
@@ -621,7 +606,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "GongBU",
       "full_name": "Bolin97/GongBU",
       "owner": "Bolin97",
@@ -636,7 +621,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "mediathekviewweb",
       "full_name": "mediathekview/mediathekviewweb",
       "owner": "mediathekview",
@@ -651,7 +636,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "svelte-cubed",
       "full_name": "Rich-Harris/svelte-cubed",
       "owner": "Rich-Harris",
@@ -666,7 +651,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "briefkasten",
       "full_name": "ndom91/briefkasten",
       "owner": "ndom91",
@@ -681,13 +666,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "iptv-org.github.io",
       "full_name": "iptv-org/iptv-org.github.io",
       "owner": "iptv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/55937028?v=4",
       "html_url": "https://github.com/iptv-org/iptv-org.github.io",
-      "stars": 1159,
+      "stars": 1164,
       "forks": 232,
       "language": "Svelte",
       "description": "",
@@ -696,7 +681,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "buzee-tauri",
       "full_name": "gsidhu/buzee-tauri",
       "owner": "gsidhu",
@@ -711,13 +696,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "headscale-admin",
       "full_name": "GoodiesHQ/headscale-admin",
       "owner": "GoodiesHQ",
       "avatar_url": "https://avatars.githubusercontent.com/u/4576046?v=4",
       "html_url": "https://github.com/GoodiesHQ/headscale-admin",
-      "stars": 1136,
+      "stars": 1137,
       "forks": 105,
       "language": "Svelte",
       "description": "Admin Web Interface for juanfont/headscale",
@@ -726,7 +711,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "svelte-ux",
       "full_name": "techniq/svelte-ux",
       "owner": "techniq",
@@ -741,14 +726,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "kite-public",
       "full_name": "kagisearch/kite-public",
       "owner": "kagisearch",
       "avatar_url": "https://avatars.githubusercontent.com/u/92134518?v=4",
       "html_url": "https://github.com/kagisearch/kite-public",
       "stars": 1109,
-      "forks": 292,
+      "forks": 293,
       "language": "Svelte",
       "description": "Open source repository for Kite, news app by Kagi.",
       "size": 44235,
@@ -756,7 +741,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "svelte-french-toast",
       "full_name": "kbrgl/svelte-french-toast",
       "owner": "kbrgl",
@@ -771,7 +756,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "ebook-reader",
       "full_name": "ttu-ttu/ebook-reader",
       "owner": "ttu-ttu",
@@ -786,7 +771,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "tracktor",
       "full_name": "javedh-dev/tracktor",
       "owner": "javedh-dev",
@@ -801,7 +786,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "svelte-put",
       "full_name": "vnphanquang/svelte-put",
       "owner": "vnphanquang",
@@ -816,7 +801,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "lofi-engine",
       "full_name": "meel-hd/lofi-engine",
       "owner": "meel-hd",
@@ -831,7 +816,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "SvelteStorm",
       "full_name": "open-source-labs/SvelteStorm",
       "owner": "open-source-labs",
@@ -846,7 +831,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "attractions",
       "full_name": "illright/attractions",
       "owner": "illright",
@@ -861,7 +846,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "musicat",
       "full_name": "basharovV/musicat",
       "owner": "basharovV",
@@ -876,7 +861,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "gitlight",
       "full_name": "colinlienard/gitlight",
       "owner": "colinlienard",
@@ -891,7 +876,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "homelab-hub",
       "full_name": "RaidOwl/homelab-hub",
       "owner": "RaidOwl",
@@ -906,7 +891,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "wealth-tracker",
       "full_name": "nicejade/wealth-tracker",
       "owner": "nicejade",
@@ -916,12 +901,12 @@
       "forks": 79,
       "language": "Svelte",
       "description": "💰生财有迹（Wealth Tracker）是一款专注于个人资产分析的应用程序。其核心功能是：全面记录并展示用户的资产状况，帮助用户轻松了解财务现状；运用 AI 能力，结合每种资产的特性和当前环境，提供适宜的财务建议。",
-      "size": 3138,
-      "sizeFormatted": "3.06 MB",
+      "size": 3139,
+      "sizeFormatted": "3.07 MB",
       "weightTier": "light"
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "svelte-toast",
       "full_name": "zerodevx/svelte-toast",
       "owner": "zerodevx",
@@ -936,13 +921,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "niimblue",
       "full_name": "MultiMote/niimblue",
       "owner": "MultiMote",
       "avatar_url": "https://avatars.githubusercontent.com/u/8068160?v=4",
       "html_url": "https://github.com/MultiMote/niimblue",
-      "stars": 874,
+      "stars": 877,
       "forks": 143,
       "language": "Svelte",
       "description": "🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers directly from your PC or mobile web browser!",
@@ -951,7 +936,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "notus-svelte",
       "full_name": "creativetimofficial/notus-svelte",
       "owner": "creativetimofficial",
@@ -966,7 +951,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "discord-data-package-explorer",
       "full_name": "Androz2091/discord-data-package-explorer",
       "owner": "Androz2091",
@@ -981,7 +966,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "Servas",
       "full_name": "beromir/Servas",
       "owner": "beromir",
@@ -996,7 +981,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "npmhub",
       "full_name": "npmhub/npmhub",
       "owner": "npmhub",
@@ -1011,7 +996,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "svelte-svg-patterns",
       "full_name": "catchspider2002/svelte-svg-patterns",
       "owner": "catchspider2002",
@@ -1026,7 +1011,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "ClassQuiz",
       "full_name": "mawoka-myblock/ClassQuiz",
       "owner": "mawoka-myblock",
@@ -1036,18 +1021,18 @@
       "forks": 191,
       "language": "Svelte",
       "description": "ClassQuiz is a quiz-application like Kahoot!, but open-source.",
-      "size": 9963,
-      "sizeFormatted": "9.73 MB",
+      "size": 10068,
+      "sizeFormatted": "9.83 MB",
       "weightTier": "light"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "chronicler",
       "full_name": "mak-kirkland/chronicler",
       "owner": "mak-kirkland",
       "avatar_url": "https://avatars.githubusercontent.com/u/17526538?v=4",
       "html_url": "https://github.com/mak-kirkland/chronicler",
-      "stars": 743,
+      "stars": 744,
       "forks": 31,
       "language": "Svelte",
       "description": "Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device.",
@@ -1056,7 +1041,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "NortixMail",
       "full_name": "Zhoros/NortixMail",
       "owner": "Zhoros",
@@ -1071,7 +1056,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "Zigistry",
       "full_name": "Zigistry/Zigistry",
       "owner": "Zigistry",
@@ -1086,7 +1071,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "sveltekit-typescript-showcase",
       "full_name": "ivanhofer/sveltekit-typescript-showcase",
       "owner": "ivanhofer",
@@ -1101,7 +1086,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "swyxkit",
       "full_name": "swyxio/swyxkit",
       "owner": "swyxio",
@@ -1116,7 +1101,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "visual-sorting",
       "full_name": "mszula/visual-sorting",
       "owner": "mszula",
@@ -1131,7 +1116,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "tinyflow",
       "full_name": "tinyflow-ai/tinyflow",
       "owner": "tinyflow-ai",
@@ -1146,7 +1131,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "untrusted-types",
       "full_name": "filedescriptor/untrusted-types",
       "owner": "filedescriptor",
@@ -1161,7 +1146,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 78,
+      "rank": 77,
       "name": "Edra",
       "full_name": "Tsuzat/Edra",
       "owner": "Tsuzat",
@@ -1176,7 +1161,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "name": "comfyui-browser",
       "full_name": "netaart/comfyui-browser",
       "owner": "netaart",
@@ -1191,13 +1176,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "name": "checkmygit",
       "full_name": "whoisyurii/checkmygit",
       "owner": "whoisyurii",
       "avatar_url": "https://avatars.githubusercontent.com/u/175812361?v=4",
       "html_url": "https://github.com/whoisyurii/checkmygit",
-      "stars": 660,
+      "stars": 661,
       "forks": 40,
       "language": "Svelte",
       "description": "Visualize and share your Github profile in seconds!",
@@ -1206,7 +1191,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 81,
+      "rank": 80,
       "name": "d1-manager",
       "full_name": "JacobLinCool/d1-manager",
       "owner": "JacobLinCool",
@@ -1221,7 +1206,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 82,
+      "rank": 81,
       "name": "fluent-svelte",
       "full_name": "tropicaaal/fluent-svelte",
       "owner": "tropicaaal",
@@ -1236,14 +1221,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 83,
+      "rank": 82,
       "name": "svelte-tiny-virtual-list",
       "full_name": "jonasgeiler/svelte-tiny-virtual-list",
       "owner": "jonasgeiler",
       "avatar_url": "https://avatars.githubusercontent.com/u/10259118?v=4",
       "html_url": "https://github.com/jonasgeiler/svelte-tiny-virtual-list",
-      "stars": 643,
-      "forks": 34,
+      "stars": 644,
+      "forks": 35,
       "language": "Svelte",
       "description": "📚  A tiny but mighty list virtualization library for Svelte, with zero dependencies 💪 Supports variable heights/widths, sticky items, scrolling to index, and more!",
       "size": 735,
@@ -1251,7 +1236,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "urara",
       "full_name": "importantimport/urara",
       "owner": "importantimport",
@@ -1266,7 +1251,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "ffmpeg-explorer",
       "full_name": "antiboredom/ffmpeg-explorer",
       "owner": "antiboredom",
@@ -1281,7 +1266,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "sveltekit-starter",
       "full_name": "navneetsharmaui/sveltekit-starter",
       "owner": "navneetsharmaui",
@@ -1296,13 +1281,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "good-first-issue-finder",
       "full_name": "EddieHubCommunity/good-first-issue-finder",
       "owner": "EddieHubCommunity",
       "avatar_url": "https://avatars.githubusercontent.com/u/66388388?v=4",
       "html_url": "https://github.com/EddieHubCommunity/good-first-issue-finder",
-      "stars": 633,
+      "stars": 634,
       "forks": 420,
       "language": "Svelte",
       "description": "Issue-Crawler for GitHub based on Sveltekit",
@@ -1311,7 +1296,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "tome",
       "full_name": "runebookai/tome",
       "owner": "runebookai",
@@ -1326,7 +1311,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "svelte-gantt",
       "full_name": "ANovokmet/svelte-gantt",
       "owner": "ANovokmet",
@@ -1341,7 +1326,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "LiveTL",
       "full_name": "LiveTL/LiveTL",
       "owner": "LiveTL",
@@ -1351,12 +1336,12 @@
       "forks": 61,
       "language": "Svelte",
       "description": "LiveTL, HyperChat, and YtcFilter — We make free and open source extensions, used and loved by thousands of users around the world.",
-      "size": 72762,
-      "sizeFormatted": "71.06 MB",
+      "size": 69860,
+      "sizeFormatted": "68.22 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "twoblade",
       "full_name": "outpoot/twoblade",
       "owner": "outpoot",
@@ -1371,7 +1356,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "shadcn-svelte-extras",
       "full_name": "ieedan/shadcn-svelte-extras",
       "owner": "ieedan",
@@ -1386,7 +1371,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "svelte-materialify",
       "full_name": "TheComputerM/svelte-materialify",
       "owner": "TheComputerM",
@@ -1401,7 +1386,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "ide",
       "full_name": "cpinitiative/ide",
       "owner": "cpinitiative",
@@ -1416,7 +1401,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "radicle-upstream",
       "full_name": "radicle-dev/radicle-upstream",
       "owner": "radicle-dev",
@@ -1431,7 +1416,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "ChatPilot",
       "full_name": "shibing624/ChatPilot",
       "owner": "shibing624",
@@ -1446,7 +1431,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "svelte-lexical",
       "full_name": "umaranis/svelte-lexical",
       "owner": "umaranis",
@@ -1461,7 +1446,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "hifi",
       "full_name": "sachinsenal0x64/hifi",
       "owner": "sachinsenal0x64",
@@ -1476,7 +1461,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "freespeech",
       "full_name": "Merkie/freespeech",
       "owner": "Merkie",
@@ -1491,7 +1476,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "nomie6-oss",
       "full_name": "open-nomie/nomie6-oss",
       "owner": "open-nomie",
@@ -1504,6 +1489,21 @@
       "size": 5026,
       "sizeFormatted": "4.91 MB",
       "weightTier": "light"
+    },
+    {
+      "rank": 100,
+      "name": "motion-core",
+      "full_name": "kaltwrk/motion-core",
+      "owner": "kaltwrk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/251497724?v=4",
+      "html_url": "https://github.com/kaltwrk/motion-core",
+      "stars": 588,
+      "forks": 17,
+      "language": "Svelte",
+      "description": "Curated Motion Core Svelte components",
+      "size": 381332,
+      "sizeFormatted": "372.39 MB",
+      "weightTier": "heavy"
     }
   ]
 }
