@@ -3,7 +3,7 @@
   "label": "Fortran",
   "title": "Top 100 Fortran Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AFortran&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-08T10:18:20.597Z",
+  "lastUpdated": "2026-12-09T10:21:16.460Z",
   "repos": [
     {
       "rank": 1,
@@ -42,12 +42,12 @@
       "owner": "ElmerCSC",
       "avatar_url": "https://avatars.githubusercontent.com/u/6661362?v=4",
       "html_url": "https://github.com/ElmerCSC/elmerfem",
-      "stars": 1814,
-      "forks": 422,
+      "stars": 1815,
+      "forks": 423,
       "language": "Fortran",
       "description": "Official git repository of Elmer FEM software",
-      "size": 146249,
-      "sizeFormatted": "142.82 MB",
+      "size": 146325,
+      "sizeFormatted": "142.90 MB",
       "weightTier": "heavy"
     },
     {
@@ -72,12 +72,12 @@
       "owner": "cp2k",
       "avatar_url": "https://avatars.githubusercontent.com/u/1212942?v=4",
       "html_url": "https://github.com/cp2k/cp2k",
-      "stars": 1253,
-      "forks": 532,
+      "stars": 1254,
+      "forks": 533,
       "language": "Fortran",
       "description": "Quantum chemistry and solid state physics software package",
-      "size": 341695,
-      "sizeFormatted": "333.69 MB",
+      "size": 342506,
+      "sizeFormatted": "334.48 MB",
       "weightTier": "heavy"
     },
     {
@@ -102,12 +102,12 @@
       "owner": "OpenFAST",
       "avatar_url": "https://avatars.githubusercontent.com/u/15838605?v=4",
       "html_url": "https://github.com/OpenFAST/openfast",
-      "stars": 997,
+      "stars": 998,
       "forks": 554,
       "language": "Fortran",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
-      "size": 352135,
-      "sizeFormatted": "343.88 MB",
+      "size": 352157,
+      "sizeFormatted": "343.90 MB",
       "weightTier": "heavy"
     },
     {
@@ -121,8 +121,8 @@
       "forks": 701,
       "language": "Fortran",
       "description": "Fire Dynamics Simulator",
-      "size": 428882,
-      "sizeFormatted": "418.83 MB",
+      "size": 428888,
+      "sizeFormatted": "418.84 MB",
       "weightTier": "heavy"
     },
     {
@@ -177,7 +177,7 @@
       "owner": "QEF",
       "avatar_url": "https://avatars.githubusercontent.com/u/5255480?v=4",
       "html_url": "https://github.com/QEF/q-e",
-      "stars": 709,
+      "stars": 710,
       "forks": 335,
       "language": "Fortran",
       "description": "Mirror of the Quantum ESPRESSO repository. Please do not post Issues or pull requests here. Use gitlab.com/QEF/q-e instead.",
@@ -252,8 +252,8 @@
       "owner": "Nek5000",
       "avatar_url": "https://avatars.githubusercontent.com/u/11303440?v=4",
       "html_url": "https://github.com/Nek5000/Nek5000",
-      "stars": 493,
-      "forks": 268,
+      "stars": 494,
+      "forks": 269,
       "language": "Fortran",
       "description": "our classic",
       "size": 22233,
@@ -282,7 +282,7 @@
       "owner": "OpenCourant",
       "avatar_url": "https://avatars.githubusercontent.com/u/336905271?v=4",
       "html_url": "https://github.com/OpenCourant/OpenCourant",
-      "stars": 467,
+      "stars": 468,
       "forks": 128,
       "language": "Fortran",
       "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events.",
@@ -301,8 +301,8 @@
       "forks": 492,
       "language": "Fortran",
       "description": "Energy Exascale Earth System Model source code.  NOTE:  use \"maint\" branches for your work.  Head of master is not validated.",
-      "size": 592248,
-      "sizeFormatted": "578.37 MB",
+      "size": 593313,
+      "sizeFormatted": "579.41 MB",
       "weightTier": "heavy"
     },
     {
@@ -312,12 +312,12 @@
       "owner": "MFlowCode",
       "avatar_url": "https://avatars.githubusercontent.com/u/95656352?v=4",
       "html_url": "https://github.com/MFlowCode/MFC",
-      "stars": 448,
+      "stars": 450,
       "forks": 194,
       "language": "Fortran",
       "description": "Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs",
-      "size": 705303,
-      "sizeFormatted": "688.77 MB",
+      "size": 705583,
+      "sizeFormatted": "689.05 MB",
       "weightTier": "heavy"
     },
     {
@@ -331,8 +331,8 @@
       "forks": 195,
       "language": "Fortran",
       "description": "DFTB+ general package for performing fast atomistic simulations",
-      "size": 33078,
-      "sizeFormatted": "32.30 MB",
+      "size": 33478,
+      "sizeFormatted": "32.69 MB",
       "weightTier": "medium"
     },
     {
@@ -418,11 +418,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/19329590?v=4",
       "html_url": "https://github.com/JuliaPackaging/Yggdrasil",
       "stars": 411,
-      "forks": 814,
+      "forks": 815,
       "language": "Fortran",
       "description": "Collection of builder repositories for BinaryBuilder.jl",
-      "size": 158403,
-      "sizeFormatted": "154.69 MB",
+      "size": 158408,
+      "sizeFormatted": "154.70 MB",
       "weightTier": "heavy"
     },
     {
@@ -451,8 +451,8 @@
       "forks": 176,
       "language": "Fortran",
       "description": "USGS Modular Hydrologic Model",
-      "size": 39410,
-      "sizeFormatted": "38.49 MB",
+      "size": 39560,
+      "sizeFormatted": "38.63 MB",
       "weightTier": "medium"
     },
     {
@@ -466,8 +466,8 @@
       "forks": 120,
       "language": "Fortran",
       "description": "Fluidity",
-      "size": 634264,
-      "sizeFormatted": "619.40 MB",
+      "size": 634273,
+      "sizeFormatted": "619.41 MB",
       "weightTier": "heavy"
     },
     {
@@ -522,7 +522,7 @@
       "owner": "crest-lab",
       "avatar_url": "https://avatars.githubusercontent.com/u/94683284?v=4",
       "html_url": "https://github.com/crest-lab/crest",
-      "stars": 374,
+      "stars": 376,
       "forks": 81,
       "language": "Fortran",
       "description": "CREST - A program for the automated exploration of low-energy molecular chemical space.",
@@ -556,7 +556,7 @@
       "forks": 110,
       "language": "Fortran",
       "description": "Unstructured Compressible Navier Stokes 3D code (UCNS3D) ",
-      "size": 183788,
+      "size": 183789,
       "sizeFormatted": "179.48 MB",
       "weightTier": "heavy"
     },
@@ -601,8 +601,8 @@
       "forks": 375,
       "language": "Fortran",
       "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
-      "size": 53952,
-      "sizeFormatted": "52.69 MB",
+      "size": 53531,
+      "sizeFormatted": "52.28 MB",
       "weightTier": "medium"
     },
     {
@@ -672,7 +672,7 @@
       "owner": "mdolab",
       "avatar_url": "https://avatars.githubusercontent.com/u/26934866?v=4",
       "html_url": "https://github.com/mdolab/adflow",
-      "stars": 341,
+      "stars": 342,
       "forks": 129,
       "language": "Fortran",
       "description": "ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization.",
@@ -687,7 +687,7 @@
       "owner": "TarletonGroup",
       "avatar_url": "https://avatars.githubusercontent.com/u/29540925?v=4",
       "html_url": "https://github.com/TarletonGroup/CrystalPlasticity",
-      "stars": 334,
+      "stars": 335,
       "forks": 105,
       "language": "Fortran",
       "description": "CP UMAT and CZM UEL for Abaqus",
@@ -718,11 +718,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/4063217?v=4",
       "html_url": "https://github.com/MPAS-Dev/MPAS-Model",
       "stars": 326,
-      "forks": 443,
+      "forks": 444,
       "language": "Fortran",
       "description": "Repository for MPAS models and shared framework releases.",
-      "size": 48320,
-      "sizeFormatted": "47.19 MB",
+      "size": 48252,
+      "sizeFormatted": "47.12 MB",
       "weightTier": "medium"
     },
     {
@@ -796,7 +796,7 @@
       "forks": 46,
       "language": "Fortran",
       "description": "A GTK / Fortran binding, and its documentation (in the Wiki tab).",
-      "size": 20087,
+      "size": 20095,
       "sizeFormatted": "19.62 MB",
       "weightTier": "light"
     },
@@ -808,7 +808,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/111527101?v=4",
       "html_url": "https://github.com/CaNS-World/CaNS",
       "stars": 283,
-      "forks": 95,
+      "forks": 96,
       "language": "Fortran",
       "description": "A code for fast, massively-parallel direct numerical simulations (DNS) of canonical flows",
       "size": 1497,
@@ -886,8 +886,8 @@
       "forks": 187,
       "language": "Fortran",
       "description": "Data Assimilation Research Testbed",
-      "size": 726262,
-      "sizeFormatted": "709.24 MB",
+      "size": 726275,
+      "sizeFormatted": "709.25 MB",
       "weightTier": "heavy"
     },
     {
@@ -916,8 +916,8 @@
       "forks": 88,
       "language": "Fortran",
       "description": "Modules for Experiments in Stellar Astrophysics",
-      "size": 154295,
-      "sizeFormatted": "150.68 MB",
+      "size": 154262,
+      "sizeFormatted": "150.65 MB",
       "weightTier": "heavy"
     },
     {
@@ -961,8 +961,8 @@
       "forks": 83,
       "language": "Fortran",
       "description": "Atomsk: A Tool For Manipulating And Converting Atomic Data Files - ",
-      "size": 4040,
-      "sizeFormatted": "3.95 MB",
+      "size": 4148,
+      "sizeFormatted": "4.05 MB",
       "weightTier": "light"
     },
     {
@@ -1002,11 +1002,11 @@
       "owner": "ExtremeFLOW",
       "avatar_url": "https://avatars.githubusercontent.com/u/79014840?v=4",
       "html_url": "https://github.com/ExtremeFLOW/neko",
-      "stars": 253,
+      "stars": 254,
       "forks": 61,
       "language": "Fortran",
       "description": "/ᐠ. ｡.ᐟ\\ᵐᵉᵒʷˎˊ˗",
-      "size": 3273977,
+      "size": 3273978,
       "sizeFormatted": "3.12 GB",
       "weightTier": "titan"
     },
@@ -1051,12 +1051,27 @@
       "forks": 90,
       "language": "Fortran",
       "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
-      "size": 30780,
-      "sizeFormatted": "30.06 MB",
+      "size": 30872,
+      "sizeFormatted": "30.15 MB",
       "weightTier": "medium"
     },
     {
       "rank": 71,
+      "name": "cea",
+      "full_name": "nasa/cea",
+      "owner": "nasa",
+      "avatar_url": "https://avatars.githubusercontent.com/u/848102?v=4",
+      "html_url": "https://github.com/nasa/cea",
+      "stars": 245,
+      "forks": 51,
+      "language": "Fortran",
+      "description": "CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product concentrations to determine thermodynamic and transport properties. It includes a large database of species with thermodynamic curve-fit data, and can be used for rocket performance, detonation parameters, and shock-wave analysis.",
+      "size": 1880,
+      "sizeFormatted": "1.84 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 72,
       "name": "pencil-code",
       "full_name": "pencil-code/pencil-code",
       "owner": "pencil-code",
@@ -1066,24 +1081,9 @@
       "forks": 113,
       "language": "Fortran",
       "description": "A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles",
-      "size": 411751,
-      "sizeFormatted": "402.10 MB",
+      "size": 411877,
+      "sizeFormatted": "402.22 MB",
       "weightTier": "heavy"
-    },
-    {
-      "rank": 72,
-      "name": "cea",
-      "full_name": "nasa/cea",
-      "owner": "nasa",
-      "avatar_url": "https://avatars.githubusercontent.com/u/848102?v=4",
-      "html_url": "https://github.com/nasa/cea",
-      "stars": 244,
-      "forks": 51,
-      "language": "Fortran",
-      "description": "CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product concentrations to determine thermodynamic and transport properties. It includes a large database of species with thermodynamic curve-fit data, and can be used for rocket performance, detonation parameters, and shock-wave analysis.",
-      "size": 1880,
-      "sizeFormatted": "1.84 MB",
-      "weightTier": "light"
     },
     {
       "rank": 73,
@@ -1111,8 +1111,8 @@
       "forks": 202,
       "language": "Fortran",
       "description": "GEOS-Chem \"Science Codebase\" repository.  Contains GEOS-Chem science routines, run directory generation scripts, and interface code.  This repository is used as a submodule within the GCClassic and GCHP wrappers, as well as in other modeling contexts (external ESMs).",
-      "size": 105357,
-      "sizeFormatted": "102.89 MB",
+      "size": 105496,
+      "sizeFormatted": "103.02 MB",
       "weightTier": "heavy"
     },
     {
@@ -1212,7 +1212,7 @@
       "owner": "mom-ocean",
       "avatar_url": "https://avatars.githubusercontent.com/u/26398454?v=4",
       "html_url": "https://github.com/mom-ocean/MOM6",
-      "stars": 226,
+      "stars": 227,
       "forks": 297,
       "language": "Fortran",
       "description": "Modular Ocean Model",
@@ -1282,6 +1282,21 @@
     },
     {
       "rank": 86,
+      "name": "starlink",
+      "full_name": "Starlink/starlink",
+      "owner": "Starlink",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2018671?v=4",
+      "html_url": "https://github.com/Starlink/starlink",
+      "stars": 215,
+      "forks": 74,
+      "language": "Fortran",
+      "description": "Starlink Software Collection",
+      "size": 882804,
+      "sizeFormatted": "862.11 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 87,
       "name": "Fortran-Astrodynamics-Toolkit",
       "full_name": "jacobwilliams/Fortran-Astrodynamics-Toolkit",
       "owner": "jacobwilliams",
@@ -1294,21 +1309,6 @@
       "size": 3421,
       "sizeFormatted": "3.34 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 87,
-      "name": "starlink",
-      "full_name": "Starlink/starlink",
-      "owner": "Starlink",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2018671?v=4",
-      "html_url": "https://github.com/Starlink/starlink",
-      "stars": 214,
-      "forks": 74,
-      "language": "Fortran",
-      "description": "Starlink Software Collection",
-      "size": 882771,
-      "sizeFormatted": "862.08 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 88,
@@ -1336,8 +1336,8 @@
       "forks": 47,
       "language": "Fortran",
       "description": "A library for directly calling PyTorch ML models from Fortran.",
-      "size": 17957,
-      "sizeFormatted": "17.54 MB",
+      "size": 18191,
+      "sizeFormatted": "17.76 MB",
       "weightTier": "light"
     },
     {
@@ -1381,8 +1381,8 @@
       "forks": 64,
       "language": "Fortran",
       "description": "Parallel Fortran Unit Testing Framework",
-      "size": 13089,
-      "sizeFormatted": "12.78 MB",
+      "size": 13116,
+      "sizeFormatted": "12.81 MB",
       "weightTier": "light"
     },
     {
@@ -1423,7 +1423,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/49994907?v=4",
       "html_url": "https://github.com/ufs-community/ufs-weather-model",
       "stars": 199,
-      "forks": 290,
+      "forks": 291,
       "language": "Fortran",
       "description": "UFS Weather Model",
       "size": 86700,

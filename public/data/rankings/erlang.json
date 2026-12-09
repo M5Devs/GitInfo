@@ -3,7 +3,7 @@
   "label": "Erlang",
   "title": "Top 100 Erlang Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AErlang&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-08T10:17:42.067Z",
+  "lastUpdated": "2026-12-09T10:20:39.117Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "emqx",
       "avatar_url": "https://avatars.githubusercontent.com/u/25221711?v=4",
       "html_url": "https://github.com/emqx/emqx",
-      "stars": 16991,
-      "forks": 2594,
+      "stars": 16994,
+      "forks": 2595,
       "language": "Erlang",
       "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
-      "size": 153704,
-      "sizeFormatted": "150.10 MB",
+      "size": 153865,
+      "sizeFormatted": "150.26 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,12 +27,12 @@
       "owner": "erlang",
       "avatar_url": "https://avatars.githubusercontent.com/u/153393?v=4",
       "html_url": "https://github.com/erlang/otp",
-      "stars": 12377,
-      "forks": 3231,
+      "stars": 12379,
+      "forks": 3237,
       "language": "Erlang",
       "description": "Erlang/OTP",
-      "size": 650532,
-      "sizeFormatted": "635.29 MB",
+      "size": 651002,
+      "sizeFormatted": "635.74 MB",
       "weightTier": "heavy"
     },
     {
@@ -46,8 +46,8 @@
       "forks": 1178,
       "language": "Erlang",
       "description": "Small, fast, modern HTTP server for Erlang/OTP.",
-      "size": 10563,
-      "sizeFormatted": "10.32 MB",
+      "size": 10529,
+      "sizeFormatted": "10.28 MB",
       "weightTier": "light"
     },
     {
@@ -57,12 +57,12 @@
       "owner": "apache",
       "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
       "html_url": "https://github.com/apache/couchdb",
-      "stars": 7023,
+      "stars": 7024,
       "forks": 1095,
       "language": "Erlang",
       "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
-      "size": 51635,
-      "sizeFormatted": "50.42 MB",
+      "size": 51639,
+      "sizeFormatted": "50.43 MB",
       "weightTier": "medium"
     },
     {
@@ -72,12 +72,12 @@
       "owner": "processone",
       "avatar_url": "https://avatars.githubusercontent.com/u/86724?v=4",
       "html_url": "https://github.com/processone/ejabberd",
-      "stars": 6758,
+      "stars": 6760,
       "forks": 1551,
       "language": "Erlang",
       "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
-      "size": 49966,
-      "sizeFormatted": "48.79 MB",
+      "size": 50034,
+      "sizeFormatted": "48.86 MB",
       "weightTier": "medium"
     },
     {
@@ -118,11 +118,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/11618711?v=4",
       "html_url": "https://github.com/vernemq/vernemq",
       "stars": 3666,
-      "forks": 440,
+      "forks": 441,
       "language": "Erlang",
       "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "size": 24024,
-      "sizeFormatted": "23.46 MB",
+      "size": 24069,
+      "sizeFormatted": "23.50 MB",
       "weightTier": "medium"
     },
     {
@@ -177,12 +177,12 @@
       "owner": "atomvm",
       "avatar_url": "https://avatars.githubusercontent.com/u/98242042?v=4",
       "html_url": "https://github.com/atomvm/AtomVM",
-      "stars": 2277,
+      "stars": 2276,
       "forks": 175,
       "language": "Erlang",
       "description": "Tiny Erlang VM",
-      "size": 14947,
-      "sizeFormatted": "14.60 MB",
+      "size": 14932,
+      "sizeFormatted": "14.58 MB",
       "weightTier": "light"
     },
     {
@@ -237,7 +237,7 @@
       "owner": "erlang",
       "avatar_url": "https://avatars.githubusercontent.com/u/153393?v=4",
       "html_url": "https://github.com/erlang/rebar3",
-      "stars": 1824,
+      "stars": 1825,
       "forks": 534,
       "language": "Erlang",
       "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
@@ -253,11 +253,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/283412?v=4",
       "html_url": "https://github.com/esl/MongooseIM",
       "stars": 1762,
-      "forks": 443,
+      "forks": 444,
       "language": "Erlang",
       "description": "MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant and can utilise the resources of multiple clustered machines.",
-      "size": 74695,
-      "sizeFormatted": "72.94 MB",
+      "size": 74697,
+      "sizeFormatted": "72.95 MB",
       "weightTier": "medium"
     },
     {
@@ -432,8 +432,8 @@
       "owner": "erlyaws",
       "avatar_url": "https://avatars.githubusercontent.com/u/63818915?v=4",
       "html_url": "https://github.com/erlyaws/yaws",
-      "stars": 1312,
-      "forks": 273,
+      "stars": 1313,
+      "forks": 274,
       "language": "Erlang",
       "description": "Yaws webserver",
       "size": 13130,
@@ -538,7 +538,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/21989234?v=4",
       "html_url": "https://github.com/aeternity/aeternity",
       "stars": 1087,
-      "forks": 241,
+      "forks": 240,
       "language": "Erlang",
       "description": "æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens",
       "size": 38949,
@@ -781,8 +781,8 @@
       "forks": 209,
       "language": "Erlang",
       "description": "Zotonic - The Erlang Web Framework & CMS",
-      "size": 277073,
-      "sizeFormatted": "270.58 MB",
+      "size": 277622,
+      "sizeFormatted": "271.12 MB",
       "weightTier": "heavy"
     },
     {
@@ -793,7 +793,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/112878?v=4",
       "html_url": "https://github.com/eproxus/meck",
       "stars": 841,
-      "forks": 233,
+      "forks": 234,
       "language": "Erlang",
       "description": "A mocking library for Erlang",
       "size": 2476,
@@ -807,7 +807,7 @@
       "owner": "seriyps",
       "avatar_url": "https://avatars.githubusercontent.com/u/422014?v=4",
       "html_url": "https://github.com/seriyps/mtproto_proxy",
-      "stars": 799,
+      "stars": 798,
       "forks": 133,
       "language": "Erlang",
       "description": "High performance Erlang MTProto proxy that powers https://t.me/socksy_bot",
@@ -946,8 +946,8 @@
       "forks": 108,
       "language": "Erlang",
       "description": "Wings3D is an advanced sub-division 3D modeller.",
-      "size": 20904,
-      "sizeFormatted": "20.41 MB",
+      "size": 20975,
+      "sizeFormatted": "20.48 MB",
       "weightTier": "medium"
     },
     {
@@ -1111,8 +1111,8 @@
       "forks": 158,
       "language": "Erlang",
       "description": "Execute and control OS processes from Erlang/OTP",
-      "size": 3643,
-      "sizeFormatted": "3.56 MB",
+      "size": 3663,
+      "sizeFormatted": "3.58 MB",
       "weightTier": "light"
     },
     {
@@ -1126,8 +1126,8 @@
       "forks": 48,
       "language": "Erlang",
       "description": "An Erlang implementation of RAFT from WhatsApp",
-      "size": 999,
-      "sizeFormatted": "999 KB",
+      "size": 1001,
+      "sizeFormatted": "1001 KB",
       "weightTier": "feather"
     },
     {
@@ -1186,8 +1186,8 @@
       "forks": 155,
       "language": "Erlang",
       "description": "A Google Protobuf implementation for Erlang",
-      "size": 4731,
-      "sizeFormatted": "4.62 MB",
+      "size": 5024,
+      "sizeFormatted": "4.91 MB",
       "weightTier": "light"
     },
     {
@@ -1498,7 +1498,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/25221711?v=4",
       "html_url": "https://github.com/emqx/emqtt",
       "stars": 444,
-      "forks": 178,
+      "forks": 177,
       "language": "Erlang",
       "description": "Erlang MQTT 5.0 Client",
       "size": 4980,
