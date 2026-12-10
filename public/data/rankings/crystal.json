@@ -3,7 +3,7 @@
   "label": "Crystal",
   "title": "Top 100 Crystal Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ACrystal&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-09T10:21:12.505Z",
+  "lastUpdated": "2026-12-10T13:40:29.276Z",
   "repos": [
     {
       "rank": 1,
@@ -12,7 +12,7 @@
       "owner": "iv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/68407447?v=4",
       "html_url": "https://github.com/iv-org/invidious",
-      "stars": 26358,
+      "stars": 26363,
       "forks": 2952,
       "language": "Crystal",
       "description": "Invidious is an alternative front-end to YouTube",
@@ -27,12 +27,12 @@
       "owner": "crystal-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/crystal",
-      "stars": 20540,
+      "stars": 20541,
       "forks": 1762,
       "language": "Crystal",
       "description": "The Crystal Programming Language",
-      "size": 64749,
-      "sizeFormatted": "63.23 MB",
+      "size": 64916,
+      "sizeFormatted": "63.39 MB",
       "weightTier": "medium"
     },
     {
@@ -76,8 +76,8 @@
       "forks": 230,
       "language": "Crystal",
       "description": "The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud",
-      "size": 15842,
-      "sizeFormatted": "15.47 MB",
+      "size": 15707,
+      "sizeFormatted": "15.34 MB",
       "weightTier": "light"
     },
     {
@@ -121,8 +121,8 @@
       "forks": 206,
       "language": "Crystal",
       "description": "Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final release v1.5.0) is hard deprecated.",
-      "size": 134519,
-      "sizeFormatted": "131.37 MB",
+      "size": 134721,
+      "sizeFormatted": "131.56 MB",
       "weightTier": "heavy"
     },
     {
@@ -147,12 +147,12 @@
       "owner": "owasp-noir",
       "avatar_url": "https://avatars.githubusercontent.com/u/150104587?v=4",
       "html_url": "https://github.com/owasp-noir/noir",
-      "stars": 1531,
-      "forks": 205,
+      "stars": 1532,
+      "forks": 206,
       "language": "Crystal",
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
-      "size": 192614,
-      "sizeFormatted": "188.10 MB",
+      "size": 200879,
+      "sizeFormatted": "196.17 MB",
       "weightTier": "heavy"
     },
     {
@@ -208,11 +208,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/1513401?v=4",
       "html_url": "https://github.com/cloudamqp/lavinmq",
       "stars": 1047,
-      "forks": 69,
+      "forks": 70,
       "language": "Crystal",
       "description": "Ultra quick message queue and streaming server",
-      "size": 24032,
-      "sizeFormatted": "23.47 MB",
+      "size": 22988,
+      "sizeFormatted": "22.45 MB",
       "weightTier": "medium"
     },
     {
@@ -1021,8 +1021,8 @@
       "forks": 76,
       "language": "Crystal",
       "description": "📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8s + cloud native best practices in networking applications and platforms",
-      "size": 41191,
-      "sizeFormatted": "40.23 MB",
+      "size": 41397,
+      "sizeFormatted": "40.43 MB",
       "weightTier": "medium"
     },
     {
@@ -1036,8 +1036,8 @@
       "forks": 13,
       "language": "Crystal",
       "description": "🏴‍☠️ Find dead-links (broken links)",
-      "size": 24547,
-      "sizeFormatted": "23.97 MB",
+      "size": 24574,
+      "sizeFormatted": "24.00 MB",
       "weightTier": "medium"
     },
     {
@@ -1327,6 +1327,21 @@
     },
     {
       "rank": 89,
+      "name": "gori",
+      "full_name": "hahwul/gori",
+      "owner": "hahwul",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
+      "html_url": "https://github.com/hahwul/gori",
+      "stars": 154,
+      "forks": 20,
+      "language": "Crystal",
+      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
+      "size": 102614,
+      "sizeFormatted": "100.21 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 90,
       "name": "minitest.cr",
       "full_name": "ysbaddaden/minitest.cr",
       "owner": "ysbaddaden",
@@ -1336,24 +1351,9 @@
       "forks": 17,
       "language": "Crystal",
       "description": "Test Unit for the Crystal programming language",
-      "size": 147,
-      "sizeFormatted": "147 KB",
+      "size": 153,
+      "sizeFormatted": "153 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 90,
-      "name": "gori",
-      "full_name": "hahwul/gori",
-      "owner": "hahwul",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
-      "html_url": "https://github.com/hahwul/gori",
-      "stars": 153,
-      "forks": 20,
-      "language": "Crystal",
-      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
-      "size": 101675,
-      "sizeFormatted": "99.29 MB",
-      "weightTier": "medium"
     },
     {
       "rank": 91,
@@ -1387,6 +1387,21 @@
     },
     {
       "rank": 93,
+      "name": "iyi",
+      "full_name": "iyilang/iyi",
+      "owner": "iyilang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
+      "html_url": "https://github.com/iyilang/iyi",
+      "stars": 150,
+      "forks": 9,
+      "language": "Crystal",
+      "description": "A friendly, fast programming language for people and their agents.",
+      "size": 139827,
+      "sizeFormatted": "136.55 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 94,
       "name": "git-version",
       "full_name": "codacy/git-version",
       "owner": "codacy",
@@ -1401,7 +1416,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "crinja",
       "full_name": "straight-shoota/crinja",
       "owner": "straight-shoota",
@@ -1414,21 +1429,6 @@
       "size": 9487,
       "sizeFormatted": "9.26 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 95,
-      "name": "iyi",
-      "full_name": "iyilang/iyi",
-      "owner": "iyilang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
-      "html_url": "https://github.com/iyilang/iyi",
-      "stars": 148,
-      "forks": 9,
-      "language": "Crystal",
-      "description": "A friendly, fast programming language for people and their agents.",
-      "size": 138893,
-      "sizeFormatted": "135.64 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 96,
