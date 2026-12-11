@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-10T13:39:53.979Z",
+  "lastUpdated": "2026-12-11T14:10:27.258Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4359,
+      "stars": 4360,
       "forks": 889,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 591729,
-      "sizeFormatted": "577.86 MB",
+      "size": 591773,
+      "sizeFormatted": "577.90 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,7 +27,7 @@
       "owner": "artempyanykh",
       "avatar_url": "https://avatars.githubusercontent.com/u/2338443?v=4",
       "html_url": "https://github.com/artempyanykh/marksman",
-      "stars": 3420,
+      "stars": 3423,
       "forks": 81,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 84766,
-      "sizeFormatted": "82.78 MB",
+      "size": 84783,
+      "sizeFormatted": "82.80 MB",
       "weightTier": "medium"
     },
     {
@@ -106,7 +106,7 @@
       "forks": 530,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 252428,
+      "size": 252429,
       "sizeFormatted": "246.51 MB",
       "weightTier": "heavy"
     },
@@ -117,8 +117,8 @@
       "owner": "NODIX-TECH",
       "avatar_url": "https://avatars.githubusercontent.com/u/246688820?v=4",
       "html_url": "https://github.com/NODIX-TECH/DLSS-5-MANAGER",
-      "stars": 1805,
-      "forks": 92,
+      "stars": 1811,
+      "forks": 93,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
       "size": 38922,
@@ -166,8 +166,8 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 764485,
-      "sizeFormatted": "746.57 MB",
+      "size": 763925,
+      "sizeFormatted": "746.02 MB",
       "weightTier": "heavy"
     },
     {
@@ -301,8 +301,8 @@
       "forks": 76,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
-      "size": 3921,
-      "sizeFormatted": "3.83 MB",
+      "size": 3933,
+      "sizeFormatted": "3.84 MB",
       "weightTier": "light"
     },
     {
@@ -357,7 +357,7 @@
       "owner": "elmish",
       "avatar_url": "https://avatars.githubusercontent.com/u/27572064?v=4",
       "html_url": "https://github.com/elmish/elmish",
-      "stars": 913,
+      "stars": 914,
       "forks": 82,
       "language": "F#",
       "description": "Elm-like abstractions for F# apps",
@@ -436,7 +436,7 @@
       "forks": 308,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 75028,
+      "size": 75031,
       "sizeFormatted": "73.27 MB",
       "weightTier": "medium"
     },
@@ -447,7 +447,7 @@
       "owner": "haf",
       "avatar_url": "https://avatars.githubusercontent.com/u/193115?v=4",
       "html_url": "https://github.com/haf/expecto",
-      "stars": 742,
+      "stars": 741,
       "forks": 100,
       "language": "F#",
       "description": "A smooth testing lib for F#. APIs made for humans! Strong testing methodologies for everyone!",
@@ -537,7 +537,7 @@
       "owner": "dotnet-websharper",
       "avatar_url": "https://avatars.githubusercontent.com/u/34409322?v=4",
       "html_url": "https://github.com/dotnet-websharper/core",
-      "stars": 638,
+      "stars": 637,
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
@@ -601,8 +601,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 21885,
-      "sizeFormatted": "21.37 MB",
+      "size": 22068,
+      "sizeFormatted": "21.55 MB",
       "weightTier": "medium"
     },
     {
@@ -646,8 +646,8 @@
       "forks": 69,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 32748,
-      "sizeFormatted": "31.98 MB",
+      "size": 33121,
+      "sizeFormatted": "32.34 MB",
       "weightTier": "medium"
     },
     {
@@ -1212,12 +1212,12 @@
       "owner": "esa",
       "avatar_url": "https://avatars.githubusercontent.com/u/3287599?v=4",
       "html_url": "https://github.com/esa/asn1scc",
-      "stars": 346,
-      "forks": 78,
+      "stars": 347,
+      "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 179617,
-      "sizeFormatted": "175.41 MB",
+      "size": 178284,
+      "sizeFormatted": "174.11 MB",
       "weightTier": "heavy"
     },
     {
@@ -1501,8 +1501,8 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228644,
-      "sizeFormatted": "223.29 MB",
+      "size": 228098,
+      "sizeFormatted": "222.75 MB",
       "weightTier": "heavy"
     }
   ]

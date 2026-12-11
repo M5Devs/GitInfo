@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-10T13:39:22.635Z",
+  "lastUpdated": "2026-12-11T14:09:56.727Z",
   "repos": [
     {
       "rank": 1,
@@ -39,7 +39,7 @@
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
       "stars": 3136,
-      "forks": 814,
+      "forks": 813,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
       "size": 0
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/jhuckaby.png?size=80",
       "html_url": "https://github.com/jhuckaby/webcamjs",
       "stars": 2507,
-      "forks": 1092,
+      "forks": 1091,
       "language": "ActionScript",
       "description": "HTML5 Webcam Image Capture Library with Flash Fallback",
       "size": 0
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
       "stars": 946,
-      "forks": 203,
+      "forks": 204,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
       "size": 0
@@ -701,7 +701,7 @@
       "owner": "dianbaer",
       "avatar_url": "https://github.com/dianbaer.png?size=80",
       "html_url": "https://github.com/dianbaer/MMORPG",
-      "stars": 245,
+      "stars": 246,
       "forks": 84,
       "language": "ActionScript",
       "description": "MMORPG是一个可以用来学习ARPG核心战斗的项目（不再维护）。http://v.youku.com/v_show/id_XOTE5NDg1MTg0.html?firsttime=0",
@@ -787,6 +787,19 @@
     },
     {
       "rank": 61,
+      "name": "avmplus",
+      "full_name": "adobe-flash/avmplus",
+      "owner": "adobe-flash",
+      "avatar_url": "https://github.com/adobe-flash.png?size=80",
+      "html_url": "https://github.com/adobe-flash/avmplus",
+      "stars": 215,
+      "forks": 92,
+      "language": "ActionScript",
+      "description": "Source code for the Actionscript virtual machine",
+      "size": 0
+    },
+    {
+      "rank": 62,
       "name": "kingdom",
       "full_name": "noio/kingdom",
       "owner": "noio",
@@ -796,19 +809,6 @@
       "forks": 53,
       "language": "ActionScript",
       "description": "A minimal game.",
-      "size": 0
-    },
-    {
-      "rank": 62,
-      "name": "avmplus",
-      "full_name": "adobe-flash/avmplus",
-      "owner": "adobe-flash",
-      "avatar_url": "https://github.com/adobe-flash.png?size=80",
-      "html_url": "https://github.com/adobe-flash/avmplus",
-      "stars": 214,
-      "forks": 92,
-      "language": "ActionScript",
-      "description": "Source code for the Actionscript virtual machine",
       "size": 0
     },
     {
