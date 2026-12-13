@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-12T14:04:41.161Z",
+  "lastUpdated": "2026-12-13T12:19:46.247Z",
   "repos": [
     {
       "rank": 1,
@@ -12,11 +12,11 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4361,
+      "stars": 4362,
       "forks": 889,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 591483,
+      "size": 591487,
       "sizeFormatted": "577.62 MB",
       "weightTier": "heavy"
     },
@@ -46,8 +46,8 @@
       "forks": 334,
       "language": "F#",
       "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
-      "size": 471850,
-      "sizeFormatted": "460.79 MB",
+      "size": 471857,
+      "sizeFormatted": "460.80 MB",
       "weightTier": "heavy"
     },
     {
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 84786,
-      "sizeFormatted": "82.80 MB",
+      "size": 84346,
+      "sizeFormatted": "82.37 MB",
       "weightTier": "medium"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 530,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 252594,
-      "sizeFormatted": "246.67 MB",
+      "size": 252622,
+      "sizeFormatted": "246.70 MB",
       "weightTier": "heavy"
     },
     {
@@ -117,7 +117,7 @@
       "owner": "NODIX-TECH",
       "avatar_url": "https://avatars.githubusercontent.com/u/246688820?v=4",
       "html_url": "https://github.com/NODIX-TECH/DLSS-5-MANAGER",
-      "stars": 1815,
+      "stars": 1819,
       "forks": 93,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
@@ -166,8 +166,8 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 764927,
-      "sizeFormatted": "747.00 MB",
+      "size": 765478,
+      "sizeFormatted": "747.54 MB",
       "weightTier": "heavy"
     },
     {
@@ -181,8 +181,8 @@
       "forks": 202,
       "language": "F#",
       "description": "Suave is a simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition.",
-      "size": 26019,
-      "sizeFormatted": "25.41 MB",
+      "size": 28224,
+      "sizeFormatted": "27.56 MB",
       "weightTier": "medium"
     },
     {
@@ -286,8 +286,8 @@
       "forks": 94,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 94935,
-      "sizeFormatted": "92.71 MB",
+      "size": 96489,
+      "sizeFormatted": "94.23 MB",
       "weightTier": "medium"
     },
     {
@@ -298,7 +298,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/563556?v=4",
       "html_url": "https://github.com/razzmatazz/csharp-language-server",
       "stars": 1022,
-      "forks": 76,
+      "forks": 75,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
       "size": 3933,
@@ -447,8 +447,8 @@
       "owner": "haf",
       "avatar_url": "https://avatars.githubusercontent.com/u/193115?v=4",
       "html_url": "https://github.com/haf/expecto",
-      "stars": 741,
-      "forks": 100,
+      "stars": 742,
+      "forks": 101,
       "language": "F#",
       "description": "A smooth testing lib for F#. APIs made for humans! Strong testing methodologies for everyone!",
       "size": 40306,
@@ -477,7 +477,7 @@
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/FSharpx.Extras",
-      "stars": 698,
+      "stars": 697,
       "forks": 147,
       "language": "F#",
       "description": "Functional programming and other utilities from the original \"fsharpx\" project",
@@ -601,8 +601,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 22040,
-      "sizeFormatted": "21.52 MB",
+      "size": 22920,
+      "sizeFormatted": "22.38 MB",
       "weightTier": "medium"
     },
     {
@@ -643,11 +643,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/46162851?v=4",
       "html_url": "https://github.com/B2R2-org/B2R2",
       "stars": 558,
-      "forks": 69,
+      "forks": 70,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 33361,
-      "sizeFormatted": "32.58 MB",
+      "size": 33585,
+      "sizeFormatted": "32.80 MB",
       "weightTier": "medium"
     },
     {
@@ -792,7 +792,7 @@
       "owner": "lefthandedgoat",
       "avatar_url": "https://avatars.githubusercontent.com/u/725225?v=4",
       "html_url": "https://github.com/lefthandedgoat/canopy",
-      "stars": 509,
+      "stars": 508,
       "forks": 114,
       "language": "F#",
       "description": "f# web automation and testing library, built on top of Selenium (friendly to c# also)",
@@ -838,7 +838,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/13540650?v=4",
       "html_url": "https://github.com/ionide/FsAutoComplete",
       "stars": 493,
-      "forks": 173,
+      "forks": 174,
       "language": "F#",
       "description": "F# language server using Language Server Protocol",
       "size": 12194,
@@ -1216,8 +1216,8 @@
       "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 178584,
-      "sizeFormatted": "174.40 MB",
+      "size": 179715,
+      "sizeFormatted": "175.50 MB",
       "weightTier": "heavy"
     },
     {

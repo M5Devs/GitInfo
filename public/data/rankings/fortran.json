@@ -3,7 +3,7 @@
   "label": "Fortran",
   "title": "Top 100 Fortran Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AFortran&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-12T14:05:25.852Z",
+  "lastUpdated": "2026-12-13T12:20:31.357Z",
   "repos": [
     {
       "rank": 1,
@@ -27,8 +27,8 @@
       "owner": "wrf-model",
       "avatar_url": "https://avatars.githubusercontent.com/u/12666893?v=4",
       "html_url": "https://github.com/wrf-model/WRF",
-      "stars": 1824,
-      "forks": 913,
+      "stars": 1825,
+      "forks": 914,
       "language": "Fortran",
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
       "size": 276575,
@@ -42,8 +42,8 @@
       "owner": "ElmerCSC",
       "avatar_url": "https://avatars.githubusercontent.com/u/6661362?v=4",
       "html_url": "https://github.com/ElmerCSC/elmerfem",
-      "stars": 1818,
-      "forks": 423,
+      "stars": 1819,
+      "forks": 424,
       "language": "Fortran",
       "description": "Official git repository of Elmer FEM software",
       "size": 146833,
@@ -73,11 +73,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/1212942?v=4",
       "html_url": "https://github.com/cp2k/cp2k",
       "stars": 1256,
-      "forks": 534,
+      "forks": 535,
       "language": "Fortran",
       "description": "Quantum chemistry and solid state physics software package",
-      "size": 341508,
-      "sizeFormatted": "333.50 MB",
+      "size": 341514,
+      "sizeFormatted": "333.51 MB",
       "weightTier": "heavy"
     },
     {
@@ -88,7 +88,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/53436240?v=4",
       "html_url": "https://github.com/fortran-lang/fpm",
       "stars": 1092,
-      "forks": 154,
+      "forks": 156,
       "language": "Fortran",
       "description": "Fortran Package Manager (fpm)",
       "size": 101315,
@@ -103,7 +103,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/15838605?v=4",
       "html_url": "https://github.com/OpenFAST/openfast",
       "stars": 1001,
-      "forks": 557,
+      "forks": 559,
       "language": "Fortran",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
       "size": 352172,
@@ -117,12 +117,12 @@
       "owner": "firemodels",
       "avatar_url": "https://avatars.githubusercontent.com/u/12767911?v=4",
       "html_url": "https://github.com/firemodels/fds",
-      "stars": 929,
-      "forks": 702,
+      "stars": 930,
+      "forks": 703,
       "language": "Fortran",
       "description": "Fire Dynamics Simulator",
-      "size": 428496,
-      "sizeFormatted": "418.45 MB",
+      "size": 428801,
+      "sizeFormatted": "418.75 MB",
       "weightTier": "heavy"
     },
     {
@@ -177,7 +177,7 @@
       "owner": "QEF",
       "avatar_url": "https://avatars.githubusercontent.com/u/5255480?v=4",
       "html_url": "https://github.com/QEF/q-e",
-      "stars": 711,
+      "stars": 713,
       "forks": 336,
       "language": "Fortran",
       "description": "Mirror of the Quantum ESPRESSO repository. Please do not post Issues or pull requests here. Use gitlab.com/QEF/q-e instead.",
@@ -241,8 +241,8 @@
       "forks": 262,
       "language": "Fortran",
       "description": "SPECFEM3D Cartesian simulates acoustic (fluid), elastic (solid), coupled acoustic/elastic, or poroelastic seismic wave propagation in any type of conforming mesh of hexahedra (structured & unstructured).",
-      "size": 691844,
-      "sizeFormatted": "675.63 MB",
+      "size": 692155,
+      "sizeFormatted": "675.93 MB",
       "weightTier": "heavy"
     },
     {
@@ -282,8 +282,8 @@
       "owner": "OpenCourant",
       "avatar_url": "https://avatars.githubusercontent.com/u/336905271?v=4",
       "html_url": "https://github.com/OpenCourant/OpenCourant",
-      "stars": 470,
-      "forks": 129,
+      "stars": 469,
+      "forks": 130,
       "language": "Fortran",
       "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events.",
       "size": 181928,
@@ -301,8 +301,8 @@
       "forks": 493,
       "language": "Fortran",
       "description": "Energy Exascale Earth System Model source code.  NOTE:  use \"maint\" branches for your work.  Head of master is not validated.",
-      "size": 594773,
-      "sizeFormatted": "580.83 MB",
+      "size": 594799,
+      "sizeFormatted": "580.86 MB",
       "weightTier": "heavy"
     },
     {
@@ -316,8 +316,8 @@
       "forks": 195,
       "language": "Fortran",
       "description": "Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs",
-      "size": 711547,
-      "sizeFormatted": "694.87 MB",
+      "size": 714633,
+      "sizeFormatted": "697.88 MB",
       "weightTier": "heavy"
     },
     {
@@ -358,7 +358,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/22267269?v=4",
       "html_url": "https://github.com/wavebitscientific/functional-fortran",
       "stars": 440,
-      "forks": 41,
+      "forks": 40,
       "language": "Fortran",
       "description": "Functional programming for modern Fortran",
       "size": 167,
@@ -376,8 +376,8 @@
       "forks": 55,
       "language": "Fortran",
       "description": "PRIMA is a package for solving general nonlinear optimization problems without using derivatives. It provides the reference implementation for Powell's derivative-free optimization methods, i.e., COBYLA, UOBYQA, NEWUOA, BOBYQA, and LINCOA. PRIMA means Reference Implementation for Powell's methods with Modernization and Amelioration,  P for Powell.",
-      "size": 23307,
-      "sizeFormatted": "22.76 MB",
+      "size": 23246,
+      "sizeFormatted": "22.70 MB",
       "weightTier": "medium"
     },
     {
@@ -421,8 +421,8 @@
       "forks": 817,
       "language": "Fortran",
       "description": "Collection of builder repositories for BinaryBuilder.jl",
-      "size": 158480,
-      "sizeFormatted": "154.77 MB",
+      "size": 158460,
+      "sizeFormatted": "154.75 MB",
       "weightTier": "heavy"
     },
     {
@@ -451,8 +451,8 @@
       "forks": 177,
       "language": "Fortran",
       "description": "USGS Modular Hydrologic Model",
-      "size": 39365,
-      "sizeFormatted": "38.44 MB",
+      "size": 39391,
+      "sizeFormatted": "38.47 MB",
       "weightTier": "medium"
     },
     {
@@ -481,8 +481,8 @@
       "forks": 100,
       "language": "Fortran",
       "description": "A Modern Fortran JSON API",
-      "size": 235619,
-      "sizeFormatted": "230.10 MB",
+      "size": 277877,
+      "sizeFormatted": "271.36 MB",
       "weightTier": "heavy"
     },
     {
@@ -613,7 +613,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/19983471?v=4",
       "html_url": "https://github.com/wannier-developers/wannier90",
       "stars": 351,
-      "forks": 187,
+      "forks": 188,
       "language": "Fortran",
       "description": "Wannier90: Maximally-localised Wannier functions for electronic-structure calculations (standalone code and Fortran/C/Python library)",
       "size": 1164358,
@@ -672,7 +672,7 @@
       "owner": "mdolab",
       "avatar_url": "https://avatars.githubusercontent.com/u/26934866?v=4",
       "html_url": "https://github.com/mdolab/adflow",
-      "stars": 342,
+      "stars": 343,
       "forks": 130,
       "language": "Fortran",
       "description": "ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization.",
@@ -688,7 +688,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/29540925?v=4",
       "html_url": "https://github.com/TarletonGroup/CrystalPlasticity",
       "stars": 336,
-      "forks": 105,
+      "forks": 106,
       "language": "Fortran",
       "description": "CP UMAT and CZM UEL for Abaqus",
       "size": 25824,
@@ -931,7 +931,7 @@
       "forks": 83,
       "language": "Fortran",
       "description": "Particle-in-cell code for plasma physics simulations",
-      "size": 17097,
+      "size": 17103,
       "sizeFormatted": "16.70 MB",
       "weightTier": "light"
     },
@@ -973,7 +973,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6494486?v=4",
       "html_url": "https://github.com/flame/libflame",
       "stars": 256,
-      "forks": 95,
+      "forks": 96,
       "language": "Fortran",
       "description": "High-performance object-based library for DLA computations",
       "size": 32867,
@@ -991,8 +991,8 @@
       "forks": 86,
       "language": "Fortran",
       "description": "Open Calphad, thermodynamic calculation code",
-      "size": 151830,
-      "sizeFormatted": "148.27 MB",
+      "size": 153740,
+      "sizeFormatted": "150.14 MB",
       "weightTier": "heavy"
     },
     {
@@ -1006,12 +1006,27 @@
       "forks": 62,
       "language": "Fortran",
       "description": "/ᐠ. ｡.ᐟ\\ᵐᵉᵒʷˎˊ˗",
-      "size": 3347196,
+      "size": 3347197,
       "sizeFormatted": "3.19 GB",
       "weightTier": "titan"
     },
     {
       "rank": 68,
+      "name": "CalculiX",
+      "full_name": "Dhondtguido/CalculiX",
+      "owner": "Dhondtguido",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68735580?v=4",
+      "html_url": "https://github.com/Dhondtguido/CalculiX",
+      "stars": 253,
+      "forks": 92,
+      "language": "Fortran",
+      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
+      "size": 30873,
+      "sizeFormatted": "30.15 MB",
+      "weightTier": "medium"
+    },
+    {
+      "rank": 69,
       "name": "wrf_hydro_nwm_public",
       "full_name": "NCAR/wrf_hydro_nwm_public",
       "owner": "NCAR",
@@ -1026,21 +1041,6 @@
       "weightTier": "medium"
     },
     {
-      "rank": 69,
-      "name": "CalculiX",
-      "full_name": "Dhondtguido/CalculiX",
-      "owner": "Dhondtguido",
-      "avatar_url": "https://avatars.githubusercontent.com/u/68735580?v=4",
-      "html_url": "https://github.com/Dhondtguido/CalculiX",
-      "stars": 250,
-      "forks": 92,
-      "language": "Fortran",
-      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
-      "size": 30873,
-      "sizeFormatted": "30.15 MB",
-      "weightTier": "medium"
-    },
-    {
       "rank": 70,
       "name": "aomp",
       "full_name": "ROCm/aomp",
@@ -1051,8 +1051,8 @@
       "forks": 66,
       "language": "Fortran",
       "description": "AOMP is an open source Clang/LLVM based compiler with added support for the OpenMP® API on Radeon™ GPUs.   Use this repository for releases, issues, documentation, packaging, and examples.  ",
-      "size": 16629,
-      "sizeFormatted": "16.24 MB",
+      "size": 16666,
+      "sizeFormatted": "16.28 MB",
       "weightTier": "light"
     },
     {
@@ -1081,8 +1081,8 @@
       "forks": 113,
       "language": "Fortran",
       "description": "A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles",
-      "size": 413257,
-      "sizeFormatted": "403.57 MB",
+      "size": 413735,
+      "sizeFormatted": "404.04 MB",
       "weightTier": "heavy"
     },
     {
@@ -1212,7 +1212,7 @@
       "owner": "mom-ocean",
       "avatar_url": "https://avatars.githubusercontent.com/u/26398454?v=4",
       "html_url": "https://github.com/mom-ocean/MOM6",
-      "stars": 227,
+      "stars": 228,
       "forks": 297,
       "language": "Fortran",
       "description": "Modular Ocean Model",
@@ -1471,8 +1471,8 @@
       "forks": 50,
       "language": "Fortran",
       "description": "The official home of climt, a Python based climate modelling toolkit.",
-      "size": 110666,
-      "sizeFormatted": "108.07 MB",
+      "size": 108105,
+      "sizeFormatted": "105.57 MB",
       "weightTier": "heavy"
     },
     {
@@ -1486,8 +1486,8 @@
       "forks": 108,
       "language": "Fortran",
       "description": "PyClaw is a Python-based interface to the algorithms of Clawpack and SharpClaw.  It also contains the PetClaw package, which adds parallelism through PETSc.",
-      "size": 17036,
-      "sizeFormatted": "16.64 MB",
+      "size": 17048,
+      "sizeFormatted": "16.65 MB",
       "weightTier": "light"
     },
     {

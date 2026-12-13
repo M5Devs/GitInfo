@@ -3,7 +3,7 @@
   "label": "Elixir",
   "title": "Top 100 Elixir Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Elixir.md",
-  "lastUpdated": "2026-12-12T14:04:18.135Z",
+  "lastUpdated": "2026-12-13T12:19:24.142Z",
   "repos": [
     {
       "rank": 1,
@@ -12,7 +12,7 @@
       "owner": "anoma",
       "avatar_url": "https://github.com/anoma.png?size=80",
       "html_url": "https://github.com/anoma/anoma",
-      "stars": 33492,
+      "stars": 33491,
       "forks": 4111,
       "language": "Elixir",
       "description": "Reference implementation of Anoma",
@@ -25,8 +25,8 @@
       "owner": "plausible",
       "avatar_url": "https://github.com/plausible.png?size=80",
       "html_url": "https://github.com/plausible/analytics",
-      "stars": 30082,
-      "forks": 1970,
+      "stars": 30088,
+      "forks": 1969,
       "language": "Elixir",
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "size": 0
@@ -38,7 +38,7 @@
       "owner": "openai",
       "avatar_url": "https://github.com/openai.png?size=80",
       "html_url": "https://github.com/openai/symphony",
-      "stars": 28389,
+      "stars": 28401,
       "forks": 2913,
       "language": "Elixir",
       "description": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/elixir-lang.png?size=80",
       "html_url": "https://github.com/elixir-lang/elixir",
       "stars": 26775,
-      "forks": 3642,
+      "forks": 3610,
       "language": "Elixir",
       "description": "Simple from zero to scale",
       "size": 0
@@ -65,7 +65,7 @@
       "avatar_url": "https://github.com/phoenixframework.png?size=80",
       "html_url": "https://github.com/phoenixframework/phoenix",
       "stars": 23239,
-      "forks": 3155,
+      "forks": 3156,
       "language": "Elixir",
       "description": "Peace of mind from prototype to production",
       "size": 0
@@ -78,7 +78,7 @@
       "avatar_url": "https://github.com/h4cc.png?size=80",
       "html_url": "https://github.com/h4cc/awesome-elixir",
       "stars": 13160,
-      "forks": 1192,
+      "forks": 1193,
       "language": "Elixir",
       "description": "A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:",
       "size": 0
@@ -90,8 +90,8 @@
       "owner": "teslamate-org",
       "avatar_url": "https://github.com/teslamate-org.png?size=80",
       "html_url": "https://github.com/teslamate-org/teslamate",
-      "stars": 9390,
-      "forks": 1059,
+      "stars": 9395,
+      "forks": 1061,
       "language": "Elixir",
       "description": "A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]",
       "size": 0
@@ -103,7 +103,7 @@
       "owner": "firezone",
       "avatar_url": "https://github.com/firezone.png?size=80",
       "html_url": "https://github.com/firezone/firezone",
-      "stars": 9223,
+      "stars": 9222,
       "forks": 470,
       "language": "Elixir",
       "description": "Blazing-fast remote access",
@@ -168,7 +168,7 @@
       "owner": "livebook-dev",
       "avatar_url": "https://github.com/livebook-dev.png?size=80",
       "html_url": "https://github.com/livebook-dev/livebook",
-      "stars": 6009,
+      "stars": 6011,
       "forks": 542,
       "language": "Elixir",
       "description": "Automate code & data workflows with interactive Elixir notebooks",
@@ -194,7 +194,7 @@
       "owner": "kieraneglin",
       "avatar_url": "https://github.com/kieraneglin.png?size=80",
       "html_url": "https://github.com/kieraneglin/pinchflat",
-      "stars": 5498,
+      "stars": 5501,
       "forks": 184,
       "language": "Elixir",
       "description": "Your next YouTube media manager",
@@ -207,7 +207,7 @@
       "owner": "rrrene",
       "avatar_url": "https://github.com/rrrene.png?size=80",
       "html_url": "https://github.com/rrrene/credo",
-      "stars": 5237,
+      "stars": 5238,
       "forks": 467,
       "language": "Elixir",
       "description": "A static code analysis tool for the Elixir language with a focus on code consistency and teaching.",
@@ -220,8 +220,8 @@
       "owner": "blockscout",
       "avatar_url": "https://github.com/blockscout.png?size=80",
       "html_url": "https://github.com/blockscout/blockscout",
-      "stars": 4795,
-      "forks": 3233,
+      "stars": 4796,
+      "forks": 3235,
       "language": "Elixir",
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "size": 0
@@ -298,8 +298,8 @@
       "owner": "sergiotapia",
       "avatar_url": "https://github.com/sergiotapia.png?size=80",
       "html_url": "https://github.com/sergiotapia/magnetissimo",
-      "stars": 3113,
-      "forks": 187,
+      "stars": 3115,
+      "forks": 188,
       "language": "Elixir",
       "description": "Web application that indexes all popular torrent sites, and saves it to the local database.",
       "size": 0
@@ -324,8 +324,8 @@
       "owner": "elixir-plug",
       "avatar_url": "https://github.com/elixir-plug.png?size=80",
       "html_url": "https://github.com/elixir-plug/plug",
-      "stars": 3016,
-      "forks": 615,
+      "stars": 3017,
+      "forks": 617,
       "language": "Elixir",
       "description": "Compose web applications with functions",
       "size": 0
@@ -428,7 +428,7 @@
       "owner": "quantum-elixir",
       "avatar_url": "https://github.com/quantum-elixir.png?size=80",
       "html_url": "https://github.com/quantum-elixir/quantum-core",
-      "stars": 2417,
+      "stars": 2418,
       "forks": 156,
       "language": "Elixir",
       "description": ":watch: Cron-like job scheduler for Elixir",
@@ -454,7 +454,7 @@
       "owner": "supabase",
       "avatar_url": "https://github.com/supabase.png?size=80",
       "html_url": "https://github.com/supabase/supavisor",
-      "stars": 2296,
+      "stars": 2297,
       "forks": 133,
       "language": "Elixir",
       "description": "A cloud-native, multi-tenant Postgres connection pooler.",
@@ -467,7 +467,7 @@
       "owner": "edgurgel",
       "avatar_url": "https://github.com/edgurgel.png?size=80",
       "html_url": "https://github.com/edgurgel/httpoison",
-      "stars": 2285,
+      "stars": 2284,
       "forks": 350,
       "language": "Elixir",
       "description": "Yet Another HTTP client for Elixir powered by hackney",
@@ -519,7 +519,7 @@
       "owner": "bitwalker",
       "avatar_url": "https://github.com/bitwalker.png?size=80",
       "html_url": "https://github.com/bitwalker/libcluster",
-      "stars": 2161,
+      "stars": 2162,
       "forks": 201,
       "language": "Elixir",
       "description": "Automatic cluster formation/healing for Elixir applications",
@@ -532,7 +532,7 @@
       "owner": "philss",
       "avatar_url": "https://github.com/philss.png?size=80",
       "html_url": "https://github.com/philss/floki",
-      "stars": 2150,
+      "stars": 2151,
       "forks": 176,
       "language": "Elixir",
       "description": "Floki is a simple HTML parser that enables search for nodes using CSS selectors.",
@@ -558,7 +558,7 @@
       "owner": "elixir-tesla",
       "avatar_url": "https://github.com/elixir-tesla.png?size=80",
       "html_url": "https://github.com/elixir-tesla/tesla",
-      "stars": 2078,
+      "stars": 2079,
       "forks": 371,
       "language": "Elixir",
       "description": "The flexible HTTP client library for Elixir, with support for middleware and multiple adapters.",
@@ -597,7 +597,7 @@
       "owner": "ScenicFramework",
       "avatar_url": "https://github.com/ScenicFramework.png?size=80",
       "html_url": "https://github.com/ScenicFramework/scenic",
-      "stars": 2060,
+      "stars": 2061,
       "forks": 140,
       "language": "Elixir",
       "description": "Core Scenic library",
@@ -649,7 +649,7 @@
       "owner": "agentjido",
       "avatar_url": "https://github.com/agentjido.png?size=80",
       "html_url": "https://github.com/agentjido/jido",
-      "stars": 1946,
+      "stars": 1947,
       "forks": 125,
       "language": "Elixir",
       "description": "🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.",
@@ -663,7 +663,7 @@
       "avatar_url": "https://github.com/mtrudel.png?size=80",
       "html_url": "https://github.com/mtrudel/bandit",
       "stars": 1941,
-      "forks": 134,
+      "forks": 135,
       "language": "Elixir",
       "description": "Bandit is a pure Elixir HTTP server for Plug & WebSock applications",
       "size": 0
@@ -675,7 +675,7 @@
       "owner": "discord",
       "avatar_url": "https://github.com/discord.png?size=80",
       "html_url": "https://github.com/discord/manifold",
-      "stars": 1864,
+      "stars": 1865,
       "forks": 76,
       "language": "Elixir",
       "description": "Fast batch message passing between nodes for Erlang/Elixir.",
@@ -702,7 +702,7 @@
       "avatar_url": "https://github.com/bitwalker.png?size=80",
       "html_url": "https://github.com/bitwalker/timex",
       "stars": 1805,
-      "forks": 409,
+      "forks": 410,
       "language": "Elixir",
       "description": "A complete date/time library for Elixir projects.",
       "size": 0
@@ -774,6 +774,19 @@
     },
     {
       "rank": 60,
+      "name": "FounderOS",
+      "full_name": "Bennettxai/FounderOS",
+      "owner": "Bennettxai",
+      "avatar_url": "https://github.com/Bennettxai.png?size=80",
+      "html_url": "https://github.com/Bennettxai/FounderOS",
+      "stars": 1740,
+      "forks": 466,
+      "language": "Elixir",
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "size": 0
+    },
+    {
+      "rank": 61,
       "name": "ueberauth",
       "full_name": "ueberauth/ueberauth",
       "owner": "ueberauth",
@@ -786,7 +799,7 @@
       "size": 0
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "learn-elixir",
       "full_name": "dwyl/learn-elixir",
       "owner": "dwyl",
@@ -799,7 +812,7 @@
       "size": 0
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "axon",
       "full_name": "elixir-nx/axon",
       "owner": "elixir-nx",
@@ -812,33 +825,33 @@
       "size": 0
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "jason",
       "full_name": "michalmuskala/jason",
       "owner": "michalmuskala",
       "avatar_url": "https://github.com/michalmuskala.png?size=80",
       "html_url": "https://github.com/michalmuskala/jason",
       "stars": 1681,
-      "forks": 180,
+      "forks": 181,
       "language": "Elixir",
       "description": "A blazing fast JSON parser and generator in pure Elixir.",
       "size": 0
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "overalls",
       "full_name": "ghuntley/overalls",
       "owner": "ghuntley",
       "avatar_url": "https://github.com/ghuntley.png?size=80",
       "html_url": "https://github.com/ghuntley/overalls",
       "stars": 1681,
-      "forks": 232,
+      "forks": 233,
       "language": "Elixir",
       "description": "[experimental] An AI-first developer platform that you own.",
       "size": 0
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "bumblebee",
       "full_name": "elixir-nx/bumblebee",
       "owner": "elixir-nx",
@@ -851,7 +864,7 @@
       "size": 0
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "pow",
       "full_name": "pow-auth/pow",
       "owner": "pow-auth",
@@ -864,7 +877,7 @@
       "size": 0
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "semaphore",
       "full_name": "semaphoreio/semaphore",
       "owner": "semaphoreio",
@@ -877,7 +890,7 @@
       "size": 0
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "live_svelte",
       "full_name": "woutdp/live_svelte",
       "owner": "woutdp",
@@ -890,7 +903,7 @@
       "size": 0
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "sorted_set_nif",
       "full_name": "discord/sorted_set_nif",
       "owner": "discord",
@@ -903,7 +916,7 @@
       "size": 0
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "flow",
       "full_name": "dashbitco/flow",
       "owner": "dashbitco",
@@ -916,7 +929,7 @@
       "size": 0
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "ex_doc",
       "full_name": "elixir-lang/ex_doc",
       "owner": "elixir-lang",
@@ -929,33 +942,33 @@
       "size": 0
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "hologram",
       "full_name": "bartblast/hologram",
       "owner": "bartblast",
       "avatar_url": "https://github.com/bartblast.png?size=80",
       "html_url": "https://github.com/bartblast/hologram",
-      "stars": 1607,
-      "forks": 122,
+      "stars": 1608,
+      "forks": 123,
       "language": "Elixir",
       "description": "Full-stack Elixir web framework that runs your Elixir code in the browser",
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "gen_stage",
       "full_name": "elixir-lang/gen_stage",
       "owner": "elixir-lang",
       "avatar_url": "https://github.com/elixir-lang.png?size=80",
       "html_url": "https://github.com/elixir-lang/gen_stage",
-      "stars": 1593,
+      "stars": 1594,
       "forks": 204,
       "language": "Elixir",
       "description": "Producer and consumer actors with back-pressure for Elixir",
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "elixirscript",
       "full_name": "elixirscript/elixirscript",
       "owner": "elixirscript",
@@ -968,20 +981,20 @@
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "algora",
       "full_name": "algora-io/algora",
       "owner": "algora-io",
       "avatar_url": "https://github.com/algora-io.png?size=80",
       "html_url": "https://github.com/algora-io/algora",
-      "stars": 1553,
+      "stars": 1554,
       "forks": 164,
       "language": "Elixir",
       "description": "Hire the top 1% OSS engineers",
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "exq",
       "full_name": "akira/exq",
       "owner": "akira",
@@ -994,7 +1007,7 @@
       "size": 0
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "swoosh",
       "full_name": "swoosh/swoosh",
       "owner": "swoosh",
@@ -1007,7 +1020,7 @@
       "size": 0
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "grpc",
       "full_name": "elixir-grpc/grpc",
       "owner": "elixir-grpc",
@@ -1020,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "membrane_core",
       "full_name": "membraneframework/membrane_core",
       "owner": "membraneframework",
@@ -1033,7 +1046,7 @@
       "size": 0
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "bors-ng",
       "full_name": "bors-ng/bors-ng",
       "owner": "bors-ng",
@@ -1046,20 +1059,20 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "lanyard",
       "full_name": "Phineas/lanyard",
       "owner": "Phineas",
       "avatar_url": "https://github.com/Phineas.png?size=80",
       "html_url": "https://github.com/Phineas/lanyard",
-      "stars": 1522,
-      "forks": 203,
+      "stars": 1523,
+      "forks": 202,
       "language": "Elixir",
       "description": "🏷️   Expose your Discord presence and activities to a RESTful API and WebSocket in less than 10 seconds",
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "benchee",
       "full_name": "bencheeorg/benchee",
       "owner": "bencheeorg",
@@ -1072,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "Elixir-Code-Smells",
       "full_name": "lucasvegi/Elixir-Code-Smells",
       "owner": "lucasvegi",
@@ -1085,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "horde",
       "full_name": "elixir-horde/horde",
       "owner": "elixir-horde",
@@ -1098,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "mint",
       "full_name": "elixir-mint/mint",
       "owner": "elixir-mint",
@@ -1111,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "kaffy",
       "full_name": "aesmail/kaffy",
       "owner": "aesmail",
@@ -1124,7 +1137,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "midarr-server",
       "full_name": "midarrlabs/midarr-server",
       "owner": "midarrlabs",
@@ -1137,7 +1150,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "mox",
       "full_name": "dashbitco/mox",
       "owner": "dashbitco",
@@ -1150,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "nebulex",
       "full_name": "elixir-nebulex/nebulex",
       "owner": "elixir-nebulex",
@@ -1163,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "hound",
       "full_name": "HashNuke/hound",
       "owner": "HashNuke",
@@ -1176,20 +1189,20 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "finch",
       "full_name": "sneako/finch",
       "owner": "sneako",
       "avatar_url": "https://github.com/sneako.png?size=80",
       "html_url": "https://github.com/sneako/finch",
-      "stars": 1365,
+      "stars": 1364,
       "forks": 155,
       "language": "Elixir",
       "description": "Elixir HTTP client, focused on performance",
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "live_beats",
       "full_name": "fly-apps/live_beats",
       "owner": "fly-apps",
@@ -1202,7 +1215,7 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "ex_aws",
       "full_name": "ex-aws/ex_aws",
       "owner": "ex-aws",
@@ -1215,7 +1228,7 @@
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "uneebee",
       "full_name": "zoonk/uneebee",
       "owner": "zoonk",
@@ -1228,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "req",
       "full_name": "wojtekmach/req",
       "owner": "wojtekmach",
@@ -1241,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "comeonin",
       "full_name": "riverrun/comeonin",
       "owner": "riverrun",
@@ -1254,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "maru",
       "full_name": "elixir-maru/maru",
       "owner": "elixir-maru",
@@ -1267,20 +1280,20 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "explorer",
       "full_name": "elixir-explorer/explorer",
       "owner": "elixir-explorer",
       "avatar_url": "https://github.com/elixir-explorer.png?size=80",
       "html_url": "https://github.com/elixir-explorer/explorer",
       "stars": 1295,
-      "forks": 158,
+      "forks": 159,
       "language": "Elixir",
       "description": "Series (one-dimensional) and dataframes (two-dimensional) for fast and elegant data exploration in Elixir",
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "fast-elixir",
       "full_name": "devonestes/fast-elixir",
       "owner": "devonestes",
@@ -1290,19 +1303,6 @@
       "forks": 43,
       "language": "Elixir",
       "description": ":dash: Writing Fast Elixir :heart_eyes: -- Collect Common Elixir idioms.",
-      "size": 0
-    },
-    {
-      "rank": 100,
-      "name": "policr-mini",
-      "full_name": "Hentioe/policr-mini",
-      "owner": "Hentioe",
-      "avatar_url": "https://github.com/Hentioe.png?size=80",
-      "html_url": "https://github.com/Hentioe/policr-mini",
-      "stars": 1272,
-      "forks": 115,
-      "language": "Elixir",
-      "description": "专注于验证的 Telegram 机器人",
       "size": 0
     }
   ]
