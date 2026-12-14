@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-13T12:19:22.960Z",
+  "lastUpdated": "2026-12-14T13:04:45.104Z",
   "repos": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
       "owner": "open-source-flash",
       "avatar_url": "https://github.com/open-source-flash.png?size=80",
       "html_url": "https://github.com/open-source-flash/open-source-flash",
-      "stars": 7314,
+      "stars": 7315,
       "forks": 111,
       "language": "ActionScript",
       "description": "Petition to open source Flash and Shockwave spec",
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3138,
+      "stars": 3139,
       "forks": 813,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",

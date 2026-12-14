@@ -3,7 +3,7 @@
   "label": "Nim",
   "title": "Top 100 Nim Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ANim&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-13T12:19:30.214Z",
+  "lastUpdated": "2026-12-14T13:04:52.249Z",
   "repos": [
     {
       "rank": 1,
@@ -13,11 +13,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/Nim",
       "stars": 18356,
-      "forks": 1583,
+      "forks": 1582,
       "language": "Nim",
       "description": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).",
-      "size": 129240,
-      "sizeFormatted": "126.21 MB",
+      "size": 129270,
+      "sizeFormatted": "126.24 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,8 +27,8 @@
       "owner": "zedeus",
       "avatar_url": "https://avatars.githubusercontent.com/u/9434921?v=4",
       "html_url": "https://github.com/zedeus/nitter",
-      "stars": 14444,
-      "forks": 1389,
+      "stars": 14445,
+      "forks": 1388,
       "language": "Nim",
       "description": "Alternative Twitter front-end",
       "size": 6339,
@@ -42,16 +42,31 @@
       "owner": "WyattBlue",
       "avatar_url": "https://avatars.githubusercontent.com/u/57511737?v=4",
       "html_url": "https://github.com/WyattBlue/auto-editor",
-      "stars": 6414,
-      "forks": 826,
+      "stars": 6427,
+      "forks": 832,
       "language": "Nim",
       "description": "Effort free video editing!",
-      "size": 121994,
-      "sizeFormatted": "119.13 MB",
+      "size": 122141,
+      "sizeFormatted": "119.28 MB",
       "weightTier": "heavy"
     },
     {
       "rank": 4,
+      "name": "PyAV",
+      "full_name": "PyAV-Org/PyAV",
+      "owner": "PyAV-Org",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64333260?v=4",
+      "html_url": "https://github.com/PyAV-Org/PyAV",
+      "stars": 3358,
+      "forks": 472,
+      "language": "Nim",
+      "description": "﻿﻿Pythonic bindings for FFmpeg's libraries.",
+      "size": 19017,
+      "sizeFormatted": "18.57 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 5,
       "name": "OffensiveNim",
       "full_name": "byt3bl33d3r/OffensiveNim",
       "owner": "byt3bl33d3r",
@@ -66,13 +81,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "vim_cubed",
       "full_name": "oakes/vim_cubed",
       "owner": "oakes",
       "avatar_url": "https://avatars.githubusercontent.com/u/216147?v=4",
       "html_url": "https://github.com/oakes/vim_cubed",
-      "stars": 2730,
+      "stars": 2729,
       "forks": 37,
       "language": "Nim",
       "description": "Vim rendered on a cube for no reason",
@@ -81,7 +96,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "maldev-for-dummies",
       "full_name": "chvancooten/maldev-for-dummies",
       "owner": "chvancooten",
@@ -96,7 +111,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "jester",
       "full_name": "dom96/jester",
       "owner": "dom96",
@@ -111,13 +126,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "nimpy",
       "full_name": "yglukhov/nimpy",
       "owner": "yglukhov",
       "avatar_url": "https://avatars.githubusercontent.com/u/6962409?v=4",
       "html_url": "https://github.com/yglukhov/nimpy",
-      "stars": 1590,
+      "stars": 1589,
       "forks": 65,
       "language": "Nim",
       "description": "Nim - Python bridge",
@@ -126,7 +141,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "awesome-nim",
       "full_name": "ringabout/awesome-nim",
       "owner": "ringabout",
@@ -141,7 +156,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Arraymancer",
       "full_name": "mratsim/Arraymancer",
       "owner": "mratsim",
@@ -156,13 +171,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "nimble",
       "full_name": "nim-lang/nimble",
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/nimble",
-      "stars": 1413,
+      "stars": 1412,
       "forks": 218,
       "language": "Nim",
       "description": "Package manager for the Nim programming language.",
@@ -171,7 +186,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "prologue",
       "full_name": "planety/prologue",
       "owner": "planety",
@@ -186,7 +201,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "codetracer",
       "full_name": "metacraft-labs/codetracer",
       "owner": "metacraft-labs",
@@ -196,12 +211,12 @@
       "forks": 28,
       "language": "Nim",
       "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.",
-      "size": 146518,
-      "sizeFormatted": "143.08 MB",
+      "size": 147539,
+      "sizeFormatted": "144.08 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "nimx",
       "full_name": "yglukhov/nimx",
       "owner": "yglukhov",
@@ -216,7 +231,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "karax",
       "full_name": "karaxnim/karax",
       "owner": "karaxnim",
@@ -231,7 +246,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "faster-than-requests",
       "full_name": "juancarlospaco/faster-than-requests",
       "owner": "juancarlospaco",
@@ -246,7 +261,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "LibVF.IO",
       "full_name": "Arc-Compute/LibVF.IO",
       "owner": "Arc-Compute",
@@ -261,14 +276,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "boomer",
       "full_name": "tsoding/boomer",
       "owner": "tsoding",
       "avatar_url": "https://avatars.githubusercontent.com/u/18597647?v=4",
       "html_url": "https://github.com/tsoding/boomer",
-      "stars": 907,
-      "forks": 75,
+      "stars": 908,
+      "forks": 74,
       "language": "Nim",
       "description": "Zoomer application for Linux",
       "size": 7067,
@@ -276,7 +291,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "mosdepth",
       "full_name": "brentp/mosdepth",
       "owner": "brentp",
@@ -291,7 +306,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "torrentinim",
       "full_name": "sergiotapia/torrentinim",
       "owner": "sergiotapia",
@@ -306,7 +321,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Nimcrypt2",
       "full_name": "icyguider/Nimcrypt2",
       "owner": "icyguider",
@@ -321,7 +336,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "pixie",
       "full_name": "treeform/pixie",
       "owner": "treeform",
@@ -336,7 +351,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "fidget",
       "full_name": "treeform/fidget",
       "owner": "treeform",
@@ -351,7 +366,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "NiGui",
       "full_name": "simonkrauter/NiGui",
       "owner": "simonkrauter",
@@ -366,7 +381,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 25,
+      "rank": 26,
+      "name": "nimforum",
+      "full_name": "nim-lang/nimforum",
+      "owner": "nim-lang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
+      "html_url": "https://github.com/nim-lang/nimforum",
+      "stars": 788,
+      "forks": 71,
+      "language": "Nim",
+      "description": "Lightweight alternative to Discourse written in Nim",
+      "size": 1424,
+      "sizeFormatted": "1.39 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 27,
       "name": "nlvm",
       "full_name": "arnetheduck/nlvm",
       "owner": "arnetheduck",
@@ -381,22 +411,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 26,
-      "name": "nimforum",
-      "full_name": "nim-lang/nimforum",
-      "owner": "nim-lang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
-      "html_url": "https://github.com/nim-lang/nimforum",
-      "stars": 787,
-      "forks": 71,
-      "language": "Nim",
-      "description": "Lightweight alternative to Discourse written in Nim",
-      "size": 1424,
-      "sizeFormatted": "1.39 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 27,
+      "rank": 28,
       "name": "moe",
       "full_name": "fox0430/moe",
       "owner": "fox0430",
@@ -406,12 +421,12 @@
       "forks": 40,
       "language": "Nim",
       "description": "A command line based editor inspired by Vim. Written in Nim.",
-      "size": 22323,
-      "sizeFormatted": "21.80 MB",
+      "size": 22633,
+      "sizeFormatted": "22.10 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "worm",
       "full_name": "codic12/worm",
       "owner": "codic12",
@@ -426,7 +441,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "NimShellCodeLoader",
       "full_name": "aeverj/NimShellCodeLoader",
       "owner": "aeverj",
@@ -441,7 +456,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "choosenim",
       "full_name": "dom96/choosenim",
       "owner": "dom96",
@@ -456,7 +471,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "INim",
       "full_name": "inim-repl/INim",
       "owner": "inim-repl",
@@ -471,7 +486,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "nimbus-eth2",
       "full_name": "status-im/nimbus-eth2",
       "owner": "status-im",
@@ -481,12 +496,12 @@
       "forks": 365,
       "language": "Nim",
       "description": "Nim implementation of the Ethereum Beacon Chain",
-      "size": 81229,
-      "sizeFormatted": "79.33 MB",
+      "size": 81295,
+      "sizeFormatted": "79.39 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "happyx",
       "full_name": "HapticX/happyx",
       "owner": "HapticX",
@@ -501,7 +516,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "nico",
       "full_name": "ftsf/nico",
       "owner": "ftsf",
@@ -516,13 +531,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "nitch",
       "full_name": "ssleert/nitch",
       "owner": "ssleert",
       "avatar_url": "https://avatars.githubusercontent.com/u/68077937?v=4",
       "html_url": "https://github.com/ssleert/nitch",
-      "stars": 647,
+      "stars": 646,
       "forks": 64,
       "language": "Nim",
       "description": "nitch - incredibly fast system fetch written in nim",
@@ -531,7 +546,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "nimbus-eth1",
       "full_name": "status-im/nimbus-eth1",
       "owner": "status-im",
@@ -541,12 +556,12 @@
       "forks": 171,
       "language": "Nim",
       "description": "Nimbus: an Ethereum Execution Client for Resource-Restricted Devices",
-      "size": 261381,
-      "sizeFormatted": "255.25 MB",
+      "size": 262455,
+      "sizeFormatted": "256.30 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "nimkernel",
       "full_name": "dom96/nimkernel",
       "owner": "dom96",
@@ -561,7 +576,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "weave",
       "full_name": "mratsim/weave",
       "owner": "mratsim",
@@ -576,7 +591,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "cligen",
       "full_name": "c-blake/cligen",
       "owner": "c-blake",
@@ -591,7 +606,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "ImThemes",
       "full_name": "Patitotective/ImThemes",
       "owner": "Patitotective",
@@ -606,7 +621,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "ReverseTlsTunnel",
       "full_name": "radkesvat/ReverseTlsTunnel",
       "owner": "radkesvat",
@@ -621,7 +636,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "nimwave",
       "full_name": "ansiwave/nimwave",
       "owner": "ansiwave",
@@ -636,7 +651,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "NimForUE",
       "full_name": "jmgomez/NimForUE",
       "owner": "jmgomez",
@@ -651,7 +666,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "c2nim",
       "full_name": "nim-lang/c2nim",
       "owner": "nim-lang",
@@ -666,7 +681,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "WinAPI-Fun",
       "full_name": "adeemm/WinAPI-Fun",
       "owner": "adeemm",
@@ -681,7 +696,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "winim",
       "full_name": "khchen/winim",
       "owner": "khchen",
@@ -696,7 +711,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "futhark",
       "full_name": "PMunch/futhark",
       "owner": "PMunch",
@@ -711,7 +726,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "godot-nim",
       "full_name": "pragmagic/godot-nim",
       "owner": "pragmagic",
@@ -726,7 +741,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "constantine",
       "full_name": "mratsim/constantine",
       "owner": "mratsim",
@@ -741,37 +756,37 @@
       "weightTier": "medium"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "packages",
       "full_name": "nim-lang/packages",
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/packages",
       "stars": 503,
-      "forks": 812,
+      "forks": 814,
       "language": "Nim",
       "description": "List of packages for Nimble",
-      "size": 7003,
+      "size": 7004,
       "sizeFormatted": "6.84 MB",
       "weightTier": "light"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "nimony",
       "full_name": "nim-lang/nimony",
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/nimony",
-      "stars": 500,
+      "stars": 501,
       "forks": 66,
       "language": "Nim",
       "description": "Nimony is a new Nim implementation that is in heavy development.",
-      "size": 20094,
-      "sizeFormatted": "19.62 MB",
+      "size": 20080,
+      "sizeFormatted": "19.61 MB",
       "weightTier": "light"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "fusion",
       "full_name": "khaledh/fusion",
       "owner": "khaledh",
@@ -786,7 +801,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "NimPackt-v1",
       "full_name": "chvancooten/NimPackt-v1",
       "owner": "chvancooten",
@@ -801,14 +816,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "enu",
       "full_name": "getenu/enu",
       "owner": "getenu",
       "avatar_url": "https://avatars.githubusercontent.com/u/228343895?v=4",
       "html_url": "https://github.com/getenu/enu",
       "stars": 486,
-      "forks": 13,
+      "forks": 14,
       "language": "Nim",
       "description": "A Logo-like 3D environment, implemented in Nim",
       "size": 380005,
@@ -816,7 +831,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "httpbeast",
       "full_name": "dom96/httpbeast",
       "owner": "dom96",
@@ -831,7 +846,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "illwill",
       "full_name": "johnnovak/illwill",
       "owner": "johnnovak",
@@ -846,7 +861,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "nimtorch",
       "full_name": "sinkingsugar/nimtorch",
       "owner": "sinkingsugar",
@@ -861,7 +876,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "owlkettle",
       "full_name": "can-lehmann/owlkettle",
       "owner": "can-lehmann",
@@ -876,7 +891,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "Nimbo-C2",
       "full_name": "itaymigdal/Nimbo-C2",
       "owner": "itaymigdal",
@@ -891,7 +906,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "pyMeow",
       "full_name": "qb-0/pyMeow",
       "owner": "qb-0",
@@ -906,7 +921,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "nimlsp",
       "full_name": "PMunch/nimlsp",
       "owner": "PMunch",
@@ -921,7 +936,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "taskopen",
       "full_name": "jschlatow/taskopen",
       "owner": "jschlatow",
@@ -936,7 +951,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "chalk",
       "full_name": "crashappsec/chalk",
       "owner": "crashappsec",
@@ -951,7 +966,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "conquest",
       "full_name": "jakobfriedl/conquest",
       "owner": "jakobfriedl",
@@ -966,13 +981,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "nim-chronos",
       "full_name": "status-im/nim-chronos",
       "owner": "status-im",
       "avatar_url": "https://avatars.githubusercontent.com/u/11767950?v=4",
       "html_url": "https://github.com/status-im/nim-chronos",
-      "stars": 417,
+      "stars": 418,
       "forks": 67,
       "language": "Nim",
       "description": "Chronos - An efficient library for asynchronous programming",
@@ -981,7 +996,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "norm",
       "full_name": "moigagoo/norm",
       "owner": "moigagoo",
@@ -996,7 +1011,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "NimScan",
       "full_name": "elddy/NimScan",
       "owner": "elddy",
@@ -1011,7 +1026,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "nimgl",
       "full_name": "nimgl/nimgl",
       "owner": "nimgl",
@@ -1026,7 +1041,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "NimBlackout",
       "full_name": "Helixo32/NimBlackout",
       "owner": "Helixo32",
@@ -1041,7 +1056,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "ansiwave",
       "full_name": "ansiwave/ansiwave",
       "owner": "ansiwave",
@@ -1056,7 +1071,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "NimExec",
       "full_name": "frkngksl/NimExec",
       "owner": "frkngksl",
@@ -1071,7 +1086,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "ttop",
       "full_name": "inv2004/ttop",
       "owner": "inv2004",
@@ -1086,7 +1101,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "spry",
       "full_name": "gokr/spry",
       "owner": "gokr",
@@ -1101,7 +1116,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "Aporia",
       "full_name": "dom96/Aporia",
       "owner": "dom96",
@@ -1116,7 +1131,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "nimterop",
       "full_name": "nimterop/nimterop",
       "owner": "nimterop",
@@ -1131,7 +1146,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "pipelines",
       "full_name": "calebwin/pipelines",
       "owner": "calebwin",
@@ -1146,7 +1161,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "wNim",
       "full_name": "khchen/wNim",
       "owner": "khchen",
@@ -1161,7 +1176,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "nimskull",
       "full_name": "nim-works/nimskull",
       "owner": "nim-works",
@@ -1176,7 +1191,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "somalier",
       "full_name": "brentp/somalier",
       "owner": "brentp",
@@ -1191,7 +1206,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "FakeTlsTunnel",
       "full_name": "radkesvat/FakeTlsTunnel",
       "owner": "radkesvat",
@@ -1206,7 +1221,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "grc2",
       "full_name": "andreiverse/grc2",
       "owner": "andreiverse",
@@ -1221,7 +1236,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "NimData",
       "full_name": "bluenote10/NimData",
       "owner": "bluenote10",
@@ -1236,7 +1251,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "mummy",
       "full_name": "guzba/mummy",
       "owner": "guzba",
@@ -1251,7 +1266,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "npeg",
       "full_name": "zevv/npeg",
       "owner": "zevv",
@@ -1266,7 +1281,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "min",
       "full_name": "h3rald/min",
       "owner": "h3rald",
@@ -1281,7 +1296,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "nim-libp2p",
       "full_name": "iftech/nim-libp2p",
       "owner": "iftech",
@@ -1291,12 +1306,12 @@
       "forks": 79,
       "language": "Nim",
       "description": "libp2p implementation in Nim",
-      "size": 104533,
-      "sizeFormatted": "102.08 MB",
+      "size": 104554,
+      "sizeFormatted": "102.10 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "npainter",
       "full_name": "mrgaturus/npainter",
       "owner": "mrgaturus",
@@ -1311,7 +1326,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "nimdow",
       "full_name": "avahe-kellenberger/nimdow",
       "owner": "avahe-kellenberger",
@@ -1326,7 +1341,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "vaf",
       "full_name": "andreiverse/vaf",
       "owner": "andreiverse",
@@ -1341,7 +1356,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "langserver",
       "full_name": "nim-lang/langserver",
       "owner": "nim-lang",
@@ -1356,7 +1371,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "jsony",
       "full_name": "treeform/jsony",
       "owner": "treeform",
@@ -1371,7 +1386,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "catnap",
       "full_name": "iinsertNameHere/catnap",
       "owner": "iinsertNameHere",
@@ -1386,7 +1401,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "gintro",
       "full_name": "StefanSalewski/gintro",
       "owner": "StefanSalewski",
@@ -1401,7 +1416,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "laser",
       "full_name": "mratsim/laser",
       "owner": "mratsim",
@@ -1416,7 +1431,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "Nim-RunPE",
       "full_name": "S3cur3Th1sSh1t/Nim-RunPE",
       "owner": "S3cur3Th1sSh1t",
@@ -1431,7 +1446,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "animdustry",
       "full_name": "Anuken/animdustry",
       "owner": "Anuken",
@@ -1446,7 +1461,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "nimes",
       "full_name": "def-/nimes",
       "owner": "def-",
@@ -1461,7 +1476,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "zippy",
       "full_name": "guzba/zippy",
       "owner": "guzba",
@@ -1476,7 +1491,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "patty",
       "full_name": "andreaferretti/patty",
       "owner": "andreaferretti",
@@ -1489,21 +1504,6 @@
       "size": 96,
       "sizeFormatted": "96 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 100,
-      "name": "slivar",
-      "full_name": "brentp/slivar",
-      "owner": "brentp",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1739?v=4",
-      "html_url": "https://github.com/brentp/slivar",
-      "stars": 274,
-      "forks": 25,
-      "language": "Nim",
-      "description": "genetic variant expressions, annotation, and filtering for great good.",
-      "size": 3442,
-      "sizeFormatted": "3.36 MB",
-      "weightTier": "light"
     }
   ]
 }

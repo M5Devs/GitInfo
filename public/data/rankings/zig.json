@@ -3,7 +3,7 @@
   "label": "Zig",
   "title": "Top 100 Zig Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AZig&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-13T12:19:28.068Z",
+  "lastUpdated": "2026-12-14T13:04:49.932Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "ghostty-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/169223740?v=4",
       "html_url": "https://github.com/ghostty-org/ghostty",
-      "stars": 65187,
-      "forks": 4054,
+      "stars": 65232,
+      "forks": 4063,
       "language": "Zig",
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "size": 97111,
-      "sizeFormatted": "94.83 MB",
+      "size": 97099,
+      "sizeFormatted": "94.82 MB",
       "weightTier": "medium"
     },
     {
@@ -27,8 +27,8 @@
       "owner": "ziglang",
       "avatar_url": "https://avatars.githubusercontent.com/u/27973237?v=4",
       "html_url": "https://github.com/ziglang/zig",
-      "stars": 43550,
-      "forks": 3077,
+      "stars": 43557,
+      "forks": 3079,
       "language": "Zig",
       "description": "Moved to Codeberg",
       "size": 443097,
@@ -42,12 +42,12 @@
       "owner": "lightpanda-io",
       "avatar_url": "https://avatars.githubusercontent.com/u/145980012?v=4",
       "html_url": "https://github.com/lightpanda-io/browser",
-      "stars": 43161,
-      "forks": 2195,
+      "stars": 43195,
+      "forks": 2197,
       "language": "Zig",
       "description": "Lightpanda: the headless browser designed for AI and automation",
-      "size": 53796,
-      "sizeFormatted": "52.54 MB",
+      "size": 54362,
+      "sizeFormatted": "53.09 MB",
       "weightTier": "medium"
     },
     {
@@ -57,8 +57,8 @@
       "owner": "tigerbeetle",
       "avatar_url": "https://avatars.githubusercontent.com/u/112812516?v=4",
       "html_url": "https://github.com/tigerbeetle/tigerbeetle",
-      "stars": 17688,
-      "forks": 957,
+      "stars": 17697,
+      "forks": 958,
       "language": "Zig",
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "size": 59249,
@@ -72,7 +72,7 @@
       "owner": "blackboardsh",
       "avatar_url": "https://avatars.githubusercontent.com/u/119625862?v=4",
       "html_url": "https://github.com/blackboardsh/electrobun",
-      "stars": 13147,
+      "stars": 13149,
       "forks": 390,
       "language": "Zig",
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
@@ -87,12 +87,12 @@
       "owner": "nullclaw",
       "avatar_url": "https://avatars.githubusercontent.com/u/262007611?v=4",
       "html_url": "https://github.com/nullclaw/nullclaw",
-      "stars": 8258,
+      "stars": 8256,
       "forks": 969,
       "language": "Zig",
       "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
-      "size": 14255,
-      "sizeFormatted": "13.92 MB",
+      "size": 13610,
+      "sizeFormatted": "13.29 MB",
       "weightTier": "light"
     },
     {
@@ -102,12 +102,12 @@
       "owner": "vercel-labs",
       "avatar_url": "https://avatars.githubusercontent.com/u/108547162?v=4",
       "html_url": "https://github.com/vercel-labs/native",
-      "stars": 7884,
-      "forks": 336,
+      "stars": 7886,
+      "forks": 337,
       "language": "Zig",
       "description": "Toolkit for building native desktop apps",
-      "size": 89679,
-      "sizeFormatted": "87.58 MB",
+      "size": 93686,
+      "sizeFormatted": "91.49 MB",
       "weightTier": "medium"
     },
     {
@@ -132,12 +132,12 @@
       "owner": "roc-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/63474338?v=4",
       "html_url": "https://github.com/roc-lang/roc",
-      "stars": 6353,
+      "stars": 6356,
       "forks": 439,
       "language": "Zig",
       "description": "A fast, friendly, functional language.",
-      "size": 741461,
-      "sizeFormatted": "724.08 MB",
+      "size": 802188,
+      "sizeFormatted": "783.39 MB",
       "weightTier": "heavy"
     },
     {
@@ -147,7 +147,7 @@
       "owner": "zigtools",
       "avatar_url": "https://avatars.githubusercontent.com/u/65322356?v=4",
       "html_url": "https://github.com/zigtools/zls",
-      "stars": 5490,
+      "stars": 5501,
       "forks": 487,
       "language": "Zig",
       "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
@@ -192,12 +192,12 @@
       "owner": "zml",
       "avatar_url": "https://avatars.githubusercontent.com/u/149780728?v=4",
       "html_url": "https://github.com/zml/zml",
-      "stars": 4534,
-      "forks": 225,
+      "stars": 4536,
+      "forks": 226,
       "language": "Zig",
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "size": 83644,
-      "sizeFormatted": "81.68 MB",
+      "size": 83754,
+      "sizeFormatted": "81.79 MB",
       "weightTier": "medium"
     },
     {
@@ -222,12 +222,12 @@
       "owner": "vercel-labs",
       "avatar_url": "https://avatars.githubusercontent.com/u/108547162?v=4",
       "html_url": "https://github.com/vercel-labs/fx",
-      "stars": 4324,
+      "stars": 4337,
       "forks": 506,
       "language": "Zig",
       "description": "Unix like coding agent",
-      "size": 248098,
-      "sizeFormatted": "242.28 MB",
+      "size": 264848,
+      "sizeFormatted": "258.64 MB",
       "weightTier": "heavy"
     },
     {
@@ -237,12 +237,12 @@
       "owner": "PixelGuys",
       "avatar_url": "https://avatars.githubusercontent.com/u/42113569?v=4",
       "html_url": "https://github.com/PixelGuys/Cubyz",
-      "stars": 3794,
+      "stars": 3797,
       "forks": 252,
       "language": "Zig",
       "description": "Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.",
-      "size": 110680,
-      "sizeFormatted": "108.09 MB",
+      "size": 110696,
+      "sizeFormatted": "108.10 MB",
       "weightTier": "heavy"
     },
     {
@@ -252,8 +252,8 @@
       "owner": "mitchellh",
       "avatar_url": "https://avatars.githubusercontent.com/u/1299?v=4",
       "html_url": "https://github.com/mitchellh/libxev",
-      "stars": 3628,
-      "forks": 279,
+      "stars": 3629,
+      "forks": 280,
       "language": "Zig",
       "description": "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.",
       "size": 1234,
@@ -268,10 +268,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/7355528?v=4",
       "html_url": "https://github.com/jstrieb/github-stats",
       "stars": 3574,
-      "forks": 810,
+      "forks": 809,
       "language": "Zig",
       "description": "Better GitHub statistics images for your profile, with stats from private repos too",
-      "size": 2854,
+      "size": 2855,
       "sizeFormatted": "2.79 MB",
       "weightTier": "light"
     },
@@ -282,7 +282,7 @@
       "owner": "dmtrKovalenko",
       "avatar_url": "https://avatars.githubusercontent.com/u/16926049?v=4",
       "html_url": "https://github.com/dmtrKovalenko/odiff",
-      "stars": 3317,
+      "stars": 3318,
       "forks": 120,
       "language": "Zig",
       "description": "A very fast SIMD-first image comparison library (with nodejs API)",
@@ -297,8 +297,8 @@
       "owner": "duty1g",
       "avatar_url": "https://avatars.githubusercontent.com/u/3162883?v=4",
       "html_url": "https://github.com/duty1g/x64dbg-mcp-server",
-      "stars": 2982,
-      "forks": 348,
+      "stars": 2990,
+      "forks": 349,
       "language": "Zig",
       "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
       "size": 1788,
@@ -312,7 +312,7 @@
       "owner": "Loongphy",
       "avatar_url": "https://avatars.githubusercontent.com/u/42089082?v=4",
       "html_url": "https://github.com/Loongphy/codex-auth",
-      "stars": 2917,
+      "stars": 2920,
       "forks": 167,
       "language": "Zig",
       "description": "A CLI tool to switch and manage Codex accounts",
@@ -342,12 +342,12 @@
       "owner": "ddalcu",
       "avatar_url": "https://avatars.githubusercontent.com/u/869085?v=4",
       "html_url": "https://github.com/ddalcu/mlx-serve",
-      "stars": 2853,
-      "forks": 324,
+      "stars": 2882,
+      "forks": 326,
       "language": "Zig",
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
-      "size": 177336,
-      "sizeFormatted": "173.18 MB",
+      "size": 177691,
+      "sizeFormatted": "173.53 MB",
       "weightTier": "heavy"
     },
     {
@@ -357,7 +357,7 @@
       "owner": "pedropark99",
       "avatar_url": "https://avatars.githubusercontent.com/u/69123925?v=4",
       "html_url": "https://github.com/pedropark99/zig-book",
-      "stars": 2746,
+      "stars": 2749,
       "forks": 173,
       "language": "Zig",
       "description": "An open, technical and introductory book for the Zig programming language 📚📖",
@@ -372,12 +372,12 @@
       "owner": "ashhart",
       "avatar_url": "https://avatars.githubusercontent.com/u/71890694?v=4",
       "html_url": "https://github.com/ashhart/TensorFold",
-      "stars": 2737,
-      "forks": 585,
+      "stars": 2749,
+      "forks": 590,
       "language": "Zig",
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "size": 159450,
-      "sizeFormatted": "155.71 MB",
+      "size": 161347,
+      "sizeFormatted": "157.57 MB",
       "weightTier": "heavy"
     },
     {
@@ -387,7 +387,7 @@
       "owner": "capy-ui",
       "avatar_url": "https://avatars.githubusercontent.com/u/110254452?v=4",
       "html_url": "https://github.com/capy-ui/capy",
-      "stars": 2725,
+      "stars": 2726,
       "forks": 104,
       "language": "Zig",
       "description": "💻Build one codebase and get native UI on Windows, Linux and Web",
@@ -402,7 +402,7 @@
       "owner": "neurocyte",
       "avatar_url": "https://avatars.githubusercontent.com/u/1552770?v=4",
       "html_url": "https://github.com/neurocyte/flow",
-      "stars": 2581,
+      "stars": 2580,
       "forks": 134,
       "language": "Zig",
       "description": "Flow Control: a programmer's text editor",
@@ -417,7 +417,7 @@
       "owner": "ZigEmbeddedGroup",
       "avatar_url": "https://avatars.githubusercontent.com/u/80392719?v=4",
       "html_url": "https://github.com/ZigEmbeddedGroup/microzig",
-      "stars": 2368,
+      "stars": 2371,
       "forks": 213,
       "language": "Zig",
       "description": "MicroZig is a toolbox for building embedded applications in Zig.",
@@ -432,7 +432,7 @@
       "owner": "neurosnap",
       "avatar_url": "https://avatars.githubusercontent.com/u/1940365?v=4",
       "html_url": "https://github.com/neurosnap/zmx",
-      "stars": 2334,
+      "stars": 2336,
       "forks": 192,
       "language": "Zig",
       "description": "Session attach/detach for the terminal",
@@ -492,7 +492,7 @@
       "owner": "raylib-zig",
       "avatar_url": "https://avatars.githubusercontent.com/u/225263906?v=4",
       "html_url": "https://github.com/raylib-zig/raylib-zig",
-      "stars": 1940,
+      "stars": 1942,
       "forks": 275,
       "language": "Zig",
       "description": "Manually tweaked, auto-generated raylib bindings for zig. https://github.com/raysan5/raylib",
@@ -507,12 +507,12 @@
       "owner": "Vexu",
       "avatar_url": "https://avatars.githubusercontent.com/u/15308111?v=4",
       "html_url": "https://github.com/Vexu/arocc",
-      "stars": 1878,
-      "forks": 121,
+      "stars": 1877,
+      "forks": 123,
       "language": "Zig",
       "description": "A modern fully featured C compiler.",
-      "size": 7213,
-      "sizeFormatted": "7.04 MB",
+      "size": 7295,
+      "sizeFormatted": "7.12 MB",
       "weightTier": "light"
     },
     {
@@ -537,7 +537,7 @@
       "owner": "david-vanderson",
       "avatar_url": "https://avatars.githubusercontent.com/u/3290996?v=4",
       "html_url": "https://github.com/david-vanderson/dvui",
-      "stars": 1791,
+      "stars": 1794,
       "forks": 163,
       "language": "Zig",
       "description": "Immediate Zig GUI for Apps and Games",
@@ -562,27 +562,12 @@
     },
     {
       "rank": 38,
-      "name": "http.zig",
-      "full_name": "karlseguin/http.zig",
-      "owner": "karlseguin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/206480?v=4",
-      "html_url": "https://github.com/karlseguin/http.zig",
-      "stars": 1650,
-      "forks": 141,
-      "language": "Zig",
-      "description": "An HTTP/1.1 server for zig",
-      "size": 1157,
-      "sizeFormatted": "1.13 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 39,
       "name": "zig-clap",
       "full_name": "Hejsil/zig-clap",
       "owner": "Hejsil",
       "avatar_url": "https://avatars.githubusercontent.com/u/3759175?v=4",
       "html_url": "https://github.com/Hejsil/zig-clap",
-      "stars": 1649,
+      "stars": 1650,
       "forks": 101,
       "language": "Zig",
       "description": "Command line argument parsing library",
@@ -591,13 +576,28 @@
       "weightTier": "feather"
     },
     {
+      "rank": 39,
+      "name": "http.zig",
+      "full_name": "karlseguin/http.zig",
+      "owner": "karlseguin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206480?v=4",
+      "html_url": "https://github.com/karlseguin/http.zig",
+      "stars": 1649,
+      "forks": 143,
+      "language": "Zig",
+      "description": "An HTTP/1.1 server for zig",
+      "size": 1157,
+      "sizeFormatted": "1.13 MB",
+      "weightTier": "light"
+    },
+    {
       "rank": 40,
       "name": "nullhub",
       "full_name": "nullclaw/nullhub",
       "owner": "nullclaw",
       "avatar_url": "https://avatars.githubusercontent.com/u/262007611?v=4",
       "html_url": "https://github.com/nullclaw/nullhub",
-      "stars": 1574,
+      "stars": 1573,
       "forks": 75,
       "language": "Zig",
       "description": "Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task pipelines, and system health",
@@ -616,8 +616,8 @@
       "forks": 39,
       "language": "Zig",
       "description": "👨‍🚀  buzz, A small/lightweight statically typed scripting language",
-      "size": 9713,
-      "sizeFormatted": "9.49 MB",
+      "size": 9786,
+      "sizeFormatted": "9.56 MB",
       "weightTier": "light"
     },
     {
@@ -627,7 +627,7 @@
       "owner": "jetzig-framework",
       "avatar_url": "https://avatars.githubusercontent.com/u/157241284?v=4",
       "html_url": "https://github.com/jetzig-framework/jetzig",
-      "stars": 1524,
+      "stars": 1523,
       "forks": 52,
       "language": "Zig",
       "description": "Jetzig is a web framework written in Zig",
@@ -657,7 +657,7 @@
       "owner": "fizzyedit",
       "avatar_url": "https://avatars.githubusercontent.com/u/289717583?v=4",
       "html_url": "https://github.com/fizzyedit/fizzy",
-      "stars": 1511,
+      "stars": 1512,
       "forks": 43,
       "language": "Zig",
       "description": "Application and plugin framework written in Zig",
@@ -672,7 +672,7 @@
       "owner": "kristoff-it",
       "avatar_url": "https://avatars.githubusercontent.com/u/1950733?v=4",
       "html_url": "https://github.com/kristoff-it/superhtml",
-      "stars": 1414,
+      "stars": 1415,
       "forks": 78,
       "language": "Zig",
       "description": "HTML Validator, Formatter, LSP, and Templating Language Library",
@@ -717,12 +717,12 @@
       "owner": "Seafoam-Labs",
       "avatar_url": "https://avatars.githubusercontent.com/u/255165115?v=4",
       "html_url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
-      "stars": 1321,
+      "stars": 1320,
       "forks": 124,
       "language": "Zig",
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
-      "size": 27900,
-      "sizeFormatted": "27.25 MB",
+      "size": 27931,
+      "sizeFormatted": "27.28 MB",
       "weightTier": "medium"
     },
     {
@@ -751,8 +751,8 @@
       "forks": 24,
       "language": "Zig",
       "description": "The fastest macOS package manager. Written in Zig. 3ms warm installs.",
-      "size": 16609,
-      "sizeFormatted": "16.22 MB",
+      "size": 16518,
+      "sizeFormatted": "16.13 MB",
       "weightTier": "light"
     },
     {
@@ -772,13 +772,28 @@
     },
     {
       "rank": 52,
+      "name": "sniplite",
+      "full_name": "MrTangLuyao/sniplite",
+      "owner": "MrTangLuyao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65329281?v=4",
+      "html_url": "https://github.com/MrTangLuyao/sniplite",
+      "stars": 1124,
+      "forks": 97,
+      "language": "Zig",
+      "description": "Ultra-light, blazing-fast screenshot and pin tool",
+      "size": 9129,
+      "sizeFormatted": "8.92 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 53,
       "name": "nanoui",
       "full_name": "justrach/nanoui",
       "owner": "justrach",
       "avatar_url": "https://avatars.githubusercontent.com/u/54503978?v=4",
       "html_url": "https://github.com/justrach/nanoui",
-      "stars": 1079,
-      "forks": 61,
+      "stars": 1081,
+      "forks": 63,
       "language": "Zig",
       "description": "Desktop apps in Zig, with native UI drawn on the GPU or a web frontend",
       "size": 28074,
@@ -786,13 +801,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "zigler",
       "full_name": "E-xyza/zigler",
       "owner": "E-xyza",
       "avatar_url": "https://avatars.githubusercontent.com/u/120962355?v=4",
       "html_url": "https://github.com/E-xyza/zigler",
-      "stars": 1069,
+      "stars": 1070,
       "forks": 60,
       "language": "Zig",
       "description": "zig nifs in elixir",
@@ -801,13 +816,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "oxwm",
       "full_name": "tonybanters/oxwm",
       "owner": "tonybanters",
       "avatar_url": "https://avatars.githubusercontent.com/u/27378358?v=4",
       "html_url": "https://github.com/tonybanters/oxwm",
-      "stars": 1069,
+      "stars": 1070,
       "forks": 86,
       "language": "Zig",
       "description": "",
@@ -816,22 +831,22 @@
       "weightTier": "medium"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "yuku",
       "full_name": "yuku-toolchain/yuku",
       "owner": "yuku-toolchain",
       "avatar_url": "https://avatars.githubusercontent.com/u/260574159?v=4",
       "html_url": "https://github.com/yuku-toolchain/yuku",
-      "stars": 1019,
+      "stars": 1020,
       "forks": 35,
       "language": "Zig",
       "description": "A correct, efficient compiler toolchain for JavaScript and TypeScript.",
-      "size": 23526,
-      "sizeFormatted": "22.97 MB",
+      "size": 23535,
+      "sizeFormatted": "22.98 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "turboAPI",
       "full_name": "justrach/turboAPI",
       "owner": "justrach",
@@ -841,12 +856,12 @@
       "forks": 29,
       "language": "Zig",
       "description": "FastAPI-compatible Python framework with Zig HTTP core; 7x faster, free-threading native",
-      "size": 295526,
+      "size": 295531,
       "sizeFormatted": "288.60 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "spice",
       "full_name": "judofyr/spice",
       "owner": "judofyr",
@@ -861,7 +876,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "vulkan-zig",
       "full_name": "Snektron/vulkan-zig",
       "owner": "Snektron",
@@ -876,7 +891,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "zigmod",
       "full_name": "nektro/zigmod",
       "owner": "nektro",
@@ -891,7 +906,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "graffiti",
       "full_name": "cztomsik/graffiti",
       "owner": "cztomsik",
@@ -906,7 +921,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "zpdf",
       "full_name": "Lulzx/zpdf",
       "owner": "Lulzx",
@@ -921,7 +936,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "zigimg",
       "full_name": "zigimg/zigimg",
       "owner": "zigimg",
@@ -936,7 +951,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "zig-webui",
       "full_name": "webui-dev/zig-webui",
       "owner": "webui-dev",
@@ -951,7 +966,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "zzz",
       "full_name": "tardy-org/zzz",
       "owner": "tardy-org",
@@ -961,12 +976,12 @@
       "forks": 48,
       "language": "Zig",
       "description": "A framework for writing performant and reliable networked services.",
-      "size": 1190,
-      "sizeFormatted": "1.16 MB",
+      "size": 1254,
+      "sizeFormatted": "1.22 MB",
       "weightTier": "light"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "ziggy-pydust",
       "full_name": "spiraldb/ziggy-pydust",
       "owner": "spiraldb",
@@ -981,7 +996,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "boo",
       "full_name": "coder/boo",
       "owner": "coder",
@@ -996,7 +1011,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "latticedb",
       "full_name": "jeffhajewski/latticedb",
       "owner": "jeffhajewski",
@@ -1011,13 +1026,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "xit",
       "full_name": "xit-vcs/xit",
       "owner": "xit-vcs",
       "avatar_url": "https://avatars.githubusercontent.com/u/258866700?v=4",
       "html_url": "https://github.com/xit-vcs/xit",
-      "stars": 752,
+      "stars": 753,
       "forks": 20,
       "language": "Zig",
       "description": "a git alternative written in zig",
@@ -1026,7 +1041,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "pluto",
       "full_name": "ZystemOS/pluto",
       "owner": "ZystemOS",
@@ -1041,7 +1056,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "evm-from-scratch",
       "full_name": "w1nt3r-eth/evm-from-scratch",
       "owner": "w1nt3r-eth",
@@ -1056,37 +1071,37 @@
       "weightTier": "feather"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "zio",
       "full_name": "lalinsky/zio",
       "owner": "lalinsky",
       "avatar_url": "https://avatars.githubusercontent.com/u/220839?v=4",
       "html_url": "https://github.com/lalinsky/zio",
-      "stars": 719,
+      "stars": 720,
       "forks": 57,
       "language": "Zig",
       "description": "Async I/O framework for Zig",
-      "size": 5272,
-      "sizeFormatted": "5.15 MB",
+      "size": 5335,
+      "sizeFormatted": "5.21 MB",
       "weightTier": "light"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "gooey",
       "full_name": "duanebester/gooey",
       "owner": "duanebester",
       "avatar_url": "https://avatars.githubusercontent.com/u/2539656?v=4",
       "html_url": "https://github.com/duanebester/gooey",
-      "stars": 711,
+      "stars": 715,
       "forks": 8,
       "language": "Zig",
       "description": "Gooey is a hybrid immediate/retained mode UI library designed for building fast, GPU-rendered cross-platform applications",
-      "size": 21640,
-      "sizeFormatted": "21.13 MB",
+      "size": 22351,
+      "sizeFormatted": "21.83 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "mewz",
       "full_name": "mewz-project/mewz",
       "owner": "mewz-project",
@@ -1096,12 +1111,12 @@
       "forks": 19,
       "language": "Zig",
       "description": "A unikernel designed specifically for running Wasm applications and compatible with WASI",
-      "size": 1436,
+      "size": 1431,
       "sizeFormatted": "1.40 MB",
       "weightTier": "light"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "skhd.zig",
       "full_name": "jackielii/skhd.zig",
       "owner": "jackielii",
@@ -1116,22 +1131,22 @@
       "weightTier": "light"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "sushi",
       "full_name": "beamivalice/sushi",
       "owner": "beamivalice",
       "avatar_url": "https://avatars.githubusercontent.com/u/197176783?v=4",
       "html_url": "https://github.com/beamivalice/sushi",
-      "stars": 674,
+      "stars": 675,
       "forks": 69,
       "language": "Zig",
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression. ",
-      "size": 150298,
-      "sizeFormatted": "146.78 MB",
+      "size": 146546,
+      "sizeFormatted": "143.11 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "linuxwave",
       "full_name": "orhun/linuxwave",
       "owner": "orhun",
@@ -1146,7 +1161,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "cursed",
       "full_name": "ghuntley/cursed",
       "owner": "ghuntley",
@@ -1161,7 +1176,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "tokamak",
       "full_name": "cztomsik/tokamak",
       "owner": "cztomsik",
@@ -1176,7 +1191,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "zig-network",
       "full_name": "ikskuh/zig-network",
       "owner": "ikskuh",
@@ -1191,7 +1206,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "zgl",
       "full_name": "ziglibs/zgl",
       "owner": "ziglibs",
@@ -1206,7 +1221,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "ziggy",
       "full_name": "kristoff-it/ziggy",
       "owner": "kristoff-it",
@@ -1221,13 +1236,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "zf",
       "full_name": "natecraddock/zf",
       "owner": "natecraddock",
       "avatar_url": "https://avatars.githubusercontent.com/u/7967463?v=4",
       "html_url": "https://github.com/natecraddock/zf",
-      "stars": 615,
+      "stars": 616,
       "forks": 27,
       "language": "Zig",
       "description": "a commandline fuzzy finder and zig module designed for filtering filepaths",
@@ -1236,7 +1251,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "mecha",
       "full_name": "Hejsil/mecha",
       "owner": "Hejsil",
@@ -1251,22 +1266,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "noctty",
       "full_name": "amanthanvi/noctty",
       "owner": "amanthanvi",
       "avatar_url": "https://avatars.githubusercontent.com/u/22306104?v=4",
       "html_url": "https://github.com/amanthanvi/noctty",
-      "stars": 612,
-      "forks": 25,
+      "stars": 613,
+      "forks": 26,
       "language": "Zig",
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
-      "size": 347323,
-      "sizeFormatted": "339.18 MB",
+      "size": 346905,
+      "sizeFormatted": "338.77 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "pg.zig",
       "full_name": "karlseguin/pg.zig",
       "owner": "karlseguin",
@@ -1281,7 +1296,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "toy-lang",
       "full_name": "Vexu/toy-lang",
       "owner": "Vexu",
@@ -1296,7 +1311,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "zigzag",
       "full_name": "meszmate/zigzag",
       "owner": "meszmate",
@@ -1311,7 +1326,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "fancy-cat",
       "full_name": "freref/fancy-cat",
       "owner": "freref",
@@ -1326,7 +1341,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "zig-string",
       "full_name": "JakubSzark/zig-string",
       "owner": "JakubSzark",
@@ -1341,7 +1356,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "revo",
       "full_name": "if-not-nil/revo",
       "owner": "if-not-nil",
@@ -1356,7 +1371,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "pgzx",
       "full_name": "xataio/pgzx",
       "owner": "xataio",
@@ -1371,13 +1386,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "anyzig",
       "full_name": "marler8997/anyzig",
       "owner": "marler8997",
       "avatar_url": "https://avatars.githubusercontent.com/u/304904?v=4",
       "html_url": "https://github.com/marler8997/anyzig",
-      "stars": 560,
+      "stars": 561,
       "forks": 42,
       "language": "Zig",
       "description": "One zig to rule them all.",
@@ -1386,7 +1401,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "ziglua",
       "full_name": "natecraddock/ziglua",
       "owner": "natecraddock",
@@ -1401,7 +1416,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "zinc",
       "full_name": "zolotukhin/zinc",
       "owner": "zolotukhin",
@@ -1411,19 +1426,19 @@
       "forks": 98,
       "language": "Zig",
       "description": "Zig INferenCe Engine — Local LLM inference on AMD GPUs and Apple Silicon",
-      "size": 52595,
-      "sizeFormatted": "51.36 MB",
+      "size": 56339,
+      "sizeFormatted": "55.02 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "zap",
       "full_name": "kprotty/zap",
       "owner": "kprotty",
       "avatar_url": "https://avatars.githubusercontent.com/u/45520026?v=4",
       "html_url": "https://github.com/kprotty/zap",
       "stars": 553,
-      "forks": 24,
+      "forks": 25,
       "language": "Zig",
       "description": "An asynchronous runtime with a focus on performance and resource efficiency.",
       "size": 8598,
@@ -1431,7 +1446,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "tyvm",
       "full_name": "zackradisic/tyvm",
       "owner": "zackradisic",
@@ -1446,7 +1461,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "antfly",
       "full_name": "antflydb/antfly",
       "owner": "antflydb",
@@ -1456,12 +1471,12 @@
       "forks": 42,
       "language": "Zig",
       "description": "",
-      "size": 2209842,
-      "sizeFormatted": "2.11 GB",
+      "size": 2264540,
+      "sizeFormatted": "2.16 GB",
       "weightTier": "titan"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "zen",
       "full_name": "AndreaOrru/zen",
       "owner": "AndreaOrru",
@@ -1476,7 +1491,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "ZigStrike",
       "full_name": "0xsp-SRD/ZigStrike",
       "owner": "0xsp-SRD",
@@ -1489,21 +1504,6 @@
       "size": 43358,
       "sizeFormatted": "42.34 MB",
       "weightTier": "medium"
-    },
-    {
-      "rank": 100,
-      "name": "glyph",
-      "full_name": "seatedro/glyph",
-      "owner": "seatedro",
-      "avatar_url": "https://avatars.githubusercontent.com/u/54208873?v=4",
-      "html_url": "https://github.com/seatedro/glyph",
-      "stars": 532,
-      "forks": 90,
-      "language": "Zig",
-      "description": "convert images, video to ascii!",
-      "size": 469,
-      "sizeFormatted": "469 KB",
-      "weightTier": "feather"
     }
   ]
 }
