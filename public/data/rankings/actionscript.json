@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-14T13:04:45.104Z",
+  "lastUpdated": "2026-12-15T18:54:32.738Z",
   "repos": [
     {
       "rank": 1,
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3139,
+      "stars": 3140,
       "forks": 813,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -117,7 +117,7 @@
       "avatar_url": "https://github.com/robertpenner.png?size=80",
       "html_url": "https://github.com/robertpenner/as3-signals",
       "stars": 1062,
-      "forks": 198,
+      "forks": 197,
       "language": "ActionScript",
       "description": "Signals is a new approach for AS3 events, inspired by C# events and signals/slots in Qt.",
       "size": 0
@@ -194,7 +194,7 @@
       "owner": "FerryYoungFan",
       "avatar_url": "https://github.com/FerryYoungFan.png?size=80",
       "html_url": "https://github.com/FerryYoungFan/VirtualCockroach",
-      "stars": 716,
+      "stars": 717,
       "forks": 51,
       "language": "ActionScript",
       "description": "一只蟑螂桌面“宠物” Cockroach Desktop \"Pet\"",
@@ -792,8 +792,8 @@
       "owner": "adobe-flash",
       "avatar_url": "https://github.com/adobe-flash.png?size=80",
       "html_url": "https://github.com/adobe-flash/avmplus",
-      "stars": 215,
-      "forks": 92,
+      "stars": 216,
+      "forks": 93,
       "language": "ActionScript",
       "description": "Source code for the Actionscript virtual machine",
       "size": 0
