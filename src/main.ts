@@ -1,13 +1,23 @@
 import './style.css';
 import { resolveRepoInput, type ParsedRepo } from './utils/parser';
-import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime } from './utils/formatters';
-import { calculateLanguageBreakdown } from './utils/languages';
+import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime, formatFileSize } from './utils/formatters';
+import {
+  calculateLanguageBreakdown,
+  filterFilesByLanguage,
+  getLanguageColor,
+  totalLanguageFileBytes,
+  type LanguageFileEntry,
+} from './utils/languages';
 import {
   fetchRateLimit,
+  fetchGitHubTree,
+  fetchRecentClosedIssues,
+  fetchRecentMergedPullRequests,
   checkUserStarredRepo,
   checkUserSponsoringAccount,
   detectPrivateRepoScope,
   getEffectiveGitHubToken,
+  type GitHubIssueActivity,
 } from './api/github';
 import {
   fetchPlatformRepo,
@@ -208,7 +218,24 @@ const copyShallowCmdBtn = document.getElementById('copy-shallow-cmd-btn') as HTM
 const statStars = document.getElementById('stat-stars') as HTMLElement;
 const statForks = document.getElementById('stat-forks') as HTMLElement;
 const statWatchers = document.getElementById('stat-watchers') as HTMLElement;
-const statIssues = document.getElementById('stat-issues') as HTMLElement;
+
+// Community Health
+const communityHealthStatus = document.getElementById('community-health-status') as HTMLElement;
+const statIssuesOpen = document.getElementById('stat-issues-open') as HTMLElement;
+const statIssuesClosed = document.getElementById('stat-issues-closed') as HTMLElement;
+const statPrsOpen = document.getElementById('stat-prs-open') as HTMLElement;
+const statPrsMerged = document.getElementById('stat-prs-merged') as HTMLElement;
+const statPrsClosed = document.getElementById('stat-prs-closed') as HTMLElement;
+const issueClosureRate = document.getElementById('issue-closure-rate') as HTMLElement;
+const issueClosureBar = document.getElementById('issue-closure-bar') as HTMLElement;
+const prMergeRate = document.getElementById('pr-merge-rate') as HTMLElement;
+const prMergeBar = document.getElementById('pr-merge-bar') as HTMLElement;
+const recentClosedIssuesBtn = document.getElementById('recent-closed-issues-btn') as HTMLButtonElement;
+const recentMergedPrsBtn = document.getElementById('recent-merged-prs-btn') as HTMLButtonElement;
+const recentActivityPanel = document.getElementById('recent-activity-panel') as HTMLElement;
+const recentActivityTitle = document.getElementById('recent-activity-title') as HTMLElement;
+const recentActivityList = document.getElementById('recent-activity-list') as HTMLElement;
+const closeRecentActivityBtn = document.getElementById('close-recent-activity-btn') as HTMLButtonElement;
 
 // Metadata
 const metaLicense = document.getElementById('meta-license') as HTMLElement;
@@ -219,6 +246,17 @@ const metaPushed = document.getElementById('meta-pushed') as HTMLElement;
 const languagesTotalCount = document.getElementById('languages-total-count') as HTMLElement;
 const languagesBar = document.getElementById('languages-bar') as HTMLElement;
 const languagesLegend = document.getElementById('languages-legend') as HTMLElement;
+
+// Language File X-Ray
+const languageXrayModal = document.getElementById('language-xray-modal') as HTMLElement;
+const languageXrayTitle = document.getElementById('language-xray-title') as HTMLElement;
+const languageXraySubtitle = document.getElementById('language-xray-subtitle') as HTMLElement;
+const languageXrayDot = document.getElementById('language-xray-dot') as HTMLElement;
+const languageXraySearch = document.getElementById('language-xray-search') as HTMLInputElement;
+const languageXrayTruncated = document.getElementById('language-xray-truncated') as HTMLElement;
+const languageXrayBody = document.getElementById('language-xray-body') as HTMLElement;
+const languageXraySummary = document.getElementById('language-xray-summary') as HTMLElement;
+const closeLanguageXrayBtn = document.getElementById('close-language-xray') as HTMLButtonElement;
 
 
 // Announcement Banner Elements
@@ -247,6 +285,12 @@ function setupAnnouncementBanner(): void {
 let currentBillingCycle: 'monthly' | 'annually' = 'monthly';
 let currentRepoIsPrivate = false;
 let currentInspection: ParsedRepo | null = null;
+let currentRepoData: RepoData | null = null;
+let recentActivityKind: 'issues' | 'prs' | null = null;
+let recentActivityRequest = 0;
+let languageXrayLanguage: string | null = null;
+let languageXrayFiles: LanguageFileEntry[] = [];
+let languageXrayRequest = 0;
 let lastErrorKind: InspectionErrorKind = 'generic';
 let lastErrorPlatform: Platform = 'github';
 
@@ -1278,6 +1322,35 @@ function setupEventListeners(): void {
     updatePrivateAccessUI();
     refreshRateLimitData();
   });
+
+  recentClosedIssuesBtn?.addEventListener('click', () => {
+    void toggleRecentActivity('issues');
+  });
+
+  recentMergedPrsBtn?.addEventListener('click', () => {
+    void toggleRecentActivity('prs');
+  });
+
+  closeRecentActivityBtn?.addEventListener('click', closeRecentActivity);
+
+  closeLanguageXrayBtn?.addEventListener('click', closeLanguageXray);
+
+  languageXrayModal?.addEventListener('click', (event) => {
+    if (event.target === languageXrayModal) closeLanguageXray();
+  });
+
+  languageXraySearch?.addEventListener('input', () => {
+    if (currentRepoData && languageXrayLanguage) {
+      renderLanguageXrayFiles(currentRepoData, languageXrayLanguage);
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeLanguageXray();
+      closeRecentActivity();
+    }
+  });
 }
 
 function showInputError(msg: string): void {
@@ -1329,6 +1402,8 @@ async function inspectRepo(parsed: ParsedRepo, tokenOverride?: string): Promise<
 
 function showLoading(): void {
   currentRepoIsPrivate = false;
+  closeLanguageXray();
+  closeRecentActivity();
   repoDashboard.classList.add('hidden');
   errorCard.classList.add('hidden');
   loadingSkeleton.classList.remove('hidden');
@@ -1396,6 +1471,9 @@ function renderDashboard(repo: RepoData): void {
   loadingSkeleton.classList.remove('flex');
   errorCard.classList.add('hidden');
 
+  currentRepoData = repo;
+  closeLanguageXray();
+  closeRecentActivity();
   currentRepoIsPrivate = repo.isPrivate;
   applyRepoVisibilityBadge(repoVisibility, currentRepoIsPrivate);
   applyPlatformBadge(repoPlatformBadge, repo.platform);
@@ -1488,7 +1566,7 @@ function renderDashboard(repo: RepoData): void {
   statStars.textContent = formatNumber(repo.stars);
   statForks.textContent = formatNumber(repo.forks);
   statWatchers.textContent = formatNumber(repo.watchers ?? repo.stars);
-  statIssues.textContent = formatNumber(repo.openIssues);
+  renderCommunityHealth(repo);
 
   metaLicense.textContent = repo.license || 'No License';
   metaBranch.textContent = repo.defaultBranch || 'main';
@@ -1564,14 +1642,243 @@ function renderDashboard(repo: RepoData): void {
       .catch(() => {});
   }
 
-  renderLanguages(repo.languages);
+  renderLanguages(repo);
 
   repoDashboard.classList.remove('hidden');
   repoDashboard.classList.add('flex');
 }
 
-function renderLanguages(rawLanguages: Record<string, number>): void {
-  const breakdown = calculateLanguageBreakdown(rawLanguages);
+function escapeHtml(value: string): string {
+  return value.replace(/[&<>"']/g, (char) => {
+    switch (char) {
+      case '&':
+        return '&amp;';
+      case '<':
+        return '&lt;';
+      case '>':
+        return '&gt;';
+      case '"':
+        return '&quot;';
+      default:
+        return '&#39;';
+    }
+  });
+}
+
+function setRateBar(element: HTMLElement, rate: number | null): void {
+  element.style.width = rate === null ? '0%' : `${Math.min(100, Math.max(0, rate))}%`;
+}
+
+function formatRate(rate: number | null, suffix: string): string {
+  return rate === null ? `— ${suffix}` : `${rate.toFixed(1)}% ${suffix}`;
+}
+
+function renderCommunityHealth(repo: RepoData): void {
+  const metrics = repo.issueMetrics;
+  const canInspectRecent = repo.platform === 'github' && Boolean(metrics);
+
+  recentClosedIssuesBtn.disabled = !canInspectRecent;
+  recentMergedPrsBtn.disabled = !canInspectRecent;
+
+  if (!metrics) {
+    statIssuesOpen.textContent = repo.platform === 'github' ? '—' : formatNumber(repo.openIssues);
+    statIssuesClosed.textContent = '—';
+    statPrsOpen.textContent = '—';
+    statPrsMerged.textContent = '—';
+    statPrsClosed.textContent = '—';
+    issueClosureRate.textContent = '— closure';
+    prMergeRate.textContent = '— merge rate';
+    setRateBar(issueClosureBar, null);
+    setRateBar(prMergeBar, null);
+    communityHealthStatus.textContent =
+      repo.platform === 'github' ? 'Detailed counts unavailable' : 'Available for GitHub repositories';
+    return;
+  }
+
+  statIssuesOpen.textContent = formatNumber(metrics.issuesOpen);
+  statIssuesClosed.textContent = formatNumber(metrics.issuesClosed);
+  statPrsOpen.textContent = formatNumber(metrics.prsOpen);
+  statPrsMerged.textContent = formatNumber(metrics.prsMerged);
+  statPrsClosed.textContent = formatNumber(metrics.prsClosed);
+  issueClosureRate.textContent = formatRate(metrics.issueClosureRate, 'closure');
+  prMergeRate.textContent = formatRate(metrics.prMergeRate, 'merge rate');
+  setRateBar(issueClosureBar, metrics.issueClosureRate);
+  setRateBar(prMergeBar, metrics.prMergeRate);
+  communityHealthStatus.textContent = 'Live GitHub Search counts';
+}
+
+function closeRecentActivity(): void {
+  recentActivityRequest += 1;
+  recentActivityKind = null;
+  recentActivityPanel.classList.add('hidden');
+  recentActivityPanel.classList.remove('flex');
+}
+
+function renderRecentActivityItems(items: GitHubIssueActivity[], kind: 'issues' | 'prs'): void {
+  if (items.length === 0) {
+    recentActivityList.innerHTML = `<p class="py-4 text-center text-xs text-slate-500">No recent ${
+      kind === 'issues' ? 'closed issues' : 'merged pull requests'
+    } found.</p>`;
+    return;
+  }
+
+  recentActivityList.innerHTML = items
+    .map((item) => {
+      const timestamp = item.closed_at || item.created_at;
+      const author = item.user?.login ? `@${item.user.login}` : 'unknown author';
+      return `
+        <a href="${escapeHtml(item.html_url)}" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-3 py-2.5 transition-colors hover:bg-indigo-500/5">
+          <span class="shrink-0 rounded-md border border-slate-700 bg-slate-900 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-400">#${item.number}</span>
+          <span class="min-w-0 flex-1">
+            <span class="block truncate text-xs font-semibold text-slate-200 group-hover:text-indigo-300">${escapeHtml(item.title)}</span>
+            <span class="mt-0.5 block text-[10px] text-slate-500">${escapeHtml(author)} · ${escapeHtml(formatRelativeTime(timestamp))}</span>
+          </span>
+          <span class="shrink-0 text-slate-500 group-hover:text-indigo-300" aria-hidden="true">↗</span>
+        </a>
+      `;
+    })
+    .join('');
+}
+
+async function toggleRecentActivity(kind: 'issues' | 'prs'): Promise<void> {
+  const repo = currentRepoData;
+  if (!repo || repo.platform !== 'github' || !repo.issueMetrics) return;
+
+  if (recentActivityKind === kind && !recentActivityPanel.classList.contains('hidden')) {
+    closeRecentActivity();
+    return;
+  }
+
+  recentActivityKind = kind;
+  const requestId = ++recentActivityRequest;
+  recentActivityTitle.textContent = kind === 'issues' ? 'Recent closed issues' : 'Recent merged pull requests';
+  recentActivityList.innerHTML = '<p class="py-4 text-center text-xs text-slate-500">Loading recent activity…</p>';
+  recentActivityPanel.classList.remove('hidden');
+  recentActivityPanel.classList.add('flex');
+
+  try {
+    const items =
+      kind === 'issues'
+        ? await fetchRecentClosedIssues(repo.owner, repo.repo, 5)
+        : await fetchRecentMergedPullRequests(repo.owner, repo.repo, 5);
+
+    if (requestId !== recentActivityRequest || recentActivityKind !== kind) return;
+    renderRecentActivityItems(items, kind);
+  } catch {
+    if (requestId !== recentActivityRequest || recentActivityKind !== kind) return;
+    recentActivityList.innerHTML =
+      '<p class="py-4 text-center text-xs text-rose-300">Unable to load recent activity right now.</p>';
+  }
+}
+
+function buildGitHubFileUrl(repo: RepoData, path: string): string {
+  const branch = (repo.defaultBranch || 'main').split('/').map(encodeURIComponent).join('/');
+  const encodedPath = path.split('/').map(encodeURIComponent).join('/');
+  return `${repo.htmlUrl.replace(/\/$/, '')}/blob/${branch}/${encodedPath}`;
+}
+
+function renderLanguageXrayFiles(repo: RepoData, language: string): void {
+  const query = languageXraySearch.value.trim().toLowerCase();
+  const files = languageXrayFiles;
+  const visibleFiles = query
+    ? files.filter((file) => file.path.toLowerCase().includes(query))
+    : files;
+  const totalBytes = totalLanguageFileBytes(files);
+
+  languageXraySubtitle.textContent = `Showing ${files.length} ${language} ${
+    files.length === 1 ? 'file' : 'files'
+  } — ${formatFileSize(totalBytes)} total`;
+
+  if (files.length === 0) {
+    languageXrayBody.innerHTML = `
+      <div class="px-4 py-12 text-center">
+        <p class="text-sm font-semibold text-slate-300">No ${escapeHtml(language)} files found</p>
+        <p class="mt-1 text-xs text-slate-500">The repository tree did not contain files with a known ${escapeHtml(language)} extension.</p>
+      </div>
+    `;
+    languageXraySummary.textContent = '0 files';
+    return;
+  }
+
+  if (visibleFiles.length === 0) {
+    languageXrayBody.innerHTML =
+      '<p class="px-4 py-12 text-center text-xs text-slate-500">No file paths match your filter.</p>';
+  } else {
+    languageXrayBody.innerHTML = visibleFiles
+      .map(
+        (file) => `
+          <a href="${escapeHtml(buildGitHubFileUrl(repo, file.path))}" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 rounded-xl px-3 py-2 transition-colors hover:bg-indigo-500/10">
+            <span class="min-w-0 truncate font-mono text-[11px] text-slate-300 group-hover:text-indigo-300 sm:text-xs">${escapeHtml(file.path)}</span>
+            <span class="shrink-0 font-mono text-[10px] text-slate-500">${formatFileSize(file.size)}</span>
+          </a>
+        `,
+      )
+      .join('');
+  }
+
+  languageXraySummary.textContent = query
+    ? `${visibleFiles.length} of ${files.length} files`
+    : `${files.length} ${files.length === 1 ? 'file' : 'files'}`;
+}
+
+function closeLanguageXray(): void {
+  languageXrayRequest += 1;
+  languageXrayLanguage = null;
+  languageXrayFiles = [];
+  languageXrayModal.classList.add('hidden');
+  languageXrayModal.classList.remove('flex');
+  languageXraySearch.value = '';
+}
+
+async function openLanguageXray(language: string, repo: RepoData): Promise<void> {
+  if (repo.platform !== 'github') {
+    showToast('Language file X-Ray is available for GitHub repositories.');
+    return;
+  }
+
+  const requestId = ++languageXrayRequest;
+  languageXrayLanguage = language;
+  languageXrayFiles = [];
+  languageXraySearch.value = '';
+  languageXrayTruncated.classList.add('hidden');
+  languageXrayTitle.textContent = `${language} Files in ${repo.owner}/${repo.repo}`;
+  languageXraySubtitle.textContent = 'Loading repository tree…';
+  languageXrayDot.style.backgroundColor = getLanguageColor(language);
+  languageXraySummary.textContent = 'Loading…';
+  languageXrayBody.innerHTML = `
+    <div class="flex items-center justify-center gap-3 py-14" role="status" aria-live="polite">
+      <span class="inline-block h-5 w-5 animate-spin rounded-full border-2 border-slate-700 border-t-indigo-400"></span>
+      <span class="text-xs font-mono text-slate-400">Loading ${escapeHtml(language)} files…</span>
+    </div>
+  `;
+  languageXrayModal.classList.remove('hidden');
+  languageXrayModal.classList.add('flex');
+
+  try {
+    const tree = await fetchGitHubTree(repo.owner, repo.repo, repo.defaultBranch || 'main');
+    if (requestId !== languageXrayRequest || languageXrayLanguage !== language) return;
+
+    const entries = Array.isArray(tree.tree) ? tree.tree : [];
+    languageXrayFiles = filterFilesByLanguage(entries, language);
+    languageXrayTruncated.classList.toggle('hidden', !tree.truncated);
+    renderLanguageXrayFiles(repo, language);
+    languageXraySearch.focus();
+  } catch (error) {
+    if (requestId !== languageXrayRequest || languageXrayLanguage !== language) return;
+    const message = error instanceof Error ? error.message : 'Unable to load repository tree.';
+    languageXraySubtitle.textContent = 'Repository tree unavailable';
+    languageXrayBody.innerHTML = `
+      <div class="px-4 py-12 text-center">
+        <p class="text-sm font-semibold text-rose-300">Could not load files</p>
+        <p class="mt-1 text-xs text-slate-500">${escapeHtml(message)}</p>
+      </div>
+    `;
+    languageXraySummary.textContent = '0 files';
+  }
+}
+
+function renderLanguages(repo: RepoData): void {
+  const breakdown = calculateLanguageBreakdown(repo.languages);
   languagesBar.innerHTML = '';
   languagesLegend.innerHTML = '';
 
@@ -1585,20 +1892,37 @@ function renderLanguages(rawLanguages: Record<string, number>): void {
   languagesTotalCount.textContent = `${breakdown.length} ${breakdown.length === 1 ? 'language' : 'languages'}`;
 
   breakdown.forEach((lang) => {
+    const inspectLanguage = () => openLanguageXray(lang.name, repo);
+
     const segment = document.createElement('div');
-    segment.className = 'h-full transition-all duration-500 hover:opacity-80 first:rounded-l-full last:rounded-r-full';
+    segment.className =
+      'h-full cursor-pointer transition-all duration-500 hover:opacity-80 first:rounded-l-full last:rounded-r-full';
     segment.style.width = `${lang.percentage}%`;
     segment.style.backgroundColor = lang.color;
-    segment.title = `${lang.name}: ${lang.formattedPercentage}`;
+    segment.title = `${lang.name}: ${lang.formattedPercentage} — click to inspect files`;
+    segment.setAttribute('role', 'button');
+    segment.setAttribute('tabindex', '0');
+    segment.setAttribute('aria-label', `Inspect ${lang.name} files`);
+    segment.addEventListener('click', inspectLanguage);
+    segment.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        inspectLanguage();
+      }
+    });
     languagesBar.appendChild(segment);
 
-    const badge = document.createElement('div');
-    badge.className = 'flex items-center gap-2 text-slate-300 font-medium';
+    const badge = document.createElement('button');
+    badge.type = 'button';
+    badge.className =
+      'flex w-full items-center gap-2 rounded-lg px-1.5 py-1 text-left text-slate-300 font-medium transition-colors hover:bg-slate-800/70 hover:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/40';
+    badge.title = `Inspect ${lang.name} files`;
     badge.innerHTML = `
       <span class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background-color: ${lang.color}"></span>
-      <span class="truncate">${lang.name}</span>
+      <span class="truncate">${escapeHtml(lang.name)}</span>
       <span class="text-slate-500 text-[11px] font-mono ml-auto">${lang.formattedPercentage}</span>
     `;
+    badge.addEventListener('click', inspectLanguage);
     languagesLegend.appendChild(badge);
   });
 }

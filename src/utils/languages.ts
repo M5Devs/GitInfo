@@ -63,6 +63,121 @@ export const LANGUAGE_COLORS: Record<string, string> = {
   Fortran: '#4d41b1',
 };
 
+export const LANGUAGE_EXTENSIONS: Record<string, string[]> = {
+  TypeScript: ['.ts', '.tsx', '.mts', '.cts'],
+  JavaScript: ['.js', '.jsx', '.mjs', '.cjs'],
+  Python: ['.py', '.pyw', '.pyi'],
+  Rust: ['.rs'],
+  Go: ['.go'],
+  C: ['.c', '.h'],
+  'C++': ['.cpp', '.hpp', '.cc', '.cxx', '.hh', '.hxx', '.h'],
+  'C#': ['.cs'],
+  Zig: ['.zig'],
+  Nim: ['.nim', '.nims'],
+  Dart: ['.dart'],
+  Swift: ['.swift'],
+  Kotlin: ['.kt', '.kts'],
+  Java: ['.java'],
+  PHP: ['.php', '.phtml'],
+  Ruby: ['.rb', '.rake', '.gemspec'],
+  Lua: ['.lua'],
+  Shell: ['.sh', '.bash', '.zsh', '.fish', '.ksh'],
+  HTML: ['.html', '.htm'],
+  CSS: ['.css', '.scss', '.sass', '.less'],
+  Solidity: ['.sol'],
+  Nix: ['.nix'],
+  Assembly: ['.asm', '.s', '.nasm'],
+  ActionScript: ['.as'],
+  Haskell: ['.hs', '.lhs'],
+  Elixir: ['.ex', '.exs'],
+  Clojure: ['.clj', '.cljs', '.cljc', '.edn'],
+  Scala: ['.scala', '.sc'],
+  Julia: ['.jl'],
+  R: ['.r', '.rmd'],
+  MATLAB: ['.m'],
+  Perl: ['.pl', '.pm', '.t'],
+  Groovy: ['.groovy', '.gradle'],
+  CoffeeScript: ['.coffee', '.litcoffee'],
+  'Vim-script': ['.vim'],
+  TeX: ['.tex', '.sty', '.cls', '.bib'],
+  'Objective-C': ['.m', '.mm', '.h'],
+  PowerShell: ['.ps1', '.psm1', '.psd1'],
+  Vue: ['.vue'],
+  Svelte: ['.svelte'],
+  Erlang: ['.erl', '.hrl'],
+  'F#': ['.fs', '.fsi', '.fsx'],
+  OCaml: ['.ml', '.mli'],
+  Crystal: ['.cr'],
+  Fortran: ['.f', '.for', '.f77', '.f90', '.f95', '.f03'],
+  Dockerfile: ['Dockerfile', '.dockerfile'],
+  Makefile: ['Makefile', 'makefile', '.mk', '.make'],
+  'Jupyter Notebook': ['.ipynb'],
+  Markdown: ['.md', '.markdown', '.mdx'],
+  JSON: ['.json'],
+  YAML: ['.yml', '.yaml'],
+  TOML: ['.toml'],
+  XML: ['.xml'],
+  SQL: ['.sql'],
+  Batchfile: ['.bat', '.cmd'],
+  CMake: ['CMakeLists.txt', '.cmake'],
+  SCSS: ['.scss'],
+  Sass: ['.sass'],
+  Less: ['.less'],
+  Stylus: ['.styl'],
+};
+
+export interface SourceTreeEntry {
+  path: string;
+  type?: string;
+  size?: number;
+}
+
+export interface LanguageFileEntry {
+  path: string;
+  size: number;
+}
+
+export function getLanguageExtensions(name: string): string[] {
+  return LANGUAGE_EXTENSIONS[name] ?? [];
+}
+
+export function fileMatchesLanguage(path: string, name: string): boolean {
+  const extensions = getLanguageExtensions(name);
+  if (extensions.length === 0) return false;
+
+  const lowerPath = path.toLowerCase();
+  const basename = lowerPath.split('/').pop() || lowerPath;
+
+  return extensions.some((extension) => {
+    const lowerExtension = extension.toLowerCase();
+    return lowerExtension.startsWith('.')
+      ? lowerPath.endsWith(lowerExtension)
+      : basename === lowerExtension;
+  });
+}
+
+export function filterFilesByLanguage(
+  entries: SourceTreeEntry[],
+  name: string,
+): LanguageFileEntry[] {
+  return entries
+    .filter(
+      (entry) =>
+        entry.type === 'blob' &&
+        typeof entry.path === 'string' &&
+        fileMatchesLanguage(entry.path, name),
+    )
+    .map((entry) => ({
+      path: entry.path,
+      size: Number(entry.size || 0),
+    }))
+    .sort((a, b) => a.path.localeCompare(b.path));
+}
+
+export function totalLanguageFileBytes(files: LanguageFileEntry[]): number {
+  return files.reduce((total, file) => total + file.size, 0);
+}
+
 export const LANGUAGE_CATALOG: LanguageCatalogEntry[] = [
   { name: 'TypeScript', slug: 'typescript', color: LANGUAGE_COLORS.TypeScript },
   { name: 'JavaScript', slug: 'javascript', color: LANGUAGE_COLORS.JavaScript },

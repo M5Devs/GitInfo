@@ -1,6 +1,6 @@
 import { clearGitHubSession } from '../utils/auth';
 import { getEffectiveGitHubToken } from './tokens';
-import { PlatformApiError, type PlatformDriver, type RepoData } from './types';
+import { PlatformApiError, type IssueMetrics, type PlatformDriver, type RepoData } from './types';
 
 export {
   getEffectiveGitHubToken,
@@ -45,9 +45,37 @@ export interface GitHubRepoData {
 
 export type GitHubLanguagesData = Record<string, number>;
 
+export interface GitHubIssueActivity {
+  number: number;
+  title: string;
+  html_url: string;
+  state: 'open' | 'closed';
+  created_at: string;
+  closed_at?: string | null;
+  user?: { login: string; avatar_url: string } | null;
+  pull_request?: { merged_at?: string | null } | null;
+}
+
+export interface GitHubTreeEntry {
+  path: string;
+  mode: string;
+  type: 'blob' | 'tree' | 'commit';
+  sha: string;
+  size?: number;
+  url: string;
+}
+
+export interface GitHubTreeResponse {
+  sha: string;
+  url: string;
+  tree: GitHubTreeEntry[];
+  truncated: boolean;
+}
+
 interface GitHubRepoResponse {
   repo: GitHubRepoData;
   languages: GitHubLanguagesData;
+  issueMetrics: IssueMetrics | null;
 }
 
 export interface RateLimitStatus {
@@ -69,7 +97,7 @@ export class GitHubDriver implements PlatformDriver {
 
   async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
     const raw = await fetchGitHubRepo(owner, repo, tokenOverride);
-    return normalizeGitHubRepo(raw.repo, raw.languages, owner, repo);
+    return normalizeGitHubRepo(raw.repo, raw.languages, owner, repo, raw.issueMetrics);
   }
 }
 
@@ -77,7 +105,8 @@ function normalizeGitHubRepo(
   repoData: GitHubRepoData,
   languages: GitHubLanguagesData,
   fallbackOwner: string,
-  fallbackRepo: string
+  fallbackRepo: string,
+  issueMetrics: IssueMetrics | null = null
 ): RepoData {
   const owner = repoData.owner?.login || fallbackOwner;
   const repo = repoData.name || fallbackRepo;
@@ -94,6 +123,7 @@ function normalizeGitHubRepo(
     stars: repoData.stargazers_count || 0,
     forks: repoData.forks_count || 0,
     openIssues: repoData.open_issues_count || 0,
+    issueMetrics,
     watchers: repoData.subscribers_count ?? repoData.watchers_count,
     license: repoData.license?.spdx_id || repoData.license?.name || 'No License',
     defaultBranch: branch,
@@ -165,6 +195,147 @@ export async function detectPrivateRepoScope(token: string): Promise<boolean> {
   } catch {
     return false;
   }
+}
+
+function githubHeaders(token?: string): Record<string, string> {
+  const headers: Record<string, string> = {
+    Accept: 'application/vnd.github.v3+json',
+  };
+  if (token && token.trim()) {
+    headers.Authorization = `Bearer ${token.trim()}`;
+  }
+  return headers;
+}
+
+function resolveGitHubToken(customToken?: string): string | null {
+  return customToken !== undefined ? customToken : getEffectiveGitHubToken();
+}
+
+function roundRate(numerator: number, denominator: number): number | null {
+  if (!denominator) return null;
+  return Math.round((numerator / denominator) * 1000) / 10;
+}
+
+async function searchIssueCount(query: string, token?: string): Promise<number> {
+  const res = await fetch(
+    `https://api.github.com/search/issues?q=${encodeURIComponent(query)}&per_page=1`,
+    { headers: githubHeaders(token) },
+  );
+
+  if (!res.ok) {
+    throw new GitHubApiError(`GitHub issue search failed (${res.status})`, res.status, {
+      isRateLimit: res.status === 403 || res.status === 429,
+    });
+  }
+
+  const data = await res.json();
+  return Number(data.total_count || 0);
+}
+
+export async function fetchGitHubIssueMetrics(
+  owner: string,
+  repo: string,
+  customToken?: string,
+): Promise<IssueMetrics> {
+  const token = resolveGitHubToken(customToken);
+  const base = `repo:${owner}/${repo}`;
+
+  const [issuesOpen, issuesClosed, prsOpen, prsMerged, prsClosedTotal] = await Promise.all([
+    searchIssueCount(`${base} is:issue state:open`, token ?? undefined),
+    searchIssueCount(`${base} is:issue state:closed`, token ?? undefined),
+    searchIssueCount(`${base} is:pr state:open`, token ?? undefined),
+    searchIssueCount(`${base} is:pr is:merged`, token ?? undefined),
+    searchIssueCount(`${base} is:pr state:closed`, token ?? undefined),
+  ]);
+
+  const prsClosed = Math.max(0, prsClosedTotal - prsMerged);
+  const totalIssues = issuesOpen + issuesClosed;
+  const totalClosedPrs = prsMerged + prsClosed;
+
+  return {
+    issuesOpen,
+    issuesClosed,
+    prsOpen,
+    prsMerged,
+    prsClosed,
+    issueClosureRate: roundRate(issuesClosed, totalIssues),
+    prMergeRate: roundRate(prsMerged, totalClosedPrs),
+  };
+}
+
+async function searchIssueActivity(
+  query: string,
+  limit: number,
+  token?: string,
+): Promise<GitHubIssueActivity[]> {
+  const perPage = Math.max(1, Math.min(10, limit));
+  const res = await fetch(
+    `https://api.github.com/search/issues?q=${encodeURIComponent(
+      query,
+    )}&sort=updated&order=desc&per_page=${perPage}`,
+    { headers: githubHeaders(token) },
+  );
+
+  if (!res.ok) {
+    throw new GitHubApiError(`GitHub issue search failed (${res.status})`, res.status, {
+      isRateLimit: res.status === 403 || res.status === 429,
+    });
+  }
+
+  const data = await res.json();
+  return Array.isArray(data.items) ? (data.items as GitHubIssueActivity[]) : [];
+}
+
+export async function fetchRecentClosedIssues(
+  owner: string,
+  repo: string,
+  limit = 5,
+  customToken?: string,
+): Promise<GitHubIssueActivity[]> {
+  return searchIssueActivity(
+    `repo:${owner}/${repo} is:issue state:closed`,
+    limit,
+    resolveGitHubToken(customToken) ?? undefined,
+  );
+}
+
+export async function fetchRecentMergedPullRequests(
+  owner: string,
+  repo: string,
+  limit = 5,
+  customToken?: string,
+): Promise<GitHubIssueActivity[]> {
+  return searchIssueActivity(
+    `repo:${owner}/${repo} is:pr is:merged`,
+    limit,
+    resolveGitHubToken(customToken) ?? undefined,
+  );
+}
+
+export async function fetchGitHubTree(
+  owner: string,
+  repo: string,
+  branch: string,
+  customToken?: string,
+): Promise<GitHubTreeResponse> {
+  const token = resolveGitHubToken(customToken);
+  const res = await fetch(
+    `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(
+      repo,
+    )}/git/trees/${encodeURIComponent(branch)}?recursive=1`,
+    { headers: githubHeaders(token ?? undefined) },
+  );
+
+  if (!res.ok) {
+    if (res.status === 401) {
+      clearGitHubSession();
+    }
+    throw new GitHubApiError(`Unable to load repository tree (${res.status})`, res.status, {
+      isRateLimit: res.status === 403 || res.status === 429,
+    });
+  }
+
+  return (await res.json()) as GitHubTreeResponse;
 }
 
 async function fetchGitHubRepo(owner: string, repo: string, customPat?: string): Promise<GitHubRepoResponse> {
@@ -240,9 +411,18 @@ async function fetchGitHubRepo(owner: string, repo: string, customPat?: string):
       languagesData = await languagesRes.json();
     }
 
+    const canonicalOwner = repoData.owner?.login || owner;
+    const canonicalRepo = repoData.name || repo;
+    const issueMetrics = await fetchGitHubIssueMetrics(
+      canonicalOwner,
+      canonicalRepo,
+      pat ?? undefined,
+    ).catch(() => null);
+
     return {
       repo: repoData,
       languages: languagesData,
+      issueMetrics,
     };
   } catch (error) {
     if (error instanceof GitHubApiError) {

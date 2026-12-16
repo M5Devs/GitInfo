@@ -2,6 +2,16 @@ export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea';
 
 export type RepoSizeSource = 'statistics' | 'languages' | 'archive';
 
+export interface IssueMetrics {
+  issuesOpen: number;
+  issuesClosed: number;
+  prsOpen: number;
+  prsMerged: number;
+  prsClosed: number;
+  issueClosureRate: number | null;
+  prMergeRate: number | null;
+}
+
 export interface RepoData {
   platform: Platform;
   host?: string;
@@ -17,6 +27,7 @@ export interface RepoData {
   stars: number;
   forks: number;
   openIssues: number;
+  issueMetrics?: IssueMetrics | null;
   watchers?: number;
   license: string;
   defaultBranch: string;

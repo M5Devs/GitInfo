@@ -608,7 +608,7 @@
             </div>
 
             <!-- Key Metrics Grid -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4 z-10 max-w-full">
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-4 z-10 max-w-full">
               <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-3.5 sm:p-4 flex flex-col gap-1 min-w-0">
                 <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium truncate">
                   <span>⭐ Stars</span>
@@ -630,12 +630,6 @@
                 <span id="stat-watchers" class="text-lg sm:text-xl font-bold text-slate-100 font-mono truncate">0</span>
               </div>
 
-              <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-3.5 sm:p-4 flex flex-col gap-1 min-w-0">
-                <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium truncate">
-                  <span>⚠️ Open Issues</span>
-                </div>
-                <span id="stat-issues" class="text-lg sm:text-xl font-bold text-slate-100 font-mono truncate">0</span>
-              </div>
             </div>
 
             <!-- Secondary Metadata Badges -->
@@ -652,6 +646,82 @@
                 <svg class="w-4 h-4 text-slate-500 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span class="truncate">Last Pushed: <strong id="meta-pushed" class="text-slate-100">N/A</strong></span>
               </div>
+            </div>
+          </div>
+
+          <!-- Community Health: Separate Issues and Pull Requests -->
+          <div id="community-health" class="bg-slate-900/80 border border-slate-800 rounded-3xl p-5 sm:p-8 flex flex-col gap-5 shadow-xl max-w-full">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <h2 class="text-sm sm:text-base font-bold text-slate-100 flex items-center gap-2">
+                  <span aria-hidden="true">🩺</span>
+                  Community Health
+                </h2>
+                <p class="text-[11px] sm:text-xs text-slate-400">Issues and pull requests are counted separately from GitHub Search.</p>
+              </div>
+              <span id="community-health-status" class="text-[10px] sm:text-[11px] font-mono text-slate-500">Loading live counts…</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-4">
+              <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">⚠️ Issues</h3>
+                  <span id="issue-closure-rate" class="text-[11px] font-mono text-slate-400">— closure</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2">
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5 min-w-0">
+                    <span class="block text-[9px] uppercase tracking-wider text-slate-500 font-bold">Open</span>
+                    <span id="stat-issues-open" class="block text-lg font-bold text-slate-100 font-mono truncate">—</span>
+                  </div>
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5 min-w-0">
+                    <span class="block text-[9px] uppercase tracking-wider text-slate-500 font-bold">Closed</span>
+                    <span id="stat-issues-closed" class="block text-lg font-bold text-slate-100 font-mono truncate">—</span>
+                  </div>
+                </div>
+                <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
+                  <div id="issue-closure-bar" class="h-full bg-emerald-500 transition-all duration-700" style="width: 0%"></div>
+                </div>
+                <button id="recent-closed-issues-btn" type="button" class="inline-flex items-center justify-between gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-3 py-2 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+                  <span>Recent closed issues</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">🔀 Pull Requests</h3>
+                  <span id="pr-merge-rate" class="text-[11px] font-mono text-slate-400">— merge rate</span>
+                </div>
+                <div class="grid grid-cols-3 gap-2">
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5 min-w-0">
+                    <span class="block text-[9px] uppercase tracking-wider text-slate-500 font-bold">Open</span>
+                    <span id="stat-prs-open" class="block text-lg font-bold text-slate-100 font-mono truncate">—</span>
+                  </div>
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5 min-w-0">
+                    <span class="block text-[9px] uppercase tracking-wider text-slate-500 font-bold">Merged</span>
+                    <span id="stat-prs-merged" class="block text-lg font-bold text-emerald-300 font-mono truncate">—</span>
+                  </div>
+                  <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-2.5 min-w-0">
+                    <span class="block text-[9px] uppercase tracking-wider text-slate-500 font-bold">Closed</span>
+                    <span id="stat-prs-closed" class="block text-lg font-bold text-rose-300 font-mono truncate">—</span>
+                  </div>
+                </div>
+                <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
+                  <div id="pr-merge-bar" class="h-full bg-indigo-500 transition-all duration-700" style="width: 0%"></div>
+                </div>
+                <button id="recent-merged-prs-btn" type="button" class="inline-flex items-center justify-between gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-3 py-2 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+                  <span>Recent merged PRs</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="recent-activity-panel" class="hidden flex-col gap-2 rounded-2xl border border-slate-800 bg-slate-950/60 p-3 sm:p-4">
+              <div class="flex items-center justify-between gap-2">
+                <h3 id="recent-activity-title" class="text-xs font-bold text-slate-200">Recent activity</h3>
+                <button id="close-recent-activity-btn" type="button" class="rounded-lg border border-slate-700 px-2 py-1 text-[10px] font-semibold text-slate-400 hover:bg-slate-800 hover:text-white">Close</button>
+              </div>
+              <div id="recent-activity-list" class="flex flex-col divide-y divide-slate-800/80"></div>
             </div>
           </div>
 
@@ -739,6 +809,46 @@
         <p class="text-[11px] text-center text-slate-500">
           All tier features are provided free of charge under open-source software licenses. No credit card required, ever.
         </p>
+      </div>
+    </div>
+
+    <!-- LANGUAGE FILE X-RAY MODAL -->
+    <div id="language-xray-modal" class="hidden fixed inset-0 z-50 items-center justify-center bg-slate-950/80 p-3 backdrop-blur-md sm:p-6" role="dialog" aria-modal="true" aria-labelledby="language-xray-title">
+      <div class="flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 shadow-2xl">
+        <div class="flex items-start justify-between gap-3 border-b border-slate-800 p-4 sm:p-6">
+          <div class="flex min-w-0 items-start gap-3">
+            <span id="language-xray-dot" class="mt-1 h-3 w-3 shrink-0 rounded-full bg-indigo-400"></span>
+            <div class="min-w-0">
+              <h3 id="language-xray-title" class="truncate text-sm font-extrabold text-white sm:text-lg">Language Files</h3>
+              <p id="language-xray-subtitle" class="mt-0.5 text-[11px] text-slate-400 sm:text-xs">Loading repository tree…</p>
+            </div>
+          </div>
+          <button id="close-language-xray" type="button" class="shrink-0 rounded-xl p-2 text-slate-400 transition-colors hover:bg-slate-800 hover:text-white" aria-label="Close language file inspector">
+            <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-3 border-b border-slate-800 p-4 sm:p-6">
+          <label class="relative block">
+            <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-xs text-slate-500" aria-hidden="true">🔍</span>
+            <input id="language-xray-search" type="search" autocomplete="off" placeholder="Filter file paths…" aria-label="Filter file paths" class="w-full rounded-xl border border-slate-700 bg-slate-950/80 py-2 pl-8 pr-3 text-xs text-slate-100 placeholder:text-slate-500 focus:border-indigo-400/60 focus:outline-none" />
+          </label>
+          <p id="language-xray-truncated" class="hidden rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-[11px] text-amber-200">
+            GitHub truncated this tree because the repository is very large. Results may be incomplete.
+          </p>
+        </div>
+
+        <div id="language-xray-body" class="min-h-[180px] flex-1 overflow-y-auto p-2 sm:p-3">
+          <div class="flex items-center justify-center gap-3 py-14" role="status" aria-live="polite">
+            <span class="inline-block h-5 w-5 animate-spin rounded-full border-2 border-slate-700 border-t-indigo-400"></span>
+            <span class="text-xs font-mono text-slate-400">Loading files…</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 border-t border-slate-800 px-4 py-3 text-[10px] text-slate-500 sm:px-6">
+          <span id="language-xray-summary">0 files</span>
+          <span>Click any file to open it on GitHub ↗</span>
+        </div>
       </div>
     </div>
 

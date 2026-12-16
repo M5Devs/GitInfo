@@ -1,6 +1,8 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import {
   fetchRepoDetails,
+  fetchGitHubIssueMetrics,
+  fetchGitHubTree,
   checkUserStarredRepo,
   checkUserSponsoringAccount,
   detectPrivateRepoScope,
@@ -82,6 +84,58 @@ describe('GitHub API Module', () => {
     expect(result.name).toBe('react');
     expect(result.sizeRawKb).toBe(180000);
     expect(result.languages).toEqual(mockLanguages);
+  });
+
+  it('separates open/closed issues and pull request outcomes', async () => {
+    const counts = [120, 880, 40, 300, 350];
+    counts.forEach((total) => {
+      (fetch as any).mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ total_count: total }),
+      });
+    });
+
+    const metrics = await fetchGitHubIssueMetrics('facebook', 'react');
+
+    expect(metrics).toEqual({
+      issuesOpen: 120,
+      issuesClosed: 880,
+      prsOpen: 40,
+      prsMerged: 300,
+      prsClosed: 50,
+      issueClosureRate: 88,
+      prMergeRate: 85.7,
+    });
+    expect(fetch).toHaveBeenCalledWith(
+      expect.stringContaining(
+        encodeURIComponent('repo:facebook/react is:issue state:open'),
+      ),
+      expect.any(Object),
+    );
+  });
+
+  it('fetches a recursive git tree and preserves truncation state', async () => {
+    const tree = {
+      sha: 'abc123',
+      url: 'https://api.github.com/repos/facebook/react/git/trees/main',
+      truncated: true,
+      tree: [
+        { path: 'src/index.js', mode: '100644', type: 'blob', sha: 'a', size: 12, url: '' },
+        { path: 'src', mode: '040000', type: 'tree', sha: 'b', url: '' },
+      ],
+    };
+    (fetch as any).mockResolvedValueOnce({
+      ok: true,
+      json: async () => tree,
+    });
+
+    const result = await fetchGitHubTree('facebook', 'react', 'main');
+
+    expect(result).toEqual(tree);
+    expect(fetch).toHaveBeenCalledWith(
+      'https://api.github.com/repos/facebook/react/git/trees/main?recursive=1',
+      expect.any(Object),
+    );
   });
 
   it('uses an explicit PAT override instead of the stored OAuth token', async () => {
