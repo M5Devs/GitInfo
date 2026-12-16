@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-15T18:54:32.738Z",
+  "lastUpdated": "2026-12-16T11:20:54.308Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "TerryCavanagh",
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
-      "stars": 8071,
-      "forks": 608,
+      "stars": 8072,
+      "forks": 609,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
       "size": 0
@@ -39,7 +39,7 @@
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
       "stars": 3140,
-      "forks": 813,
+      "forks": 814,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
       "size": 0
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/jhuckaby.png?size=80",
       "html_url": "https://github.com/jhuckaby/webcamjs",
       "stars": 2508,
-      "forks": 1091,
+      "forks": 1090,
       "language": "ActionScript",
       "description": "HTML5 Webcam Image Capture Library with Flash Fallback",
       "size": 0
@@ -91,7 +91,7 @@
       "avatar_url": "https://github.com/scratchfoundation.png?size=80",
       "html_url": "https://github.com/scratchfoundation/scratch-flash",
       "stars": 1357,
-      "forks": 524,
+      "forks": 523,
       "language": "ActionScript",
       "description": "Open source version of the Scratch 2.0 project editor.  This is the basis for the online and offline versions of Scratch found on the website.",
       "size": 0
@@ -169,7 +169,7 @@
       "avatar_url": "https://github.com/feathersui.png?size=80",
       "html_url": "https://github.com/feathersui/feathersui-starling",
       "stars": 914,
-      "forks": 374,
+      "forks": 375,
       "language": "ActionScript",
       "description": "User interface components for Starling Framework, ActionScript 3, and Adobe AIR",
       "size": 0
@@ -299,7 +299,7 @@
       "avatar_url": "https://github.com/infusion.png?size=80",
       "html_url": "https://github.com/infusion/jQuery-webcam",
       "stars": 513,
-      "forks": 268,
+      "forks": 267,
       "language": "ActionScript",
       "description": "A webcam wrapper plugin for jQuery",
       "size": 0
@@ -467,7 +467,7 @@
       "owner": "prefuse",
       "avatar_url": "https://github.com/prefuse.png?size=80",
       "html_url": "https://github.com/prefuse/Flare",
-      "stars": 349,
+      "stars": 350,
       "forks": 75,
       "language": "ActionScript",
       "description": "Flare is an ActionScript library for creating visualizations that run in the Adobe Flash Player. From basic charts and graphs to complex interactive graphics, the toolkit supports data management, visual encoding, animation, and interaction techniques.",
@@ -1221,7 +1221,7 @@
       "owner": "Moonshine-IDE",
       "avatar_url": "https://github.com/Moonshine-IDE.png?size=80",
       "html_url": "https://github.com/Moonshine-IDE/Moonshine-IDE",
-      "stars": 139,
+      "stars": 140,
       "forks": 16,
       "language": "ActionScript",
       "description": "Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apache Royale™, and Feathers development, with Cloud and Desktop support.",

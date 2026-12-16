@@ -3,7 +3,7 @@
   "label": "Nim",
   "title": "Top 100 Nim Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ANim&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-15T18:54:42.056Z",
+  "lastUpdated": "2026-12-16T11:21:01.699Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/Nim",
-      "stars": 18354,
+      "stars": 18355,
       "forks": 1582,
       "language": "Nim",
       "description": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).",
-      "size": 129939,
-      "sizeFormatted": "126.89 MB",
+      "size": 129633,
+      "sizeFormatted": "126.59 MB",
       "weightTier": "heavy"
     },
     {
@@ -28,7 +28,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/9434921?v=4",
       "html_url": "https://github.com/zedeus/nitter",
       "stars": 14443,
-      "forks": 1388,
+      "forks": 1389,
       "language": "Nim",
       "description": "Alternative Twitter front-end",
       "size": 6339,
@@ -42,8 +42,8 @@
       "owner": "WyattBlue",
       "avatar_url": "https://avatars.githubusercontent.com/u/57511737?v=4",
       "html_url": "https://github.com/WyattBlue/auto-editor",
-      "stars": 6449,
-      "forks": 838,
+      "stars": 6457,
+      "forks": 841,
       "language": "Nim",
       "description": "Effort free video editing!",
       "size": 122166,
@@ -57,11 +57,11 @@
       "owner": "PyAV-Org",
       "avatar_url": "https://avatars.githubusercontent.com/u/64333260?v=4",
       "html_url": "https://github.com/PyAV-Org/PyAV",
-      "stars": 3359,
+      "stars": 3360,
       "forks": 473,
       "language": "Nim",
       "description": "﻿﻿Pythonic bindings for FFmpeg's libraries.",
-      "size": 18955,
+      "size": 18958,
       "sizeFormatted": "18.51 MB",
       "weightTier": "light"
     },
@@ -72,7 +72,7 @@
       "owner": "byt3bl33d3r",
       "avatar_url": "https://avatars.githubusercontent.com/u/5151193?v=4",
       "html_url": "https://github.com/byt3bl33d3r/OffensiveNim",
-      "stars": 3091,
+      "stars": 3090,
       "forks": 359,
       "language": "Nim",
       "description": "My experiments in weaponizing Nim (https://nim-lang.org/)",
@@ -211,8 +211,8 @@
       "forks": 28,
       "language": "Nim",
       "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.",
-      "size": 143169,
-      "sizeFormatted": "139.81 MB",
+      "size": 144283,
+      "sizeFormatted": "140.90 MB",
       "weightTier": "heavy"
     },
     {
@@ -282,7 +282,7 @@
       "owner": "tsoding",
       "avatar_url": "https://avatars.githubusercontent.com/u/18597647?v=4",
       "html_url": "https://github.com/tsoding/boomer",
-      "stars": 909,
+      "stars": 910,
       "forks": 74,
       "language": "Nim",
       "description": "Zoomer application for Linux",
@@ -421,8 +421,8 @@
       "forks": 40,
       "language": "Nim",
       "description": "A command line based editor inspired by Vim. Written in Nim.",
-      "size": 23649,
-      "sizeFormatted": "23.09 MB",
+      "size": 22797,
+      "sizeFormatted": "22.26 MB",
       "weightTier": "medium"
     },
     {
@@ -496,8 +496,8 @@
       "forks": 366,
       "language": "Nim",
       "description": "Nim implementation of the Ethereum Beacon Chain",
-      "size": 81316,
-      "sizeFormatted": "79.41 MB",
+      "size": 81326,
+      "sizeFormatted": "79.42 MB",
       "weightTier": "medium"
     },
     {
@@ -556,8 +556,8 @@
       "forks": 171,
       "language": "Nim",
       "description": "Nimbus: an Ethereum Execution Client for Resource-Restricted Devices",
-      "size": 259955,
-      "sizeFormatted": "253.86 MB",
+      "size": 261073,
+      "sizeFormatted": "254.95 MB",
       "weightTier": "heavy"
     },
     {
@@ -757,6 +757,21 @@
     },
     {
       "rank": 51,
+      "name": "nimony",
+      "full_name": "nim-lang/nimony",
+      "owner": "nim-lang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
+      "html_url": "https://github.com/nim-lang/nimony",
+      "stars": 503,
+      "forks": 66,
+      "language": "Nim",
+      "description": "Nimony is a new Nim implementation that is in heavy development.",
+      "size": 20395,
+      "sizeFormatted": "19.92 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 52,
       "name": "packages",
       "full_name": "nim-lang/packages",
       "owner": "nim-lang",
@@ -766,23 +781,8 @@
       "forks": 815,
       "language": "Nim",
       "description": "List of packages for Nimble",
-      "size": 7451,
-      "sizeFormatted": "7.28 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 52,
-      "name": "nimony",
-      "full_name": "nim-lang/nimony",
-      "owner": "nim-lang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
-      "html_url": "https://github.com/nim-lang/nimony",
-      "stars": 501,
-      "forks": 66,
-      "language": "Nim",
-      "description": "Nimony is a new Nim implementation that is in heavy development.",
-      "size": 20236,
-      "sizeFormatted": "19.76 MB",
+      "size": 5016,
+      "sizeFormatted": "4.90 MB",
       "weightTier": "light"
     },
     {
@@ -1012,21 +1012,6 @@
     },
     {
       "rank": 68,
-      "name": "nimgl",
-      "full_name": "nimgl/nimgl",
-      "owner": "nimgl",
-      "avatar_url": "https://avatars.githubusercontent.com/u/51768258?v=4",
-      "html_url": "https://github.com/nimgl/nimgl",
-      "stars": 410,
-      "forks": 24,
-      "language": "Nim",
-      "description": "NimGL is a Nim library that offers bindings for popular libraries used in computer graphics",
-      "size": 5967,
-      "sizeFormatted": "5.83 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 69,
       "name": "NimScan",
       "full_name": "elddy/NimScan",
       "owner": "elddy",
@@ -1038,6 +1023,21 @@
       "description": "🚀 Fast Port Scanner 🚀",
       "size": 2982,
       "sizeFormatted": "2.91 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 69,
+      "name": "nimgl",
+      "full_name": "nimgl/nimgl",
+      "owner": "nimgl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51768258?v=4",
+      "html_url": "https://github.com/nimgl/nimgl",
+      "stars": 410,
+      "forks": 24,
+      "language": "Nim",
+      "description": "NimGL is a Nim library that offers bindings for popular libraries used in computer graphics",
+      "size": 5967,
+      "sizeFormatted": "5.83 MB",
       "weightTier": "light"
     },
     {
@@ -1096,8 +1096,8 @@
       "forks": 13,
       "language": "Nim",
       "description": "System monitoring tool with historical data service, triggers and top-like TUI",
-      "size": 423,
-      "sizeFormatted": "423 KB",
+      "size": 424,
+      "sizeFormatted": "424 KB",
       "weightTier": "feather"
     },
     {
@@ -1243,7 +1243,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/3001919?v=4",
       "html_url": "https://github.com/zevv/npeg",
       "stars": 343,
-      "forks": 22,
+      "forks": 23,
       "language": "Nim",
       "description": "PEGs for Nim, another take",
       "size": 10178,
@@ -1306,8 +1306,8 @@
       "forks": 79,
       "language": "Nim",
       "description": "libp2p implementation in Nim",
-      "size": 104709,
-      "sizeFormatted": "102.25 MB",
+      "size": 104730,
+      "sizeFormatted": "102.28 MB",
       "weightTier": "heavy"
     },
     {

@@ -3,7 +3,7 @@
   "label": "Erlang",
   "title": "Top 100 Erlang Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AErlang&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-15T18:55:01.321Z",
+  "lastUpdated": "2026-12-16T11:21:20.877Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "emqx",
       "avatar_url": "https://avatars.githubusercontent.com/u/25221711?v=4",
       "html_url": "https://github.com/emqx/emqx",
-      "stars": 17014,
+      "stars": 17016,
       "forks": 2598,
       "language": "Erlang",
       "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
-      "size": 156375,
-      "sizeFormatted": "152.71 MB",
+      "size": 156811,
+      "sizeFormatted": "153.14 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,12 +27,12 @@
       "owner": "erlang",
       "avatar_url": "https://avatars.githubusercontent.com/u/153393?v=4",
       "html_url": "https://github.com/erlang/otp",
-      "stars": 12349,
-      "forks": 3206,
+      "stars": 12350,
+      "forks": 3205,
       "language": "Erlang",
       "description": "Erlang/OTP",
-      "size": 650862,
-      "sizeFormatted": "635.61 MB",
+      "size": 650898,
+      "sizeFormatted": "635.64 MB",
       "weightTier": "heavy"
     },
     {
@@ -76,8 +76,8 @@
       "forks": 1552,
       "language": "Erlang",
       "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
-      "size": 50037,
-      "sizeFormatted": "48.86 MB",
+      "size": 50059,
+      "sizeFormatted": "48.89 MB",
       "weightTier": "medium"
     },
     {
@@ -121,8 +121,8 @@
       "forks": 440,
       "language": "Erlang",
       "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "size": 24451,
-      "sizeFormatted": "23.88 MB",
+      "size": 24705,
+      "sizeFormatted": "24.13 MB",
       "weightTier": "medium"
     },
     {
@@ -162,7 +162,7 @@
       "owner": "rabbitmq",
       "avatar_url": "https://avatars.githubusercontent.com/u/96669?v=4",
       "html_url": "https://github.com/rabbitmq/rabbitmq-delayed-message-exchange",
-      "stars": 2303,
+      "stars": 2304,
       "forks": 157,
       "language": "Erlang",
       "description": "Delayed Messaging for RabbitMQ",
@@ -406,8 +406,8 @@
       "forks": 462,
       "language": "Erlang",
       "description": "simple HTTP client in Erlang",
-      "size": 30782,
-      "sizeFormatted": "30.06 MB",
+      "size": 31059,
+      "sizeFormatted": "30.33 MB",
       "weightTier": "medium"
     },
     {
@@ -417,7 +417,7 @@
       "owner": "synrc",
       "avatar_url": "https://avatars.githubusercontent.com/u/661709?v=4",
       "html_url": "https://github.com/synrc/n2o",
-      "stars": 1340,
+      "stars": 1341,
       "forks": 167,
       "language": "Erlang",
       "description": "⭕ N2O: Distributed WebSocket Application Server ISO 20922",
@@ -541,7 +541,7 @@
       "forks": 240,
       "language": "Erlang",
       "description": "æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens",
-      "size": 39742,
+      "size": 39739,
       "sizeFormatted": "38.81 MB",
       "weightTier": "medium"
     },
@@ -781,8 +781,8 @@
       "forks": 209,
       "language": "Erlang",
       "description": "Zotonic - The Erlang Web Framework & CMS",
-      "size": 297634,
-      "sizeFormatted": "290.66 MB",
+      "size": 297620,
+      "sizeFormatted": "290.64 MB",
       "weightTier": "heavy"
     },
     {
@@ -796,8 +796,8 @@
       "forks": 234,
       "language": "Erlang",
       "description": "A mocking library for Erlang",
-      "size": 2476,
-      "sizeFormatted": "2.42 MB",
+      "size": 2503,
+      "sizeFormatted": "2.44 MB",
       "weightTier": "light"
     },
     {
@@ -807,7 +807,7 @@
       "owner": "seriyps",
       "avatar_url": "https://avatars.githubusercontent.com/u/422014?v=4",
       "html_url": "https://github.com/seriyps/mtproto_proxy",
-      "stars": 799,
+      "stars": 798,
       "forks": 133,
       "language": "Erlang",
       "description": "High performance Erlang MTProto proxy that powers https://t.me/socksy_bot",
@@ -837,7 +837,7 @@
       "owner": "rustyio",
       "avatar_url": "https://avatars.githubusercontent.com/u/28964?v=4",
       "html_url": "https://github.com/rustyio/sync",
-      "stars": 761,
+      "stars": 762,
       "forks": 156,
       "language": "Erlang",
       "description": "On-the-fly recompiling and reloading in Erlang. Code without friction.",
@@ -916,8 +916,8 @@
       "forks": 220,
       "language": "Erlang",
       "description": "Apache Kafka client library for Erlang/Elixir",
-      "size": 3207,
-      "sizeFormatted": "3.13 MB",
+      "size": 3279,
+      "sizeFormatted": "3.20 MB",
       "weightTier": "light"
     },
     {
@@ -942,11 +942,11 @@
       "owner": "dgud",
       "avatar_url": "https://avatars.githubusercontent.com/u/80937?v=4",
       "html_url": "https://github.com/dgud/wings",
-      "stars": 679,
+      "stars": 678,
       "forks": 107,
       "language": "Erlang",
       "description": "Wings3D is an advanced sub-division 3D modeller.",
-      "size": 22037,
+      "size": 22038,
       "sizeFormatted": "21.52 MB",
       "weightTier": "medium"
     },
@@ -1123,7 +1123,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/5508982?v=4",
       "html_url": "https://github.com/WhatsApp/waraft",
       "stars": 609,
-      "forks": 48,
+      "forks": 49,
       "language": "Erlang",
       "description": "An Erlang implementation of RAFT from WhatsApp",
       "size": 1001,
@@ -1501,8 +1501,8 @@
       "forks": 176,
       "language": "Erlang",
       "description": "Erlang MQTT 5.0 Client",
-      "size": 5036,
-      "sizeFormatted": "4.92 MB",
+      "size": 5104,
+      "sizeFormatted": "4.98 MB",
       "weightTier": "light"
     }
   ]
