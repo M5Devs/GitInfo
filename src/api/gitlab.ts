@@ -1,8 +1,17 @@
 import { setStoredGitLabToken } from '../utils/auth';
 import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
+import {
+  buildIssueMetrics,
+  readJsonArray,
+  readTotalCount,
+  unavailableIssueMetrics,
+} from './issueMetrics';
 import { getEffectiveGitLabToken } from './tokens';
 import {
   PlatformApiError,
+  type IssueMetrics,
+  type IssueMetricsResult,
+  type IssueStateFlags,
   type PlatformDriver,
   type RepoData,
   type RepoSizeSource,
@@ -24,6 +33,10 @@ interface GitLabProject {
   star_count: number;
   forks_count: number;
   open_issues_count: number;
+  issues_enabled?: boolean;
+  issues_access_level?: string;
+  merge_requests_enabled?: boolean;
+  merge_requests_access_level?: string;
   statistics?: {
     repository_size?: number;
   } | null;
@@ -63,6 +76,124 @@ function getGitLabHeaders(token?: string | null): Record<string, string> {
 function normalizeHost(customHost?: string, fallback = 'gitlab.com'): string {
   const value = customHost?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '');
   return value || fallback;
+}
+
+function isGitLabIssuesDisabled(project: GitLabProject): boolean {
+  return project.issues_enabled === false || project.issues_access_level === 'disabled';
+}
+
+function isGitLabPrsDisabled(project: GitLabProject): boolean {
+  return (
+    project.merge_requests_enabled === false ||
+    project.merge_requests_access_level === 'disabled'
+  );
+}
+
+async function fetchGitLabCount(
+  url: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetchWithCorsFallback(url, { headers });
+    if (!response?.ok) return null;
+
+    const total = readTotalCount(response);
+    if (total !== null) return total;
+
+    const items = await readJsonArray(response);
+    return items.length < 100 ? items.length : null;
+  } catch {
+    return null;
+  }
+}
+
+interface GitLabIssueCounts {
+  available: boolean;
+  open: number;
+  closed: number;
+}
+
+interface GitLabPullRequestCounts {
+  available: boolean;
+  open: number;
+  merged: number | null;
+  closed: number | null;
+}
+
+async function fetchGitLabIssueCounts(
+  baseUrl: string,
+  headers: Record<string, string>
+): Promise<GitLabIssueCounts> {
+  try {
+    const response = await fetchWithCorsFallback(`${baseUrl}/issues_statistics?scope=all`, {
+      headers,
+    });
+    if (!response?.ok) return { available: false, open: 0, closed: 0 };
+
+    const data = await response.json();
+    const counts = data?.statistics?.counts;
+    return {
+      available: true,
+      open: Number(counts?.opened || 0),
+      closed: Number(counts?.closed || 0),
+    };
+  } catch {
+    return { available: false, open: 0, closed: 0 };
+  }
+}
+
+async function fetchGitLabPullRequestCounts(
+  baseUrl: string,
+  headers: Record<string, string>
+): Promise<GitLabPullRequestCounts> {
+  const [open, merged, closed] = await Promise.all([
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=opened&per_page=100&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=merged&per_page=100&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=closed&per_page=100&scope=all`, headers),
+  ]);
+
+  if (open === null || closed === null) {
+    return { available: false, open: 0, merged: null, closed: null };
+  }
+
+  return { available: true, open, merged, closed };
+}
+
+async function fetchGitLabIssueMetrics(
+  baseUrl: string,
+  headers: Record<string, string>,
+  state: IssueStateFlags
+): Promise<IssueMetricsResult> {
+  const issuesDisabled = state.issuesDisabled === true;
+  const prsDisabled = state.prsDisabled === true;
+
+  if (issuesDisabled && prsDisabled) {
+    return unavailableIssueMetrics(true, true);
+  }
+
+  const issues = issuesDisabled
+    ? { available: true, open: 0, closed: 0 }
+    : await fetchGitLabIssueCounts(baseUrl, headers);
+  const prs = prsDisabled
+    ? { available: true, open: 0, merged: 0, closed: 0 }
+    : await fetchGitLabPullRequestCounts(baseUrl, headers);
+
+  if (!issues.available && !prs.available) {
+    return unavailableIssueMetrics(issuesDisabled, prsDisabled);
+  }
+
+  return {
+    isAvailable: true,
+    metrics: buildIssueMetrics({
+      issuesOpen: issues.open,
+      issuesClosed: issues.closed,
+      prsOpen: prs.open,
+      prsMerged: prs.merged,
+      prsClosed: prs.closed,
+    }),
+    issuesDisabled,
+    prsDisabled,
+  };
 }
 
 function buildGitLabArchiveUrl(
@@ -169,7 +300,6 @@ export class GitLabDriver implements PlatformDriver {
 
       const project: GitLabProject = await projectRes.json();
       let languages: Record<string, number> = {};
-      let openIssues = project.open_issues_count || 0;
 
       try {
         const languagesRes = await fetchWithCorsFallback(`${baseUrl}/languages`, { headers });
@@ -180,19 +310,6 @@ export class GitLabDriver implements PlatformDriver {
         languages = {};
       }
 
-      try {
-        const issuesRes = await fetchWithCorsFallback(`${baseUrl}/issues_statistics?scope=all`, { headers });
-        if (issuesRes.ok) {
-          const issueStats = await issuesRes.json();
-          const opened = issueStats?.statistics?.counts?.opened;
-          if (typeof opened === 'number') {
-            openIssues = opened;
-          }
-        }
-      } catch {
-        // Keep the project's own count when statistics are unavailable.
-      }
-
       const pathWithNamespace = project.path_with_namespace || target;
       const repoName = project.path || repo;
       const branch = project.default_branch || 'main';
@@ -201,6 +318,12 @@ export class GitLabDriver implements PlatformDriver {
         (sum, bytes) => sum + (Number.isFinite(bytes) && bytes > 0 ? bytes : 0),
         0
       );
+      const issuesDisabled = isGitLabIssuesDisabled(project);
+      const prsDisabled = isGitLabPrsDisabled(project);
+      const issues = issuesDisabled
+        ? { available: true, open: 0, closed: 0 }
+        : await fetchGitLabIssueCounts(baseUrl, headers);
+
       const archiveSizeKb =
         officialSizeBytes <= 0 && totalLanguageBytes <= 0
           ? await fetchArchiveSizeKb(
@@ -209,10 +332,30 @@ export class GitLabDriver implements PlatformDriver {
             )
           : null;
 
+      const prs = prsDisabled
+        ? { available: true, open: 0, merged: 0, closed: 0 }
+        : await fetchGitLabPullRequestCounts(baseUrl, headers);
+      const issueMetrics =
+        !(issuesDisabled && prsDisabled) && (issues.available || prs.available)
+          ? buildIssueMetrics({
+              issuesOpen: issues.open,
+              issuesClosed: issues.closed,
+              prsOpen: prs.open,
+              prsMerged: prs.merged,
+              prsClosed: prs.closed,
+            })
+          : null;
+      const openIssues = issuesDisabled
+        ? 0
+        : issueMetrics?.issuesOpen ?? (project.open_issues_count || 0);
+
       return normalizeGitLabProject(
         project,
         languages,
         openIssues,
+        issueMetrics,
+        issuesDisabled,
+        prsDisabled,
         owner,
         repo,
         host,
@@ -236,12 +379,47 @@ export class GitLabDriver implements PlatformDriver {
       );
     }
   }
+
+  async getIssuesAndPrs(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string,
+    state?: IssueStateFlags
+  ): Promise<IssueMetricsResult> {
+    const host = normalizeHost(customHost);
+    const token = tokenOverride !== undefined ? tokenOverride : getEffectiveGitLabToken();
+    const headers = getGitLabHeaders(token);
+    const baseUrl = `https://${host}/api/v4/projects/${encodeURIComponent(`${owner}/${repo}`)}`;
+
+    if (state) {
+      return fetchGitLabIssueMetrics(baseUrl, headers, state);
+    }
+
+    try {
+      const response = await fetchWithCorsFallback(baseUrl, { headers });
+      if (!response?.ok) {
+        return { isAvailable: false, metrics: null, issuesDisabled: false, prsDisabled: false };
+      }
+
+      const project = (await response.json()) as GitLabProject;
+      return fetchGitLabIssueMetrics(baseUrl, headers, {
+        issuesDisabled: isGitLabIssuesDisabled(project),
+        prsDisabled: isGitLabPrsDisabled(project),
+      });
+    } catch {
+      return { isAvailable: false, metrics: null, issuesDisabled: false, prsDisabled: false };
+    }
+  }
 }
 
 function normalizeGitLabProject(
   project: GitLabProject,
   languages: Record<string, number>,
   openIssues: number,
+  issueMetrics: IssueMetrics | null,
+  issuesDisabled: boolean,
+  prsDisabled: boolean,
   fallbackOwner: string,
   fallbackRepo: string,
   host: string,
@@ -295,6 +473,9 @@ function normalizeGitLabProject(
     stars: project.star_count || 0,
     forks: project.forks_count || 0,
     openIssues,
+    issueMetrics,
+    issuesDisabled,
+    prsDisabled,
     license:
       project.license?.spdx_identifier ||
       project.license?.name ||

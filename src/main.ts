@@ -3,14 +3,13 @@ import { resolveRepoInput, type ParsedRepo } from './utils/parser';
 import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime, formatFileSize } from './utils/formatters';
 import {
   calculateLanguageBreakdown,
-  filterFilesByLanguage,
   getLanguageColor,
+  getLanguageExtensions,
   totalLanguageFileBytes,
-  type LanguageFileEntry,
 } from './utils/languages';
+import { getLanguageFileTree, type LanguageTreeFile } from './api/languageTree';
 import {
   fetchRateLimit,
-  fetchGitHubTree,
   fetchRecentClosedIssues,
   fetchRecentMergedPullRequests,
   checkUserStarredRepo,
@@ -221,6 +220,12 @@ const statWatchers = document.getElementById('stat-watchers') as HTMLElement;
 
 // Community Health
 const communityHealthStatus = document.getElementById('community-health-status') as HTMLElement;
+const issuesDisabledBadge = document.getElementById('issues-disabled-badge') as HTMLElement;
+const prsDisabledBadge = document.getElementById('prs-disabled-badge') as HTMLElement;
+const issuesMetricsGrid = document.getElementById('issues-metrics-grid') as HTMLElement;
+const prsMetricsGrid = document.getElementById('prs-metrics-grid') as HTMLElement;
+const issuesRateBar = document.getElementById('issues-rate-bar') as HTMLElement;
+const prsRateBar = document.getElementById('prs-rate-bar') as HTMLElement;
 const statIssuesOpen = document.getElementById('stat-issues-open') as HTMLElement;
 const statIssuesClosed = document.getElementById('stat-issues-closed') as HTMLElement;
 const statPrsOpen = document.getElementById('stat-prs-open') as HTMLElement;
@@ -256,6 +261,7 @@ const languageXraySearch = document.getElementById('language-xray-search') as HT
 const languageXrayTruncated = document.getElementById('language-xray-truncated') as HTMLElement;
 const languageXrayBody = document.getElementById('language-xray-body') as HTMLElement;
 const languageXraySummary = document.getElementById('language-xray-summary') as HTMLElement;
+const languageXrayFooterLabel = document.getElementById('language-xray-footer-label') as HTMLElement;
 const closeLanguageXrayBtn = document.getElementById('close-language-xray') as HTMLButtonElement;
 
 
@@ -289,7 +295,7 @@ let currentRepoData: RepoData | null = null;
 let recentActivityKind: 'issues' | 'prs' | null = null;
 let recentActivityRequest = 0;
 let languageXrayLanguage: string | null = null;
-let languageXrayFiles: LanguageFileEntry[] = [];
+let languageXrayFiles: LanguageTreeFile[] = [];
 let languageXrayRequest = 0;
 let lastErrorKind: InspectionErrorKind = 'generic';
 let lastErrorPlatform: Platform = 'github';
@@ -1341,7 +1347,7 @@ function setupEventListeners(): void {
 
   languageXraySearch?.addEventListener('input', () => {
     if (currentRepoData && languageXrayLanguage) {
-      renderLanguageXrayFiles(currentRepoData, languageXrayLanguage);
+      renderLanguageXrayFiles(languageXrayLanguage);
     }
   });
 
@@ -1675,36 +1681,71 @@ function formatRate(rate: number | null, suffix: string): string {
 
 function renderCommunityHealth(repo: RepoData): void {
   const metrics = repo.issueMetrics;
-  const canInspectRecent = repo.platform === 'github' && Boolean(metrics);
+  const issuesDisabled = repo.issuesDisabled === true;
+  const prsDisabled = repo.prsDisabled === true;
+  const canInspectRecent =
+    repo.platform === 'github' && Boolean(metrics) && !issuesDisabled && !prsDisabled;
 
   recentClosedIssuesBtn.disabled = !canInspectRecent;
   recentMergedPrsBtn.disabled = !canInspectRecent;
 
-  if (!metrics) {
+  issuesDisabledBadge.classList.toggle('hidden', !issuesDisabled);
+  prsDisabledBadge.classList.toggle('hidden', !prsDisabled);
+  issuesMetricsGrid.classList.toggle('opacity-40', issuesDisabled);
+  prsMetricsGrid.classList.toggle('opacity-40', prsDisabled);
+  issuesRateBar.classList.toggle('hidden', issuesDisabled);
+  prsRateBar.classList.toggle('hidden', prsDisabled);
+
+  if (issuesDisabled) {
+    statIssuesOpen.textContent = '—';
+    statIssuesClosed.textContent = '—';
+    issueClosureRate.textContent = 'Issues disabled';
+    setRateBar(issueClosureBar, null);
+  } else if (!metrics) {
     statIssuesOpen.textContent = repo.platform === 'github' ? '—' : formatNumber(repo.openIssues);
     statIssuesClosed.textContent = '—';
+    issueClosureRate.textContent = '— closure';
+    setRateBar(issueClosureBar, null);
+  } else {
+    statIssuesOpen.textContent = formatNumber(metrics.issuesOpen);
+    statIssuesClosed.textContent = formatNumber(metrics.issuesClosed);
+    issueClosureRate.textContent = formatRate(metrics.issueClosureRate, 'closure');
+    setRateBar(issueClosureBar, metrics.issueClosureRate);
+  }
+
+  if (prsDisabled) {
     statPrsOpen.textContent = '—';
     statPrsMerged.textContent = '—';
     statPrsClosed.textContent = '—';
-    issueClosureRate.textContent = '— closure';
-    prMergeRate.textContent = '— merge rate';
-    setRateBar(issueClosureBar, null);
+    prMergeRate.textContent = 'Pull requests disabled';
     setRateBar(prMergeBar, null);
-    communityHealthStatus.textContent =
-      repo.platform === 'github' ? 'Detailed counts unavailable' : 'Available for GitHub repositories';
-    return;
+  } else if (!metrics) {
+    statPrsOpen.textContent = '—';
+    statPrsMerged.textContent = '—';
+    statPrsClosed.textContent = '—';
+    prMergeRate.textContent = '— merge rate';
+    setRateBar(prMergeBar, null);
+  } else {
+    statPrsOpen.textContent = formatNumber(metrics.prsOpen);
+    statPrsMerged.textContent =
+      metrics.prsMerged === null ? '—' : formatNumber(metrics.prsMerged);
+    statPrsClosed.textContent =
+      metrics.prsClosed === null ? '—' : formatNumber(metrics.prsClosed);
+    prMergeRate.textContent = formatRate(metrics.prMergeRate, 'merge rate');
+    setRateBar(prMergeBar, metrics.prMergeRate);
   }
 
-  statIssuesOpen.textContent = formatNumber(metrics.issuesOpen);
-  statIssuesClosed.textContent = formatNumber(metrics.issuesClosed);
-  statPrsOpen.textContent = formatNumber(metrics.prsOpen);
-  statPrsMerged.textContent = formatNumber(metrics.prsMerged);
-  statPrsClosed.textContent = formatNumber(metrics.prsClosed);
-  issueClosureRate.textContent = formatRate(metrics.issueClosureRate, 'closure');
-  prMergeRate.textContent = formatRate(metrics.prMergeRate, 'merge rate');
-  setRateBar(issueClosureBar, metrics.issueClosureRate);
-  setRateBar(prMergeBar, metrics.prMergeRate);
-  communityHealthStatus.textContent = 'Live GitHub Search counts';
+  if (issuesDisabled && prsDisabled) {
+    communityHealthStatus.textContent = 'Issues and pull requests are disabled';
+  } else if (issuesDisabled) {
+    communityHealthStatus.textContent = 'Issues are disabled for this repository';
+  } else if (prsDisabled) {
+    communityHealthStatus.textContent = 'Pull requests are disabled for this repository';
+  } else if (metrics) {
+    communityHealthStatus.textContent = 'Live API counts';
+  } else {
+    communityHealthStatus.textContent = 'Detailed counts unavailable';
+  }
 }
 
 function closeRecentActivity(): void {
@@ -1771,13 +1812,7 @@ async function toggleRecentActivity(kind: 'issues' | 'prs'): Promise<void> {
   }
 }
 
-function buildGitHubFileUrl(repo: RepoData, path: string): string {
-  const branch = (repo.defaultBranch || 'main').split('/').map(encodeURIComponent).join('/');
-  const encodedPath = path.split('/').map(encodeURIComponent).join('/');
-  return `${repo.htmlUrl.replace(/\/$/, '')}/blob/${branch}/${encodedPath}`;
-}
-
-function renderLanguageXrayFiles(repo: RepoData, language: string): void {
+function renderLanguageXrayFiles(language: string): void {
   const query = languageXraySearch.value.trim().toLowerCase();
   const files = languageXrayFiles;
   const visibleFiles = query
@@ -1807,7 +1842,7 @@ function renderLanguageXrayFiles(repo: RepoData, language: string): void {
     languageXrayBody.innerHTML = visibleFiles
       .map(
         (file) => `
-          <a href="${escapeHtml(buildGitHubFileUrl(repo, file.path))}" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 rounded-xl px-3 py-2 transition-colors hover:bg-indigo-500/10">
+          <a href="${escapeHtml(file.url)}" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-3 rounded-xl px-3 py-2 transition-colors hover:bg-indigo-500/10">
             <span class="min-w-0 truncate font-mono text-[11px] text-slate-300 group-hover:text-indigo-300 sm:text-xs">${escapeHtml(file.path)}</span>
             <span class="shrink-0 font-mono text-[10px] text-slate-500">${formatFileSize(file.size)}</span>
           </a>
@@ -1831,11 +1866,6 @@ function closeLanguageXray(): void {
 }
 
 async function openLanguageXray(language: string, repo: RepoData): Promise<void> {
-  if (repo.platform !== 'github') {
-    showToast('Language file X-Ray is available for GitHub repositories.');
-    return;
-  }
-
   const requestId = ++languageXrayRequest;
   languageXrayLanguage = language;
   languageXrayFiles = [];
@@ -1845,6 +1875,7 @@ async function openLanguageXray(language: string, repo: RepoData): Promise<void>
   languageXraySubtitle.textContent = 'Loading repository tree…';
   languageXrayDot.style.backgroundColor = getLanguageColor(language);
   languageXraySummary.textContent = 'Loading…';
+  languageXrayFooterLabel.textContent = 'Links open on the source platform';
   languageXrayBody.innerHTML = `
     <div class="flex items-center justify-center gap-3 py-14" role="status" aria-live="polite">
       <span class="inline-block h-5 w-5 animate-spin rounded-full border-2 border-slate-700 border-t-indigo-400"></span>
@@ -1855,13 +1886,32 @@ async function openLanguageXray(language: string, repo: RepoData): Promise<void>
   languageXrayModal.classList.add('flex');
 
   try {
-    const tree = await fetchGitHubTree(repo.owner, repo.repo, repo.defaultBranch || 'main');
+    const tree = await getLanguageFileTree(
+      repo.platform,
+      repo.host,
+      repo.owner,
+      repo.repo,
+      repo.defaultBranch || 'main',
+      getLanguageExtensions(language)
+    );
     if (requestId !== languageXrayRequest || languageXrayLanguage !== language) return;
 
-    const entries = Array.isArray(tree.tree) ? tree.tree : [];
-    languageXrayFiles = filterFilesByLanguage(entries, language);
+    languageXrayFiles = tree.files;
     languageXrayTruncated.classList.toggle('hidden', !tree.truncated);
-    renderLanguageXrayFiles(repo, language);
+
+    if (!tree.available) {
+      languageXraySubtitle.textContent = 'Repository tree unavailable';
+      languageXrayBody.innerHTML = `
+        <div class="px-4 py-12 text-center">
+          <p class="text-sm font-semibold text-slate-300">Could not load the repository tree</p>
+          <p class="mt-1 text-xs text-slate-500">The source platform did not return a file tree for this repository.</p>
+        </div>
+      `;
+      languageXraySummary.textContent = '0 files';
+      return;
+    }
+
+    renderLanguageXrayFiles(language);
     languageXraySearch.focus();
   } catch (error) {
     if (requestId !== languageXrayRequest || languageXrayLanguage !== language) return;

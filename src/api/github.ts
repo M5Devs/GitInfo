@@ -1,6 +1,13 @@
 import { clearGitHubSession } from '../utils/auth';
 import { getEffectiveGitHubToken } from './tokens';
-import { PlatformApiError, type IssueMetrics, type PlatformDriver, type RepoData } from './types';
+import {
+  PlatformApiError,
+  type IssueMetrics,
+  type IssueMetricsResult,
+  type IssueStateFlags,
+  type PlatformDriver,
+  type RepoData,
+} from './types';
 
 export {
   getEffectiveGitHubToken,
@@ -29,6 +36,7 @@ export interface GitHubRepoData {
   watchers_count: number;
   forks_count: number;
   open_issues_count: number;
+  has_issues?: boolean;
   language: string | null;
   license: {
     key: string;
@@ -99,6 +107,38 @@ export class GitHubDriver implements PlatformDriver {
     const raw = await fetchGitHubRepo(owner, repo, tokenOverride);
     return normalizeGitHubRepo(raw.repo, raw.languages, owner, repo, raw.issueMetrics);
   }
+
+  async getIssuesAndPrs(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    _customHost?: string,
+    state?: IssueStateFlags
+  ): Promise<IssueMetricsResult> {
+    const token = resolveGitHubToken(tokenOverride);
+    let issuesDisabled = state?.issuesDisabled === true;
+
+    if (!state) {
+      const res = await fetch(
+        `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`,
+        { headers: githubHeaders(token ?? undefined) },
+      );
+
+      if (!res.ok) {
+        return { isAvailable: false, metrics: null, issuesDisabled: false, prsDisabled: false };
+      }
+
+      const data = (await res.json()) as GitHubRepoData;
+      issuesDisabled = data.has_issues === false;
+    }
+
+    if (issuesDisabled) {
+      return { isAvailable: false, metrics: null, issuesDisabled: true, prsDisabled: false };
+    }
+
+    const metrics = await fetchGitHubIssueMetrics(owner, repo, token ?? undefined);
+    return { isAvailable: true, metrics, issuesDisabled: false, prsDisabled: false };
+  }
 }
 
 function normalizeGitHubRepo(
@@ -111,6 +151,7 @@ function normalizeGitHubRepo(
   const owner = repoData.owner?.login || fallbackOwner;
   const repo = repoData.name || fallbackRepo;
   const branch = repoData.default_branch || 'main';
+  const issuesDisabled = repoData.has_issues === false;
 
   return {
     platform: 'github',
@@ -122,8 +163,9 @@ function normalizeGitHubRepo(
     sizeRawKb: repoData.size || 0,
     stars: repoData.stargazers_count || 0,
     forks: repoData.forks_count || 0,
-    openIssues: repoData.open_issues_count || 0,
+    openIssues: issuesDisabled ? 0 : repoData.open_issues_count || 0,
     issueMetrics,
+    issuesDisabled,
     watchers: repoData.subscribers_count ?? repoData.watchers_count,
     license: repoData.license?.spdx_id || repoData.license?.name || 'No License',
     defaultBranch: branch,
@@ -413,11 +455,14 @@ async function fetchGitHubRepo(owner: string, repo: string, customPat?: string):
 
     const canonicalOwner = repoData.owner?.login || owner;
     const canonicalRepo = repoData.name || repo;
-    const issueMetrics = await fetchGitHubIssueMetrics(
-      canonicalOwner,
-      canonicalRepo,
-      pat ?? undefined,
-    ).catch(() => null);
+    const issueMetrics =
+      repoData.has_issues === false
+        ? null
+        : await fetchGitHubIssueMetrics(
+            canonicalOwner,
+            canonicalRepo,
+            pat ?? undefined,
+          ).catch(() => null);
 
     return {
       repo: repoData,

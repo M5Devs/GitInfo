@@ -6,10 +6,22 @@ export interface IssueMetrics {
   issuesOpen: number;
   issuesClosed: number;
   prsOpen: number;
-  prsMerged: number;
-  prsClosed: number;
+  prsMerged: number | null;
+  prsClosed: number | null;
   issueClosureRate: number | null;
   prMergeRate: number | null;
+}
+
+export interface IssueMetricsResult {
+  isAvailable: boolean;
+  metrics: IssueMetrics | null;
+  issuesDisabled: boolean;
+  prsDisabled: boolean;
+}
+
+export interface IssueStateFlags {
+  issuesDisabled?: boolean;
+  prsDisabled?: boolean;
 }
 
 export interface RepoData {
@@ -28,6 +40,8 @@ export interface RepoData {
   forks: number;
   openIssues: number;
   issueMetrics?: IssueMetrics | null;
+  issuesDisabled?: boolean;
+  prsDisabled?: boolean;
   watchers?: number;
   license: string;
   defaultBranch: string;
@@ -48,6 +62,13 @@ export interface PlatformDriver {
     tokenOverride?: string,
     customHost?: string
   ): Promise<RepoData>;
+  getIssuesAndPrs?(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string,
+    state?: IssueStateFlags
+  ): Promise<IssueMetricsResult>;
 }
 
 export class PlatformApiError extends Error {

@@ -657,15 +657,18 @@
                   <span aria-hidden="true">🩺</span>
                   Community Health
                 </h2>
-                <p class="text-[11px] sm:text-xs text-slate-400">Issues and pull requests are counted separately from GitHub Search.</p>
+                <p class="text-[11px] sm:text-xs text-slate-400">Issues and pull requests are counted separately from the source platform.</p>
               </div>
               <span id="community-health-status" class="text-[10px] sm:text-[11px] font-mono text-slate-500">Loading live counts…</span>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 sm:gap-4">
-              <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
+              <div id="issues-metrics-grid" class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
                 <div class="flex items-center justify-between gap-2">
-                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">⚠️ Issues</h3>
+                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">
+                    ⚠️ Issues
+                    <span id="issues-disabled-badge" class="hidden rounded-full border border-amber-500/20 bg-amber-500/10 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-amber-300">Disabled</span>
+                  </h3>
                   <span id="issue-closure-rate" class="text-[11px] font-mono text-slate-400">— closure</span>
                 </div>
                 <div class="grid grid-cols-2 gap-2">
@@ -678,7 +681,7 @@
                     <span id="stat-issues-closed" class="block text-lg font-bold text-slate-100 font-mono truncate">—</span>
                   </div>
                 </div>
-                <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
+                <div id="issues-rate-bar" class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
                   <div id="issue-closure-bar" class="h-full bg-emerald-500 transition-all duration-700" style="width: 0%"></div>
                 </div>
                 <button id="recent-closed-issues-btn" type="button" class="inline-flex items-center justify-between gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-3 py-2 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
@@ -687,9 +690,12 @@
                 </button>
               </div>
 
-              <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
+              <div id="prs-metrics-grid" class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4 flex flex-col gap-3">
                 <div class="flex items-center justify-between gap-2">
-                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">🔀 Pull Requests</h3>
+                  <h3 class="text-xs font-bold text-slate-200 flex items-center gap-1.5">
+                    🔀 Pull Requests
+                    <span id="prs-disabled-badge" class="hidden rounded-full border border-amber-500/20 bg-amber-500/10 px-2 py-0.5 text-[9px] font-bold uppercase tracking-wider text-amber-300">Disabled</span>
+                  </h3>
                   <span id="pr-merge-rate" class="text-[11px] font-mono text-slate-400">— merge rate</span>
                 </div>
                 <div class="grid grid-cols-3 gap-2">
@@ -706,7 +712,7 @@
                     <span id="stat-prs-closed" class="block text-lg font-bold text-rose-300 font-mono truncate">—</span>
                   </div>
                 </div>
-                <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
+                <div id="prs-rate-bar" class="h-1.5 rounded-full bg-slate-800 overflow-hidden" aria-hidden="true">
                   <div id="pr-merge-bar" class="h-full bg-indigo-500 transition-all duration-700" style="width: 0%"></div>
                 </div>
                 <button id="recent-merged-prs-btn" type="button" class="inline-flex items-center justify-between gap-2 rounded-xl border border-slate-700 bg-slate-800/60 px-3 py-2 text-[11px] font-semibold text-slate-300 transition-colors hover:bg-slate-700 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
@@ -834,7 +840,7 @@
             <input id="language-xray-search" type="search" autocomplete="off" placeholder="Filter file paths…" aria-label="Filter file paths" class="w-full rounded-xl border border-slate-700 bg-slate-950/80 py-2 pl-8 pr-3 text-xs text-slate-100 placeholder:text-slate-500 focus:border-indigo-400/60 focus:outline-none" />
           </label>
           <p id="language-xray-truncated" class="hidden rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-[11px] text-amber-200">
-            GitHub truncated this tree because the repository is very large. Results may be incomplete.
+            The source platform truncated this tree because the repository is very large. Results may be incomplete.
           </p>
         </div>
 
@@ -847,7 +853,7 @@
 
         <div class="flex items-center justify-between gap-2 border-t border-slate-800 px-4 py-3 text-[10px] text-slate-500 sm:px-6">
           <span id="language-xray-summary">0 files</span>
-          <span>Click any file to open it on GitHub ↗</span>
+          <span id="language-xray-footer-label">Click any file to open it on the source platform ↗</span>
         </div>
       </div>
     </div>

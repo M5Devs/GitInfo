@@ -1,6 +1,20 @@
 import { setStoredGiteaToken } from '../utils/auth';
+import {
+  buildIssueMetrics,
+  countMergedPullRequests,
+  readJsonArray,
+  readTotalCount,
+  unavailableIssueMetrics,
+} from './issueMetrics';
 import { getEffectiveGiteaToken } from './tokens';
-import { PlatformApiError, type PlatformDriver, type RepoData } from './types';
+import {
+  PlatformApiError,
+  type IssueMetrics,
+  type IssueMetricsResult,
+  type IssueStateFlags,
+  type PlatformDriver,
+  type RepoData,
+} from './types';
 
 interface GiteaLicense {
   name?: string;
@@ -17,6 +31,8 @@ interface GiteaRepository {
   forks_count: number;
   watchers_count?: number;
   open_issues_count: number;
+  has_issues?: boolean;
+  has_pull_requests?: boolean;
   default_branch: string;
   updated_at: string;
   html_url: string;
@@ -34,6 +50,89 @@ interface GiteaRepository {
 function normalizeHost(customHost?: string, fallback = 'gitea.com'): string {
   const value = customHost?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '');
   return value || fallback;
+}
+
+async function fetchGiteaCount(
+  url: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetch(url, { headers });
+    if (!response?.ok) return null;
+
+    const total = readTotalCount(response);
+    if (total !== null) return total;
+
+    const items = await readJsonArray(response);
+    return items.length < 100 ? items.length : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchGiteaIssueMetrics(
+  baseUrl: string,
+  headers: Record<string, string>,
+  state: IssueStateFlags
+): Promise<IssueMetricsResult> {
+  const issuesDisabled = state.issuesDisabled === true;
+  const prsDisabled = state.prsDisabled === true;
+
+  if (issuesDisabled && prsDisabled) {
+    return unavailableIssueMetrics(true, true);
+  }
+
+  const [issuesOpen, issuesClosed, prsOpen, prsClosed] = await Promise.all([
+    issuesDisabled
+      ? Promise.resolve(0)
+      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=open&limit=100`, headers),
+    issuesDisabled
+      ? Promise.resolve(0)
+      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=closed&limit=100`, headers),
+    prsDisabled
+      ? Promise.resolve(0)
+      : fetchGiteaCount(`${baseUrl}/pulls?state=open&limit=100`, headers),
+    prsDisabled
+      ? Promise.resolve(0)
+      : fetchGiteaCount(`${baseUrl}/pulls?state=closed&limit=100`, headers),
+  ]);
+
+  const issuesAvailable =
+    issuesDisabled || (issuesOpen !== null && issuesClosed !== null);
+  const prsAvailable = prsDisabled || (prsOpen !== null && prsClosed !== null);
+
+  if (!issuesAvailable && !prsAvailable) {
+    return unavailableIssueMetrics(issuesDisabled, prsDisabled);
+  }
+
+  let prsMerged: number | null = prsDisabled ? 0 : null;
+  if (!prsDisabled && prsClosed !== null) {
+    prsMerged = await countMergedPullRequests(
+      (page, limit) => fetch(`${baseUrl}/pulls?state=closed&limit=${limit}&page=${page}`, { headers }),
+      prsClosed
+    );
+  }
+
+  let closedWithoutMerged: number | null = 0;
+  if (!prsDisabled) {
+    closedWithoutMerged =
+      prsClosed === null || prsMerged === null
+        ? null
+        : Math.max(0, prsClosed - prsMerged);
+  }
+
+  return {
+    isAvailable: true,
+    metrics: buildIssueMetrics({
+      issuesOpen: issuesOpen ?? 0,
+      issuesClosed: issuesClosed ?? 0,
+      prsOpen: prsOpen ?? 0,
+      prsMerged,
+      prsClosed: closedWithoutMerged,
+    }),
+    issuesDisabled,
+    prsDisabled,
+  };
 }
 
 export class GiteaDriver implements PlatformDriver {
@@ -111,7 +210,24 @@ export class GiteaDriver implements PlatformDriver {
         languages = {};
       }
 
-      return normalizeGiteaRepository(repository, languages, owner, repo, host);
+      const issuesDisabled = repository.has_issues === false;
+      const prsDisabled = repository.has_pull_requests === false;
+      const issueResult = await fetchGiteaIssueMetrics(baseUrl, headers, {
+        issuesDisabled,
+        prsDisabled,
+      });
+      const issueMetrics = issueResult.isAvailable ? issueResult.metrics : null;
+
+      return normalizeGiteaRepository(
+        repository,
+        languages,
+        issueMetrics,
+        issuesDisabled,
+        prsDisabled,
+        owner,
+        repo,
+        host
+      );
     } catch (error) {
       if (error instanceof PlatformApiError) {
         throw error;
@@ -122,6 +238,39 @@ export class GiteaDriver implements PlatformDriver {
         'Network error. Please check your internet connection and try again.',
         0
       );
+    }
+  }
+
+  async getIssuesAndPrs(
+    owner: string,
+    repo: string,
+    tokenOverride?: string,
+    customHost?: string,
+    state?: IssueStateFlags
+  ): Promise<IssueMetricsResult> {
+    const token = tokenOverride !== undefined ? tokenOverride : getEffectiveGiteaToken();
+    const host = normalizeHost(customHost);
+    const headers: Record<string, string> = { Accept: 'application/json' };
+    if (token) headers.Authorization = `token ${token.trim()}`;
+    const baseUrl = `https://${host}/api/v1/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`;
+
+    if (state) {
+      return fetchGiteaIssueMetrics(baseUrl, headers, state);
+    }
+
+    try {
+      const response = await fetch(baseUrl, { headers });
+      if (!response?.ok) {
+        return { isAvailable: false, metrics: null, issuesDisabled: false, prsDisabled: false };
+      }
+
+      const repository = (await response.json()) as GiteaRepository;
+      return fetchGiteaIssueMetrics(baseUrl, headers, {
+        issuesDisabled: repository.has_issues === false,
+        prsDisabled: repository.has_pull_requests === false,
+      });
+    } catch {
+      return { isAvailable: false, metrics: null, issuesDisabled: false, prsDisabled: false };
     }
   }
 }
@@ -145,6 +294,9 @@ function resolveLicense(repository: GiteaRepository): string {
 function normalizeGiteaRepository(
   repository: GiteaRepository,
   languages: Record<string, number>,
+  issueMetrics: IssueMetrics | null,
+  issuesDisabled: boolean,
+  prsDisabled: boolean,
   fallbackOwner: string,
   fallbackRepo: string,
   host: string
@@ -164,7 +316,10 @@ function normalizeGiteaRepository(
     sizeRawKb: repository.size || 0,
     stars: repository.stars_count || 0,
     forks: repository.forks_count || 0,
-    openIssues: repository.open_issues_count || 0,
+    openIssues: issuesDisabled ? 0 : repository.open_issues_count || 0,
+    issueMetrics,
+    issuesDisabled,
+    prsDisabled,
     watchers: repository.watchers_count,
     license: resolveLicense(repository),
     defaultBranch: branch,
