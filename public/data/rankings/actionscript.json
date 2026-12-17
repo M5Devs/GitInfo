@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-16T11:20:54.308Z",
+  "lastUpdated": "2026-12-17T05:04:44.739Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "TerryCavanagh",
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
-      "stars": 8072,
-      "forks": 609,
+      "stars": 8069,
+      "forks": 611,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
       "size": 0
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3140,
+      "stars": 3142,
       "forks": 814,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -220,7 +220,7 @@
       "owner": "nesbox",
       "avatar_url": "https://github.com/nesbox.png?size=80",
       "html_url": "https://github.com/nesbox/emulator",
-      "stars": 662,
+      "stars": 663,
       "forks": 256,
       "language": "ActionScript",
       "description": "Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles",
@@ -260,7 +260,7 @@
       "avatar_url": "https://github.com/DaVikingCode.png?size=80",
       "html_url": "https://github.com/DaVikingCode/Citrus-Engine",
       "stars": 556,
-      "forks": 219,
+      "forks": 218,
       "language": "ActionScript",
       "description": "Modern AS3 Game Engine",
       "size": 0
@@ -324,7 +324,7 @@
       "owner": "greensock",
       "avatar_url": "https://github.com/greensock.png?size=80",
       "html_url": "https://github.com/greensock/GreenSock-AS3",
-      "stars": 427,
+      "stars": 428,
       "forks": 141,
       "language": "ActionScript",
       "description": "Public repository for GreenSock's ActionScript 3 libraries like GSAP (TweenLite, TweenMax, etc.) and LoaderMax. For AS2, see the GreenSock-AS2 repository and for JavaScript, see the GreenSock-JS repository. Main site: http://www.greensock.com",
@@ -338,7 +338,7 @@
       "avatar_url": "https://github.com/useflashpunk.png?size=80",
       "html_url": "https://github.com/useflashpunk/FlashPunk",
       "stars": 395,
-      "forks": 135,
+      "forks": 134,
       "language": "ActionScript",
       "description": "A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to prototype and develop your games in. This means that most of the dirty work (timestep, animation, input, and collision to name a few) is already coded for you and ready to go, giving you more time and energy to concentrate on the design and testing of your game.",
       "size": 0
@@ -376,7 +376,7 @@
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/royale-asjs",
-      "stars": 381,
+      "stars": 380,
       "forks": 121,
       "language": "ActionScript",
       "description": "Apache Royale ASJS",
@@ -436,6 +436,19 @@
     },
     {
       "rank": 34,
+      "name": "wck",
+      "full_name": "jesses/wck",
+      "owner": "jesses",
+      "avatar_url": "https://github.com/jesses.png?size=80",
+      "html_url": "https://github.com/jesses/wck",
+      "stars": 355,
+      "forks": 54,
+      "language": "ActionScript",
+      "description": "Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine)",
+      "size": 0
+    },
+    {
+      "rank": 35,
       "name": "AS3Libs",
       "full_name": "gskinner/AS3Libs",
       "owner": "gskinner",
@@ -445,19 +458,6 @@
       "forks": 40,
       "language": "ActionScript",
       "description": "A collection of AS3 libraries and sketches that I have built over the years.",
-      "size": 0
-    },
-    {
-      "rank": 35,
-      "name": "wck",
-      "full_name": "jesses/wck",
-      "owner": "jesses",
-      "avatar_url": "https://github.com/jesses.png?size=80",
-      "html_url": "https://github.com/jesses/wck",
-      "stars": 354,
-      "forks": 54,
-      "language": "ActionScript",
-      "description": "Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine)",
       "size": 0
     },
     {

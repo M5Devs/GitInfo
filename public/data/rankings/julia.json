@@ -3,7 +3,7 @@
   "label": "Julia",
   "title": "Top 100 Julia Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Julia.md",
-  "lastUpdated": "2026-12-16T11:20:55.394Z",
+  "lastUpdated": "2026-12-17T05:04:46.419Z",
   "repos": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "avatar_url": "https://github.com/JuliaLang.png?size=80",
       "html_url": "https://github.com/JuliaLang/julia",
       "stars": 49333,
-      "forks": 5945,
+      "forks": 5935,
       "language": "Julia",
       "description": "The Julia Programming Language",
       "size": 0
@@ -25,8 +25,8 @@
       "owner": "FluxML",
       "avatar_url": "https://github.com/FluxML.png?size=80",
       "html_url": "https://github.com/FluxML/Flux.jl",
-      "stars": 4758,
-      "forks": 635,
+      "stars": 4757,
+      "forks": 637,
       "language": "Julia",
       "description": "Relax! Flux is the ML library that doesn't make you tensor",
       "size": 0
@@ -64,7 +64,7 @@
       "owner": "mitmath",
       "avatar_url": "https://github.com/mitmath.png?size=80",
       "html_url": "https://github.com/mitmath/computational-thinking",
-      "stars": 2856,
+      "stars": 2857,
       "forks": 505,
       "language": "Julia",
       "description": "Course 18.S191 at MIT, Fall 2022 - Introduction to computational thinking with Julia",
@@ -116,7 +116,7 @@
       "owner": "TuringLang",
       "avatar_url": "https://github.com/TuringLang.png?size=80",
       "html_url": "https://github.com/TuringLang/Turing.jl",
-      "stars": 2265,
+      "stars": 2266,
       "forks": 254,
       "language": "Julia",
       "description": "Bayesian inference with probabilistic programming.",
@@ -195,7 +195,7 @@
       "avatar_url": "https://github.com/SciML.png?size=80",
       "html_url": "https://github.com/SciML/ModelingToolkit.jl",
       "stars": 1713,
-      "forks": 299,
+      "forks": 290,
       "language": "Julia",
       "description": "An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations",
       "size": 0
@@ -221,7 +221,7 @@
       "avatar_url": "https://github.com/JuliaLang.png?size=80",
       "html_url": "https://github.com/JuliaLang/PackageCompiler.jl",
       "stars": 1565,
-      "forks": 209,
+      "forks": 210,
       "language": "Julia",
       "description": "Compile your Julia Package",
       "size": 0
@@ -233,7 +233,7 @@
       "owner": "JuliaPlots",
       "avatar_url": "https://github.com/JuliaPlots.png?size=80",
       "html_url": "https://github.com/JuliaPlots/UnicodePlots.jl",
-      "stars": 1555,
+      "stars": 1556,
       "forks": 87,
       "language": "Julia",
       "description": "Unicode-based scientific plotting for working in the terminal",
@@ -285,7 +285,7 @@
       "owner": "CliMA",
       "avatar_url": "https://github.com/CliMA.png?size=80",
       "html_url": "https://github.com/CliMA/Oceananigans.jl",
-      "stars": 1464,
+      "stars": 1466,
       "forks": 319,
       "language": "Julia",
       "description": "🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
@@ -298,8 +298,8 @@
       "owner": "JuliaGPU",
       "avatar_url": "https://github.com/JuliaGPU.png?size=80",
       "html_url": "https://github.com/JuliaGPU/CUDA.jl",
-      "stars": 1443,
-      "forks": 288,
+      "stars": 1444,
+      "forks": 289,
       "language": "Julia",
       "description": "CUDA programming in Julia.",
       "size": 0
@@ -442,7 +442,7 @@
       "avatar_url": "https://github.com/JuliaPy.png?size=80",
       "html_url": "https://github.com/JuliaPy/PythonCall.jl",
       "stars": 1085,
-      "forks": 90,
+      "forks": 91,
       "language": "Julia",
       "description": "Python and Julia in harmony.",
       "size": 0
@@ -545,7 +545,7 @@
       "owner": "JuliaDynamics",
       "avatar_url": "https://github.com/JuliaDynamics.png?size=80",
       "html_url": "https://github.com/JuliaDynamics/DrWatson.jl",
-      "stars": 944,
+      "stars": 945,
       "forks": 99,
       "language": "Julia",
       "description": "The perfect sidekick to your scientific inquiries",
@@ -566,6 +566,19 @@
     },
     {
       "rank": 44,
+      "name": "DiffEqFlux.jl",
+      "full_name": "SciML/DiffEqFlux.jl",
+      "owner": "SciML",
+      "avatar_url": "https://github.com/SciML.png?size=80",
+      "html_url": "https://github.com/SciML/DiffEqFlux.jl",
+      "stars": 932,
+      "forks": 166,
+      "language": "Julia",
+      "description": "Pre-built implicit layer architectures with O(1) backprop, GPUs, and stiff+non-stiff DE solvers, demonstrating scientific machine learning (SciML) and physics-informed machine learning methods",
+      "size": 0
+    },
+    {
+      "rank": 45,
       "name": "Agents.jl",
       "full_name": "JuliaDynamics/Agents.jl",
       "owner": "JuliaDynamics",
@@ -575,19 +588,6 @@
       "forks": 151,
       "language": "Julia",
       "description": "Agent-based modeling framework in Julia",
-      "size": 0
-    },
-    {
-      "rank": 45,
-      "name": "DiffEqFlux.jl",
-      "full_name": "SciML/DiffEqFlux.jl",
-      "owner": "SciML",
-      "avatar_url": "https://github.com/SciML.png?size=80",
-      "html_url": "https://github.com/SciML/DiffEqFlux.jl",
-      "stars": 931,
-      "forks": 166,
-      "language": "Julia",
-      "description": "Pre-built implicit layer architectures with O(1) backprop, GPUs, and stiff+non-stiff DE solvers, demonstrating scientific machine learning (SciML) and physics-informed machine learning methods",
       "size": 0
     },
     {
@@ -624,7 +624,7 @@
       "avatar_url": "https://github.com/gridap.png?size=80",
       "html_url": "https://github.com/gridap/Gridap.jl",
       "stars": 891,
-      "forks": 123,
+      "forks": 124,
       "language": "Julia",
       "description": "Grid-based approximation of partial differential equations in Julia",
       "size": 0
@@ -832,7 +832,7 @@
       "avatar_url": "https://github.com/JuliaCollections.png?size=80",
       "html_url": "https://github.com/JuliaCollections/DataStructures.jl",
       "stars": 747,
-      "forks": 264,
+      "forks": 266,
       "language": "Julia",
       "description": "Julia implementation of Data structures",
       "size": 0
@@ -871,7 +871,7 @@
       "avatar_url": "https://github.com/trixi-framework.png?size=80",
       "html_url": "https://github.com/trixi-framework/Trixi.jl",
       "stars": 742,
-      "forks": 175,
+      "forks": 177,
       "language": "Julia",
       "description": "Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia",
       "size": 0
@@ -1092,7 +1092,7 @@
       "avatar_url": "https://github.com/JuliaEditorSupport.png?size=80",
       "html_url": "https://github.com/JuliaEditorSupport/JuliaFormatter.jl",
       "stars": 652,
-      "forks": 84,
+      "forks": 85,
       "language": "Julia",
       "description": "An opinionated code formatter for Julia. Plot twist - the opinion is your own.",
       "size": 0
@@ -1118,7 +1118,7 @@
       "avatar_url": "https://github.com/JuliaStats.png?size=80",
       "html_url": "https://github.com/JuliaStats/GLM.jl",
       "stars": 637,
-      "forks": 114,
+      "forks": 115,
       "language": "Julia",
       "description": "Generalized linear models in Julia",
       "size": 0
@@ -1144,7 +1144,7 @@
       "avatar_url": "https://github.com/qojulia.png?size=80",
       "html_url": "https://github.com/qojulia/QuantumOptics.jl",
       "stars": 627,
-      "forks": 144,
+      "forks": 143,
       "language": "Julia",
       "description": "Library for the numerical simulation of closed as well as open quantum systems.",
       "size": 0

@@ -3,7 +3,7 @@
   "label": "Heaviest Titans",
   "title": "Top 100 Heaviest Repositories",
   "source": "Aggregated from GitInfo ranking datasets",
-  "lastUpdated": "2026-12-16T11:22:08.903Z",
+  "lastUpdated": "2026-12-17T05:05:59.535Z",
   "repos": [
     {
       "rank": 1,
@@ -57,11 +57,11 @@
       "owner": "NixOS",
       "avatar_url": "https://avatars.githubusercontent.com/u/487568?v=4",
       "html_url": "https://github.com/NixOS/nixpkgs",
-      "stars": 27180,
-      "forks": 21095,
+      "stars": 27182,
+      "forks": 21104,
       "language": "Nix",
       "description": "Nix Packages collection & NixOS",
-      "size": 3699320,
+      "size": 3700208,
       "sizeFormatted": "3.53 GB",
       "weightTier": "titan"
     },
@@ -76,7 +76,7 @@
       "forks": 62,
       "language": "Fortran",
       "description": "/ᐠ. ｡.ᐟ\\ᵐᵉᵒʷˎˊ˗",
-      "size": 3356400,
+      "size": 3356401,
       "sizeFormatted": "3.20 GB",
       "weightTier": "titan"
     },
@@ -91,7 +91,7 @@
       "forks": 912,
       "language": "Makefile",
       "description": "FreeBSD ports tree (read-only mirror)",
-      "size": 2916456,
+      "size": 2916945,
       "sizeFormatted": "2.78 GB",
       "weightTier": "titan"
     },
@@ -121,8 +121,8 @@
       "forks": 43,
       "language": "Zig",
       "description": "",
-      "size": 2301099,
-      "sizeFormatted": "2.19 GB",
+      "size": 2349986,
+      "sizeFormatted": "2.24 GB",
       "weightTier": "titan"
     },
     {
@@ -132,8 +132,8 @@
       "owner": "vxunderground",
       "avatar_url": "https://avatars.githubusercontent.com/u/57078196?v=4",
       "html_url": "https://github.com/vxunderground/MalwareSourceCode",
-      "stars": 19014,
-      "forks": 2103,
+      "stars": 19015,
+      "forks": 2102,
       "language": "Assembly",
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "size": 2223881,
@@ -177,11 +177,11 @@
       "owner": "rescript-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/29257325?v=4",
       "html_url": "https://github.com/rescript-lang/rescript",
-      "stars": 7495,
+      "stars": 7494,
       "forks": 487,
       "language": "OCaml",
       "description": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
-      "size": 1939944,
+      "size": 1939914,
       "sizeFormatted": "1.85 GB",
       "weightTier": "titan"
     },
@@ -193,10 +193,10 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/2232217?v=4",
       "html_url": "https://github.com/aws/aws-lc",
       "stars": 902,
-      "forks": 260,
+      "forks": 261,
       "language": "Assembly",
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
-      "size": 1922585,
+      "size": 1921686,
       "sizeFormatted": "1.83 GB",
       "weightTier": "titan"
     },
@@ -222,7 +222,7 @@
       "owner": "namishh",
       "avatar_url": "https://avatars.githubusercontent.com/u/68964499?v=4",
       "html_url": "https://github.com/namishh/crystal",
-      "stars": 895,
+      "stars": 896,
       "forks": 21,
       "language": "Nix",
       "description": "nix dotfiles for chilly people",
@@ -253,11 +253,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/39103922?v=4",
       "html_url": "https://github.com/MinaProtocol/mina",
       "stars": 2129,
-      "forks": 584,
+      "forks": 585,
       "language": "OCaml",
       "description": "Mina is a cryptocurrency protocol with a constant size blockchain, improving scaling while maintaining decentralization and security.",
-      "size": 1440358,
-      "sizeFormatted": "1.37 GB",
+      "size": 1444311,
+      "sizeFormatted": "1.38 GB",
       "weightTier": "titan"
     },
     {
@@ -297,7 +297,7 @@
       "owner": "mak-kirkland",
       "avatar_url": "https://avatars.githubusercontent.com/u/17526538?v=4",
       "html_url": "https://github.com/mak-kirkland/chronicler",
-      "stars": 748,
+      "stars": 749,
       "forks": 31,
       "language": "Svelte",
       "description": "Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subscription, no cloud. Your world stays on your device.",
@@ -312,12 +312,12 @@
       "owner": "open-webui",
       "avatar_url": "https://avatars.githubusercontent.com/u/158137808?v=4",
       "html_url": "https://github.com/open-webui/open-webui",
-      "stars": 161210,
-      "forks": 23369,
+      "stars": 161293,
+      "forks": 23380,
       "language": "Svelte",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "size": 1025781,
-      "sizeFormatted": "1001.74 MB",
+      "size": 1028457,
+      "sizeFormatted": "1004.35 MB",
       "weightTier": "heavy"
     },
     {
@@ -327,12 +327,12 @@
       "owner": "virtualagc",
       "avatar_url": "https://avatars.githubusercontent.com/u/21241440?v=4",
       "html_url": "https://github.com/virtualagc/virtualagc",
-      "stars": 3412,
+      "stars": 3414,
       "forks": 433,
       "language": "Assembly",
       "description": "Virtual Apollo Guidance Computer (AGC) software",
-      "size": 967712,
-      "sizeFormatted": "945.03 MB",
+      "size": 967716,
+      "sizeFormatted": "945.04 MB",
       "weightTier": "heavy"
     },
     {
@@ -342,12 +342,12 @@
       "owner": "lissy93",
       "avatar_url": "https://avatars.githubusercontent.com/u/1862727?v=4",
       "html_url": "https://github.com/lissy93/dashy",
-      "stars": 27222,
+      "stars": 27225,
       "forks": 1988,
       "language": "Vue",
       "description": "🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!",
-      "size": 952388,
-      "sizeFormatted": "930.07 MB",
+      "size": 953373,
+      "sizeFormatted": "931.03 MB",
       "weightTier": "heavy"
     },
     {
@@ -402,12 +402,12 @@
       "owner": "roc-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/63474338?v=4",
       "html_url": "https://github.com/roc-lang/roc",
-      "stars": 6364,
+      "stars": 6366,
       "forks": 441,
       "language": "Zig",
       "description": "A fast, friendly, functional language.",
-      "size": 802388,
-      "sizeFormatted": "783.58 MB",
+      "size": 810735,
+      "sizeFormatted": "791.73 MB",
       "weightTier": "heavy"
     },
     {
@@ -417,12 +417,12 @@
       "owner": "oxcaml",
       "avatar_url": "https://avatars.githubusercontent.com/u/183653378?v=4",
       "html_url": "https://github.com/oxcaml/oxcaml",
-      "stars": 973,
+      "stars": 975,
       "forks": 217,
       "language": "OCaml",
       "description": "OCaml - Oxidized!",
-      "size": 793128,
-      "sizeFormatted": "774.54 MB",
+      "size": 796670,
+      "sizeFormatted": "778.00 MB",
       "weightTier": "heavy"
     },
     {
@@ -436,8 +436,8 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 765223,
-      "sizeFormatted": "747.29 MB",
+      "size": 764867,
+      "sizeFormatted": "746.94 MB",
       "weightTier": "heavy"
     },
     {
@@ -447,8 +447,8 @@
       "owner": "hefengxian",
       "avatar_url": "https://avatars.githubusercontent.com/u/4338497?v=4",
       "html_url": "https://github.com/hefengxian/my-ielts",
-      "stars": 4610,
-      "forks": 508,
+      "stars": 4613,
+      "forks": 509,
       "language": "Vue",
       "description": "雅思词汇真经、雅思语法、听力 179、阅读 538  同义替换等。Everything during preparing for my IELTS exam. ",
       "size": 752943,
@@ -462,12 +462,12 @@
       "owner": "threlte",
       "avatar_url": "https://avatars.githubusercontent.com/u/108958965?v=4",
       "html_url": "https://github.com/threlte/threlte",
-      "stars": 3378,
+      "stars": 3379,
       "forks": 172,
       "language": "Svelte",
       "description": "3D framework for Svelte",
-      "size": 752419,
-      "sizeFormatted": "734.78 MB",
+      "size": 743689,
+      "sizeFormatted": "726.26 MB",
       "weightTier": "heavy"
     },
     {
@@ -496,7 +496,7 @@
       "forks": 188,
       "language": "Fortran",
       "description": "Data Assimilation Research Testbed",
-      "size": 726094,
+      "size": 726096,
       "sizeFormatted": "709.08 MB",
       "weightTier": "heavy"
     },
@@ -522,12 +522,12 @@
       "owner": "erlang",
       "avatar_url": "https://avatars.githubusercontent.com/u/153393?v=4",
       "html_url": "https://github.com/erlang/otp",
-      "stars": 12350,
-      "forks": 3205,
+      "stars": 12348,
+      "forks": 3196,
       "language": "Erlang",
       "description": "Erlang/OTP",
-      "size": 650898,
-      "sizeFormatted": "635.64 MB",
+      "size": 651390,
+      "sizeFormatted": "636.12 MB",
       "weightTier": "heavy"
     },
     {
@@ -552,7 +552,7 @@
       "owner": "zyronon",
       "avatar_url": "https://avatars.githubusercontent.com/u/19986642?v=4",
       "html_url": "https://github.com/zyronon/douyin",
-      "stars": 11564,
+      "stars": 11563,
       "forks": 3072,
       "language": "Vue",
       "description": " Vue3 + Pinia 仿抖音，Vue 在移动端的最佳实践 .  Imitate TikTok ，Vue Best practices on Mobile",
@@ -586,7 +586,7 @@
       "forks": 403,
       "language": "Assembly",
       "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
-      "size": 603321,
+      "size": 603317,
       "sizeFormatted": "589.18 MB",
       "weightTier": "heavy"
     },
@@ -601,8 +601,8 @@
       "forks": 493,
       "language": "Fortran",
       "description": "Energy Exascale Earth System Model source code.  NOTE:  use \"maint\" branches for your work.  Head of master is not validated.",
-      "size": 595914,
-      "sizeFormatted": "581.95 MB",
+      "size": 596387,
+      "sizeFormatted": "582.41 MB",
       "weightTier": "heavy"
     },
     {
@@ -627,8 +627,8 @@
       "owner": "nix-community",
       "avatar_url": "https://avatars.githubusercontent.com/u/33221035?v=4",
       "html_url": "https://github.com/nix-community/home-manager",
-      "stars": 10624,
-      "forks": 2542,
+      "stars": 10622,
+      "forks": 2541,
       "language": "Nix",
       "description": "Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] ",
       "size": 594311,
@@ -642,12 +642,12 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4363,
-      "forks": 889,
+      "stars": 4362,
+      "forks": 890,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 591735,
-      "sizeFormatted": "577.87 MB",
+      "size": 592086,
+      "sizeFormatted": "578.21 MB",
       "weightTier": "heavy"
     },
     {
@@ -676,8 +676,8 @@
       "forks": 430,
       "language": "Solidity",
       "description": "Smart Contract Submodule For zkSync Era",
-      "size": 559956,
-      "sizeFormatted": "546.83 MB",
+      "size": 562285,
+      "sizeFormatted": "549.11 MB",
       "weightTier": "heavy"
     },
     {
@@ -706,8 +706,8 @@
       "forks": 432,
       "language": "Makefile",
       "description": "",
-      "size": 554077,
-      "sizeFormatted": "541.09 MB",
+      "size": 554144,
+      "sizeFormatted": "541.16 MB",
       "weightTier": "heavy"
     },
     {
@@ -717,7 +717,7 @@
       "owner": "ThirteenAG",
       "avatar_url": "https://avatars.githubusercontent.com/u/4904157?v=4",
       "html_url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "stars": 3822,
+      "stars": 3827,
       "forks": 138,
       "language": "Assembly",
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
@@ -757,6 +757,21 @@
     },
     {
       "rank": 51,
+      "name": "Fable",
+      "full_name": "fable-compiler/Fable",
+      "owner": "fable-compiler",
+      "avatar_url": "https://avatars.githubusercontent.com/u/21062526?v=4",
+      "html_url": "https://github.com/fable-compiler/Fable",
+      "stars": 3168,
+      "forks": 334,
+      "language": "F#",
+      "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
+      "size": 472272,
+      "sizeFormatted": "461.20 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 52,
       "name": "cursed",
       "full_name": "ghuntley/cursed",
       "owner": "ghuntley",
@@ -771,7 +786,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "vue-pure-admin",
       "full_name": "pure-admin/vue-pure-admin",
       "owner": "pure-admin",
@@ -786,33 +801,18 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "zig",
       "full_name": "ziglang/zig",
       "owner": "ziglang",
       "avatar_url": "https://avatars.githubusercontent.com/u/27973237?v=4",
       "html_url": "https://github.com/ziglang/zig",
       "stars": 43479,
-      "forks": 3069,
+      "forks": 3058,
       "language": "Zig",
       "description": "Moved to Codeberg",
       "size": 443097,
       "sizeFormatted": "432.71 MB",
-      "weightTier": "heavy"
-    },
-    {
-      "rank": 54,
-      "name": "fds",
-      "full_name": "firemodels/fds",
-      "owner": "firemodels",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12767911?v=4",
-      "html_url": "https://github.com/firemodels/fds",
-      "stars": 930,
-      "forks": 702,
-      "language": "Fortran",
-      "description": "Fire Dynamics Simulator",
-      "size": 433080,
-      "sizeFormatted": "422.93 MB",
       "weightTier": "heavy"
     },
     {
@@ -822,7 +822,7 @@
       "owner": "pret",
       "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
       "html_url": "https://github.com/pret/pokeheartgold",
-      "stars": 784,
+      "stars": 783,
       "forks": 249,
       "language": "Assembly",
       "description": "Decompilation of Pokemon HeartGold/SoulSilver",
@@ -841,27 +841,42 @@
       "forks": 1022,
       "language": "Makefile",
       "description": "A lightweight OS for KODI",
-      "size": 430044,
-      "sizeFormatted": "419.96 MB",
+      "size": 430056,
+      "sizeFormatted": "419.98 MB",
       "weightTier": "heavy"
     },
     {
       "rank": 57,
+      "name": "fds",
+      "full_name": "firemodels/fds",
+      "owner": "firemodels",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12767911?v=4",
+      "html_url": "https://github.com/firemodels/fds",
+      "stars": 930,
+      "forks": 702,
+      "language": "Fortran",
+      "description": "Fire Dynamics Simulator",
+      "size": 429305,
+      "sizeFormatted": "419.24 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 58,
       "name": "ocaml",
       "full_name": "ocaml/ocaml",
       "owner": "ocaml",
       "avatar_url": "https://avatars.githubusercontent.com/u/1841483?v=4",
       "html_url": "https://github.com/ocaml/ocaml",
-      "stars": 6682,
-      "forks": 1429,
+      "stars": 6683,
+      "forks": 1362,
       "language": "OCaml",
       "description": "The core OCaml system: compilers, runtime system, base libraries",
-      "size": 424751,
-      "sizeFormatted": "414.80 MB",
+      "size": 425352,
+      "sizeFormatted": "415.38 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "arweave",
       "full_name": "ArweaveTeam/arweave",
       "owner": "ArweaveTeam",
@@ -876,13 +891,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "vibe-vibe",
       "full_name": "datawhalechina/vibe-vibe",
       "owner": "datawhalechina",
       "avatar_url": "https://avatars.githubusercontent.com/u/46047812?v=4",
       "html_url": "https://github.com/datawhalechina/vibe-vibe",
-      "stars": 6320,
+      "stars": 6321,
       "forks": 505,
       "language": "Dockerfile",
       "description": "AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn   ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn",
@@ -891,7 +906,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "pencil-code",
       "full_name": "pencil-code/pencil-code",
       "owner": "pencil-code",
@@ -901,12 +916,12 @@
       "forks": 112,
       "language": "Fortran",
       "description": "A high-order finite-difference code for compressible hydrodynamic flows with magnetic fields and particles",
-      "size": 414423,
-      "sizeFormatted": "404.71 MB",
+      "size": 414578,
+      "sizeFormatted": "404.86 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "reason-language-server",
       "full_name": "jaredly/reason-language-server",
       "owner": "jaredly",
@@ -921,7 +936,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "kazoo",
       "full_name": "2600hz/kazoo",
       "owner": "2600hz",
@@ -936,14 +951,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "LibreELEC.tv",
       "full_name": "LibreELEC/LibreELEC.tv",
       "owner": "LibreELEC",
       "avatar_url": "https://avatars.githubusercontent.com/u/17335241?v=4",
       "html_url": "https://github.com/LibreELEC/LibreELEC.tv",
-      "stars": 2905,
-      "forks": 1230,
+      "stars": 2906,
+      "forks": 1232,
       "language": "Makefile",
       "description": "Just enough OS for KODI",
       "size": 386807,
@@ -951,7 +966,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "MITgcm",
       "full_name": "MITgcm/MITgcm",
       "owner": "MITgcm",
@@ -966,7 +981,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "motion-core",
       "full_name": "kaltwrk/motion-core",
       "owner": "kaltwrk",
@@ -981,7 +996,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "enu",
       "full_name": "getenu/enu",
       "owner": "getenu",
@@ -996,13 +1011,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "alnoda-workspaces",
       "full_name": "bluxmit/alnoda-workspaces",
       "owner": "bluxmit",
       "avatar_url": "https://avatars.githubusercontent.com/u/88188055?v=4",
       "html_url": "https://github.com/bluxmit/alnoda-workspaces",
-      "stars": 1364,
+      "stars": 1363,
       "forks": 120,
       "language": "Dockerfile",
       "description": ":fireworks: Flexible and extendable containerized workspaces. Now. with free offline chat GPT!!!  🚀🚀🚀",
@@ -1011,13 +1026,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "nwchem",
       "full_name": "nwchemgit/nwchem",
       "owner": "nwchemgit",
       "avatar_url": "https://avatars.githubusercontent.com/u/33767317?v=4",
       "html_url": "https://github.com/nwchemgit/nwchem",
-      "stars": 633,
+      "stars": 634,
       "forks": 199,
       "language": "Fortran",
       "description": "NWChem: Open Source High-Performance Computational Chemistry",
@@ -1026,14 +1041,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "reference",
       "full_name": "jaywcjlove/reference",
       "owner": "jaywcjlove",
       "avatar_url": "https://avatars.githubusercontent.com/u/1680273?v=4",
       "html_url": "https://github.com/jaywcjlove/reference",
-      "stars": 15252,
-      "forks": 2214,
+      "stars": 15249,
+      "forks": 2213,
       "language": "Dockerfile",
       "description": "面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。",
       "size": 359820,
@@ -1041,22 +1056,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "Reverse-Engineering",
       "full_name": "mytechnotalent/Reverse-Engineering",
       "owner": "mytechnotalent",
       "avatar_url": "https://avatars.githubusercontent.com/u/7095767?v=4",
       "html_url": "https://github.com/mytechnotalent/Reverse-Engineering",
-      "stars": 15381,
-      "forks": 1435,
+      "stars": 15384,
+      "forks": 1436,
       "language": "Assembly",
       "description": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
-      "size": 351336,
-      "sizeFormatted": "343.10 MB",
+      "size": 351367,
+      "sizeFormatted": "343.13 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "openfast",
       "full_name": "OpenFAST/openfast",
       "owner": "OpenFAST",
@@ -1066,18 +1081,18 @@
       "forks": 561,
       "language": "Fortran",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
-      "size": 351325,
-      "sizeFormatted": "343.09 MB",
+      "size": 351357,
+      "sizeFormatted": "343.12 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "noctty",
       "full_name": "amanthanvi/noctty",
       "owner": "amanthanvi",
       "avatar_url": "https://avatars.githubusercontent.com/u/22306104?v=4",
       "html_url": "https://github.com/amanthanvi/noctty",
-      "stars": 616,
+      "stars": 614,
       "forks": 27,
       "language": "Zig",
       "description": "A fast, native terminal for Windows. Formerly winghostty. 🌙",
@@ -1086,22 +1101,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "dune",
       "full_name": "ocaml/dune",
       "owner": "ocaml",
       "avatar_url": "https://avatars.githubusercontent.com/u/1841483?v=4",
       "html_url": "https://github.com/ocaml/dune",
-      "stars": 1953,
+      "stars": 1954,
       "forks": 518,
       "language": "OCaml",
       "description": "A composable build system for OCaml.",
-      "size": 347137,
-      "sizeFormatted": "339.00 MB",
+      "size": 344408,
+      "sizeFormatted": "336.34 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "z88dk",
       "full_name": "z88dk/z88dk",
       "owner": "z88dk",
@@ -1111,18 +1126,18 @@
       "forks": 217,
       "language": "Assembly",
       "description": "The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries.",
-      "size": 343596,
-      "sizeFormatted": "335.54 MB",
+      "size": 341957,
+      "sizeFormatted": "333.94 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "arch-guide",
       "full_name": "nakanomikuorg/arch-guide",
       "owner": "nakanomikuorg",
       "avatar_url": "https://avatars.githubusercontent.com/u/63176087?v=4",
       "html_url": "https://github.com/nakanomikuorg/arch-guide",
-      "stars": 2027,
+      "stars": 2026,
       "forks": 189,
       "language": "Dockerfile",
       "description": "✨ archlinux 简明指南 | 本指南包含从 archlinux 安装、显卡驱动、日常软件配置、多媒体制作、编程等你可能需要的全部内容 | 提供在线文档 ✨",
@@ -1131,7 +1146,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "AmberELEC",
       "full_name": "AmberELEC/AmberELEC",
       "owner": "AmberELEC",
@@ -1146,7 +1161,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "cp2k",
       "full_name": "cp2k/cp2k",
       "owner": "cp2k",
@@ -1156,12 +1171,12 @@
       "forks": 536,
       "language": "Fortran",
       "description": "Quantum chemistry and solid state physics software package",
-      "size": 323205,
-      "sizeFormatted": "315.63 MB",
+      "size": 323223,
+      "sizeFormatted": "315.65 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "fireship.io",
       "full_name": "fireship-io/fireship.io",
       "owner": "fireship-io",
@@ -1176,7 +1191,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "pixie",
       "full_name": "treeform/pixie",
       "owner": "treeform",
@@ -1191,7 +1206,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "zotonic",
       "full_name": "zotonic/zotonic",
       "owner": "zotonic",
@@ -1201,12 +1216,12 @@
       "forks": 209,
       "language": "Erlang",
       "description": "Zotonic - The Erlang Web Framework & CMS",
-      "size": 297620,
-      "sizeFormatted": "290.64 MB",
+      "size": 299619,
+      "sizeFormatted": "292.60 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "turboAPI",
       "full_name": "justrach/turboAPI",
       "owner": "justrach",
@@ -1221,7 +1236,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "solidity-expert",
       "full_name": "dukedaily/solidity-expert",
       "owner": "dukedaily",
@@ -1236,7 +1251,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "FAKE",
       "full_name": "fsprojects/FAKE",
       "owner": "fsprojects",
@@ -1251,7 +1266,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 84,
+      "rank": 85,
+      "name": "fx",
+      "full_name": "vercel-labs/fx",
+      "owner": "vercel-labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108547162?v=4",
+      "html_url": "https://github.com/vercel-labs/fx",
+      "stars": 4364,
+      "forks": 508,
+      "language": "Zig",
+      "description": "Unix like coding agent",
+      "size": 291166,
+      "sizeFormatted": "284.34 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 86,
       "name": "sparrow-app",
       "full_name": "sparrowapp-dev/sparrow-app",
       "owner": "sparrowapp-dev",
@@ -1266,29 +1296,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 85,
-      "name": "fx",
-      "full_name": "vercel-labs/fx",
-      "owner": "vercel-labs",
-      "avatar_url": "https://avatars.githubusercontent.com/u/108547162?v=4",
-      "html_url": "https://github.com/vercel-labs/fx",
-      "stars": 4355,
-      "forks": 507,
-      "language": "Zig",
-      "description": "Unix like coding agent",
-      "size": 289121,
-      "sizeFormatted": "282.34 MB",
-      "weightTier": "heavy"
-    },
-    {
-      "rank": 86,
+      "rank": 87,
       "name": "mindshub",
       "full_name": "mindsdb/mindshub",
       "owner": "mindsdb",
       "avatar_url": "https://avatars.githubusercontent.com/u/31035808?v=4",
       "html_url": "https://github.com/mindsdb/mindshub",
-      "stars": 39915,
-      "forks": 6227,
+      "stars": 39913,
+      "forks": 6226,
       "language": "Makefile",
       "description": "The unified workspace where open-source models get things done for you.",
       "size": 281650,
@@ -1296,14 +1311,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "PPTist",
       "full_name": "pipipi-pikachu/PPTist",
       "owner": "pipipi-pikachu",
       "avatar_url": "https://avatars.githubusercontent.com/u/22936489?v=4",
       "html_url": "https://github.com/pipipi-pikachu/PPTist",
-      "stars": 9549,
-      "forks": 1783,
+      "stars": 9548,
+      "forks": 1782,
       "language": "Vue",
       "description": "PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file preview.",
       "size": 280985,
@@ -1311,13 +1326,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "WRF",
       "full_name": "wrf-model/WRF",
       "owner": "wrf-model",
       "avatar_url": "https://avatars.githubusercontent.com/u/12666893?v=4",
       "html_url": "https://github.com/wrf-model/WRF",
-      "stars": 1831,
+      "stars": 1832,
       "forks": 916,
       "language": "Fortran",
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
@@ -1326,7 +1341,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "wannier_tools",
       "full_name": "quanshengwu/wannier_tools",
       "owner": "quanshengwu",
@@ -1341,7 +1356,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "BLHeli",
       "full_name": "bitdump/BLHeli",
       "owner": "bitdump",
@@ -1356,7 +1371,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "pokewilds",
       "full_name": "SheerSt/pokewilds",
       "owner": "SheerSt",
@@ -1371,7 +1386,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "nutui",
       "full_name": "jd-opensource/nutui",
       "owner": "jd-opensource",
@@ -1386,7 +1401,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "raven",
       "full_name": "raven-ml/raven",
       "owner": "raven-ml",
@@ -1396,12 +1411,12 @@
       "forks": 60,
       "language": "OCaml",
       "description": "Modern scientific computing for OCaml",
-      "size": 262441,
-      "sizeFormatted": "256.29 MB",
+      "size": 261714,
+      "sizeFormatted": "255.58 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "nimbus-eth1",
       "full_name": "status-im/nimbus-eth1",
       "owner": "status-im",
@@ -1411,12 +1426,12 @@
       "forks": 171,
       "language": "Nim",
       "description": "Nimbus: an Ethereum Execution Client for Resource-Restricted Devices",
-      "size": 261073,
-      "sizeFormatted": "254.95 MB",
+      "size": 261152,
+      "sizeFormatted": "255.03 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "fantomas",
       "full_name": "fsprojects/fantomas",
       "owner": "fsprojects",
@@ -1426,12 +1441,12 @@
       "forks": 211,
       "language": "F#",
       "description": "FSharp source code formatter",
-      "size": 260646,
-      "sizeFormatted": "254.54 MB",
+      "size": 260829,
+      "sizeFormatted": "254.72 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "fsharp",
       "full_name": "fsharp/fsharp",
       "owner": "fsharp",
@@ -1446,7 +1461,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "OpenELEC.tv",
       "full_name": "OpenELEC/OpenELEC.tv",
       "owner": "OpenELEC",
@@ -1461,7 +1476,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "Dapp-Learning",
       "full_name": "Dapp-Learning-DAO/Dapp-Learning",
       "owner": "Dapp-Learning-DAO",
@@ -1476,33 +1491,18 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "Paket",
       "full_name": "fsprojects/Paket",
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/Paket",
-      "stars": 2095,
+      "stars": 2094,
       "forks": 530,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
       "size": 253248,
       "sizeFormatted": "247.31 MB",
-      "weightTier": "heavy"
-    },
-    {
-      "rank": 100,
-      "name": "infer",
-      "full_name": "meta/infer",
-      "owner": "meta",
-      "avatar_url": "https://avatars.githubusercontent.com/u/69631?v=4",
-      "html_url": "https://github.com/meta/infer",
-      "stars": 15790,
-      "forks": 2106,
-      "language": "OCaml",
-      "description": "A static analyzer for Java, C, C++, and Objective-C",
-      "size": 252074,
-      "sizeFormatted": "246.17 MB",
       "weightTier": "heavy"
     }
   ]

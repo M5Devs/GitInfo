@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-16T11:21:24.285Z",
+  "lastUpdated": "2026-12-17T05:05:12.390Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4363,
-      "forks": 889,
+      "stars": 4362,
+      "forks": 890,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 591735,
-      "sizeFormatted": "577.87 MB",
+      "size": 592086,
+      "sizeFormatted": "578.21 MB",
       "weightTier": "heavy"
     },
     {
@@ -37,6 +37,21 @@
     },
     {
       "rank": 3,
+      "name": "Fable",
+      "full_name": "fable-compiler/Fable",
+      "owner": "fable-compiler",
+      "avatar_url": "https://avatars.githubusercontent.com/u/21062526?v=4",
+      "html_url": "https://github.com/fable-compiler/Fable",
+      "stars": 3168,
+      "forks": 334,
+      "language": "F#",
+      "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
+      "size": 472272,
+      "sizeFormatted": "461.20 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 4,
       "name": "Giraffe",
       "full_name": "giraffe-fsharp/Giraffe",
       "owner": "giraffe-fsharp",
@@ -51,7 +66,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "dark",
       "full_name": "darklang/dark",
       "owner": "darklang",
@@ -61,12 +76,12 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 89240,
-      "sizeFormatted": "87.15 MB",
+      "size": 87746,
+      "sizeFormatted": "85.69 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "fsharp",
       "full_name": "fsharp/fsharp",
       "owner": "fsharp",
@@ -81,13 +96,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Paket",
       "full_name": "fsprojects/Paket",
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/Paket",
-      "stars": 2095,
+      "stars": 2094,
       "forks": 530,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
@@ -96,13 +111,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "DLSS-5-MANAGER",
       "full_name": "NODIX-TECH/DLSS-5-MANAGER",
       "owner": "NODIX-TECH",
       "avatar_url": "https://avatars.githubusercontent.com/u/246688820?v=4",
       "html_url": "https://github.com/NODIX-TECH/DLSS-5-MANAGER",
-      "stars": 1829,
+      "stars": 1833,
       "forks": 97,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
@@ -111,7 +126,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "awesome-fsharp",
       "full_name": "fsprojects/awesome-fsharp",
       "owner": "fsprojects",
@@ -126,7 +141,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "fvim",
       "full_name": "yatli/fvim",
       "owner": "yatli",
@@ -141,7 +156,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Nu",
       "full_name": "bryanedds/Nu",
       "owner": "bryanedds",
@@ -151,12 +166,12 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 765223,
-      "sizeFormatted": "747.29 MB",
+      "size": 764867,
+      "sizeFormatted": "746.94 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "suave",
       "full_name": "SuaveIO/suave",
       "owner": "SuaveIO",
@@ -166,12 +181,12 @@
       "forks": 201,
       "language": "F#",
       "description": "Suave is a simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition.",
-      "size": 27169,
-      "sizeFormatted": "26.53 MB",
+      "size": 27194,
+      "sizeFormatted": "26.56 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "FAKE",
       "full_name": "fsprojects/FAKE",
       "owner": "fsprojects",
@@ -186,14 +201,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "FSharpKoans",
       "full_name": "ChrisMarinos/FSharpKoans",
       "owner": "ChrisMarinos",
       "avatar_url": "https://avatars.githubusercontent.com/u/182567?v=4",
       "html_url": "https://github.com/ChrisMarinos/FSharpKoans",
-      "stars": 1324,
-      "forks": 655,
+      "stars": 1323,
+      "forks": 654,
       "language": "F#",
       "description": "A simple, fun, and interactive way to learn the F# language through testing.",
       "size": 494,
@@ -201,7 +216,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Fabulous",
       "full_name": "fabulous-dev/Fabulous",
       "owner": "fabulous-dev",
@@ -216,7 +231,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Avalonia.FuncUI",
       "full_name": "fsprojects/Avalonia.FuncUI",
       "owner": "fsprojects",
@@ -231,7 +246,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "FsCheck",
       "full_name": "fscheck/FsCheck",
       "owner": "fscheck",
@@ -246,7 +261,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Bolero",
       "full_name": "fsbolero/Bolero",
       "owner": "fsbolero",
@@ -261,22 +276,22 @@
       "weightTier": "light"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "WindowTabs",
       "full_name": "leafOfTree/WindowTabs",
       "owner": "leafOfTree",
       "avatar_url": "https://avatars.githubusercontent.com/u/13349592?v=4",
       "html_url": "https://github.com/leafOfTree/WindowTabs",
       "stars": 1066,
-      "forks": 94,
+      "forks": 95,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 93705,
-      "sizeFormatted": "91.51 MB",
+      "size": 93936,
+      "sizeFormatted": "91.73 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "csharp-language-server",
       "full_name": "razzmatazz/csharp-language-server",
       "owner": "razzmatazz",
@@ -286,12 +301,12 @@
       "forks": 77,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
-      "size": 4072,
-      "sizeFormatted": "3.98 MB",
+      "size": 4229,
+      "sizeFormatted": "4.13 MB",
       "weightTier": "light"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Deedle",
       "full_name": "fslaborg/Deedle",
       "owner": "fslaborg",
@@ -306,7 +321,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "buckaroo",
       "full_name": "LoopPerfect/buckaroo",
       "owner": "LoopPerfect",
@@ -321,7 +336,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "FSharpPlus",
       "full_name": "fsprojects/FSharpPlus",
       "owner": "fsprojects",
@@ -336,7 +351,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "elmish",
       "full_name": "elmish/elmish",
       "owner": "elmish",
@@ -351,7 +366,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "ionide-vscode-fsharp",
       "full_name": "ionide/ionide-vscode-fsharp",
       "owner": "ionide",
@@ -366,7 +381,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "FSharp.Data",
       "full_name": "fsprojects/FSharp.Data",
       "owner": "fsprojects",
@@ -381,14 +396,14 @@
       "weightTier": "medium"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Plotly.NET",
       "full_name": "plotly/Plotly.NET",
       "owner": "plotly",
       "avatar_url": "https://avatars.githubusercontent.com/u/5997976?v=4",
       "html_url": "https://github.com/plotly/Plotly.NET",
       "stars": 870,
-      "forks": 102,
+      "forks": 100,
       "language": "F#",
       "description": "Interactive graphing library for .NET programming languages :chart_with_upwards_trend:",
       "size": 89815,
@@ -396,7 +411,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "fantomas",
       "full_name": "fsprojects/fantomas",
       "owner": "fsprojects",
@@ -406,12 +421,12 @@
       "forks": 211,
       "language": "F#",
       "description": "FSharp source code formatter",
-      "size": 260646,
-      "sizeFormatted": "254.54 MB",
+      "size": 260829,
+      "sizeFormatted": "254.72 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "performance",
       "full_name": "dotnet/performance",
       "owner": "dotnet",
@@ -421,12 +436,12 @@
       "forks": 309,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 74983,
+      "size": 74984,
       "sizeFormatted": "73.23 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "expecto",
       "full_name": "haf/expecto",
       "owner": "haf",
@@ -441,7 +456,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Saturn",
       "full_name": "SaturnFramework/Saturn",
       "owner": "SaturnFramework",
@@ -456,7 +471,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "FSharpx.Extras",
       "full_name": "fsprojects/FSharpx.Extras",
       "owner": "fsprojects",
@@ -471,7 +486,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Rezoom.SQL",
       "full_name": "fsprojects/Rezoom.SQL",
       "owner": "fsprojects",
@@ -486,7 +501,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "Falco",
       "full_name": "falcoframework/Falco",
       "owner": "falcoframework",
@@ -501,7 +516,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Railway-Oriented-Programming-Example",
       "full_name": "swlaschin/Railway-Oriented-Programming-Example",
       "owner": "swlaschin",
@@ -516,7 +531,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "core",
       "full_name": "dotnet-websharper/core",
       "owner": "dotnet-websharper",
@@ -526,12 +541,12 @@
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
-      "size": 29776,
-      "sizeFormatted": "29.08 MB",
+      "size": 29136,
+      "sizeFormatted": "28.45 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "SQLProvider",
       "full_name": "fsprojects/SQLProvider",
       "owner": "fsprojects",
@@ -546,7 +561,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "DiffSharp",
       "full_name": "DiffSharp/DiffSharp",
       "owner": "DiffSharp",
@@ -561,7 +576,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Feliz",
       "full_name": "fable-hub/Feliz",
       "owner": "fable-hub",
@@ -576,7 +591,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Grace",
       "full_name": "ScottArbeit/Grace",
       "owner": "ScottArbeit",
@@ -586,12 +601,12 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 23314,
-      "sizeFormatted": "22.77 MB",
+      "size": 23953,
+      "sizeFormatted": "23.39 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "fslang-design",
       "full_name": "fsharp/fslang-design",
       "owner": "fsharp",
@@ -606,7 +621,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "fparsec",
       "full_name": "stephan-tolksdorf/fparsec",
       "owner": "stephan-tolksdorf",
@@ -621,7 +636,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "B2R2",
       "full_name": "B2R2-org/B2R2",
       "owner": "B2R2-org",
@@ -631,12 +646,12 @@
       "forks": 70,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 34893,
-      "sizeFormatted": "34.08 MB",
+      "size": 35009,
+      "sizeFormatted": "34.19 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "FsToolkit.ErrorHandling",
       "full_name": "demystifyfp/FsToolkit.ErrorHandling",
       "owner": "demystifyfp",
@@ -646,12 +661,12 @@
       "forks": 67,
       "language": "F#",
       "description": "An opinionated F# Library for error handling",
-      "size": 4953,
-      "sizeFormatted": "4.84 MB",
+      "size": 4977,
+      "sizeFormatted": "4.86 MB",
       "weightTier": "light"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Rewrap",
       "full_name": "stkb/Rewrap",
       "owner": "stkb",
@@ -666,7 +681,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "farmer",
       "full_name": "CompositionalIT/farmer",
       "owner": "CompositionalIT",
@@ -681,7 +696,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Hopac",
       "full_name": "Hopac/Hopac",
       "owner": "Hopac",
@@ -696,13 +711,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "altcover",
       "full_name": "SteveGilham/altcover",
       "owner": "SteveGilham",
       "avatar_url": "https://avatars.githubusercontent.com/u/7460854?v=4",
       "html_url": "https://github.com/SteveGilham/altcover",
-      "stars": 534,
+      "stars": 533,
       "forks": 24,
       "language": "F#",
       "description": "Cross-platform coverage gathering and processing tool set for dotnet/.Net Framework and Mono",
@@ -711,7 +726,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "DomainModelingMadeFunctional",
       "full_name": "swlaschin/DomainModelingMadeFunctional",
       "owner": "swlaschin",
@@ -726,7 +741,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "logary",
       "full_name": "causiq/logary",
       "owner": "causiq",
@@ -741,7 +756,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "CardManagement",
       "full_name": "atsapura/CardManagement",
       "owner": "atsapura",
@@ -756,7 +771,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "ProjectScaffold",
       "full_name": "fsprojects/ProjectScaffold",
       "owner": "fsprojects",
@@ -771,13 +786,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "canopy",
       "full_name": "lefthandedgoat/canopy",
       "owner": "lefthandedgoat",
       "avatar_url": "https://avatars.githubusercontent.com/u/725225?v=4",
       "html_url": "https://github.com/lefthandedgoat/canopy",
-      "stars": 508,
+      "stars": 507,
       "forks": 114,
       "language": "F#",
       "description": "f# web automation and testing library, built on top of Selenium (friendly to c# also)",
@@ -786,7 +801,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "equinox",
       "full_name": "jet/equinox",
       "owner": "jet",
@@ -801,7 +816,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "FsHttp",
       "full_name": "fsprojects/FsHttp",
       "owner": "fsprojects",
@@ -816,7 +831,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "FsAutoComplete",
       "full_name": "ionide/FsAutoComplete",
       "owner": "ionide",
@@ -831,7 +846,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "FSharp.Formatting",
       "full_name": "fsprojects/FSharp.Formatting",
       "owner": "fsprojects",
@@ -846,7 +861,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "Argu",
       "full_name": "fsprojects/Argu",
       "owner": "fsprojects",
@@ -861,7 +876,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "SAFE-BookStore",
       "full_name": "SAFE-Stack/SAFE-BookStore",
       "owner": "SAFE-Stack",
@@ -876,13 +891,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "min-ed-launcher",
       "full_name": "rfvgyhn/min-ed-launcher",
       "owner": "rfvgyhn",
       "avatar_url": "https://avatars.githubusercontent.com/u/731861?v=4",
       "html_url": "https://github.com/rfvgyhn/min-ed-launcher",
-      "stars": 476,
+      "stars": 477,
       "forks": 23,
       "language": "F#",
       "description": "Minimal Elite Dangerous Launcher",
@@ -891,13 +906,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "LinqOptimizer",
       "full_name": "nessos/LinqOptimizer",
       "owner": "nessos",
       "avatar_url": "https://avatars.githubusercontent.com/u/5538081?v=4",
       "html_url": "https://github.com/nessos/LinqOptimizer",
-      "stars": 475,
+      "stars": 474,
       "forks": 43,
       "language": "F#",
       "description": "An automatic query optimizer-compiler for Sequential and Parallel LINQ.",
@@ -906,7 +921,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "Elmish.WPF",
       "full_name": "elmish/Elmish.WPF",
       "owner": "elmish",
@@ -921,7 +936,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "memento",
       "full_name": "mandel-macaque/memento",
       "owner": "mandel-macaque",
@@ -936,7 +951,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "Liquid",
       "full_name": "StationQ/Liquid",
       "owner": "StationQ",
@@ -951,7 +966,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "FsUnit",
       "full_name": "fsprojects/FsUnit",
       "owner": "fsprojects",
@@ -966,7 +981,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "FunScript",
       "full_name": "ZachBray/FunScript",
       "owner": "ZachBray",
@@ -981,7 +996,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "Oxpecker",
       "full_name": "Lanayx/Oxpecker",
       "owner": "Lanayx",
@@ -996,7 +1011,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "VimSpeak",
       "full_name": "AshleyF/VimSpeak",
       "owner": "AshleyF",
@@ -1011,7 +1026,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "Dapper.FSharp",
       "full_name": "Dzoukr/Dapper.FSharp",
       "owner": "Dzoukr",
@@ -1026,7 +1041,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "FSharp.Data.GraphQL",
       "full_name": "fsprojects/FSharp.Data.GraphQL",
       "owner": "fsprojects",
@@ -1036,12 +1051,12 @@
       "forks": 74,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 11092,
-      "sizeFormatted": "10.83 MB",
+      "size": 11185,
+      "sizeFormatted": "10.92 MB",
       "weightTier": "light"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "Myriad",
       "full_name": "MoiraeSoftware/Myriad",
       "owner": "MoiraeSoftware",
@@ -1056,7 +1071,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "Streams",
       "full_name": "nessos/Streams",
       "owner": "nessos",
@@ -1071,7 +1086,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "SAFE-Dojo",
       "full_name": "CompositionalIT/SAFE-Dojo",
       "owner": "CompositionalIT",
@@ -1086,7 +1101,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "fsharplu",
       "full_name": "microsoft/fsharplu",
       "owner": "microsoft",
@@ -1101,7 +1116,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "mathnet-symbolics",
       "full_name": "mathnet/mathnet-symbolics",
       "owner": "mathnet",
@@ -1116,7 +1131,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "contextive",
       "full_name": "dev-cycles/contextive",
       "owner": "dev-cycles",
@@ -1131,7 +1146,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "FSharp.SystemTextJson",
       "full_name": "Tarmil/FSharp.SystemTextJson",
       "owner": "Tarmil",
@@ -1144,21 +1159,6 @@
       "size": 569,
       "sizeFormatted": "569 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 77,
-      "name": "OneBella",
-      "full_name": "namigop/OneBella",
-      "owner": "namigop",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1221711?v=4",
-      "html_url": "https://github.com/namigop/OneBella",
-      "stars": 356,
-      "forks": 25,
-      "language": "F#",
-      "description": "A cross platform GUI tool for  LiteDB v5+",
-      "size": 5008,
-      "sizeFormatted": "4.89 MB",
-      "weightTier": "light"
     },
     {
       "rank": 78,
@@ -1192,6 +1192,21 @@
     },
     {
       "rank": 80,
+      "name": "OneBella",
+      "full_name": "namigop/OneBella",
+      "owner": "namigop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1221711?v=4",
+      "html_url": "https://github.com/namigop/OneBella",
+      "stars": 352,
+      "forks": 25,
+      "language": "F#",
+      "description": "A cross platform GUI tool for  LiteDB v5+",
+      "size": 5008,
+      "sizeFormatted": "4.89 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 81,
       "name": "asn1scc",
       "full_name": "esa/asn1scc",
       "owner": "esa",
@@ -1201,12 +1216,12 @@
       "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 178972,
-      "sizeFormatted": "174.78 MB",
+      "size": 179004,
+      "sizeFormatted": "174.81 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "Npgsql.FSharp",
       "full_name": "Zaid-Ajaj/Npgsql.FSharp",
       "owner": "Zaid-Ajaj",
@@ -1221,7 +1236,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "FSharpLint",
       "full_name": "fsprojects/FSharpLint",
       "owner": "fsprojects",
@@ -1236,7 +1251,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "FsPickler",
       "full_name": "mbraceproject/FsPickler",
       "owner": "mbraceproject",
@@ -1251,7 +1266,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "TypeShape",
       "full_name": "eiriktsarpalis/TypeShape",
       "owner": "eiriktsarpalis",
@@ -1266,13 +1281,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "pulsar-client-dotnet",
       "full_name": "fsprojects/pulsar-client-dotnet",
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/pulsar-client-dotnet",
-      "stars": 323,
+      "stars": 322,
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
@@ -1281,7 +1296,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "vale",
       "full_name": "project-everest/vale",
       "owner": "project-everest",
@@ -1296,7 +1311,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "zzarchive-VisualFSharpPowerTools",
       "full_name": "fsprojects-archive/zzarchive-VisualFSharpPowerTools",
       "owner": "fsprojects-archive",
@@ -1311,7 +1326,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "FSharp.TypeProviders.SDK",
       "full_name": "fsprojects/FSharp.TypeProviders.SDK",
       "owner": "fsprojects",
@@ -1326,7 +1341,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "unquote",
       "full_name": "SwensenSoftware/unquote",
       "owner": "SwensenSoftware",
@@ -1341,7 +1356,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "FSharp.Control.Reactive",
       "full_name": "fsprojects/FSharp.Control.Reactive",
       "owner": "fsprojects",
@@ -1356,7 +1371,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "riscv-fs",
       "full_name": "mrLSD/riscv-fs",
       "owner": "mrLSD",
@@ -1371,7 +1386,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "XPlot",
       "full_name": "fslaborg/XPlot",
       "owner": "fslaborg",
@@ -1386,7 +1401,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "Fable.Remoting",
       "full_name": "Zaid-Ajaj/Fable.Remoting",
       "owner": "Zaid-Ajaj",
@@ -1401,7 +1416,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "SAFE-template",
       "full_name": "SAFE-Stack/SAFE-template",
       "owner": "SAFE-Stack",
@@ -1416,7 +1431,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "1brc",
       "full_name": "praeclarum/1brc",
       "owner": "praeclarum",
@@ -1431,7 +1446,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "Excel-Virtual-Machine",
       "full_name": "mrthefakeperson/Excel-Virtual-Machine",
       "owner": "mrthefakeperson",
@@ -1446,7 +1461,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "fez",
       "full_name": "kjnilsson/fez",
       "owner": "kjnilsson",
@@ -1461,7 +1476,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "fsharp-hedgehog",
       "full_name": "hedgehogqa/fsharp-hedgehog",
       "owner": "hedgehogqa",
@@ -1476,7 +1491,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "fsharp-compiler-docs",
       "full_name": "fsharp/fsharp-compiler-docs",
       "owner": "fsharp",
@@ -1486,24 +1501,9 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228191,
-      "sizeFormatted": "222.84 MB",
+      "size": 228152,
+      "sizeFormatted": "222.80 MB",
       "weightTier": "heavy"
-    },
-    {
-      "rank": 100,
-      "name": "SwaggerProvider",
-      "full_name": "fsprojects/SwaggerProvider",
-      "owner": "fsprojects",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
-      "html_url": "https://github.com/fsprojects/SwaggerProvider",
-      "stars": 278,
-      "forks": 60,
-      "language": "F#",
-      "description": "F# generative Type Provider for Swagger",
-      "size": 5328,
-      "sizeFormatted": "5.20 MB",
-      "weightTier": "light"
     }
   ]
 }
