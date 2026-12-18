@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2026-12-17T05:04:46.897Z",
+  "lastUpdated": "2026-12-18T04:31:31.623Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "gradle",
       "avatar_url": "https://github.com/gradle.png?size=80",
       "html_url": "https://github.com/gradle/gradle",
-      "stars": 18975,
-      "forks": 5227,
+      "stars": 18978,
+      "forks": 5229,
       "language": "Groovy",
       "description": "Adaptable, fast automation for all",
       "size": 0
@@ -25,8 +25,8 @@
       "owner": "bregman-arie",
       "avatar_url": "https://github.com/bregman-arie.png?size=80",
       "html_url": "https://github.com/bregman-arie/devops-resources",
-      "stars": 9758,
-      "forks": 2425,
+      "stars": 9759,
+      "forks": 2423,
       "language": "Groovy",
       "description": "DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP",
       "size": 0
@@ -65,7 +65,7 @@
       "avatar_url": "https://github.com/jenkinsci.png?size=80",
       "html_url": "https://github.com/jenkinsci/pipeline-examples",
       "stars": 4278,
-      "forks": 3557,
+      "forks": 3556,
       "language": "Groovy",
       "description": "A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin",
       "size": 0
@@ -103,8 +103,8 @@
       "owner": "nextflow-io",
       "avatar_url": "https://github.com/nextflow-io.png?size=80",
       "html_url": "https://github.com/nextflow-io/nextflow",
-      "stars": 3554,
-      "forks": 834,
+      "stars": 3555,
+      "forks": 835,
       "language": "Groovy",
       "description": "A workflow language for data-driven computational pipelines",
       "size": 0
@@ -143,7 +143,7 @@
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
       "stars": 2675,
-      "forks": 85628,
+      "forks": 85619,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "size": 0
@@ -176,6 +176,19 @@
     },
     {
       "rank": 14,
+      "name": "protobuf-gradle-plugin",
+      "full_name": "google/protobuf-gradle-plugin",
+      "owner": "google",
+      "avatar_url": "https://github.com/google.png?size=80",
+      "html_url": "https://github.com/google/protobuf-gradle-plugin",
+      "stars": 1833,
+      "forks": 294,
+      "language": "Groovy",
+      "description": "Protobuf Plugin for Gradle",
+      "size": 0
+    },
+    {
+      "rank": 15,
       "name": "bintray-release",
       "full_name": "novoda/bintray-release",
       "owner": "novoda",
@@ -185,19 +198,6 @@
       "forks": 208,
       "language": "Groovy",
       "description": "A helper for releasing from gradle up to bintray",
-      "size": 0
-    },
-    {
-      "rank": 15,
-      "name": "protobuf-gradle-plugin",
-      "full_name": "google/protobuf-gradle-plugin",
-      "owner": "google",
-      "avatar_url": "https://github.com/google.png?size=80",
-      "html_url": "https://github.com/google/protobuf-gradle-plugin",
-      "stars": 1832,
-      "forks": 294,
-      "language": "Groovy",
-      "description": "Protobuf Plugin for Gradle",
       "size": 0
     },
     {
@@ -324,7 +324,7 @@
       "owner": "openboxes",
       "avatar_url": "https://github.com/openboxes.png?size=80",
       "html_url": "https://github.com/openboxes/openboxes",
-      "stars": 945,
+      "stars": 948,
       "forks": 526,
       "language": "Groovy",
       "description": "OpenBoxes is a warehouse management system designed to manage inventory and track stock movements for healthcare facilities.",
@@ -572,7 +572,7 @@
       "avatar_url": "https://github.com/kdabir.png?size=80",
       "html_url": "https://github.com/kdabir/awesome-groovy",
       "stars": 746,
-      "forks": 101,
+      "forks": 100,
       "language": "Groovy",
       "description": "A curated list of awesome groovy libraries, frameworks and resources",
       "size": 0
@@ -605,6 +605,19 @@
     },
     {
       "rank": 47,
+      "name": "skills-service",
+      "full_name": "NationalSecurityAgency/skills-service",
+      "owner": "NationalSecurityAgency",
+      "avatar_url": "https://github.com/NationalSecurityAgency.png?size=80",
+      "html_url": "https://github.com/NationalSecurityAgency/skills-service",
+      "stars": 720,
+      "forks": 139,
+      "language": "Groovy",
+      "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
+      "size": 0
+    },
+    {
+      "rank": 48,
       "name": "Tinker_imitator",
       "full_name": "zzz40500/Tinker_imitator",
       "owner": "zzz40500",
@@ -614,19 +627,6 @@
       "forks": 102,
       "language": "Groovy",
       "description": "(UNMAINTAINED)微信热更新方案实践",
-      "size": 0
-    },
-    {
-      "rank": 48,
-      "name": "skills-service",
-      "full_name": "NationalSecurityAgency/skills-service",
-      "owner": "NationalSecurityAgency",
-      "avatar_url": "https://github.com/NationalSecurityAgency.png?size=80",
-      "html_url": "https://github.com/NationalSecurityAgency/skills-service",
-      "stars": 719,
-      "forks": 139,
-      "language": "Groovy",
-      "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
       "size": 0
     },
     {
@@ -676,7 +676,7 @@
       "avatar_url": "https://github.com/cloudbees.png?size=80",
       "html_url": "https://github.com/cloudbees/jenkins-scripts",
       "stars": 690,
-      "forks": 408,
+      "forks": 407,
       "language": "Groovy",
       "description": "None",
       "size": 0
@@ -883,7 +883,7 @@
       "owner": "krlaframboise",
       "avatar_url": "https://github.com/krlaframboise.png?size=80",
       "html_url": "https://github.com/krlaframboise/SmartThings",
-      "stars": 541,
+      "stars": 540,
       "forks": 1417,
       "language": "Groovy",
       "description": "None",
@@ -961,7 +961,7 @@
       "owner": "rdk",
       "avatar_url": "https://github.com/rdk.png?size=80",
       "html_url": "https://github.com/rdk/p2rank",
-      "stars": 488,
+      "stars": 489,
       "forks": 70,
       "language": "Groovy",
       "description": "P2Rank: Protein-ligand binding site prediction from protein structure based on machine learning.",
@@ -1066,7 +1066,7 @@
       "avatar_url": "https://github.com/spinnaker.png?size=80",
       "html_url": "https://github.com/spinnaker/clouddriver",
       "stars": 443,
-      "forks": 993,
+      "forks": 992,
       "language": "Groovy",
       "description": "read and write operations across cloud providers",
       "size": 0
@@ -1079,7 +1079,7 @@
       "avatar_url": "https://github.com/fabric8io.png?size=80",
       "html_url": "https://github.com/fabric8io/fabric8-pipeline-library",
       "stars": 433,
-      "forks": 204,
+      "forks": 203,
       "language": "Groovy",
       "description": "Fabric8 Pipeline for Jenkins",
       "size": 0

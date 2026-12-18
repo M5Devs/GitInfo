@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-17T05:04:44.739Z",
+  "lastUpdated": "2026-12-18T04:31:30.196Z",
   "repos": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
       "stars": 8069,
-      "forks": 611,
+      "forks": 612,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
       "size": 0
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3142,
+      "stars": 3143,
       "forks": 814,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -129,7 +129,7 @@
       "owner": "increpare",
       "avatar_url": "https://github.com/increpare.png?size=80",
       "html_url": "https://github.com/increpare/bfxr",
-      "stars": 1037,
+      "stars": 1038,
       "forks": 93,
       "language": "ActionScript",
       "description": "Flash + AIR sound effects generator.   Based on Sfxr.",
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
       "stars": 946,
-      "forks": 203,
+      "forks": 202,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
       "size": 0
@@ -168,7 +168,7 @@
       "owner": "feathersui",
       "avatar_url": "https://github.com/feathersui.png?size=80",
       "html_url": "https://github.com/feathersui/feathersui-starling",
-      "stars": 914,
+      "stars": 913,
       "forks": 375,
       "language": "ActionScript",
       "description": "User interface components for Starling Framework, ActionScript 3, and Adobe AIR",
@@ -220,8 +220,8 @@
       "owner": "nesbox",
       "avatar_url": "https://github.com/nesbox.png?size=80",
       "html_url": "https://github.com/nesbox/emulator",
-      "stars": 663,
-      "forks": 256,
+      "stars": 664,
+      "forks": 257,
       "language": "ActionScript",
       "description": "Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles",
       "size": 0
@@ -748,6 +748,19 @@
     },
     {
       "rank": 58,
+      "name": "avmplus",
+      "full_name": "adobe/avmplus",
+      "owner": "adobe",
+      "avatar_url": "https://github.com/adobe.png?size=80",
+      "html_url": "https://github.com/adobe/avmplus",
+      "stars": 227,
+      "forks": 82,
+      "language": "ActionScript",
+      "description": "Source code for the Actionscript virtual machine",
+      "size": 0
+    },
+    {
+      "rank": 59,
       "name": "ovmeet",
       "full_name": "ccallcn/ovmeet",
       "owner": "ccallcn",
@@ -757,19 +770,6 @@
       "forks": 111,
       "language": "ActionScript",
       "description": "SIP视频对讲、MCU融屏、指挥调度 、网页视频会议、视频会议、H5视频直播、SIP广播会议、融合通信、WebRtc、RTMP、SIP、RTSP、白板、视频录制、视频通话、旁路直播、AR眼镜、执法记录仪、AR专家系统、AR远程协助、AR巡检、远程医疗、视频安全帽、Android设备、会议转录、ASR/TTS",
-      "size": 0
-    },
-    {
-      "rank": 59,
-      "name": "avmplus",
-      "full_name": "adobe/avmplus",
-      "owner": "adobe",
-      "avatar_url": "https://github.com/adobe.png?size=80",
-      "html_url": "https://github.com/adobe/avmplus",
-      "stars": 226,
-      "forks": 82,
-      "language": "ActionScript",
-      "description": "Source code for the Actionscript virtual machine",
       "size": 0
     },
     {
@@ -1183,7 +1183,7 @@
       "avatar_url": "https://github.com/bym-refitted.png?size=80",
       "html_url": "https://github.com/bym-refitted/backyard-monsters-refitted",
       "stars": 148,
-      "forks": 59,
+      "forks": 60,
       "language": "ActionScript",
       "description": "The Backyard Monsters preservation project 🎮",
       "size": 0
@@ -1294,15 +1294,15 @@
     },
     {
       "rank": 100,
-      "name": "locomote-video-player",
-      "full_name": "AxisCommunications/locomote-video-player",
-      "owner": "AxisCommunications",
-      "avatar_url": "https://github.com/AxisCommunications.png?size=80",
-      "html_url": "https://github.com/AxisCommunications/locomote-video-player",
+      "name": "BleachVsNaruto",
+      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
+      "owner": "5DPLAY-Game-Studio",
+      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
+      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
       "stars": 132,
-      "forks": 75,
+      "forks": 30,
       "language": "ActionScript",
-      "description": "Media Player in Adobe Flash with RTSP support. (THIS PROJECT IS NO LONGER MAINTAINED)",
+      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     }
   ]
