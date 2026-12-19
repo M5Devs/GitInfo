@@ -3,7 +3,7 @@
   "label": "Assembly",
   "title": "Top 100 Assembly Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AAssembly&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-18T04:31:45.978Z",
+  "lastUpdated": "2026-12-19T04:26:12.219Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "chrislgarry",
       "avatar_url": "https://avatars.githubusercontent.com/u/2200898?v=4",
       "html_url": "https://github.com/chrislgarry/Apollo-11",
-      "stars": 77558,
-      "forks": 8354,
+      "stars": 77582,
+      "forks": 8358,
       "language": "Assembly",
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "size": 3332,
@@ -27,8 +27,8 @@
       "owner": "microsoft",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "html_url": "https://github.com/microsoft/MS-DOS",
-      "stars": 32249,
-      "forks": 4700,
+      "stars": 32252,
+      "forks": 4701,
       "language": "Assembly",
       "description": "The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes",
       "size": 120196,
@@ -57,12 +57,12 @@
       "owner": "mytechnotalent",
       "avatar_url": "https://avatars.githubusercontent.com/u/7095767?v=4",
       "html_url": "https://github.com/mytechnotalent/Reverse-Engineering",
-      "stars": 15388,
-      "forks": 1437,
+      "stars": 15394,
+      "forks": 1438,
       "language": "Assembly",
       "description": "A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.",
-      "size": 351410,
-      "sizeFormatted": "343.17 MB",
+      "size": 351454,
+      "sizeFormatted": "343.22 MB",
       "weightTier": "heavy"
     },
     {
@@ -72,7 +72,7 @@
       "owner": "leachim6",
       "avatar_url": "https://avatars.githubusercontent.com/u/4377?v=4",
       "html_url": "https://github.com/leachim6/hello-world",
-      "stars": 12073,
+      "stars": 12074,
       "forks": 2123,
       "language": "Assembly",
       "description": "Hello world in every computer language.  Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!",
@@ -87,8 +87,8 @@
       "owner": "corkami",
       "avatar_url": "https://avatars.githubusercontent.com/u/11667564?v=4",
       "html_url": "https://github.com/corkami/pics",
-      "stars": 11529,
-      "forks": 793,
+      "stars": 11531,
+      "forks": 794,
       "language": "Assembly",
       "description": "File formats dissections and more...",
       "size": 111553,
@@ -117,8 +117,8 @@
       "owner": "alesha-pro",
       "avatar_url": "https://avatars.githubusercontent.com/u/68546545?v=4",
       "html_url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 8868,
-      "forks": 1328,
+      "stars": 8931,
+      "forks": 1342,
       "language": "Assembly",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
       "size": 10089,
@@ -133,7 +133,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/1212716?v=4",
       "html_url": "https://github.com/dspinellis/unix-history-repo",
       "stars": 7334,
-      "forks": 506,
+      "forks": 507,
       "language": "Assembly",
       "description": "Continuous Unix commit history from 1970 until today",
       "size": 2120144,
@@ -162,8 +162,8 @@
       "owner": "BLAKE3-team",
       "avatar_url": "https://avatars.githubusercontent.com/u/57586839?v=4",
       "html_url": "https://github.com/BLAKE3-team/BLAKE3",
-      "stars": 6581,
-      "forks": 504,
+      "stars": 6582,
+      "forks": 506,
       "language": "Assembly",
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "size": 2447,
@@ -192,7 +192,7 @@
       "owner": "pret",
       "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
       "html_url": "https://github.com/pret/pokered",
-      "stars": 5064,
+      "stars": 5065,
       "forks": 1374,
       "language": "Assembly",
       "description": "Disassembly of Pokémon Red/Blue",
@@ -223,7 +223,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "html_url": "https://github.com/microsoft/BASIC-M6502",
       "stars": 4507,
-      "forks": 525,
+      "forks": 524,
       "language": "Assembly",
       "description": "Microsoft BASIC for 6502 Microprocessor - Version 1.1",
       "size": 63,
@@ -237,8 +237,8 @@
       "owner": "briansmith",
       "avatar_url": "https://avatars.githubusercontent.com/u/16816?v=4",
       "html_url": "https://github.com/briansmith/ring",
-      "stars": 4215,
-      "forks": 828,
+      "stars": 4216,
+      "forks": 827,
       "language": "Assembly",
       "description": "An experiment.",
       "size": 120575,
@@ -256,8 +256,8 @@
       "forks": 148,
       "language": "Assembly",
       "description": "A library for calling C functions from Go without Cgo",
-      "size": 811,
-      "sizeFormatted": "811 KB",
+      "size": 816,
+      "sizeFormatted": "816 KB",
       "weightTier": "feather"
     },
     {
@@ -267,11 +267,11 @@
       "owner": "xiph",
       "avatar_url": "https://avatars.githubusercontent.com/u/8365509?v=4",
       "html_url": "https://github.com/xiph/rav1e",
-      "stars": 4176,
-      "forks": 304,
+      "stars": 4177,
+      "forks": 305,
       "language": "Assembly",
       "description": "The fastest and safest AV1 encoder.",
-      "size": 17610,
+      "size": 17614,
       "sizeFormatted": "17.20 MB",
       "weightTier": "light"
     },
@@ -282,12 +282,12 @@
       "owner": "ThirteenAG",
       "avatar_url": "https://avatars.githubusercontent.com/u/4904157?v=4",
       "html_url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "stars": 3831,
+      "stars": 3834,
       "forks": 138,
       "language": "Assembly",
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "size": 538203,
-      "sizeFormatted": "525.59 MB",
+      "size": 538212,
+      "sizeFormatted": "525.60 MB",
       "weightTier": "heavy"
     },
     {
@@ -312,12 +312,12 @@
       "owner": "virtualagc",
       "avatar_url": "https://avatars.githubusercontent.com/u/21241440?v=4",
       "html_url": "https://github.com/virtualagc/virtualagc",
-      "stars": 3415,
+      "stars": 3416,
       "forks": 433,
       "language": "Assembly",
       "description": "Virtual Apollo Guidance Computer (AGC) software",
-      "size": 981561,
-      "sizeFormatted": "958.56 MB",
+      "size": 985147,
+      "sizeFormatted": "962.06 MB",
       "weightTier": "heavy"
     },
     {
@@ -327,7 +327,7 @@
       "owner": "netwide-assembler",
       "avatar_url": "https://avatars.githubusercontent.com/u/38181986?v=4",
       "html_url": "https://github.com/netwide-assembler/nasm",
-      "stars": 3387,
+      "stars": 3388,
       "forks": 434,
       "language": "Assembly",
       "description": "A cross-platform x86 assembler with an Intel-like syntax",
@@ -372,12 +372,12 @@
       "owner": "openhwfoundation",
       "avatar_url": "https://avatars.githubusercontent.com/u/308016961?v=4",
       "html_url": "https://github.com/openhwfoundation/cva6",
-      "stars": 3255,
-      "forks": 1089,
+      "stars": 3256,
+      "forks": 1090,
       "language": "Assembly",
       "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
-      "size": 169580,
-      "sizeFormatted": "165.61 MB",
+      "size": 169992,
+      "sizeFormatted": "166.01 MB",
       "weightTier": "heavy"
     },
     {
@@ -402,8 +402,8 @@
       "owner": "pooler",
       "avatar_url": "https://avatars.githubusercontent.com/u/1183229?v=4",
       "html_url": "https://github.com/pooler/cpuminer",
-      "stars": 3006,
-      "forks": 1244,
+      "stars": 3003,
+      "forks": 1243,
       "language": "Assembly",
       "description": "CPU miner for Litecoin and Bitcoin",
       "size": 627,
@@ -447,8 +447,8 @@
       "owner": "pret",
       "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
       "html_url": "https://github.com/pret/pokecrystal",
-      "stars": 2574,
-      "forks": 1012,
+      "stars": 2576,
+      "forks": 1013,
       "language": "Assembly",
       "description": "Disassembly of Pokémon Crystal",
       "size": 68676,
@@ -463,7 +463,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/15973121?v=4",
       "html_url": "https://github.com/grimdoomer/Xbox360BadUpdate",
       "stars": 2266,
-      "forks": 243,
+      "forks": 244,
       "language": "Assembly",
       "description": "Software only hypervisor exploit for Xbox 360",
       "size": 232,
@@ -492,7 +492,7 @@
       "owner": "nanochess",
       "avatar_url": "https://avatars.githubusercontent.com/u/9663372?v=4",
       "html_url": "https://github.com/nanochess/bootOS",
-      "stars": 2175,
+      "stars": 2176,
       "forks": 121,
       "language": "Assembly",
       "description": "bootOS is a monolithic operating system in 512 bytes of x86 machine code.",
@@ -507,7 +507,7 @@
       "owner": "mschwartz",
       "avatar_url": "https://avatars.githubusercontent.com/u/329637?v=4",
       "html_url": "https://github.com/mschwartz/assembly-tutorial",
-      "stars": 2151,
+      "stars": 2152,
       "forks": 145,
       "language": "Assembly",
       "description": "Programming in assembly language tutorial",
@@ -567,7 +567,7 @@
       "owner": "klezVirus",
       "avatar_url": "https://avatars.githubusercontent.com/u/8959898?v=4",
       "html_url": "https://github.com/klezVirus/inceptor",
-      "stars": 1851,
+      "stars": 1852,
       "forks": 278,
       "language": "Assembly",
       "description": "Template-Driven AV/EDR Evasion Framework",
@@ -597,7 +597,7 @@
       "owner": "tgrysztar",
       "avatar_url": "https://avatars.githubusercontent.com/u/41294369?v=4",
       "html_url": "https://github.com/tgrysztar/fasm",
-      "stars": 1841,
+      "stars": 1844,
       "forks": 72,
       "language": "Assembly",
       "description": "flat assembler 1 - reconstructed source history",
@@ -646,8 +646,8 @@
       "forks": 253,
       "language": "Assembly",
       "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
-      "size": 22009,
-      "sizeFormatted": "21.49 MB",
+      "size": 23313,
+      "sizeFormatted": "22.77 MB",
       "weightTier": "medium"
     },
     {
@@ -657,7 +657,7 @@
       "owner": "VitorVilela7",
       "avatar_url": "https://avatars.githubusercontent.com/u/12776674?v=4",
       "html_url": "https://github.com/VitorVilela7/wide-snes",
-      "stars": 1719,
+      "stars": 1721,
       "forks": 61,
       "language": "Assembly",
       "description": "Super Mario World (SNES) Widescreen Project",
@@ -672,12 +672,12 @@
       "owner": "Rangi42",
       "avatar_url": "https://avatars.githubusercontent.com/u/35663410?v=4",
       "html_url": "https://github.com/Rangi42/polishedcrystal",
-      "stars": 1711,
+      "stars": 1712,
       "forks": 351,
       "language": "Assembly",
       "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
-      "size": 92776,
-      "sizeFormatted": "90.60 MB",
+      "size": 92781,
+      "sizeFormatted": "90.61 MB",
       "weightTier": "medium"
     },
     {
@@ -757,6 +757,21 @@
     },
     {
       "rank": 51,
+      "name": "nothing_archive",
+      "full_name": "spike0en/nothing_archive",
+      "owner": "spike0en",
+      "avatar_url": "https://avatars.githubusercontent.com/u/241428588?v=4",
+      "html_url": "https://github.com/spike0en/nothing_archive",
+      "stars": 1342,
+      "forks": 94,
+      "language": "Assembly",
+      "description": "Nothing Community Apps & Projects Index • Nothing OS Firmware Archive • OTA Updates & Changelogs for Nothing Phones & CMF By Nothing Phones • Tools for Nothing Glyph LED & Glyph Matrix • Windows, macOS & Linux Tools • Nothing Phone Unbrick • Nothing Ear & CMF Buds Tools • Official Resources • Kernel Sources • Rooting, Unrooting & Technical Guides",
+      "size": 150594,
+      "sizeFormatted": "147.06 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 52,
       "name": "OmniDrive",
       "full_name": "RibShark/OmniDrive",
       "owner": "RibShark",
@@ -771,7 +786,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "KnightOS",
       "full_name": "KnightOS/KnightOS",
       "owner": "KnightOS",
@@ -786,7 +801,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "v-usb",
       "full_name": "obdev/v-usb",
       "owner": "obdev",
@@ -801,7 +816,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "riscv-tests",
       "full_name": "riscv-software-src/riscv-tests",
       "owner": "riscv-software-src",
@@ -811,18 +826,18 @@
       "forks": 577,
       "language": "Assembly",
       "description": "",
-      "size": 3213,
+      "size": 3219,
       "sizeFormatted": "3.14 MB",
       "weightTier": "light"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "SecondReality",
       "full_name": "mtuomi/SecondReality",
       "owner": "mtuomi",
       "avatar_url": "https://avatars.githubusercontent.com/u/5073014?v=4",
       "html_url": "https://github.com/mtuomi/SecondReality",
-      "stars": 1256,
+      "stars": 1257,
       "forks": 144,
       "language": "Assembly",
       "description": "Source code and data of Second Reality by Future Crew in 1993",
@@ -831,7 +846,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "DOOM-FX",
       "full_name": "RandalLinden/DOOM-FX",
       "owner": "RandalLinden",
@@ -846,13 +861,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "Malware-Exhibit",
       "full_name": "alvin-tosh/Malware-Exhibit",
       "owner": "alvin-tosh",
       "avatar_url": "https://avatars.githubusercontent.com/u/13796386?v=4",
       "html_url": "https://github.com/alvin-tosh/Malware-Exhibit",
-      "stars": 1207,
+      "stars": 1208,
       "forks": 196,
       "language": "Assembly",
       "description": "🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have  Compiled & analysed by researchers🔥 to understand more about Malware threats😈, analysis and mitigation🧐.",
@@ -861,7 +876,7 @@
       "weightTier": "titan"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "MIOpen",
       "full_name": "ROCm/MIOpen",
       "owner": "ROCm",
@@ -876,22 +891,22 @@
       "weightTier": "titan"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "z88dk",
       "full_name": "z88dk/z88dk",
       "owner": "z88dk",
       "avatar_url": "https://avatars.githubusercontent.com/u/17853276?v=4",
       "html_url": "https://github.com/z88dk/z88dk",
-      "stars": 1168,
+      "stars": 1169,
       "forks": 217,
       "language": "Assembly",
       "description": "The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries.",
-      "size": 342010,
-      "sizeFormatted": "333.99 MB",
+      "size": 342242,
+      "sizeFormatted": "334.22 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "Paterson-Listings",
       "full_name": "DOS-History/Paterson-Listings",
       "owner": "DOS-History",
@@ -906,7 +921,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "jonesforth",
       "full_name": "nornagon/jonesforth",
       "owner": "nornagon",
@@ -921,7 +936,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "8086tiny",
       "full_name": "adriancable/8086tiny",
       "owner": "adriancable",
@@ -936,7 +951,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "stage0",
       "full_name": "oriansj/stage0",
       "owner": "oriansj",
@@ -951,7 +966,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "MineAssemble",
       "full_name": "Overv/MineAssemble",
       "owner": "Overv",
@@ -966,7 +981,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "riscv-v-spec",
       "full_name": "riscvarchive/riscv-v-spec",
       "owner": "riscvarchive",
@@ -981,7 +996,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "smashremix",
       "full_name": "JSsixtyfour/smashremix",
       "owner": "JSsixtyfour",
@@ -996,14 +1011,14 @@
       "weightTier": "medium"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "its",
       "full_name": "PDP-10/its",
       "owner": "PDP-10",
       "avatar_url": "https://avatars.githubusercontent.com/u/19323163?v=4",
       "html_url": "https://github.com/PDP-10/its",
       "stars": 965,
-      "forks": 101,
+      "forks": 102,
       "language": "Assembly",
       "description": "Incompatible Timesharing System",
       "size": 141185,
@@ -1011,7 +1026,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "pcgeos",
       "full_name": "bluewaysw/pcgeos",
       "owner": "bluewaysw",
@@ -1026,7 +1041,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "TunSafe",
       "full_name": "TunSafe/TunSafe",
       "owner": "TunSafe",
@@ -1041,7 +1056,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "BareMetal",
       "full_name": "ReturnInfinity/BareMetal",
       "owner": "ReturnInfinity",
@@ -1056,7 +1071,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "floppybird",
       "full_name": "icebreaker/floppybird",
       "owner": "icebreaker",
@@ -1071,7 +1086,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "LADX-Disassembly",
       "full_name": "zladx/LADX-Disassembly",
       "owner": "zladx",
@@ -1086,7 +1101,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "safari",
       "full_name": "HazyResearch/safari",
       "owner": "HazyResearch",
@@ -1101,7 +1116,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "pokeyellow",
       "full_name": "pret/pokeyellow",
       "owner": "pret",
@@ -1116,7 +1131,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "aws-lc",
       "full_name": "aws/aws-lc",
       "owner": "aws",
@@ -1126,12 +1141,12 @@
       "forks": 262,
       "language": "Assembly",
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
-      "size": 1922289,
+      "size": 1922582,
       "sizeFormatted": "1.83 GB",
       "weightTier": "titan"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "low-level-programming",
       "full_name": "Apress/low-level-programming",
       "owner": "Apress",
@@ -1146,7 +1161,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "x86-assembly-cheat",
       "full_name": "cirosantilli/x86-assembly-cheat",
       "owner": "cirosantilli",
@@ -1161,7 +1176,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "ReC98",
       "full_name": "nmlgc/ReC98",
       "owner": "nmlgc",
@@ -1176,7 +1191,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "com.unity.webrtc",
       "full_name": "Unity-Technologies/com.unity.webrtc",
       "owner": "Unity-Technologies",
@@ -1191,7 +1206,22 @@
       "weightTier": "titan"
     },
     {
-      "rank": 80,
+      "rank": 81,
+      "name": "dav1d",
+      "full_name": "videolan/dav1d",
+      "owner": "videolan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1389585?v=4",
+      "html_url": "https://github.com/videolan/dav1d",
+      "stars": 850,
+      "forks": 115,
+      "language": "Assembly",
+      "description": "A read-only mirror of dav1d source code repository. The origin is at https://code.videolan.org/videolan/dav1d/",
+      "size": 10886,
+      "sizeFormatted": "10.63 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 82,
       "name": "openpiton",
       "full_name": "PrincetonUniversity/openpiton",
       "owner": "PrincetonUniversity",
@@ -1206,22 +1236,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 81,
-      "name": "dav1d",
-      "full_name": "videolan/dav1d",
-      "owner": "videolan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1389585?v=4",
-      "html_url": "https://github.com/videolan/dav1d",
-      "stars": 847,
-      "forks": 115,
-      "language": "Assembly",
-      "description": "A read-only mirror of dav1d source code repository. The origin is at https://code.videolan.org/videolan/dav1d/",
-      "size": 10886,
-      "sizeFormatted": "10.63 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 82,
+      "rank": 83,
       "name": "Embedded-C",
       "full_name": "niekiran/Embedded-C",
       "owner": "niekiran",
@@ -1236,7 +1251,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "riscv-arch-test",
       "full_name": "riscv/riscv-arch-test",
       "owner": "riscv",
@@ -1246,12 +1261,27 @@
       "forks": 403,
       "language": "Assembly",
       "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
-      "size": 603623,
-      "sizeFormatted": "589.48 MB",
+      "size": 604174,
+      "sizeFormatted": "590.01 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 84,
+      "rank": 85,
+      "name": "vbesvga.drv",
+      "full_name": "PluMGMK/vbesvga.drv",
+      "owner": "PluMGMK",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6503204?v=4",
+      "html_url": "https://github.com/PluMGMK/vbesvga.drv",
+      "stars": 816,
+      "forks": 20,
+      "language": "Assembly",
+      "description": "Modern Generic SVGA driver for Windows 3.1",
+      "size": 4534,
+      "sizeFormatted": "4.43 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 86,
       "name": "x265",
       "full_name": "videolan/x265",
       "owner": "videolan",
@@ -1266,22 +1296,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 85,
-      "name": "vbesvga.drv",
-      "full_name": "PluMGMK/vbesvga.drv",
-      "owner": "PluMGMK",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6503204?v=4",
-      "html_url": "https://github.com/PluMGMK/vbesvga.drv",
-      "stars": 815,
-      "forks": 20,
-      "language": "Assembly",
-      "description": "Modern Generic SVGA driver for Windows 3.1",
-      "size": 4534,
-      "sizeFormatted": "4.43 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 86,
+      "rank": 87,
       "name": "hyena-dna",
       "full_name": "HazyResearch/hyena-dna",
       "owner": "HazyResearch",
@@ -1296,7 +1311,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "optimization-manual",
       "full_name": "intel/optimization-manual",
       "owner": "intel",
@@ -1311,13 +1326,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "libbpg",
       "full_name": "mirrorer/libbpg",
       "owner": "mirrorer",
       "avatar_url": "https://avatars.githubusercontent.com/u/10585939?v=4",
       "html_url": "https://github.com/mirrorer/libbpg",
-      "stars": 803,
+      "stars": 804,
       "forks": 110,
       "language": "Assembly",
       "description": "libbpg (copy of the source code for easy access)",
@@ -1326,7 +1341,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "x16-PRos",
       "full_name": "PRoX2011/x16-PRos",
       "owner": "PRoX2011",
@@ -1336,24 +1351,9 @@
       "forks": 56,
       "language": "Assembly",
       "description": "Simple 16 bit (real mode) operating system writen in NASM from scratch ",
-      "size": 8281,
-      "sizeFormatted": "8.09 MB",
+      "size": 8507,
+      "sizeFormatted": "8.31 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 90,
-      "name": "pokeheartgold",
-      "full_name": "pret/pokeheartgold",
-      "owner": "pret",
-      "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
-      "html_url": "https://github.com/pret/pokeheartgold",
-      "stars": 783,
-      "forks": 250,
-      "language": "Assembly",
-      "description": "Decompilation of Pokemon HeartGold/SoulSilver",
-      "size": 432253,
-      "sizeFormatted": "422.12 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 91,
@@ -1362,8 +1362,8 @@
       "owner": "ZigZagBoi1",
       "avatar_url": "https://avatars.githubusercontent.com/u/66926735?v=4",
       "html_url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "stars": 782,
-      "forks": 153,
+      "stars": 784,
+      "forks": 155,
       "language": "Assembly",
       "description": "Open-source PS5 14.00-14.23 jailbreak research. Proven WebKit code execution and forged-vtable RIP control on retail 14.00, a full WebKit-to-kernel chain in code with per-firmware offsets, 417 kernel decompilations, 4000+ on-console probes, and every confirmed bug and dead end. Kernel R/W in active development. Clone it and build your own.",
       "size": 169308,
@@ -1372,6 +1372,21 @@
     },
     {
       "rank": 92,
+      "name": "pokeheartgold",
+      "full_name": "pret/pokeheartgold",
+      "owner": "pret",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
+      "html_url": "https://github.com/pret/pokeheartgold",
+      "stars": 783,
+      "forks": 249,
+      "language": "Assembly",
+      "description": "Decompilation of Pokemon HeartGold/SoulSilver",
+      "size": 435134,
+      "sizeFormatted": "424.94 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 93,
       "name": "tetros",
       "full_name": "daniel-e/tetros",
       "owner": "daniel-e",
@@ -1386,28 +1401,28 @@
       "weightTier": "feather"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "roms",
       "full_name": "86Box/roms",
       "owner": "86Box",
       "avatar_url": "https://avatars.githubusercontent.com/u/35927955?v=4",
       "html_url": "https://github.com/86Box/roms",
       "stars": 766,
-      "forks": 167,
+      "forks": 168,
       "language": "Assembly",
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
-      "size": 117802,
-      "sizeFormatted": "115.04 MB",
+      "size": 117957,
+      "sizeFormatted": "115.19 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "core-v-verif",
       "full_name": "openhwfoundation/core-v-verif",
       "owner": "openhwfoundation",
       "avatar_url": "https://avatars.githubusercontent.com/u/308016961?v=4",
       "html_url": "https://github.com/openhwfoundation/core-v-verif",
-      "stars": 750,
+      "stars": 751,
       "forks": 334,
       "language": "Assembly",
       "description": "Functional verification project for the CORE-V family of RISC-V cores.",
@@ -1416,14 +1431,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "pokegold",
       "full_name": "pret/pokegold",
       "owner": "pret",
       "avatar_url": "https://avatars.githubusercontent.com/u/10761592?v=4",
       "html_url": "https://github.com/pret/pokegold",
       "stars": 747,
-      "forks": 217,
+      "forks": 216,
       "language": "Assembly",
       "description": "Disassembly of Pokémon Gold/Silver",
       "size": 19764,
@@ -1431,7 +1446,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "assemblytutorials",
       "full_name": "DGivney/assemblytutorials",
       "owner": "DGivney",
@@ -1446,7 +1461,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "StudyInEsp8266",
       "full_name": "xuhongv/StudyInEsp8266",
       "owner": "xuhongv",
@@ -1461,13 +1476,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "tgy",
       "full_name": "sim-/tgy",
       "owner": "sim-",
       "avatar_url": "https://avatars.githubusercontent.com/u/115418?v=4",
       "html_url": "https://github.com/sim-/tgy",
-      "stars": 713,
+      "stars": 712,
       "forks": 385,
       "language": "Assembly",
       "description": "tgy -- Open Source Firmware for ATmega-based Brushless ESCs",
@@ -1476,7 +1491,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "pinpog",
       "full_name": "tsoding/pinpog",
       "owner": "tsoding",
@@ -1488,21 +1503,6 @@
       "description": "Ping-Pong-like game in Assembly that works without OS",
       "size": 79,
       "sizeFormatted": "79 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 100,
-      "name": "sample-os",
-      "full_name": "tuhdo/sample-os",
-      "owner": "tuhdo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4818719?v=4",
-      "html_url": "https://github.com/tuhdo/sample-os",
-      "stars": 694,
-      "forks": 86,
-      "language": "Assembly",
-      "description": "A sample OS as demonstrated in the book Operating System: From 0 to 1",
-      "size": 94,
-      "sizeFormatted": "94 KB",
       "weightTier": "feather"
     }
   ]

@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2026-12-18T04:31:31.623Z",
+  "lastUpdated": "2026-12-19T04:26:00.108Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "gradle",
       "avatar_url": "https://github.com/gradle.png?size=80",
       "html_url": "https://github.com/gradle/gradle",
-      "stars": 18978,
-      "forks": 5229,
+      "stars": 18979,
+      "forks": 5228,
       "language": "Groovy",
       "description": "Adaptable, fast automation for all",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "bregman-arie",
       "avatar_url": "https://github.com/bregman-arie.png?size=80",
       "html_url": "https://github.com/bregman-arie/devops-resources",
-      "stars": 9759,
+      "stars": 9758,
       "forks": 2423,
       "language": "Groovy",
       "description": "DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP",
@@ -38,7 +38,7 @@
       "owner": "rundeck",
       "avatar_url": "https://github.com/rundeck.png?size=80",
       "html_url": "https://github.com/rundeck/rundeck",
-      "stars": 6398,
+      "stars": 6399,
       "forks": 994,
       "language": "Groovy",
       "description": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts",
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/groovy",
       "stars": 5506,
-      "forks": 1916,
+      "forks": 1917,
       "language": "Groovy",
       "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
       "size": 0
@@ -91,7 +91,7 @@
       "avatar_url": "https://github.com/HujiangTechnology.png?size=80",
       "html_url": "https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx",
       "stars": 3947,
-      "forks": 569,
+      "forks": 568,
       "language": "Groovy",
       "description": "A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file.",
       "size": 0
@@ -104,7 +104,7 @@
       "avatar_url": "https://github.com/nextflow-io.png?size=80",
       "html_url": "https://github.com/nextflow-io/nextflow",
       "stars": 3555,
-      "forks": 835,
+      "forks": 836,
       "language": "Groovy",
       "description": "A workflow language for data-driven computational pipelines",
       "size": 0
@@ -143,7 +143,7 @@
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
       "stars": 2675,
-      "forks": 85619,
+      "forks": 85605,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "size": 0
@@ -701,7 +701,7 @@
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/bigtop",
-      "stars": 683,
+      "stars": 684,
       "forks": 529,
       "language": "Groovy",
       "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components.",
@@ -793,7 +793,7 @@
       "avatar_url": "https://github.com/adobe.png?size=80",
       "html_url": "https://github.com/adobe/aem-project-archetype",
       "stars": 597,
-      "forks": 425,
+      "forks": 424,
       "language": "Groovy",
       "description": "Maven template to create best-practice websites on AEM.",
       "size": 0
@@ -819,7 +819,7 @@
       "avatar_url": "https://github.com/jenkinsci.png?size=80",
       "html_url": "https://github.com/jenkinsci/pipeline-model-definition-plugin",
       "stars": 566,
-      "forks": 264,
+      "forks": 263,
       "language": "Groovy",
       "description": "None",
       "size": 0
@@ -961,7 +961,7 @@
       "owner": "rdk",
       "avatar_url": "https://github.com/rdk.png?size=80",
       "html_url": "https://github.com/rdk/p2rank",
-      "stars": 489,
+      "stars": 490,
       "forks": 70,
       "language": "Groovy",
       "description": "P2Rank: Protein-ligand binding site prediction from protein structure based on machine learning.",
@@ -1066,7 +1066,7 @@
       "avatar_url": "https://github.com/spinnaker.png?size=80",
       "html_url": "https://github.com/spinnaker/clouddriver",
       "stars": 443,
-      "forks": 992,
+      "forks": 991,
       "language": "Groovy",
       "description": "read and write operations across cloud providers",
       "size": 0
@@ -1261,7 +1261,7 @@
       "avatar_url": "https://github.com/tonesto7.png?size=80",
       "html_url": "https://github.com/tonesto7/nest-manager",
       "stars": 388,
-      "forks": 2096,
+      "forks": 2095,
       "language": "Groovy",
       "description": "NST Manager (SmartThings)",
       "size": 0

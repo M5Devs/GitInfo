@@ -3,7 +3,7 @@
   "label": "Julia",
   "title": "Top 100 Julia Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Julia.md",
-  "lastUpdated": "2026-12-18T04:31:31.326Z",
+  "lastUpdated": "2026-12-19T04:25:59.645Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "JuliaLang",
       "avatar_url": "https://github.com/JuliaLang.png?size=80",
       "html_url": "https://github.com/JuliaLang/julia",
-      "stars": 49339,
-      "forks": 5937,
+      "stars": 49337,
+      "forks": 5940,
       "language": "Julia",
       "description": "The Julia Programming Language",
       "size": 0
@@ -143,7 +143,7 @@
       "avatar_url": "https://github.com/JuliaAI.png?size=80",
       "html_url": "https://github.com/JuliaAI/MLJ.jl",
       "stars": 1949,
-      "forks": 160,
+      "forks": 162,
       "language": "Julia",
       "description": "A Julia machine learning framework",
       "size": 0
@@ -247,7 +247,7 @@
       "avatar_url": "https://github.com/JuliaSymbolics.png?size=80",
       "html_url": "https://github.com/JuliaSymbolics/Symbolics.jl",
       "stars": 1548,
-      "forks": 199,
+      "forks": 200,
       "language": "Julia",
       "description": "Symbolic programming for the next generation of numerical software",
       "size": 0
@@ -285,7 +285,7 @@
       "owner": "CliMA",
       "avatar_url": "https://github.com/CliMA.png?size=80",
       "html_url": "https://github.com/CliMA/Oceananigans.jl",
-      "stars": 1466,
+      "stars": 1467,
       "forks": 320,
       "language": "Julia",
       "description": "🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
@@ -416,7 +416,7 @@
       "avatar_url": "https://github.com/JuliaStats.png?size=80",
       "html_url": "https://github.com/JuliaStats/Distributions.jl",
       "stars": 1206,
-      "forks": 453,
+      "forks": 455,
       "language": "Julia",
       "description": "A Julia package for probability distributions and associated functions.",
       "size": 0
@@ -480,7 +480,7 @@
       "owner": "QuantumBFS",
       "avatar_url": "https://github.com/QuantumBFS.png?size=80",
       "html_url": "https://github.com/QuantumBFS/Yao.jl",
-      "stars": 1050,
+      "stars": 1051,
       "forks": 130,
       "language": "Julia",
       "description": "Extensible, Efficient Quantum Algorithm Design for Humans.",
@@ -532,7 +532,7 @@
       "owner": "JuliaDynamics",
       "avatar_url": "https://github.com/JuliaDynamics.png?size=80",
       "html_url": "https://github.com/JuliaDynamics/DynamicalSystems.jl",
-      "stars": 963,
+      "stars": 964,
       "forks": 107,
       "language": "Julia",
       "description": "Award winning software library for nonlinear dynamics and nonlinear timeseries analysis",
@@ -1261,7 +1261,7 @@
       "avatar_url": "https://github.com/JuliaControl.png?size=80",
       "html_url": "https://github.com/JuliaControl/ControlSystems.jl",
       "stars": 587,
-      "forks": 94,
+      "forks": 92,
       "language": "Julia",
       "description": "A Control Systems Toolbox for Julia",
       "size": 0

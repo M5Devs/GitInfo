@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-18T04:31:30.196Z",
+  "lastUpdated": "2026-12-19T04:25:57.990Z",
   "repos": [
     {
       "rank": 1,
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3143,
+      "stars": 3142,
       "forks": 814,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -51,7 +51,7 @@
       "owner": "jhuckaby",
       "avatar_url": "https://github.com/jhuckaby.png?size=80",
       "html_url": "https://github.com/jhuckaby/webcamjs",
-      "stars": 2508,
+      "stars": 2507,
       "forks": 1090,
       "language": "ActionScript",
       "description": "HTML5 Webcam Image Capture Library with Flash Fallback",
@@ -839,19 +839,6 @@
     },
     {
       "rank": 65,
-      "name": "Starling-Filters",
-      "full_name": "devon-o/Starling-Filters",
-      "owner": "devon-o",
-      "avatar_url": "https://github.com/devon-o.png?size=80",
-      "html_url": "https://github.com/devon-o/Starling-Filters",
-      "stars": 207,
-      "forks": 48,
-      "language": "ActionScript",
-      "description": "A collection of filters for use with the Starling AS3 framework.",
-      "size": 0
-    },
-    {
-      "rank": 66,
       "name": "GrindPlayer",
       "full_name": "kutu/GrindPlayer",
       "owner": "kutu",
@@ -861,6 +848,19 @@
       "forks": 59,
       "language": "ActionScript",
       "description": "OSMF + Flex based flash video player, which provides most needed functionality in nowadays",
+      "size": 0
+    },
+    {
+      "rank": 66,
+      "name": "Starling-Filters",
+      "full_name": "devon-o/Starling-Filters",
+      "owner": "devon-o",
+      "avatar_url": "https://github.com/devon-o.png?size=80",
+      "html_url": "https://github.com/devon-o/Starling-Filters",
+      "stars": 206,
+      "forks": 48,
+      "language": "ActionScript",
+      "description": "A collection of filters for use with the Starling AS3 framework.",
       "size": 0
     },
     {
@@ -1021,19 +1021,6 @@
     },
     {
       "rank": 79,
-      "name": "hamcrest-as3",
-      "full_name": "drewbourne/hamcrest-as3",
-      "owner": "drewbourne",
-      "avatar_url": "https://github.com/drewbourne.png?size=80",
-      "html_url": "https://github.com/drewbourne/hamcrest-as3",
-      "stars": 176,
-      "forks": 25,
-      "language": "ActionScript",
-      "description": "Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing 'match' rules to be defined declaratively, to be used in other frameworks. Typical scenarios include testing frameworks, mocking libraries and UI validation rules.",
-      "size": 0
-    },
-    {
-      "rank": 80,
       "name": "ElonaPlusCustom-GX",
       "full_name": "Ruin0x11/ElonaPlusCustom-GX",
       "owner": "Ruin0x11",
@@ -1043,6 +1030,19 @@
       "forks": 28,
       "language": "ActionScript",
       "description": "Elona+ variant based on Custom-G",
+      "size": 0
+    },
+    {
+      "rank": 80,
+      "name": "hamcrest-as3",
+      "full_name": "drewbourne/hamcrest-as3",
+      "owner": "drewbourne",
+      "avatar_url": "https://github.com/drewbourne.png?size=80",
+      "html_url": "https://github.com/drewbourne/hamcrest-as3",
+      "stars": 175,
+      "forks": 25,
+      "language": "ActionScript",
+      "description": "Port of hamcrest to ActionScript 3,  a library of matcher objects (also known as constraints or predicates) allowing 'match' rules to be defined declaratively, to be used in other frameworks. Typical scenarios include testing frameworks, mocking libraries and UI validation rules.",
       "size": 0
     },
     {
@@ -1300,7 +1300,7 @@
       "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
       "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
       "stars": 132,
-      "forks": 30,
+      "forks": 29,
       "language": "ActionScript",
       "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
