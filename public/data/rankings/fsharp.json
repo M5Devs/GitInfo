@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-19T04:26:22.145Z",
+  "lastUpdated": "2026-12-20T04:08:11.505Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4363,
-      "forks": 892,
+      "stars": 4364,
+      "forks": 893,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 593688,
-      "sizeFormatted": "579.77 MB",
+      "size": 593703,
+      "sizeFormatted": "579.79 MB",
       "weightTier": "heavy"
     },
     {
@@ -28,7 +28,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/2338443?v=4",
       "html_url": "https://github.com/artempyanykh/marksman",
       "stars": 3429,
-      "forks": 81,
+      "forks": 82,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
       "size": 10450,
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 88629,
-      "sizeFormatted": "86.55 MB",
+      "size": 88080,
+      "sizeFormatted": "86.02 MB",
       "weightTier": "medium"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 530,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 253250,
-      "sizeFormatted": "247.31 MB",
+      "size": 253362,
+      "sizeFormatted": "247.42 MB",
       "weightTier": "heavy"
     },
     {
@@ -117,7 +117,7 @@
       "owner": "NODIX-TECH",
       "avatar_url": "https://avatars.githubusercontent.com/u/246688820?v=4",
       "html_url": "https://github.com/NODIX-TECH/DLSS-5-MANAGER",
-      "stars": 1835,
+      "stars": 1838,
       "forks": 97,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
@@ -132,7 +132,7 @@
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/awesome-fsharp",
-      "stars": 1443,
+      "stars": 1444,
       "forks": 105,
       "language": "F#",
       "description": "A curated list of awesome F# frameworks, libraries, software and resources.",
@@ -147,7 +147,7 @@
       "owner": "yatli",
       "avatar_url": "https://avatars.githubusercontent.com/u/20684720?v=4",
       "html_url": "https://github.com/yatli/fvim",
-      "stars": 1404,
+      "stars": 1403,
       "forks": 37,
       "language": "F#",
       "description": "Cross platform Neovim front-end UI, built with F# + Avalonia",
@@ -162,12 +162,12 @@
       "owner": "bryanedds",
       "avatar_url": "https://avatars.githubusercontent.com/u/1625560?v=4",
       "html_url": "https://github.com/bryanedds/Nu",
-      "stars": 1381,
+      "stars": 1383,
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 767231,
-      "sizeFormatted": "749.25 MB",
+      "size": 765689,
+      "sizeFormatted": "747.74 MB",
       "weightTier": "heavy"
     },
     {
@@ -177,7 +177,7 @@
       "owner": "SuaveIO",
       "avatar_url": "https://avatars.githubusercontent.com/u/5822862?v=4",
       "html_url": "https://github.com/SuaveIO/suave",
-      "stars": 1350,
+      "stars": 1351,
       "forks": 201,
       "language": "F#",
       "description": "Suave is a simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition.",
@@ -282,13 +282,13 @@
       "owner": "leafOfTree",
       "avatar_url": "https://avatars.githubusercontent.com/u/13349592?v=4",
       "html_url": "https://github.com/leafOfTree/WindowTabs",
-      "stars": 1068,
-      "forks": 95,
+      "stars": 1070,
+      "forks": 94,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 103235,
-      "sizeFormatted": "100.82 MB",
-      "weightTier": "heavy"
+      "size": 98587,
+      "sizeFormatted": "96.28 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 20,
@@ -346,8 +346,8 @@
       "forks": 107,
       "language": "F#",
       "description": "Extensions for F#",
-      "size": 16152,
-      "sizeFormatted": "15.77 MB",
+      "size": 16162,
+      "sizeFormatted": "15.78 MB",
       "weightTier": "light"
     },
     {
@@ -436,7 +436,7 @@
       "forks": 309,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 74997,
+      "size": 74998,
       "sizeFormatted": "73.24 MB",
       "weightTier": "medium"
     },
@@ -541,8 +541,8 @@
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
-      "size": 29637,
-      "sizeFormatted": "28.94 MB",
+      "size": 29945,
+      "sizeFormatted": "29.24 MB",
       "weightTier": "medium"
     },
     {
@@ -601,8 +601,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 25570,
-      "sizeFormatted": "24.97 MB",
+      "size": 27519,
+      "sizeFormatted": "26.87 MB",
       "weightTier": "medium"
     },
     {
@@ -612,7 +612,7 @@
       "owner": "fsharp",
       "avatar_url": "https://avatars.githubusercontent.com/u/485415?v=4",
       "html_url": "https://github.com/fsharp/fslang-design",
-      "stars": 564,
+      "stars": 563,
       "forks": 149,
       "language": "F#",
       "description": "RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit ideas ",
@@ -718,7 +718,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/7460854?v=4",
       "html_url": "https://github.com/SteveGilham/altcover",
       "stars": 533,
-      "forks": 24,
+      "forks": 23,
       "language": "F#",
       "description": "Cross-platform coverage gathering and processing tool set for dotnet/.Net Framework and Mono",
       "size": 20988,
@@ -762,7 +762,7 @@
       "owner": "atsapura",
       "avatar_url": "https://avatars.githubusercontent.com/u/50300922?v=4",
       "html_url": "https://github.com/atsapura/CardManagement",
-      "stars": 526,
+      "stars": 525,
       "forks": 33,
       "language": "F#",
       "description": "",
@@ -1051,8 +1051,8 @@
       "forks": 74,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 11408,
-      "sizeFormatted": "11.14 MB",
+      "size": 11573,
+      "sizeFormatted": "11.30 MB",
       "weightTier": "light"
     },
     {
@@ -1216,8 +1216,8 @@
       "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 179117,
-      "sizeFormatted": "174.92 MB",
+      "size": 181013,
+      "sizeFormatted": "176.77 MB",
       "weightTier": "heavy"
     },
     {
@@ -1291,8 +1291,8 @@
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
-      "size": 2649,
-      "sizeFormatted": "2.59 MB",
+      "size": 2668,
+      "sizeFormatted": "2.61 MB",
       "weightTier": "light"
     },
     {
@@ -1501,8 +1501,8 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228668,
-      "sizeFormatted": "223.31 MB",
+      "size": 228664,
+      "sizeFormatted": "223.30 MB",
       "weightTier": "heavy"
     }
   ]
