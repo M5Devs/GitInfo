@@ -3,7 +3,7 @@
   "label": "CoffeeScript",
   "title": "Top 100 CoffeeScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CoffeeScript.md",
-  "lastUpdated": "2026-12-20T04:07:48.884Z",
+  "lastUpdated": "2026-12-21T04:40:03.666Z",
   "repos": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
       "owner": "mojs",
       "avatar_url": "https://github.com/mojs.png?size=80",
       "html_url": "https://github.com/mojs/mojs",
-      "stars": 19005,
+      "stars": 19006,
       "forks": 916,
       "language": "CoffeeScript",
       "description": "The motion graphics toolbelt for the web",
@@ -38,7 +38,7 @@
       "owner": "jashkenas",
       "avatar_url": "https://github.com/jashkenas.png?size=80",
       "html_url": "https://github.com/jashkenas/coffeescript",
-      "stars": 16596,
+      "stars": 16595,
       "forks": 1972,
       "language": "CoffeeScript",
       "description": "Unfancy JavaScript",
@@ -51,7 +51,7 @@
       "owner": "dropbox",
       "avatar_url": "https://github.com/dropbox.png?size=80",
       "html_url": "https://github.com/dropbox/zxcvbn",
-      "stars": 16106,
+      "stars": 16107,
       "forks": 1006,
       "language": "CoffeeScript",
       "description": "Low-Budget Password Strength Estimation",
@@ -116,7 +116,7 @@
       "owner": "danielgtaylor",
       "avatar_url": "https://github.com/danielgtaylor.png?size=80",
       "html_url": "https://github.com/danielgtaylor/aglio",
-      "stars": 4737,
+      "stars": 4736,
       "forks": 471,
       "language": "CoffeeScript",
       "description": "An API Blueprint renderer with theme support that outputs static HTML",
@@ -286,7 +286,7 @@
       "avatar_url": "https://github.com/basecamp.png?size=80",
       "html_url": "https://github.com/basecamp/pow",
       "stars": 3395,
-      "forks": 246,
+      "forks": 247,
       "language": "CoffeeScript",
       "description": "Zero-configuration Rack server for Mac OS X",
       "size": 0
@@ -702,7 +702,7 @@
       "avatar_url": "https://github.com/jescalan.png?size=80",
       "html_url": "https://github.com/jescalan/roots",
       "stars": 1443,
-      "forks": 122,
+      "forks": 121,
       "language": "CoffeeScript",
       "description": "a toolkit for rapid advanced front-end development",
       "size": 0
@@ -741,7 +741,7 @@
       "avatar_url": "https://github.com/f.png?size=80",
       "html_url": "https://github.com/f/omelette",
       "stars": 1404,
-      "forks": 41,
+      "forks": 40,
       "language": "CoffeeScript",
       "description": "Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Zsh and Fish)",
       "size": 0
@@ -871,7 +871,7 @@
       "avatar_url": "https://github.com/shadowsocks.png?size=80",
       "html_url": "https://github.com/shadowsocks/shadowsocks-nodejs",
       "stars": 1239,
-      "forks": 709,
+      "forks": 708,
       "language": "CoffeeScript",
       "description": "None",
       "size": 0
@@ -962,7 +962,7 @@
       "avatar_url": "https://github.com/ccd0.png?size=80",
       "html_url": "https://github.com/ccd0/4chan-x",
       "stars": 1170,
-      "forks": 160,
+      "forks": 159,
       "language": "CoffeeScript",
       "description": "Adds various features to anonymous imageboards.",
       "size": 0
@@ -1001,7 +1001,7 @@
       "avatar_url": "https://github.com/literallycanvas.png?size=80",
       "html_url": "https://github.com/literallycanvas/literallycanvas",
       "stars": 1111,
-      "forks": 314,
+      "forks": 313,
       "language": "CoffeeScript",
       "description": "A canvas in your browser. Literally.",
       "size": 0

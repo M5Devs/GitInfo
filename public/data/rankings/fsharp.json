@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-20T04:08:11.505Z",
+  "lastUpdated": "2026-12-21T04:40:28.318Z",
   "repos": [
     {
       "rank": 1,
@@ -16,8 +16,8 @@
       "forks": 893,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 593703,
-      "sizeFormatted": "579.79 MB",
+      "size": 593715,
+      "sizeFormatted": "579.80 MB",
       "weightTier": "heavy"
     },
     {
@@ -42,8 +42,8 @@
       "owner": "fable-compiler",
       "avatar_url": "https://avatars.githubusercontent.com/u/21062526?v=4",
       "html_url": "https://github.com/fable-compiler/Fable",
-      "stars": 3169,
-      "forks": 334,
+      "stars": 3170,
+      "forks": 335,
       "language": "F#",
       "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
       "size": 472320,
@@ -61,7 +61,7 @@
       "forks": 269,
       "language": "F#",
       "description": "A native functional ASP.NET Core web framework for F# developers.",
-      "size": 2359,
+      "size": 2360,
       "sizeFormatted": "2.30 MB",
       "weightTier": "light"
     },
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 88080,
-      "sizeFormatted": "86.02 MB",
+      "size": 88136,
+      "sizeFormatted": "86.07 MB",
       "weightTier": "medium"
     },
     {
@@ -87,7 +87,7 @@
       "owner": "fsharp",
       "avatar_url": "https://avatars.githubusercontent.com/u/485415?v=4",
       "html_url": "https://github.com/fsharp/fsharp",
-      "stars": 2153,
+      "stars": 2152,
       "forks": 309,
       "language": "F#",
       "description": "Please file issues or pull requests here: https://github.com/dotnet/fsharp",
@@ -117,8 +117,8 @@
       "owner": "NODIX-TECH",
       "avatar_url": "https://avatars.githubusercontent.com/u/246688820?v=4",
       "html_url": "https://github.com/NODIX-TECH/DLSS-5-MANAGER",
-      "stars": 1838,
-      "forks": 97,
+      "stars": 1845,
+      "forks": 98,
       "language": "F#",
       "description": "THE FIRST DLSS 5 MANAGER ",
       "size": 38922,
@@ -166,8 +166,8 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 765689,
-      "sizeFormatted": "747.74 MB",
+      "size": 766838,
+      "sizeFormatted": "748.87 MB",
       "weightTier": "heavy"
     },
     {
@@ -226,8 +226,8 @@
       "forks": 122,
       "language": "F#",
       "description": "Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F#",
-      "size": 65223,
-      "sizeFormatted": "63.69 MB",
+      "size": 65253,
+      "sizeFormatted": "63.72 MB",
       "weightTier": "medium"
     },
     {
@@ -282,12 +282,12 @@
       "owner": "leafOfTree",
       "avatar_url": "https://avatars.githubusercontent.com/u/13349592?v=4",
       "html_url": "https://github.com/leafOfTree/WindowTabs",
-      "stars": 1070,
+      "stars": 1071,
       "forks": 94,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 98587,
-      "sizeFormatted": "96.28 MB",
+      "size": 100118,
+      "sizeFormatted": "97.77 MB",
       "weightTier": "medium"
     },
     {
@@ -297,7 +297,7 @@
       "owner": "razzmatazz",
       "avatar_url": "https://avatars.githubusercontent.com/u/563556?v=4",
       "html_url": "https://github.com/razzmatazz/csharp-language-server",
-      "stars": 1028,
+      "stars": 1030,
       "forks": 77,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
@@ -387,7 +387,7 @@
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/FSharp.Data",
-      "stars": 877,
+      "stars": 878,
       "forks": 281,
       "language": "F#",
       "description": "F# Data: Library for Data Access",
@@ -436,8 +436,8 @@
       "forks": 309,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 74998,
-      "sizeFormatted": "73.24 MB",
+      "size": 75003,
+      "sizeFormatted": "73.25 MB",
       "weightTier": "medium"
     },
     {
@@ -541,8 +541,8 @@
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
-      "size": 29945,
-      "sizeFormatted": "29.24 MB",
+      "size": 30004,
+      "sizeFormatted": "29.30 MB",
       "weightTier": "medium"
     },
     {
@@ -601,8 +601,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 27519,
-      "sizeFormatted": "26.87 MB",
+      "size": 25681,
+      "sizeFormatted": "25.08 MB",
       "weightTier": "medium"
     },
     {
@@ -612,7 +612,7 @@
       "owner": "fsharp",
       "avatar_url": "https://avatars.githubusercontent.com/u/485415?v=4",
       "html_url": "https://github.com/fsharp/fslang-design",
-      "stars": 563,
+      "stars": 564,
       "forks": 149,
       "language": "F#",
       "description": "RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit ideas ",
@@ -646,8 +646,8 @@
       "forks": 70,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 35380,
-      "sizeFormatted": "34.55 MB",
+      "size": 35529,
+      "sizeFormatted": "34.70 MB",
       "weightTier": "medium"
     },
     {
@@ -1048,11 +1048,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/FSharp.Data.GraphQL",
       "stars": 407,
-      "forks": 74,
+      "forks": 75,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 11573,
-      "sizeFormatted": "11.30 MB",
+      "size": 11934,
+      "sizeFormatted": "11.65 MB",
       "weightTier": "light"
     },
     {
@@ -1216,8 +1216,8 @@
       "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 181013,
-      "sizeFormatted": "176.77 MB",
+      "size": 182062,
+      "sizeFormatted": "177.79 MB",
       "weightTier": "heavy"
     },
     {
@@ -1282,6 +1282,21 @@
     },
     {
       "rank": 86,
+      "name": "vale",
+      "full_name": "project-everest/vale",
+      "owner": "project-everest",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19580477?v=4",
+      "html_url": "https://github.com/project-everest/vale",
+      "stars": 322,
+      "forks": 25,
+      "language": "F#",
+      "description": "Verified Assembly Language for Everest",
+      "size": 65125,
+      "sizeFormatted": "63.60 MB",
+      "weightTier": "medium"
+    },
+    {
+      "rank": 87,
       "name": "pulsar-client-dotnet",
       "full_name": "fsprojects/pulsar-client-dotnet",
       "owner": "fsprojects",
@@ -1291,24 +1306,9 @@
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
-      "size": 2668,
-      "sizeFormatted": "2.61 MB",
+      "size": 2716,
+      "sizeFormatted": "2.65 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 87,
-      "name": "vale",
-      "full_name": "project-everest/vale",
-      "owner": "project-everest",
-      "avatar_url": "https://avatars.githubusercontent.com/u/19580477?v=4",
-      "html_url": "https://github.com/project-everest/vale",
-      "stars": 321,
-      "forks": 25,
-      "language": "F#",
-      "description": "Verified Assembly Language for Everest",
-      "size": 65125,
-      "sizeFormatted": "63.60 MB",
-      "weightTier": "medium"
     },
     {
       "rank": 88,
@@ -1501,8 +1501,8 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228664,
-      "sizeFormatted": "223.30 MB",
+      "size": 228669,
+      "sizeFormatted": "223.31 MB",
       "weightTier": "heavy"
     }
   ]

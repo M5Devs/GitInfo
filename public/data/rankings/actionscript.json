@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-20T04:07:46.525Z",
+  "lastUpdated": "2026-12-21T04:40:01.254Z",
   "repos": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
       "stars": 8070,
-      "forks": 612,
+      "forks": 614,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
       "size": 0
@@ -831,7 +831,7 @@
       "owner": "simb",
       "avatar_url": "https://github.com/simb.png?size=80",
       "html_url": "https://github.com/simb/FlashSocket.IO",
-      "stars": 208,
+      "stars": 209,
       "forks": 70,
       "language": "ActionScript",
       "description": "Library to help Flash, Flex and ActionScript clients connect to Socket.IO servers.",

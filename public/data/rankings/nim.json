@@ -3,7 +3,7 @@
   "label": "Nim",
   "title": "Top 100 Nim Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ANim&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-20T04:07:53.708Z",
+  "lastUpdated": "2026-12-21T04:40:09.185Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/Nim",
-      "stars": 18359,
+      "stars": 18362,
       "forks": 1586,
       "language": "Nim",
       "description": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).",
-      "size": 129862,
-      "sizeFormatted": "126.82 MB",
+      "size": 129923,
+      "sizeFormatted": "126.88 MB",
       "weightTier": "heavy"
     },
     {
@@ -28,7 +28,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/9434921?v=4",
       "html_url": "https://github.com/zedeus/nitter",
       "stars": 14438,
-      "forks": 1387,
+      "forks": 1388,
       "language": "Nim",
       "description": "Alternative Twitter front-end",
       "size": 6339,
@@ -42,7 +42,7 @@
       "owner": "WyattBlue",
       "avatar_url": "https://avatars.githubusercontent.com/u/57511737?v=4",
       "html_url": "https://github.com/WyattBlue/auto-editor",
-      "stars": 6512,
+      "stars": 6530,
       "forks": 850,
       "language": "Nim",
       "description": "Effort free video editing!",
@@ -61,8 +61,8 @@
       "forks": 475,
       "language": "Nim",
       "description": "﻿﻿Pythonic bindings for FFmpeg's libraries.",
-      "size": 19192,
-      "sizeFormatted": "18.74 MB",
+      "size": 19247,
+      "sizeFormatted": "18.80 MB",
       "weightTier": "light"
     },
     {
@@ -72,7 +72,7 @@
       "owner": "byt3bl33d3r",
       "avatar_url": "https://avatars.githubusercontent.com/u/5151193?v=4",
       "html_url": "https://github.com/byt3bl33d3r/OffensiveNim",
-      "stars": 3089,
+      "stars": 3088,
       "forks": 359,
       "language": "Nim",
       "description": "My experiments in weaponizing Nim (https://nim-lang.org/)",
@@ -147,7 +147,7 @@
       "owner": "ringabout",
       "avatar_url": "https://avatars.githubusercontent.com/u/43030857?v=4",
       "html_url": "https://github.com/ringabout/awesome-nim",
-      "stars": 1560,
+      "stars": 1561,
       "forks": 101,
       "language": "Nim",
       "description": "A curated list of awesome Nim frameworks, libraries, software and resources.",
@@ -162,7 +162,7 @@
       "owner": "mratsim",
       "avatar_url": "https://avatars.githubusercontent.com/u/22738317?v=4",
       "html_url": "https://github.com/mratsim/Arraymancer",
-      "stars": 1421,
+      "stars": 1422,
       "forks": 103,
       "language": "Nim",
       "description": "A fast, ergonomic and portable tensor library in Nim with a deep learning focus for CPU, GPU and embedded devices via OpenMP, Cuda and OpenCL backends",
@@ -211,8 +211,8 @@
       "forks": 28,
       "language": "Nim",
       "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.",
-      "size": 154836,
-      "sizeFormatted": "151.21 MB",
+      "size": 154960,
+      "sizeFormatted": "151.33 MB",
       "weightTier": "heavy"
     },
     {
@@ -223,7 +223,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6962409?v=4",
       "html_url": "https://github.com/yglukhov/nimx",
       "stars": 1196,
-      "forks": 78,
+      "forks": 79,
       "language": "Nim",
       "description": "GUI library",
       "size": 4351,
@@ -391,8 +391,8 @@
       "forks": 46,
       "language": "Nim",
       "description": "LLVM-based compiler for the Nim language",
-      "size": 1838,
-      "sizeFormatted": "1.79 MB",
+      "size": 1941,
+      "sizeFormatted": "1.90 MB",
       "weightTier": "light"
     },
     {
@@ -421,8 +421,8 @@
       "forks": 40,
       "language": "Nim",
       "description": "A command line based editor inspired by Vim. Written in Nim.",
-      "size": 22198,
-      "sizeFormatted": "21.68 MB",
+      "size": 22343,
+      "sizeFormatted": "21.82 MB",
       "weightTier": "medium"
     },
     {
@@ -496,8 +496,8 @@
       "forks": 367,
       "language": "Nim",
       "description": "Nim implementation of the Ethereum Beacon Chain",
-      "size": 83085,
-      "sizeFormatted": "81.14 MB",
+      "size": 83167,
+      "sizeFormatted": "81.22 MB",
       "weightTier": "medium"
     },
     {
@@ -537,7 +537,7 @@
       "owner": "ssleert",
       "avatar_url": "https://avatars.githubusercontent.com/u/68077937?v=4",
       "html_url": "https://github.com/ssleert/nitch",
-      "stars": 646,
+      "stars": 645,
       "forks": 64,
       "language": "Nim",
       "description": "nitch - incredibly fast system fetch written in nim",
@@ -556,8 +556,8 @@
       "forks": 172,
       "language": "Nim",
       "description": "Nimbus: an Ethereum Execution Client for Resource-Restricted Devices",
-      "size": 265534,
-      "sizeFormatted": "259.31 MB",
+      "size": 265897,
+      "sizeFormatted": "259.67 MB",
       "weightTier": "heavy"
     },
     {
@@ -682,6 +682,21 @@
     },
     {
       "rank": 46,
+      "name": "winim",
+      "full_name": "khchen/winim",
+      "owner": "khchen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5612339?v=4",
+      "html_url": "https://github.com/khchen/winim",
+      "stars": 522,
+      "forks": 36,
+      "language": "Nim",
+      "description": "Windows API, COM, and CLR Module for Nim",
+      "size": 40871,
+      "sizeFormatted": "39.91 MB",
+      "weightTier": "medium"
+    },
+    {
+      "rank": 47,
       "name": "WinAPI-Fun",
       "full_name": "adeemm/WinAPI-Fun",
       "owner": "adeemm",
@@ -694,21 +709,6 @@
       "size": 800,
       "sizeFormatted": "800 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 47,
-      "name": "winim",
-      "full_name": "khchen/winim",
-      "owner": "khchen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5612339?v=4",
-      "html_url": "https://github.com/khchen/winim",
-      "stars": 521,
-      "forks": 36,
-      "language": "Nim",
-      "description": "Windows API, COM, and CLR Module for Nim",
-      "size": 40871,
-      "sizeFormatted": "39.91 MB",
-      "weightTier": "medium"
     },
     {
       "rank": 48,
@@ -732,12 +732,12 @@
       "owner": "nim-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/nimony",
-      "stars": 507,
-      "forks": 68,
+      "stars": 508,
+      "forks": 69,
       "language": "Nim",
       "description": "Nimony is a new Nim implementation that is in heavy development.",
-      "size": 25280,
-      "sizeFormatted": "24.69 MB",
+      "size": 20636,
+      "sizeFormatted": "20.15 MB",
       "weightTier": "medium"
     },
     {
@@ -778,11 +778,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/packages",
       "stars": 503,
-      "forks": 816,
+      "forks": 818,
       "language": "Nim",
       "description": "List of packages for Nimble",
-      "size": 5463,
-      "sizeFormatted": "5.33 MB",
+      "size": 5464,
+      "sizeFormatted": "5.34 MB",
       "weightTier": "light"
     },
     {
@@ -1167,7 +1167,7 @@
       "owner": "khchen",
       "avatar_url": "https://avatars.githubusercontent.com/u/5612339?v=4",
       "html_url": "https://github.com/khchen/wNim",
-      "stars": 351,
+      "stars": 352,
       "forks": 24,
       "language": "Nim",
       "description": "Nim's Windows GUI Framework",
@@ -1212,7 +1212,7 @@
       "owner": "radkesvat",
       "avatar_url": "https://avatars.githubusercontent.com/u/134321679?v=4",
       "html_url": "https://github.com/radkesvat/FakeTlsTunnel",
-      "stars": 347,
+      "stars": 346,
       "forks": 49,
       "language": "Nim",
       "description": "Tunneling tool for custom tls handshake, with resistance against MiTM,Active detection and more!",
@@ -1306,8 +1306,8 @@
       "forks": 79,
       "language": "Nim",
       "description": "libp2p implementation in Nim",
-      "size": 104986,
-      "sizeFormatted": "102.53 MB",
+      "size": 104996,
+      "sizeFormatted": "102.54 MB",
       "weightTier": "heavy"
     },
     {
