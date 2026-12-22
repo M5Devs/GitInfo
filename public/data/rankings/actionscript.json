@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-21T04:40:01.254Z",
+  "lastUpdated": "2026-12-22T05:56:46.174Z",
   "repos": [
     {
       "rank": 1,
@@ -39,7 +39,7 @@
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
       "stars": 3142,
-      "forks": 814,
+      "forks": 811,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
       "size": 0
@@ -104,7 +104,7 @@
       "avatar_url": "https://github.com/AdamAtomic.png?size=80",
       "html_url": "https://github.com/AdamAtomic/flixel",
       "stars": 1143,
-      "forks": 197,
+      "forks": 196,
       "language": "ActionScript",
       "description": "flixel is a free Actionscript (Flash) library that I distilled from a variety of Flash games that I've worked on over the last couple years, including Gravity Hook, Fathom and Canabalt.  It's primary function is to provide some useful base classes that you can extend to make your own game objects.",
       "size": 0
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
       "stars": 946,
-      "forks": 202,
+      "forks": 203,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
       "size": 0
@@ -169,7 +169,7 @@
       "avatar_url": "https://github.com/feathersui.png?size=80",
       "html_url": "https://github.com/feathersui/feathersui-starling",
       "stars": 913,
-      "forks": 375,
+      "forks": 374,
       "language": "ActionScript",
       "description": "User interface components for Starling Framework, ActionScript 3, and Adobe AIR",
       "size": 0
@@ -259,7 +259,7 @@
       "owner": "DaVikingCode",
       "avatar_url": "https://github.com/DaVikingCode.png?size=80",
       "html_url": "https://github.com/DaVikingCode/Citrus-Engine",
-      "stars": 556,
+      "stars": 555,
       "forks": 218,
       "language": "ActionScript",
       "description": "Modern AS3 Game Engine",
@@ -1281,6 +1281,19 @@
     },
     {
       "rank": 99,
+      "name": "BleachVsNaruto",
+      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
+      "owner": "5DPLAY-Game-Studio",
+      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
+      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
+      "stars": 134,
+      "forks": 29,
+      "language": "ActionScript",
+      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
+      "size": 0
+    },
+    {
+      "rank": 100,
       "name": "arcgis-viewer-flex",
       "full_name": "Esri/arcgis-viewer-flex",
       "owner": "Esri",
@@ -1290,19 +1303,6 @@
       "forks": 147,
       "language": "ActionScript",
       "description": "Source code for ArcGIS Viewer for Flex - a great application framework for web applications.",
-      "size": 0
-    },
-    {
-      "rank": 100,
-      "name": "BleachVsNaruto",
-      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
-      "owner": "5DPLAY-Game-Studio",
-      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
-      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
-      "stars": 133,
-      "forks": 29,
-      "language": "ActionScript",
-      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     }
   ]
