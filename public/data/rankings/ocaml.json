@@ -3,7 +3,7 @@
   "label": "OCaml",
   "title": "Top 100 OCaml Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AOCaml&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-22T05:57:14.590Z",
+  "lastUpdated": "2026-12-22T13:12:17.387Z",
   "repos": [
     {
       "rank": 1,
@@ -16,8 +16,8 @@
       "forks": 2106,
       "language": "OCaml",
       "description": "A static analyzer for Java, C, C++, and Objective-C",
-      "size": 252272,
-      "sizeFormatted": "246.36 MB",
+      "size": 252322,
+      "sizeFormatted": "246.41 MB",
       "weightTier": "heavy"
     },
     {
@@ -46,7 +46,7 @@
       "forks": 486,
       "language": "OCaml",
       "description": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
-      "size": 1939919,
+      "size": 1939993,
       "sizeFormatted": "1.85 GB",
       "weightTier": "titan"
     },
@@ -57,7 +57,7 @@
       "owner": "meta",
       "avatar_url": "https://avatars.githubusercontent.com/u/69631?v=4",
       "html_url": "https://github.com/meta/pyre-check",
-      "stars": 7180,
+      "stars": 7179,
       "forks": 446,
       "language": "OCaml",
       "description": "Performant type-checking for python.",
@@ -72,7 +72,7 @@
       "owner": "ocaml",
       "avatar_url": "https://avatars.githubusercontent.com/u/1841483?v=4",
       "html_url": "https://github.com/ocaml/ocaml",
-      "stars": 6681,
+      "stars": 6682,
       "forks": 1357,
       "language": "OCaml",
       "description": "The core OCaml system: compilers, runtime system, base libraries",
@@ -162,7 +162,7 @@
       "owner": "opengrep",
       "avatar_url": "https://avatars.githubusercontent.com/u/194138787?v=4",
       "html_url": "https://github.com/opengrep/opengrep",
-      "stars": 3537,
+      "stars": 3540,
       "forks": 310,
       "language": "OCaml",
       "description": "🔎 Static code analysis engine to find security issues in code.",
@@ -177,7 +177,7 @@
       "owner": "mirage",
       "avatar_url": "https://avatars.githubusercontent.com/u/131943?v=4",
       "html_url": "https://github.com/mirage/mirage",
-      "stars": 3054,
+      "stars": 3055,
       "forks": 280,
       "language": "OCaml",
       "description": "MirageOS is a library operating system that constructs unikernels",
@@ -316,8 +316,8 @@
       "forks": 519,
       "language": "OCaml",
       "description": "A composable build system for OCaml.",
-      "size": 352928,
-      "sizeFormatted": "344.66 MB",
+      "size": 356719,
+      "sizeFormatted": "348.36 MB",
       "weightTier": "heavy"
     },
     {
@@ -432,7 +432,7 @@
       "owner": "janestreet",
       "avatar_url": "https://avatars.githubusercontent.com/u/3384712?v=4",
       "html_url": "https://github.com/janestreet/incremental",
-      "stars": 1597,
+      "stars": 1598,
       "forks": 86,
       "language": "OCaml",
       "description": "A library for incremental computations",
@@ -447,8 +447,8 @@
       "owner": "AeneasVerif",
       "avatar_url": "https://avatars.githubusercontent.com/u/109329712?v=4",
       "html_url": "https://github.com/AeneasVerif/aeneas",
-      "stars": 1556,
-      "forks": 204,
+      "stars": 1558,
+      "forks": 205,
       "language": "OCaml",
       "description": "A verification toolchain for Rust programs",
       "size": 22086,
@@ -477,7 +477,7 @@
       "owner": "janestreet",
       "avatar_url": "https://avatars.githubusercontent.com/u/3384712?v=4",
       "html_url": "https://github.com/janestreet/core",
-      "stars": 1432,
+      "stars": 1433,
       "forks": 148,
       "language": "OCaml",
       "description": "Jane Street Capital's standard library overlay",
@@ -567,7 +567,7 @@
       "owner": "gfngfn",
       "avatar_url": "https://avatars.githubusercontent.com/u/6876129?v=4",
       "html_url": "https://github.com/gfngfn/SATySFi",
-      "stars": 1248,
+      "stars": 1249,
       "forks": 86,
       "language": "OCaml",
       "description": "A statically-typed, functional typesetting system",
@@ -687,12 +687,12 @@
       "owner": "oxcaml",
       "avatar_url": "https://avatars.githubusercontent.com/u/183653378?v=4",
       "html_url": "https://github.com/oxcaml/oxcaml",
-      "stars": 989,
+      "stars": 990,
       "forks": 220,
       "language": "OCaml",
       "description": "OCaml - Oxidized!",
-      "size": 797487,
-      "sizeFormatted": "778.80 MB",
+      "size": 799086,
+      "sizeFormatted": "780.36 MB",
       "weightTier": "heavy"
     },
     {
@@ -766,8 +766,8 @@
       "forks": 28,
       "language": "OCaml",
       "description": "An engine for displaying slips, the next-gen version of slides",
-      "size": 563771,
-      "sizeFormatted": "550.56 MB",
+      "size": 563783,
+      "sizeFormatted": "550.57 MB",
       "weightTier": "heavy"
     },
     {
@@ -796,8 +796,8 @@
       "forks": 186,
       "language": "OCaml",
       "description": "OCaml promises and concurrent I/O",
-      "size": 31967,
-      "sizeFormatted": "31.22 MB",
+      "size": 32009,
+      "sizeFormatted": "31.26 MB",
       "weightTier": "medium"
     },
     {
@@ -1081,8 +1081,8 @@
       "forks": 132,
       "language": "OCaml",
       "description": "Simple high-level language for writing Internet Computer canisters",
-      "size": 54460,
-      "sizeFormatted": "53.18 MB",
+      "size": 54448,
+      "sizeFormatted": "53.17 MB",
       "weightTier": "medium"
     },
     {
@@ -1287,7 +1287,7 @@
       "owner": "multikernel",
       "avatar_url": "https://avatars.githubusercontent.com/u/202362072?v=4",
       "html_url": "https://github.com/multikernel/kernelscript",
-      "stars": 512,
+      "stars": 511,
       "forks": 24,
       "language": "OCaml",
       "description": "KernelScript is a modern, type-safe, domain-specific programming language for eBPF-centric kernel customization",
@@ -1426,8 +1426,8 @@
       "forks": 72,
       "language": "OCaml",
       "description": "EasyCrypt: Computer-Aided Cryptographic Proofs",
-      "size": 34729,
-      "sizeFormatted": "33.92 MB",
+      "size": 34760,
+      "sizeFormatted": "33.95 MB",
       "weightTier": "medium"
     },
     {
@@ -1501,8 +1501,8 @@
       "forks": 62,
       "language": "OCaml",
       "description": "Modern scientific computing for OCaml",
-      "size": 287619,
-      "sizeFormatted": "280.88 MB",
+      "size": 308098,
+      "sizeFormatted": "300.88 MB",
       "weightTier": "heavy"
     }
   ]

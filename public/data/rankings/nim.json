@@ -3,7 +3,7 @@
   "label": "Nim",
   "title": "Top 100 Nim Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ANim&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-22T05:56:53.985Z",
+  "lastUpdated": "2026-12-22T13:11:13.316Z",
   "repos": [
     {
       "rank": 1,
@@ -13,11 +13,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/Nim",
       "stars": 18367,
-      "forks": 1586,
+      "forks": 1587,
       "language": "Nim",
       "description": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).",
-      "size": 130242,
-      "sizeFormatted": "127.19 MB",
+      "size": 130190,
+      "sizeFormatted": "127.14 MB",
       "weightTier": "heavy"
     },
     {
@@ -42,12 +42,12 @@
       "owner": "WyattBlue",
       "avatar_url": "https://avatars.githubusercontent.com/u/57511737?v=4",
       "html_url": "https://github.com/WyattBlue/auto-editor",
-      "stars": 6546,
-      "forks": 853,
+      "stars": 6549,
+      "forks": 854,
       "language": "Nim",
       "description": "Effort free video editing!",
-      "size": 122157,
-      "sizeFormatted": "119.29 MB",
+      "size": 122163,
+      "sizeFormatted": "119.30 MB",
       "weightTier": "heavy"
     },
     {
@@ -207,12 +207,12 @@
       "owner": "metacraft-labs",
       "avatar_url": "https://avatars.githubusercontent.com/u/35196499?v=4",
       "html_url": "https://github.com/metacraft-labs/codetracer",
-      "stars": 1314,
+      "stars": 1315,
       "forks": 28,
       "language": "Nim",
       "description": "CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.",
-      "size": 149800,
-      "sizeFormatted": "146.29 MB",
+      "size": 150131,
+      "sizeFormatted": "146.61 MB",
       "weightTier": "heavy"
     },
     {
@@ -496,8 +496,8 @@
       "forks": 367,
       "language": "Nim",
       "description": "Nim implementation of the Ethereum Beacon Chain",
-      "size": 82555,
-      "sizeFormatted": "80.62 MB",
+      "size": 82930,
+      "sizeFormatted": "80.99 MB",
       "weightTier": "medium"
     },
     {
@@ -556,8 +556,8 @@
       "forks": 172,
       "language": "Nim",
       "description": "Nimbus: an Ethereum Execution Client for Resource-Restricted Devices",
-      "size": 269636,
-      "sizeFormatted": "263.32 MB",
+      "size": 270707,
+      "sizeFormatted": "264.36 MB",
       "weightTier": "heavy"
     },
     {
@@ -733,11 +733,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/603863?v=4",
       "html_url": "https://github.com/nim-lang/nimony",
       "stars": 509,
-      "forks": 69,
+      "forks": 70,
       "language": "Nim",
       "description": "Nimony is a new Nim implementation that is in heavy development.",
-      "size": 20756,
-      "sizeFormatted": "20.27 MB",
+      "size": 21122,
+      "sizeFormatted": "20.63 MB",
       "weightTier": "medium"
     },
     {
@@ -781,8 +781,8 @@
       "forks": 822,
       "language": "Nim",
       "description": "List of packages for Nimble",
-      "size": 5022,
-      "sizeFormatted": "4.90 MB",
+      "size": 5697,
+      "sizeFormatted": "5.56 MB",
       "weightTier": "light"
     },
     {
@@ -991,8 +991,8 @@
       "forks": 67,
       "language": "Nim",
       "description": "Chronos - An efficient library for asynchronous programming",
-      "size": 16327,
-      "sizeFormatted": "15.94 MB",
+      "size": 16328,
+      "sizeFormatted": "15.95 MB",
       "weightTier": "light"
     },
     {
@@ -1306,8 +1306,8 @@
       "forks": 79,
       "language": "Nim",
       "description": "libp2p implementation in Nim",
-      "size": 105040,
-      "sizeFormatted": "102.58 MB",
+      "size": 105093,
+      "sizeFormatted": "102.63 MB",
       "weightTier": "heavy"
     },
     {
@@ -1317,7 +1317,7 @@
       "owner": "mrgaturus",
       "avatar_url": "https://avatars.githubusercontent.com/u/38407603?v=4",
       "html_url": "https://github.com/mrgaturus/npainter",
-      "stars": 327,
+      "stars": 326,
       "forks": 7,
       "language": "Nim",
       "description": "fast and simple digital painting software",

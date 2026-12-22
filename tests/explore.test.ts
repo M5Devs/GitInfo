@@ -270,6 +270,13 @@ describe('Explore Rankings Engine - Rendering', () => {
 
     const options = container.querySelectorAll('.language-option');
     expect(options).toHaveLength(LANGUAGE_CATALOG.length);
+
+    const chips = container.querySelectorAll('.language-chip');
+    expect(chips).toHaveLength(LANGUAGE_CATALOG.length);
+    expect(container.querySelector('[data-language-chip="rust"]')?.getAttribute('aria-current')).toBe(
+      'page',
+    );
+
     expect(container.querySelector('#language-menu-btn')?.textContent).toContain('Rust');
     expect(container.querySelector('#language-menu-btn')?.getAttribute('aria-current')).toBe(
       'true',
@@ -415,6 +422,16 @@ describe('Explore Rankings Engine - Interaction', () => {
     filter.dispatchEvent(new Event('input'));
     expect(container.querySelectorAll('.ranking-row')).toHaveLength(0);
     expect(container.textContent).toContain('No repositories match your filter.');
+  });
+
+  it('switches categories from the horizontal language chips', async () => {
+    mockFetchSuccess();
+    await initExploreEvents(container, 'actionscript');
+
+    const chip = container.querySelector('[data-language-chip="rust"]') as HTMLAnchorElement;
+    chip.click();
+
+    expect(window.location.pathname).toBe('/explore/rust');
   });
 
   it('opens, searches, and navigates the all-languages menu', async () => {

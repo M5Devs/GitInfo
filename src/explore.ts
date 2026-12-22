@@ -282,6 +282,26 @@ function renderLanguageOption(entry: (typeof LANGUAGE_CATALOG)[number], activeSl
   `;
 }
 
+function renderLanguageChip(entry: (typeof LANGUAGE_CATALOG)[number], activeSlug: string): string {
+  const isActive = entry.slug === activeSlug;
+  const classes = isActive
+    ? 'bg-indigo-600 text-white border-indigo-500 shadow-md shadow-indigo-600/30'
+    : 'bg-slate-800/80 text-slate-300 border-slate-700/80 hover:text-white hover:bg-slate-700';
+
+  return `
+    <a
+      href="/explore/${entry.slug}"
+      data-link
+      data-language-chip="${entry.slug}"
+      class="language-chip inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-all ${classes}"
+      ${isActive ? 'aria-current="page"' : ''}
+    >
+      <span class="h-2 w-2 shrink-0 rounded-full" style="background-color: ${entry.color}"></span>
+      ${escapeHtml(entry.name)}
+    </a>
+  `;
+}
+
 export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
   const activeSlug = resolveCategorySlug(slug);
   const meta = getCategoryMeta(activeSlug);
@@ -370,6 +390,24 @@ export function renderExploreHTML(slug: string = DEFAULT_CATEGORY): string {
             </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900/70 border border-slate-800/80 rounded-2xl p-3 sm:p-4 shadow-xl">
+        <div class="mb-2 flex items-center justify-between gap-2">
+          <span class="px-1 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+            Switch language
+          </span>
+          <a href="/explore" data-link class="text-[11px] font-semibold text-indigo-300 hover:text-indigo-200">
+            View all rankings
+          </a>
+        </div>
+        <div
+          id="language-chips"
+          class="flex items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:thin]"
+          aria-label="Languages"
+        >
+          ${LANGUAGE_CATALOG.map((entry) => renderLanguageChip(entry, activeSlug)).join('')}
         </div>
       </div>
 
@@ -556,6 +594,16 @@ function bindPillarTabs(root: HTMLElement): void {
   });
 }
 
+function bindLanguageChips(root: HTMLElement): void {
+  root.querySelectorAll<HTMLAnchorElement>('.language-chip').forEach((chip) => {
+    chip.addEventListener('click', (event) => {
+      event.preventDefault();
+      const href = chip.getAttribute('href');
+      if (href) navigateTo(href);
+    });
+  });
+}
+
 let cleanupLanguageMenu: (() => void) | null = null;
 
 function bindLanguageMenu(container: HTMLElement): void {
@@ -660,6 +708,7 @@ export async function initExploreEvents(
   container.dataset.category = activeSlug;
   updateDocumentTitle(activeSlug);
   bindPillarTabs(container);
+  bindLanguageChips(container);
   bindLanguageMenu(container);
 
   const tableBody = container.querySelector('#rankings-table-body') as HTMLElement | null;

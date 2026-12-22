@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-22T05:57:11.951Z",
+  "lastUpdated": "2026-12-22T13:12:12.825Z",
   "repos": [
     {
       "rank": 1,
@@ -16,8 +16,8 @@
       "forks": 893,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 595481,
-      "sizeFormatted": "581.52 MB",
+      "size": 596215,
+      "sizeFormatted": "582.24 MB",
       "weightTier": "heavy"
     },
     {
@@ -27,7 +27,7 @@
       "owner": "artempyanykh",
       "avatar_url": "https://avatars.githubusercontent.com/u/2338443?v=4",
       "html_url": "https://github.com/artempyanykh/marksman",
-      "stars": 3433,
+      "stars": 3434,
       "forks": 82,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
@@ -46,8 +46,8 @@
       "forks": 335,
       "language": "F#",
       "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
-      "size": 472134,
-      "sizeFormatted": "461.07 MB",
+      "size": 472379,
+      "sizeFormatted": "461.31 MB",
       "weightTier": "heavy"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 531,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 253425,
-      "sizeFormatted": "247.49 MB",
+      "size": 253502,
+      "sizeFormatted": "247.56 MB",
       "weightTier": "heavy"
     },
     {
@@ -162,12 +162,12 @@
       "owner": "bryanedds",
       "avatar_url": "https://avatars.githubusercontent.com/u/1625560?v=4",
       "html_url": "https://github.com/bryanedds/Nu",
-      "stars": 1383,
+      "stars": 1384,
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 767613,
-      "sizeFormatted": "749.62 MB",
+      "size": 767791,
+      "sizeFormatted": "749.80 MB",
       "weightTier": "heavy"
     },
     {
@@ -286,8 +286,8 @@
       "forks": 94,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 103135,
-      "sizeFormatted": "100.72 MB",
+      "size": 105507,
+      "sizeFormatted": "103.03 MB",
       "weightTier": "heavy"
     },
     {
@@ -541,8 +541,8 @@
       "forks": 54,
       "language": "F#",
       "description": "WebSharper - Full-stack, functional, reactive web apps and microservices in F# and C#",
-      "size": 30007,
-      "sizeFormatted": "29.30 MB",
+      "size": 30128,
+      "sizeFormatted": "29.42 MB",
       "weightTier": "medium"
     },
     {
@@ -601,8 +601,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 26744,
-      "sizeFormatted": "26.12 MB",
+      "size": 26149,
+      "sizeFormatted": "25.54 MB",
       "weightTier": "medium"
     },
     {
@@ -1051,8 +1051,8 @@
       "forks": 75,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 12613,
-      "sizeFormatted": "12.32 MB",
+      "size": 12438,
+      "sizeFormatted": "12.15 MB",
       "weightTier": "light"
     },
     {
@@ -1216,8 +1216,8 @@
       "forks": 79,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
-      "size": 179384,
-      "sizeFormatted": "175.18 MB",
+      "size": 179643,
+      "sizeFormatted": "175.43 MB",
       "weightTier": "heavy"
     },
     {
@@ -1501,8 +1501,8 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228683,
-      "sizeFormatted": "223.32 MB",
+      "size": 228705,
+      "sizeFormatted": "223.34 MB",
       "weightTier": "heavy"
     }
   ]
