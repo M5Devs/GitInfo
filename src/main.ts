@@ -77,6 +77,7 @@ import { initRouter, navigateTo, RouteState, isExplorePath } from './router';
 import { renderCompareHTML, executeComparison } from './compare';
 import { renderExploreHTML, initExploreEvents, DEFAULT_CATEGORY } from './explore';
 import { renderAppsHTML, initAppsEvents } from './apps';
+import { renderCommunityHealth } from './communityHealth';
 
 // DOM Element References
 const searchForm = document.getElementById('search-form') as HTMLFormElement;
@@ -213,6 +214,11 @@ const shallowCloneBanner = document.getElementById('shallow-clone-banner') as HT
 const shallowCloneCmd = document.getElementById('shallow-clone-cmd') as HTMLElement;
 const copyShallowCmdBtn = document.getElementById('copy-shallow-cmd-btn') as HTMLButtonElement;
 
+// Snapshot Card
+const zipCardTitle = document.getElementById('zip-card-title') as HTMLElement;
+const zipDescriptionText = document.getElementById('zip-description-text') as HTMLElement;
+const downloadZipLabel = document.getElementById('download-zip-label') as HTMLElement;
+
 // Key Stats
 const statStars = document.getElementById('stat-stars') as HTMLElement;
 const statForks = document.getElementById('stat-forks') as HTMLElement;
@@ -242,9 +248,31 @@ const recentActivityTitle = document.getElementById('recent-activity-title') as 
 const recentActivityList = document.getElementById('recent-activity-list') as HTMLElement;
 const closeRecentActivityBtn = document.getElementById('close-recent-activity-btn') as HTMLButtonElement;
 
+const communityHealthElements = {
+  status: communityHealthStatus,
+  issuesDisabledBadge,
+  prsDisabledBadge,
+  issuesMetricsGrid,
+  prsMetricsGrid,
+  issuesRateBar,
+  prsRateBar,
+  statIssuesOpen,
+  statIssuesClosed,
+  issueClosureRate,
+  issueClosureBar,
+  statPrsOpen,
+  statPrsMerged,
+  statPrsClosed,
+  prMergeRate,
+  prMergeBar,
+  recentClosedIssuesBtn,
+  recentMergedPrsBtn,
+};
+
 // Metadata
 const metaLicense = document.getElementById('meta-license') as HTMLElement;
 const metaBranch = document.getElementById('meta-branch') as HTMLElement;
+const metaPushedLabel = document.getElementById('meta-pushed-label') as HTMLElement;
 const metaPushed = document.getElementById('meta-pushed') as HTMLElement;
 
 // Languages
@@ -952,14 +980,14 @@ function setupEventListeners(): void {
     e.preventDefault();
     const query = repoInput.value.trim();
     if (!query) {
-      showInputError('Please enter a GitHub, GitLab, Codeberg, or Gitea repository URL or owner/repo string.');
+      showInputError('Please enter a GitHub, GitLab, Codeberg, Gitea, Gerrit, or GoogleSource repository URL or owner/repo string.');
       return;
     }
 
     const parsed = await resolveRepoInput(query);
     if (!parsed) {
       showInputError(
-        'Invalid repository format. Use "owner/repo" or a GitHub, GitLab, Codeberg, Gitea, or self-hosted Git URL.'
+        'Invalid repository format. Use "owner/repo" or a GitHub, GitLab, Codeberg, Gitea, Gerrit, or self-hosted Git URL.'
       );
       return;
     }
@@ -1379,7 +1407,9 @@ async function inspectRepo(parsed: ParsedRepo, tokenOverride?: string): Promise<
       parsed.owner,
       parsed.repo,
       tokenOverride,
-      parsed.customHost
+      parsed.customHost,
+      parsed.basePath,
+      parsed.project
     );
     renderDashboard(repoData);
 
@@ -1437,7 +1467,9 @@ function showError(
   cliFallbackCard.classList.remove('flex');
   if (showCliFallback) {
     const repoUrl = currentInspection
-      ? `${getPlatformBaseUrl(platform, currentInspection.customHost)}/${currentInspection.owner}/${currentInspection.repo}`
+      ? `${getPlatformBaseUrl(platform, currentInspection.customHost)}${
+          currentInspection.basePath ? `/${currentInspection.basePath}` : ''
+        }/${currentInspection.project}`
       : '<repo-url>';
     cliFallbackCommand.textContent = `npx @m5dev/gitinfo ${repoUrl}`;
     cliFallbackCard.classList.remove('hidden');
@@ -1482,7 +1514,7 @@ function renderDashboard(repo: RepoData): void {
   closeRecentActivity();
   currentRepoIsPrivate = repo.isPrivate;
   applyRepoVisibilityBadge(repoVisibility, currentRepoIsPrivate);
-  applyPlatformBadge(repoPlatformBadge, repo.platform);
+  applyPlatformBadge(repoPlatformBadge, repo.platform, repo.host);
 
   ownerAvatar.src = repo.avatarUrl;
   ownerAvatar.alt = `${repo.owner} avatar`;
@@ -1492,7 +1524,7 @@ function renderDashboard(repo: RepoData): void {
   repoLink.href = repo.htmlUrl;
   repoLink.textContent = repo.repo;
   githubUrlBtn.href = repo.htmlUrl;
-  viewPlatformLabel.textContent = `View on ${getPlatformLabel(repo.platform)}`;
+  viewPlatformLabel.textContent = `View on ${getPlatformLabel(repo.platform, repo.host)}`;
 
   repoDescription.textContent = repo.description || 'No description provided for this repository.';
   if (repo.homepage) {
@@ -1512,7 +1544,9 @@ function renderDashboard(repo: RepoData): void {
   heroSizeValue.textContent = hasSize ? `${estimatedPrefix}${formattedSize.formattedString}` : '—';
   heroSizeRaw.textContent = hasSize
     ? `(${formatNumber(repo.sizeRawKb)} KB raw)`
-    : '(size requires an authenticated token)';
+    : repo.platform === 'gerrit'
+      ? '(snapshot size not exposed by Gerrit)'
+      : '(size requires an authenticated token)';
 
   if (repo.sizeSource === 'languages') {
     heroSizeNote.textContent = '(Calculated from source code languages)';
@@ -1560,7 +1594,7 @@ function renderDashboard(repo: RepoData): void {
     gaugeBar.style.width = `${formattedSize.gaugePercentage}%`;
   }, 100);
 
-  if (repo.sizeRawKb > 102400) {
+  if (repo.platform === 'gerrit' || repo.sizeRawKb > 102400) {
     shallowCloneCmd.textContent = `git clone --depth 1 ${repo.shallowCloneUrl}`;
     shallowCloneBanner.classList.remove('hidden');
     shallowCloneBanner.classList.add('flex');
@@ -1572,13 +1606,21 @@ function renderDashboard(repo: RepoData): void {
   statStars.textContent = formatNumber(repo.stars);
   statForks.textContent = formatNumber(repo.forks);
   statWatchers.textContent = formatNumber(repo.watchers ?? repo.stars);
-  renderCommunityHealth(repo);
+  renderCommunityHealth(repo, communityHealthElements);
 
   metaLicense.textContent = repo.license || 'No License';
   metaBranch.textContent = repo.defaultBranch || 'main';
+  metaPushedLabel.textContent = repo.platform === 'gerrit' ? 'Last Commit' : 'Last Pushed';
   metaPushed.textContent = formatRelativeTime(repo.lastPushed);
 
   // Render ZIP Snapshot direct download and estimate
+  const isGerrit = repo.platform === 'gerrit';
+  const snapshotLabel = isGerrit ? 'Clean Snapshot (Download .tar.gz)' : 'Clean Snapshot (Download ZIP)';
+  zipCardTitle.textContent = snapshotLabel;
+  zipDescriptionText.textContent =
+    'Downloads only raw source files for the default branch without Git history.';
+  downloadZipLabel.textContent = isGerrit ? 'Download .tar.gz ⚡' : 'Download ZIP ⚡';
+
   const zipSnapshot = estimateZipSnapshot(repo.sizeRawKb);
   const actualZipSizeKb =
     repo.zipSnapshotSizeKb && repo.zipSnapshotSizeKb > 0 ? repo.zipSnapshotSizeKb : null;
@@ -1615,7 +1657,9 @@ function renderDashboard(repo: RepoData): void {
     if (currentRepoIsPrivate) {
       zipComparisonText.textContent = 'Private repository — use your platform token to download this snapshot.';
     } else if (!hasSize) {
-      zipComparisonText.textContent = 'Repository size is unavailable without an authenticated token.';
+      zipComparisonText.textContent = isGerrit
+        ? 'Snapshot size is not exposed by Gerrit.'
+        : 'Repository size is unavailable without an authenticated token.';
     } else if (actualZipSizeKb) {
       zipComparisonText.textContent = `Measured ZIP snapshot size: ${formatRepoSize(
         actualZipSizeKb
@@ -1669,83 +1713,6 @@ function escapeHtml(value: string): string {
         return '&#39;';
     }
   });
-}
-
-function setRateBar(element: HTMLElement, rate: number | null): void {
-  element.style.width = rate === null ? '0%' : `${Math.min(100, Math.max(0, rate))}%`;
-}
-
-function formatRate(rate: number | null, suffix: string): string {
-  return rate === null ? `— ${suffix}` : `${rate.toFixed(1)}% ${suffix}`;
-}
-
-function renderCommunityHealth(repo: RepoData): void {
-  const metrics = repo.issueMetrics;
-  const issuesDisabled = repo.issuesDisabled === true;
-  const prsDisabled = repo.prsDisabled === true;
-  const canInspectRecent =
-    repo.platform === 'github' && Boolean(metrics) && !issuesDisabled && !prsDisabled;
-
-  recentClosedIssuesBtn.disabled = !canInspectRecent;
-  recentMergedPrsBtn.disabled = !canInspectRecent;
-
-  issuesDisabledBadge.classList.toggle('hidden', !issuesDisabled);
-  prsDisabledBadge.classList.toggle('hidden', !prsDisabled);
-  issuesMetricsGrid.classList.toggle('opacity-40', issuesDisabled);
-  prsMetricsGrid.classList.toggle('opacity-40', prsDisabled);
-  issuesRateBar.classList.toggle('hidden', issuesDisabled);
-  prsRateBar.classList.toggle('hidden', prsDisabled);
-
-  if (issuesDisabled) {
-    statIssuesOpen.textContent = '—';
-    statIssuesClosed.textContent = '—';
-    issueClosureRate.textContent = 'Issues disabled';
-    setRateBar(issueClosureBar, null);
-  } else if (!metrics) {
-    statIssuesOpen.textContent = repo.platform === 'github' ? '—' : formatNumber(repo.openIssues);
-    statIssuesClosed.textContent = '—';
-    issueClosureRate.textContent = '— closure';
-    setRateBar(issueClosureBar, null);
-  } else {
-    statIssuesOpen.textContent = formatNumber(metrics.issuesOpen);
-    statIssuesClosed.textContent = formatNumber(metrics.issuesClosed);
-    issueClosureRate.textContent = formatRate(metrics.issueClosureRate, 'closure');
-    setRateBar(issueClosureBar, metrics.issueClosureRate);
-  }
-
-  if (prsDisabled) {
-    statPrsOpen.textContent = '—';
-    statPrsMerged.textContent = '—';
-    statPrsClosed.textContent = '—';
-    prMergeRate.textContent = 'Pull requests disabled';
-    setRateBar(prMergeBar, null);
-  } else if (!metrics) {
-    statPrsOpen.textContent = '—';
-    statPrsMerged.textContent = '—';
-    statPrsClosed.textContent = '—';
-    prMergeRate.textContent = '— merge rate';
-    setRateBar(prMergeBar, null);
-  } else {
-    statPrsOpen.textContent = formatNumber(metrics.prsOpen);
-    statPrsMerged.textContent =
-      metrics.prsMerged === null ? '—' : formatNumber(metrics.prsMerged);
-    statPrsClosed.textContent =
-      metrics.prsClosed === null ? '—' : formatNumber(metrics.prsClosed);
-    prMergeRate.textContent = formatRate(metrics.prMergeRate, 'merge rate');
-    setRateBar(prMergeBar, metrics.prMergeRate);
-  }
-
-  if (issuesDisabled && prsDisabled) {
-    communityHealthStatus.textContent = 'Issues and pull requests are disabled';
-  } else if (issuesDisabled) {
-    communityHealthStatus.textContent = 'Issues are disabled for this repository';
-  } else if (prsDisabled) {
-    communityHealthStatus.textContent = 'Pull requests are disabled for this repository';
-  } else if (metrics) {
-    communityHealthStatus.textContent = 'Live API counts';
-  } else {
-    communityHealthStatus.textContent = 'Detailed counts unavailable';
-  }
 }
 
 function closeRecentActivity(): void {

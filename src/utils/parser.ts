@@ -1,12 +1,19 @@
 import type { Platform } from '../api/types';
+import {
+  getGerritBasePath,
+  isGerritHost,
+  stripGerritBasePath,
+} from './gerritHosts';
 
 export interface ParsedRepo {
   platform: Platform;
   owner: string;
   repo: string;
   target: string;
+  project: string;
   canonicalUrl: string;
   host: string;
+  basePath?: string;
   customHost?: string;
 }
 
@@ -41,6 +48,9 @@ const PREFIX_PLATFORMS: Record<string, Platform> = {
   codeberg: 'codeberg',
   gt: 'gitea',
   gitea: 'gitea',
+  gs: 'gerrit',
+  googlesource: 'gerrit',
+  gerrit: 'gerrit',
 };
 
 const PLATFORM_BASE_URLS: Record<Platform, string> = {
@@ -48,6 +58,7 @@ const PLATFORM_BASE_URLS: Record<Platform, string> = {
   gitlab: 'https://gitlab.com',
   codeberg: 'https://codeberg.org',
   gitea: 'https://gitea.com',
+  gerrit: 'https://gerrit.wikimedia.org/r',
 };
 
 const KNOWN_GITLAB_HOSTS = new Set([
@@ -72,21 +83,30 @@ function buildParsed(
   platform: Platform,
   owner: string,
   repo: string,
-  host: string
+  host: string,
+  options: { basePath?: string; project?: string } = {}
 ): ParsedRepo {
+  const project = options.project ?? [owner, repo].filter(Boolean).join('/');
+  const basePath = options.basePath || '';
+  const baseUrl = `https://${host}${basePath ? `/${basePath}` : ''}`;
   const customHost = host === getDefaultHost(platform) ? undefined : host;
   return {
     platform,
     owner,
     repo,
-    target: `${owner}/${repo}`,
-    canonicalUrl: `https://${host}/${owner}/${repo}`,
+    target: project,
+    project,
+    canonicalUrl: `${baseUrl}/${project}`,
     host,
+    ...(basePath ? { basePath } : {}),
     ...(customHost ? { customHost } : {}),
   };
 }
 
 function detectPlatformByHost(host: string): Platform | null {
+  if (isGerritHost(host)) {
+    return 'gerrit';
+  }
   if (KNOWN_GITLAB_HOSTS.has(host) || host.includes('gitlab.')) {
     return 'gitlab';
   }
@@ -101,6 +121,24 @@ function parsePathParts(
   pathParts: string[],
   host: string
 ): ParsedRepo | null {
+  if (platform === 'gerrit') {
+    const basePath = getGerritBasePath(host, pathParts);
+    const projectParts = stripGerritBasePath(host, pathParts);
+
+    if (
+      projectParts.length === 0 ||
+      !projectParts.every((part) => GENERIC_SEGMENT_RE.test(part))
+    ) {
+      return null;
+    }
+
+    const project = projectParts.join('/');
+    return buildParsed(platform, projectParts.slice(0, -1).join('/'), projectParts.at(-1) || '', host, {
+      basePath,
+      project,
+    });
+  }
+
   if (platform === 'gitlab') {
     const separatorIndex = pathParts.indexOf('-');
     if (separatorIndex >= 0) {
@@ -153,7 +191,9 @@ function parseInput(input: string): ParseAttempt {
   }
 
   let forcedPlatform: Platform | null = null;
-  const prefixMatch = cleaned.match(/^(github|gitlab|codeberg|gitea|gh|gl|cb|gt):(.+)$/i);
+  const prefixMatch = cleaned.match(
+    /^(github|gitlab|codeberg|gitea|googlesource|gerrit|gh|gl|cb|gt|gs):(.+)$/i
+  );
   if (prefixMatch) {
     forcedPlatform = PREFIX_PLATFORMS[prefixMatch[1].toLowerCase()];
     cleaned = prefixMatch[2].trim();

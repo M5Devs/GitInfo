@@ -538,7 +538,13 @@ describe('GitLab size fallback', () => {
       .mockResolvedValueOnce({ ok: true, json: async () => languages })
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ statistics: { counts: { opened: 3 } } }),
+        headers: new Headers({ 'X-Total': '3' }),
+        json: async () => [],
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        headers: new Headers({ 'X-Total': '1' }),
+        json: async () => [],
       });
 
     const result = await new GitLabDriver().fetchRepo('group', 'demo');
@@ -557,7 +563,13 @@ describe('GitLab size fallback', () => {
       .mockResolvedValueOnce({ ok: true, json: async () => ({}) })
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ statistics: { counts: { opened: 3 } } }),
+        headers: new Headers({ 'X-Total': '3' }),
+        json: async () => [],
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        headers: new Headers({ 'X-Total': '1' }),
+        json: async () => [],
       })
       .mockResolvedValueOnce({
         ok: true,

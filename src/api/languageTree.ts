@@ -30,7 +30,9 @@ function normalizeHost(platform: Platform, host?: string): string {
       ? 'gitlab.com'
       : platform === 'codeberg'
         ? 'codeberg.org'
-        : 'gitea.com';
+        : platform === 'gerrit'
+          ? 'gerrit.wikimedia.org'
+          : 'gitea.com';
   return host?.trim().replace(/^https?:\/\//i, '').replace(/\/+$/g, '') || fallback;
 }
 
@@ -70,6 +72,8 @@ function buildFileUrl(
     case 'codeberg':
     case 'gitea':
       return `https://${host}/${ownerRepo}/src/branch/${encodedBranch}/${encodedPath}`;
+    case 'gerrit':
+      return `https://${host}/${ownerRepo}/+/${encodedBranch}/${encodedPath}`;
   }
 }
 
@@ -132,6 +136,8 @@ function tokenHeaders(platform: Platform): Record<string, string> {
       if (token) headers.Authorization = `token ${token.trim()}`;
       return headers;
     }
+    case 'gerrit':
+      return headers;
   }
 }
 
@@ -270,6 +276,9 @@ export async function getLanguageFileTree(
           headers,
           extensions
         );
+        break;
+      case 'gerrit':
+        result = { available: false, files: [], truncated: false };
         break;
     }
 

@@ -4,6 +4,7 @@ import {
   buildIssueMetrics,
   readJsonArray,
   readTotalCount,
+  roundRate,
   unavailableIssueMetrics,
 } from './issueMetrics';
 import { getEffectiveGitLabToken } from './tokens';
@@ -91,7 +92,8 @@ function isGitLabPrsDisabled(project: GitLabProject): boolean {
 
 async function fetchGitLabCount(
   url: string,
-  headers: Record<string, string>
+  headers: Record<string, string>,
+  pageSize = 1
 ): Promise<number | null> {
   try {
     const response = await fetchWithCorsFallback(url, { headers });
@@ -101,7 +103,7 @@ async function fetchGitLabCount(
     if (total !== null) return total;
 
     const items = await readJsonArray(response);
-    return items.length < 100 ? items.length : null;
+    return items.length < pageSize ? items.length : null;
   } catch {
     return null;
   }
@@ -124,22 +126,16 @@ async function fetchGitLabIssueCounts(
   baseUrl: string,
   headers: Record<string, string>
 ): Promise<GitLabIssueCounts> {
-  try {
-    const response = await fetchWithCorsFallback(`${baseUrl}/issues_statistics?scope=all`, {
-      headers,
-    });
-    if (!response?.ok) return { available: false, open: 0, closed: 0 };
+  const [open, closed] = await Promise.all([
+    fetchGitLabCount(`${baseUrl}/issues?state=opened&per_page=1&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/issues?state=closed&per_page=1&scope=all`, headers),
+  ]);
 
-    const data = await response.json();
-    const counts = data?.statistics?.counts;
-    return {
-      available: true,
-      open: Number(counts?.opened || 0),
-      closed: Number(counts?.closed || 0),
-    };
-  } catch {
+  if (open === null || closed === null) {
     return { available: false, open: 0, closed: 0 };
   }
+
+  return { available: true, open, closed };
 }
 
 async function fetchGitLabPullRequestCounts(
@@ -147,9 +143,9 @@ async function fetchGitLabPullRequestCounts(
   headers: Record<string, string>
 ): Promise<GitLabPullRequestCounts> {
   const [open, merged, closed] = await Promise.all([
-    fetchGitLabCount(`${baseUrl}/merge_requests?state=opened&per_page=100&scope=all`, headers),
-    fetchGitLabCount(`${baseUrl}/merge_requests?state=merged&per_page=100&scope=all`, headers),
-    fetchGitLabCount(`${baseUrl}/merge_requests?state=closed&per_page=100&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=opened&per_page=1&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=merged&per_page=1&scope=all`, headers),
+    fetchGitLabCount(`${baseUrl}/merge_requests?state=closed&per_page=1&scope=all`, headers),
   ]);
 
   if (open === null || closed === null) {
@@ -157,6 +153,25 @@ async function fetchGitLabPullRequestCounts(
   }
 
   return { available: true, open, merged, closed };
+}
+
+function buildGitLabMetrics(
+  issues: GitLabIssueCounts,
+  prs: GitLabPullRequestCounts
+): IssueMetrics {
+  const prMergeRate =
+    prs.merged === null || prs.closed === null
+      ? null
+      : roundRate(prs.merged, prs.open + prs.merged + prs.closed);
+
+  return buildIssueMetrics({
+    issuesOpen: issues.open,
+    issuesClosed: issues.closed,
+    prsOpen: prs.open,
+    prsMerged: prs.merged,
+    prsClosed: prs.closed,
+    prMergeRate,
+  });
 }
 
 async function fetchGitLabIssueMetrics(
@@ -184,13 +199,7 @@ async function fetchGitLabIssueMetrics(
 
   return {
     isAvailable: true,
-    metrics: buildIssueMetrics({
-      issuesOpen: issues.open,
-      issuesClosed: issues.closed,
-      prsOpen: prs.open,
-      prsMerged: prs.merged,
-      prsClosed: prs.closed,
-    }),
+    metrics: buildGitLabMetrics(issues, prs),
     issuesDisabled,
     prsDisabled,
   };
@@ -337,13 +346,7 @@ export class GitLabDriver implements PlatformDriver {
         : await fetchGitLabPullRequestCounts(baseUrl, headers);
       const issueMetrics =
         !(issuesDisabled && prsDisabled) && (issues.available || prs.available)
-          ? buildIssueMetrics({
-              issuesOpen: issues.open,
-              issuesClosed: issues.closed,
-              prsOpen: prs.open,
-              prsMerged: prs.merged,
-              prsClosed: prs.closed,
-            })
+          ? buildGitLabMetrics(issues, prs)
           : null;
       const openIssues = issuesDisabled
         ? 0

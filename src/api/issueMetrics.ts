@@ -6,6 +6,7 @@ export interface IssueMetricCounts {
   prsOpen: number;
   prsMerged: number | null;
   prsClosed: number | null;
+  prMergeRate?: number | null;
 }
 
 export function roundRate(numerator: number, denominator: number): number | null {
@@ -28,9 +29,11 @@ export function buildIssueMetrics(counts: IssueMetricCounts): IssueMetrics {
     prsClosed: counts.prsClosed,
     issueClosureRate: roundRate(counts.issuesClosed, totalIssues),
     prMergeRate:
-      totalClosedPrs === null || counts.prsMerged === null
-        ? null
-        : roundRate(counts.prsMerged, totalClosedPrs),
+      counts.prMergeRate !== undefined
+        ? counts.prMergeRate
+        : totalClosedPrs === null || counts.prsMerged === null
+          ? null
+          : roundRate(counts.prsMerged, totalClosedPrs),
   };
 }
 
@@ -81,24 +84,29 @@ export async function countMergedPullRequests(
   maxPages = 5
 ): Promise<number | null> {
   if (totalClosed === 0) return 0;
-  if (totalClosed > pageSize * maxPages) return null;
 
+  const pagesToFetch = Math.min(maxPages, Math.ceil(totalClosed / pageSize));
   let merged = 0;
-  for (let page = 1; page <= maxPages; page += 1) {
+  let sampled = 0;
+
+  for (let page = 1; page <= pagesToFetch; page += 1) {
     const response = await loadPage(page, pageSize);
     if (!response?.ok) return null;
 
     const items = await readJsonArray(response);
-    merged += items.filter(
-      (item) =>
-        typeof item === 'object' &&
-        item !== null &&
-        'merged_at' in item &&
-        Boolean((item as { merged_at?: string | null }).merged_at)
-    ).length;
+    sampled += items.length;
+    merged += items.filter((item) => {
+      if (typeof item !== 'object' || item === null) return false;
+      const candidate = item as { merged?: boolean; merged_at?: string | null };
+      return candidate.merged === true || Boolean(candidate.merged_at);
+    }).length;
 
     if (items.length < pageSize) break;
   }
 
-  return merged;
+  if (sampled === 0) return null;
+
+  return totalClosed <= pageSize * maxPages
+    ? merged
+    : Math.round(totalClosed * (merged / sampled));
 }

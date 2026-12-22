@@ -42,10 +42,10 @@ const codebergRepo = {
   owner: { login: 'blender', avatar_url: '' },
 };
 
-function json(body: unknown): Response {
+function json(body: unknown, headers: Record<string, string> = {}): Response {
   return new Response(JSON.stringify(body), {
     status: 200,
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', ...headers },
   });
 }
 
@@ -127,8 +127,14 @@ describe('driver CORS fallback', () => {
       if (target.includes('/languages')) {
         return json({ C: 90, Shell: 10 });
       }
-      if (target.includes('/issues_statistics')) {
-        return json({ statistics: { counts: { opened: 7 } } });
+      if (target.includes('/issues?state=opened')) {
+        return json({}, { 'X-Total': '7' });
+      }
+      if (target.includes('/issues?state=closed')) {
+        return json({}, { 'X-Total': '2' });
+      }
+      if (target.includes('/merge_requests')) {
+        return json({}, { 'X-Total': '0' });
       }
       return json(gitlabProject);
     });

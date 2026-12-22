@@ -34,5 +34,7 @@ export function getEffectivePlatformToken(platform: Platform): string | null {
       return getEffectiveCodebergToken();
     case 'gitea':
       return getEffectiveGiteaToken();
+    case 'gerrit':
+      return null;
   }
 }

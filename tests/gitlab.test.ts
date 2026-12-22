@@ -128,7 +128,7 @@ describe('GitLabDriver', () => {
     expect(formatRepoSize(result.sizeRawKb).formattedString).toBe('5.00 MB');
   });
 
-  it('uses issues statistics for an accurate open issue count', async () => {
+  it('reads an accurate open issue count from the X-Total header', async () => {
     (fetch as any)
       .mockResolvedValueOnce({
         ok: true,
@@ -137,11 +137,22 @@ describe('GitLabDriver', () => {
       .mockResolvedValueOnce({ ok: true, json: async () => languages })
       .mockResolvedValueOnce({
         ok: true,
-        json: async () => ({ statistics: { counts: { opened: 49328 } } }),
+        headers: new Headers({ 'X-Total': '49328' }),
+        json: async () => [],
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        headers: new Headers({ 'X-Total': '120' }),
+        json: async () => [],
       });
 
     const result = await new GitLabDriver().fetchRepo('gitlab-org', 'gitlab');
     expect(result.openIssues).toBe(49328);
+    expect(fetch).toHaveBeenNthCalledWith(
+      3,
+      expect.stringContaining('/issues?state=opened&per_page=1'),
+      expect.any(Object)
+    );
   });
 
   it('pulls the GitLab token from the session vault', async () => {

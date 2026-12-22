@@ -1,4 +1,5 @@
 import type { Platform } from '../api/types';
+import { getGerritBrand, isGoogleSourceHost } from './gerritHosts';
 
 export type AuthType = 'oauth' | 'pat' | 'guest';
 export type InspectionErrorKind = 'notFound' | 'forbidden' | 'rateLimit' | 'generic';
@@ -11,6 +12,7 @@ const PLATFORM_LABELS: Record<Platform, string> = {
   gitlab: 'GitLab',
   codeberg: 'Codeberg',
   gitea: 'Gitea',
+  gerrit: 'Gerrit',
 };
 
 export interface PlatformBadge {
@@ -18,7 +20,22 @@ export interface PlatformBadge {
   className: string;
 }
 
-export function getPlatformBadge(platform: Platform): PlatformBadge {
+export function getPlatformBadge(platform: Platform, host?: string): PlatformBadge {
+  if (platform === 'gerrit') {
+    if (isGoogleSourceHost(host)) {
+      return {
+        label: '🤖 GoogleSource',
+        className: `${PLATFORM_BADGE_BASE} font-semibold bg-sky-500/15 text-sky-300 border border-sky-500/30`,
+      };
+    }
+
+    const brand = getGerritBrand(host);
+    return {
+      label: `${brand.emoji} ${brand.label}`,
+      className: `${PLATFORM_BADGE_BASE} font-semibold bg-violet-500/15 text-violet-300 border border-violet-500/30`,
+    };
+  }
+
   if (platform === 'gitlab') {
     return {
       label: '🦊 GitLab',
@@ -46,9 +63,13 @@ export function getPlatformBadge(platform: Platform): PlatformBadge {
   };
 }
 
-export function applyPlatformBadge(element: HTMLElement | null, platform: Platform): void {
+export function applyPlatformBadge(
+  element: HTMLElement | null,
+  platform: Platform,
+  host?: string
+): void {
   if (!element) return;
-  const badge = getPlatformBadge(platform);
+  const badge = getPlatformBadge(platform, host);
   element.textContent = badge.label;
   element.className = badge.className;
 }
@@ -115,6 +136,18 @@ export function getErrorPresentation(
   platform: Platform = 'github',
 ): ErrorPresentation {
   if (kind === 'notFound' || kind === 'forbidden') {
+    if (platform === 'gerrit') {
+      return {
+        title: 'Gerrit Project or Not Found',
+        message:
+          'The Gerrit project could not be found. Check the project path or whether the instance requires sign-in.',
+        actionLabel: '',
+        showAction: false,
+        showSamlNote: false,
+        actionTone: 'indigo',
+      };
+    }
+
     if (platform !== 'github') {
       const label = PLATFORM_LABELS[platform];
       return {
@@ -138,6 +171,17 @@ export function getErrorPresentation(
   }
 
   if (kind === 'rateLimit') {
+    if (platform === 'gerrit') {
+      return {
+        title: 'Gerrit API Rate Limit Exceeded',
+        message,
+        actionLabel: '',
+        showAction: false,
+        showSamlNote: false,
+        actionTone: 'indigo',
+      };
+    }
+
     if (platform !== 'github') {
       const label = PLATFORM_LABELS[platform];
       return {

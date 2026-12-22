@@ -54,7 +54,8 @@ function normalizeHost(customHost?: string, fallback = 'gitea.com'): string {
 
 async function fetchGiteaCount(
   url: string,
-  headers: Record<string, string>
+  headers: Record<string, string>,
+  pageSize = 1
 ): Promise<number | null> {
   try {
     const response = await fetch(url, { headers });
@@ -64,7 +65,7 @@ async function fetchGiteaCount(
     if (total !== null) return total;
 
     const items = await readJsonArray(response);
-    return items.length < 100 ? items.length : null;
+    return items.length < pageSize ? items.length : null;
   } catch {
     return null;
   }
@@ -85,16 +86,16 @@ async function fetchGiteaIssueMetrics(
   const [issuesOpen, issuesClosed, prsOpen, prsClosed] = await Promise.all([
     issuesDisabled
       ? Promise.resolve(0)
-      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=open&limit=100`, headers),
+      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=open&limit=1`, headers),
     issuesDisabled
       ? Promise.resolve(0)
-      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=closed&limit=100`, headers),
+      : fetchGiteaCount(`${baseUrl}/issues?type=issues&state=closed&limit=1`, headers),
     prsDisabled
       ? Promise.resolve(0)
-      : fetchGiteaCount(`${baseUrl}/pulls?state=open&limit=100`, headers),
+      : fetchGiteaCount(`${baseUrl}/pulls?state=open&limit=1`, headers),
     prsDisabled
       ? Promise.resolve(0)
-      : fetchGiteaCount(`${baseUrl}/pulls?state=closed&limit=100`, headers),
+      : fetchGiteaCount(`${baseUrl}/pulls?state=closed&limit=1`, headers),
   ]);
 
   const issuesAvailable =
@@ -109,7 +110,9 @@ async function fetchGiteaIssueMetrics(
   if (!prsDisabled && prsClosed !== null) {
     prsMerged = await countMergedPullRequests(
       (page, limit) => fetch(`${baseUrl}/pulls?state=closed&limit=${limit}&page=${page}`, { headers }),
-      prsClosed
+      prsClosed,
+      50,
+      1
     );
   }
 
@@ -316,7 +319,7 @@ function normalizeGiteaRepository(
     sizeRawKb: repository.size || 0,
     stars: repository.stars_count || 0,
     forks: repository.forks_count || 0,
-    openIssues: issuesDisabled ? 0 : repository.open_issues_count || 0,
+    openIssues: issuesDisabled ? 0 : issueMetrics?.issuesOpen ?? repository.open_issues_count ?? 0,
     issueMetrics,
     issuesDisabled,
     prsDisabled,

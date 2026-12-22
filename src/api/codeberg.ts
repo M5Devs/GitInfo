@@ -48,7 +48,8 @@ function normalizeHost(customHost?: string, fallback = 'codeberg.org'): string {
 
 async function fetchCodebergCount(
   url: string,
-  headers: Record<string, string>
+  headers: Record<string, string>,
+  pageSize = 1
 ): Promise<number | null> {
   try {
     const response = await fetchWithCorsFallback(url, { headers });
@@ -58,7 +59,7 @@ async function fetchCodebergCount(
     if (total !== null) return total;
 
     const items = await readJsonArray(response);
-    return items.length < 100 ? items.length : null;
+    return items.length < pageSize ? items.length : null;
   } catch {
     return null;
   }
@@ -79,16 +80,16 @@ async function fetchCodebergIssueMetrics(
   const [issuesOpen, issuesClosed, prsOpen, prsClosed] = await Promise.all([
     issuesDisabled
       ? Promise.resolve(0)
-      : fetchCodebergCount(`${baseUrl}/issues?type=issues&state=open&limit=100`, headers),
+      : fetchCodebergCount(`${baseUrl}/issues?type=issues&state=open&limit=1`, headers),
     issuesDisabled
       ? Promise.resolve(0)
-      : fetchCodebergCount(`${baseUrl}/issues?type=issues&state=closed&limit=100`, headers),
+      : fetchCodebergCount(`${baseUrl}/issues?type=issues&state=closed&limit=1`, headers),
     prsDisabled
       ? Promise.resolve(0)
-      : fetchCodebergCount(`${baseUrl}/pulls?state=open&limit=100`, headers),
+      : fetchCodebergCount(`${baseUrl}/pulls?state=open&limit=1`, headers),
     prsDisabled
       ? Promise.resolve(0)
-      : fetchCodebergCount(`${baseUrl}/pulls?state=closed&limit=100`, headers),
+      : fetchCodebergCount(`${baseUrl}/pulls?state=closed&limit=1`, headers),
   ]);
 
   const issuesAvailable =
@@ -106,7 +107,9 @@ async function fetchCodebergIssueMetrics(
         fetchWithCorsFallback(`${baseUrl}/pulls?state=closed&limit=${limit}&page=${page}`, {
           headers,
         }),
-      prsClosed
+      prsClosed,
+      50,
+      1
     );
   }
 
@@ -309,7 +312,7 @@ function normalizeCodebergRepo(
     sizeRawKb: repoData.size || 0,
     stars: repoData.stars_count || 0,
     forks: repoData.forks_count || 0,
-    openIssues: issuesDisabled ? 0 : repoData.open_issues_count || 0,
+    openIssues: issuesDisabled ? 0 : issueMetrics?.issuesOpen ?? repoData.open_issues_count ?? 0,
     issueMetrics,
     issuesDisabled,
     prsDisabled,

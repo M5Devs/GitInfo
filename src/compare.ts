@@ -196,15 +196,31 @@ export async function executeComparison(repoAStr: string, repoBStr: string): Pro
     compareLoading.classList.add('hidden');
     compareLoading.classList.remove('flex');
     compareError.textContent =
-      'Invalid repository input. Use owner/repo or a GitHub, GitLab, Codeberg, Gitea, or self-hosted Git URL.';
+      'Invalid repository input. Use owner/repo or a GitHub, GitLab, Codeberg, Gitea, Gerrit, or self-hosted Git URL.';
     compareError.classList.remove('hidden');
     return;
   }
 
   try {
     const [dataA, dataB] = await Promise.all([
-      fetchPlatformRepo(parsedA.platform, parsedA.owner, parsedA.repo, undefined, parsedA.customHost),
-      fetchPlatformRepo(parsedB.platform, parsedB.owner, parsedB.repo, undefined, parsedB.customHost),
+      fetchPlatformRepo(
+        parsedA.platform,
+        parsedA.owner,
+        parsedA.repo,
+        undefined,
+        parsedA.customHost,
+        parsedA.basePath,
+        parsedA.project
+      ),
+      fetchPlatformRepo(
+        parsedB.platform,
+        parsedB.owner,
+        parsedB.repo,
+        undefined,
+        parsedB.customHost,
+        parsedB.basePath,
+        parsedB.project
+      ),
     ]);
 
     renderCompareResults(dataA, dataB);

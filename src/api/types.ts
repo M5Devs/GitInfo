@@ -1,4 +1,4 @@
-export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea';
+export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea' | 'gerrit';
 
 export type RepoSizeSource = 'statistics' | 'languages' | 'archive';
 
@@ -60,7 +60,9 @@ export interface PlatformDriver {
     owner: string,
     repo: string,
     tokenOverride?: string,
-    customHost?: string
+    customHost?: string,
+    basePath?: string,
+    project?: string
   ): Promise<RepoData>;
   getIssuesAndPrs?(
     owner: string,
