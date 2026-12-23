@@ -178,17 +178,17 @@ describe('GerritDriver', () => {
         };
       }
 
-      if (target.includes('/+/refs/heads/main?format=JSON')) {
+      if (target.endsWith('+log/main/?format=JSON&n=1')) {
         return {
           ok: true,
           status: 200,
           headers: new Headers({ 'content-type': 'application/json' }),
           text: async () =>
-            `)]}'\n{"commit":"abc","author":{"name":"A","time":"Wed Mar 26 20:38:51 2025 -0700"},"message":"Latest change"}`,
+            `)]}'\n{"log":[{"commit":"abcdef1234567890","author":{"name":"A","time":"Wed Mar 26 20:38:51 2025 -0700"},"message":"Latest change"}]}`,
         };
       }
 
-      if (target.includes('+log/refs/heads/main?format=JSON&n=100')) {
+      if (target.endsWith('+log/main/?format=JSON&n=100')) {
         return {
           ok: true,
           status: 200,
@@ -236,10 +236,13 @@ describe('GerritDriver', () => {
       repo: 'base',
       name: 'platform/frameworks/base',
       description: 'Android framework classes and services',
-      latestCommit: 'abc',
+      latestCommit: 'abcdef1234567890',
+      latestCommitSha: 'abcdef1',
+      latestCommitUrl:
+        'https://android.googlesource.com/platform/frameworks/base/+/abcdef1234567890',
       firstCommitDate: '2011-01-01T00:00:00.000Z',
       firstCommitUrl: 'https://android.googlesource.com/platform/frameworks/base/+/root',
-      projectAgeFormatted: expect.stringContaining('Born: Jan 2011'),
+      projectAgeFormatted: expect.stringContaining('First commit: Jan 2011'),
       sizeRawKb: 2,
       zipSnapshotSizeKb: 2,
       sizeSource: 'archive',
@@ -294,7 +297,17 @@ describe('GerritDriver', () => {
         };
       }
 
-      if (target.includes('+log/refs/heads/master?format=JSON&n=100')) {
+      if (target.endsWith('+log/master/?format=JSON&n=1')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () =>
+            `)]}'\n{"log":[{"commit":"abc1234def","author":{"name":"A","time":"Mon Dec 01 10:00:00 2025 +0000"},"message":"Latest commit"}]}`,
+        };
+      }
+
+      if (target.endsWith('+log/master/?format=JSON&n=100')) {
         return {
           ok: true,
           status: 200,
@@ -333,13 +346,15 @@ describe('GerritDriver', () => {
       repo: 'core',
       name: 'mediawiki/core',
       description: 'MediaWiki core',
-      latestCommit: 'abc',
+      latestCommit: 'abc1234def',
+      latestCommitSha: 'abc1234',
+      latestCommitUrl: 'https://gerrit.wikimedia.org/g/mediawiki/core/+/abc1234def',
       firstCommitDate: '2006-01-15T00:00:00.000Z',
       firstCommitUrl: 'https://gerrit.wikimedia.org/g/mediawiki/core/+/root',
-      projectAgeFormatted: expect.stringContaining('Born: Jan 2006'),
+      projectAgeFormatted: expect.stringContaining('First commit: Jan 2006'),
       sizeRawKb: 4,
       defaultBranch: 'master',
-      lastPushed: '2026-12-17T07:35:21.000Z',
+      lastPushed: '2025-12-01T10:00:00.000Z',
       zipDownloadUrl:
         'https://gerrit.wikimedia.org/g/mediawiki/core/+archive/refs/heads/master.tar.gz',
       htmlUrl: 'https://gerrit.wikimedia.org/g/mediawiki/core',
@@ -350,5 +365,88 @@ describe('GerritDriver', () => {
       'https://gerrit.wikimedia.org/r/projects/mediawiki%2Fcore',
       expect.any(Object)
     );
+  });
+
+  it('marks chunked archives without Content-Length as a source stream', async () => {
+    const fetchMock = vi.fn(async (url: string | URL | Request, init?: RequestInit) => {
+      const target = String(url);
+
+      if (target.includes('+refs/heads/?format=JSON')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () => `)]}'\n{"main":{"value":"abc"}}`,
+        };
+      }
+
+      if (target.endsWith('+log/main/?format=JSON&n=1')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () =>
+            `)]}'\n{"log":[{"commit":"aab128c0123456789","author":{"name":"A","time":"Mon Dec 01 09:00:00 2025 +0000"},"message":"Latest"}]}`,
+        };
+      }
+
+      if (target.endsWith('+log/main/?format=JSON&n=100')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () => `)]}'\n{"log":[],"next":"next-page"}`,
+        };
+      }
+
+      if (target.endsWith('/?format=JSON')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () =>
+            `)]}'\n{"name":"chromium/src","clone_url":"https://chromium.googlesource.com/chromium/src","description":"Chromium source"}`,
+        };
+      }
+
+      if (target.includes('+archive/refs/heads/main.tar.gz') && init?.method === 'HEAD') {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({
+            'content-type': 'application/gzip',
+            'transfer-encoding': 'chunked',
+          }),
+        };
+      }
+
+      throw new Error(`Unexpected URL: ${target}`);
+    });
+
+    vi.stubGlobal('fetch', fetchMock);
+
+    const repo = await new GerritDriver().fetchRepo(
+      'chromium',
+      'src',
+      undefined,
+      'chromium.googlesource.com',
+      undefined,
+      'chromium/src'
+    );
+
+    expect(repo).toMatchObject({
+      platform: 'gerrit',
+      owner: 'chromium',
+      repo: 'src',
+      latestCommit: 'aab128c0123456789',
+      latestCommitSha: 'aab128c',
+      latestCommitUrl: 'https://chromium.googlesource.com/chromium/src/+/aab128c0123456789',
+      sizeRawKb: 0,
+      sizeSource: 'stream',
+      defaultBranch: 'main',
+      lastPushed: '2025-12-01T09:00:00.000Z',
+    });
+    expect(repo.zipSnapshotSizeKb).toBeUndefined();
+    expect(repo.projectAgeFormatted).toBeUndefined();
   });
 });

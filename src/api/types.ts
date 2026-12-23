@@ -1,6 +1,6 @@
 export type Platform = 'github' | 'gitlab' | 'codeberg' | 'gitea' | 'gerrit';
 
-export type RepoSizeSource = 'statistics' | 'languages' | 'archive';
+export type RepoSizeSource = 'statistics' | 'languages' | 'archive' | 'stream';
 
 export interface IssueMetrics {
   issuesOpen: number;
@@ -40,6 +40,8 @@ export interface RepoData {
   forks: number;
   openIssues: number;
   commitsCount?: number;
+  latestCommitSha?: string;
+  latestCommitUrl?: string;
   latestCommit?: string;
   firstCommitDate?: string;
   firstCommitUrl?: string;

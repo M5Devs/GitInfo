@@ -592,11 +592,11 @@
             <div id="shallow-clone-banner" class="hidden bg-slate-950/90 border border-amber-500/30 rounded-2xl p-4 sm:p-5 flex-col gap-3 shadow-lg z-10 max-w-full">
               <div class="flex items-center justify-between gap-2">
                 <h3 class="text-xs sm:text-sm font-bold text-amber-300 flex items-center gap-2">
-                  <span>💡 Bandwidth Saver: Avoid downloading full Git history</span>
+                  <span>💡 Recommended Action: Shallow Clone (avoid full Git history)</span>
                 </h3>
               </div>
               <p class="text-xs text-slate-300">
-                Downloads only the latest snapshot, saving massive bandwidth and disk space.
+                Primary recommended action: clone only the latest snapshot to save massive bandwidth and disk space.
               </p>
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-slate-900 border border-slate-800 rounded-xl p-3 font-mono text-xs text-emerald-400 max-w-full">
                 <code id="shallow-clone-cmd" class="select-all overflow-x-auto break-all whitespace-pre-wrap max-w-full">git clone --depth 1 https://github.com/owner/repo.git</code>
@@ -639,9 +639,9 @@
 
               <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-3.5 sm:p-4 flex flex-col gap-1 min-w-0">
                 <div class="flex items-center gap-1.5 text-xs text-slate-400 font-medium truncate">
-                  <span>🔨 Commits</span>
+                  <span id="stat-commits-label">🔨 Commits</span>
                 </div>
-                <span id="stat-commits" class="text-lg sm:text-xl font-bold text-slate-100 font-mono truncate">—</span>
+                <span id="stat-commits" class="text-lg sm:text-xl font-bold text-slate-100 font-mono break-all">—</span>
               </div>
 
             </div>
@@ -660,9 +660,9 @@
                 <svg class="w-4 h-4 text-slate-500 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                 <span class="truncate"><span id="meta-pushed-label">Last Pushed</span>: <strong id="meta-pushed" class="text-slate-100">N/A</strong></span>
               </div>
-              <div class="flex items-center gap-2 min-w-0">
-                <span class="text-base leading-none shrink-0" aria-hidden="true">🌱</span>
-                <span class="truncate">Project Age: <a id="meta-project-age" class="font-mono text-slate-100" target="_blank" rel="noopener noreferrer">N/A</a></span>
+              <div id="meta-project-age-item" class="hidden items-start gap-2 min-w-0">
+                <span class="text-base leading-none shrink-0 pt-0.5" aria-hidden="true">🌱</span>
+                <span class="min-w-0 whitespace-normal break-words leading-relaxed">Project Age: <a id="meta-project-age" class="font-mono text-slate-100" target="_blank" rel="noopener noreferrer"></a></span>
               </div>
             </div>
           </div>

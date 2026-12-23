@@ -129,7 +129,7 @@ describe('Platform compatibility', () => {
     expect(result.commitsCount).toBe(1250300);
     expect(result.firstCommitDate).toBe('2018-10-15T12:00:00.000Z');
     expect(result.firstCommitUrl).toBe('https://github.com/acme/demo/commit/root123');
-    expect(result.projectAgeFormatted).toContain('Born: Oct 2018');
+    expect(result.projectAgeFormatted).toContain('First commit: Oct 2018');
     expect(fetch).toHaveBeenNthCalledWith(
       3,
       'https://api.github.com/repos/acme/demo/commits?per_page=1',
@@ -178,7 +178,7 @@ describe('Platform compatibility', () => {
     expect(result.firstCommitUrl).toBe(
       'https://gitlab.com/acme/demo/-/commit/root123'
     );
-    expect(result.projectAgeFormatted).toContain('Born: Oct 2018');
+    expect(result.projectAgeFormatted).toContain('First commit: Oct 2018');
     expect(fetch).toHaveBeenNthCalledWith(
       3,
       'https://gitlab.com/api/v4/projects/acme%2Fdemo/repository/commits?per_page=1',
@@ -287,7 +287,7 @@ describe('Platform compatibility', () => {
     expect(result.firstCommitUrl).toBe(
       'https://codeberg.org/acme/demo/commit/root123'
     );
-    expect(result.projectAgeFormatted).toContain('Born: May 2019');
+    expect(result.projectAgeFormatted).toContain('First commit: May 2019');
     expect(fetch).toHaveBeenNthCalledWith(
       3,
       'https://codeberg.org/api/v1/repos/acme/demo/commits?limit=1',
@@ -415,7 +415,7 @@ describe('Platform compatibility', () => {
     expect(result.firstCommitUrl).toBe(
       'https://gitea.com/acme/demo/commit/root123'
     );
-    expect(result.projectAgeFormatted).toContain('Born: Feb 2020');
+    expect(result.projectAgeFormatted).toContain('First commit: Feb 2020');
     expect(fetch).toHaveBeenNthCalledWith(
       3,
       'https://gitea.com/api/v1/repos/acme/demo/commits?limit=1',

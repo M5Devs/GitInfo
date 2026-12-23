@@ -1,6 +1,14 @@
 import './style.css';
 import { resolveRepoInput, type ParsedRepo } from './utils/parser';
-import { formatRepoSize, estimateZipSnapshot, formatNumber, formatRelativeTime, formatFileSize } from './utils/formatters';
+import {
+  formatRepoSize,
+  estimateZipSnapshot,
+  formatNumber,
+  formatRelativeTime,
+  formatFileSize,
+  formatProjectAge,
+} from './utils/formatters';
+import { renderCommitMetric } from './utils/commitMetric';
 import {
   calculateLanguageBreakdown,
   getLanguageColor,
@@ -225,6 +233,7 @@ const statForks = document.getElementById('stat-forks') as HTMLElement;
 const statWatchers = document.getElementById('stat-watchers') as HTMLElement;
 const statIssues = document.getElementById('stat-issues') as HTMLElement;
 const statCommits = document.getElementById('stat-commits') as HTMLElement;
+const statCommitsLabel = document.getElementById('stat-commits-label') as HTMLElement;
 
 // Community Health
 const communityHealthStatus = document.getElementById('community-health-status') as HTMLElement;
@@ -276,6 +285,7 @@ const metaLicense = document.getElementById('meta-license') as HTMLElement;
 const metaBranch = document.getElementById('meta-branch') as HTMLElement;
 const metaPushedLabel = document.getElementById('meta-pushed-label') as HTMLElement;
 const metaPushed = document.getElementById('meta-pushed') as HTMLElement;
+const metaProjectAgeItem = document.getElementById('meta-project-age-item') as HTMLElement;
 const metaProjectAge = document.getElementById('meta-project-age') as HTMLAnchorElement;
 
 // Languages
@@ -1542,20 +1552,30 @@ function renderDashboard(repo: RepoData): void {
 
   const formattedSize = formatRepoSize(repo.sizeRawKb);
   const hasSize = repo.sizeRawKb > 0;
+  const isArchiveStream = repo.sizeSource === 'stream';
   const estimatedPrefix = repo.isEstimatedSourceSize ? '~ ' : '';
 
-  heroSizeValue.textContent = hasSize ? `${estimatedPrefix}${formattedSize.formattedString}` : '—';
+  heroSizeValue.textContent = hasSize
+    ? `${estimatedPrefix}${formattedSize.formattedString}`
+    : isArchiveStream
+      ? '📦 Stream Archive'
+      : '—';
   heroSizeRaw.textContent = hasSize
     ? `(${formatNumber(repo.sizeRawKb)} KB raw)`
-    : repo.platform === 'gerrit'
-      ? '(snapshot size not exposed by Gerrit)'
-      : '(size requires an authenticated token)';
+    : isArchiveStream
+      ? '(Download .tar.gz below)'
+      : repo.platform === 'gerrit'
+        ? '(snapshot size not exposed by Gerrit)'
+        : '(size requires an authenticated token)';
 
   if (repo.sizeSource === 'languages') {
     heroSizeNote.textContent = '(Calculated from source code languages)';
     heroSizeNote.classList.remove('hidden');
   } else if (repo.sizeSource === 'archive') {
     heroSizeNote.textContent = '(Calculated from archive snapshot)';
+    heroSizeNote.classList.remove('hidden');
+  } else if (isArchiveStream) {
+    heroSizeNote.textContent = '(Chunked source archive stream; size not exposed)';
     heroSizeNote.classList.remove('hidden');
   } else {
     heroSizeNote.textContent = '';
@@ -1610,13 +1630,7 @@ function renderDashboard(repo: RepoData): void {
   statForks.textContent = formatNumber(repo.forks);
   statWatchers.textContent = formatNumber(repo.watchers ?? repo.stars);
   statIssues.textContent = formatNumber(repo.openIssues);
-  statCommits.textContent =
-    typeof repo.commitsCount === 'number'
-      ? formatNumber(repo.commitsCount)
-      : repo.latestCommit
-        ? repo.latestCommit.slice(0, 7)
-        : '—';
-  statCommits.title = repo.latestCommit || '';
+  renderCommitMetric(statCommits, statCommitsLabel, repo);
   renderCommunityHealth(repo, communityHealthElements);
 
   metaLicense.textContent = repo.license || 'No License';
@@ -1624,22 +1638,35 @@ function renderDashboard(repo: RepoData): void {
   metaPushedLabel.textContent = repo.platform === 'gerrit' ? 'Last Commit' : 'Last Pushed';
   metaPushed.textContent = formatRelativeTime(repo.lastPushed);
 
-  metaProjectAge.textContent = repo.projectAgeFormatted || 'N/A';
-  metaProjectAge.title = repo.firstCommitDate || '';
-  if (repo.firstCommitUrl) {
-    metaProjectAge.href = repo.firstCommitUrl;
-    metaProjectAge.className = 'font-mono text-slate-100 hover:text-emerald-300 hover:underline';
+  const projectAgeText = repo.projectAgeFormatted || formatProjectAge(repo.firstCommitDate);
+  if (projectAgeText) {
+    metaProjectAgeItem.classList.remove('hidden');
+    metaProjectAgeItem.classList.add('flex');
+    metaProjectAge.textContent = projectAgeText;
+    metaProjectAge.title = repo.firstCommitDate || '';
+    if (repo.firstCommitUrl) {
+      metaProjectAge.href = repo.firstCommitUrl;
+      metaProjectAge.className =
+        'font-mono text-slate-100 underline underline-offset-2 hover:text-emerald-300 break-words';
+    } else {
+      metaProjectAge.removeAttribute('href');
+      metaProjectAge.className = 'font-mono text-slate-100 break-words';
+    }
   } else {
+    metaProjectAgeItem.classList.add('hidden');
+    metaProjectAgeItem.classList.remove('flex');
+    metaProjectAge.textContent = '';
     metaProjectAge.removeAttribute('href');
-    metaProjectAge.className = 'font-mono text-slate-100';
+    metaProjectAge.removeAttribute('title');
   }
 
   // Render ZIP Snapshot direct download and estimate
   const isGerrit = repo.platform === 'gerrit';
   const snapshotLabel = isGerrit ? 'Clean Snapshot (Download .tar.gz)' : 'Clean Snapshot (Download ZIP)';
   zipCardTitle.textContent = snapshotLabel;
-  zipDescriptionText.textContent =
-    'Downloads only raw source files for the default branch without Git history.';
+  zipDescriptionText.textContent = isArchiveStream
+    ? 'Streams only the latest raw source archive without Git history.'
+    : 'Downloads only raw source files for the default branch without Git history.';
   downloadZipLabel.textContent = isGerrit ? 'Download .tar.gz ⚡' : 'Download ZIP ⚡';
 
   const zipSnapshot = estimateZipSnapshot(repo.sizeRawKb);
@@ -1655,11 +1682,15 @@ function renderDashboard(repo: RepoData): void {
       ? actualZipSizeKb
         ? formatRepoSize(actualZipSizeKb).formattedString
         : zipSnapshot.formattedZipSize
-      : '—';
+      : isArchiveStream
+        ? '📦 Stream'
+        : '—';
   }
   if (zipSavingsBadge) {
     if (currentRepoIsPrivate) {
       zipSavingsBadge.textContent = 'Private repository — authorized access';
+    } else if (isArchiveStream) {
+      zipSavingsBadge.textContent = 'Source stream archive';
     } else if (!hasSize) {
       zipSavingsBadge.textContent = 'Estimate unavailable';
     } else if (actualZipSizeKb) {
@@ -1677,6 +1708,8 @@ function renderDashboard(repo: RepoData): void {
   if (zipComparisonText) {
     if (currentRepoIsPrivate) {
       zipComparisonText.textContent = 'Private repository — use your platform token to download this snapshot.';
+    } else if (isArchiveStream) {
+      zipComparisonText.textContent = '📦 Source Stream Archive (Download .tar.gz below)';
     } else if (!hasSize) {
       zipComparisonText.textContent = isGerrit
         ? 'Snapshot size is not exposed by Gerrit.'

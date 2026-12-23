@@ -10,19 +10,19 @@ const NOW = new Date('2026-12-01T00:00:00Z');
 describe('project age formatting', () => {
   it('formats a multi-year project age with its birth month', () => {
     expect(formatProjectAge('2018-10-15T12:00:00Z', NOW)).toBe(
-      '🌱 8 years old (Born: Oct 2018)'
+      '🌱 8 years old (First commit: Oct 2018)'
     );
   });
 
   it('handles singular and sub-year ages', () => {
     expect(formatProjectAge('2025-12-01T00:00:00Z', NOW)).toBe(
-      '🌱 1 year old (Born: Dec 2025)'
+      '🌱 1 year old (First commit: Dec 2025)'
     );
     expect(formatProjectAge('2026-10-01T00:00:00Z', NOW)).toBe(
-      '🌱 2 months old (Born: Oct 2026)'
+      '🌱 2 months old (First commit: Oct 2026)'
     );
     expect(formatProjectAge('2026-11-29T00:00:00Z', NOW)).toBe(
-      '🌱 2 days old (Born: Nov 2026)'
+      '🌱 2 days old (First commit: Nov 2026)'
     );
   });
 
@@ -30,10 +30,10 @@ describe('project age formatting', () => {
     expect(formatProjectAge('not-a-date', NOW)).toBeUndefined();
     expect(formatProjectAge('', NOW)).toBeUndefined();
     expect(formatProjectAge('2027-01-01T00:00:00Z', NOW)).toBe(
-      '🌱 Brand new (Born: Jan 2027)'
+      '🌱 Brand new (First commit: Jan 2027)'
     );
     expect(formatProjectAge('2026-12-01T00:00:00Z', NOW)).toBe(
-      '🌱 Brand new (Born: Dec 2026)'
+      '🌱 Brand new (First commit: Dec 2026)'
     );
   });
 
@@ -53,7 +53,7 @@ describe('first commit metadata', () => {
 
     expect(meta.firstCommitDate).toBe('2018-10-15T12:00:00.000Z');
     expect(meta.firstCommitUrl).toBe('https://github.com/acme/demo/commit/root');
-    expect(meta.projectAgeFormatted).toMatch(/^🌱 .* \(Born: Oct 2018\)$/);
+    expect(meta.projectAgeFormatted).toMatch(/^🌱 .* \(First commit: Oct 2018\)$/);
   });
 
   it('keeps creation dates even when no initial commit URL exists', () => {
@@ -63,7 +63,7 @@ describe('first commit metadata', () => {
       firstCommitDate: '2020-01-02T00:00:00.000Z',
     });
     expect(meta.firstCommitUrl).toBeUndefined();
-    expect(meta.projectAgeFormatted).toContain('Born: Jan 2020');
+    expect(meta.projectAgeFormatted).toContain('First commit: Jan 2020');
   });
 
   it('returns no fields for a missing date', () => {
