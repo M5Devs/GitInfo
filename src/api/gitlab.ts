@@ -1,4 +1,5 @@
 import { setStoredGitLabToken } from '../utils/auth';
+import { buildFirstCommitMeta, type FirstCommitInfo } from '../utils/projectAge';
 import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
 import {
   buildIssueMetrics,
@@ -30,6 +31,7 @@ interface GitLabProject {
   web_url: string;
   avatar_url: string | null;
   default_branch: string | null;
+  created_at?: string;
   last_activity_at: string;
   star_count: number;
   forks_count: number;
@@ -40,6 +42,7 @@ interface GitLabProject {
   merge_requests_access_level?: string;
   statistics?: {
     repository_size?: number;
+    commit_count?: number;
   } | null;
   namespace?: {
     full_path?: string;
@@ -51,6 +54,14 @@ interface GitLabProject {
     nickname?: string;
     spdx_identifier?: string;
   } | null;
+}
+
+interface GitLabCommit {
+  id?: string;
+  created_at?: string;
+  authored_date?: string;
+  committed_date?: string;
+  web_url?: string;
 }
 
 function getGitLabHeaders(token?: string | null): Record<string, string> {
@@ -120,6 +131,59 @@ interface GitLabPullRequestCounts {
   open: number;
   merged: number | null;
   closed: number | null;
+}
+
+async function fetchGitLabCommitsCount(
+  baseUrl: string,
+  headers: Record<string, string>,
+  fallback: number | null = null
+): Promise<number | null> {
+  try {
+    const response = await fetchWithCorsFallback(
+      `${baseUrl}/repository/commits?per_page=1`,
+      { headers }
+    );
+    if (!response?.ok) return fallback;
+
+    const total = readTotalCount(response);
+    if (total !== null) return total;
+
+    const items = await readJsonArray(response);
+    if (items.length === 0) return 0;
+    return fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+async function fetchGitLabFirstCommit(
+  baseUrl: string,
+  headers: Record<string, string>,
+  commitsCount: number | null,
+  webUrl: string
+): Promise<FirstCommitInfo | null> {
+  if (commitsCount === null || commitsCount <= 0) return null;
+
+  try {
+    const response = await fetchWithCorsFallback(
+      `${baseUrl}/repository/commits?per_page=1&page=${commitsCount}`,
+      { headers }
+    );
+    if (!response?.ok) return null;
+
+    const body = await response.json();
+    if (!Array.isArray(body) || body.length === 0) return null;
+
+    const commit = body[0] as GitLabCommit;
+    const date = commit.committed_date || commit.authored_date || commit.created_at;
+    const url =
+      commit.web_url ||
+      (commit.id ? `${webUrl}/-/commit/${commit.id}` : undefined);
+
+    return date || url ? { date, url } : null;
+  } catch {
+    return null;
+  }
 }
 
 async function fetchGitLabIssueCounts(
@@ -351,6 +415,17 @@ export class GitLabDriver implements PlatformDriver {
       const openIssues = issuesDisabled
         ? 0
         : issueMetrics?.issuesOpen ?? (project.open_issues_count || 0);
+      const commitsCount = await fetchGitLabCommitsCount(
+        baseUrl,
+        headers,
+        project.statistics?.commit_count ?? null
+      );
+      const firstCommit = await fetchGitLabFirstCommit(
+        baseUrl,
+        headers,
+        commitsCount,
+        project.web_url || `https://${host}/${pathWithNamespace}`
+      );
 
       return normalizeGitLabProject(
         project,
@@ -362,7 +437,9 @@ export class GitLabDriver implements PlatformDriver {
         owner,
         repo,
         host,
-        archiveSizeKb
+        archiveSizeKb,
+        commitsCount,
+        firstCommit
       );
     } catch (error) {
       if (error instanceof PlatformApiError) {
@@ -426,12 +503,18 @@ function normalizeGitLabProject(
   fallbackOwner: string,
   fallbackRepo: string,
   host: string,
-  archiveSizeKb: number | null
+  archiveSizeKb: number | null,
+  commitsCount: number | null = null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const pathWithNamespace = project.path_with_namespace || `${fallbackOwner}/${fallbackRepo}`;
   const owner = project.namespace?.full_path || fallbackOwner;
   const repo = project.path || fallbackRepo;
   const branch = project.default_branch || 'main';
+  const firstCommitMeta = buildFirstCommitMeta(
+    firstCommit?.date || project.created_at,
+    firstCommit?.url
+  );
   const repositorySizeBytes = project.statistics?.repository_size || 0;
   const totalLanguageBytes = Object.values(languages).reduce(
     (sum, bytes) => sum + (Number.isFinite(bytes) && bytes > 0 ? bytes : 0),
@@ -476,6 +559,8 @@ function normalizeGitLabProject(
     stars: project.star_count || 0,
     forks: project.forks_count || 0,
     openIssues,
+    commitsCount: commitsCount ?? undefined,
+    ...firstCommitMeta,
     issueMetrics,
     issuesDisabled,
     prsDisabled,

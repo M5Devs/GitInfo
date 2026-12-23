@@ -1,4 +1,5 @@
 import { setStoredGiteaToken } from '../utils/auth';
+import { buildFirstCommitMeta, type FirstCommitInfo } from '../utils/projectAge';
 import {
   buildIssueMetrics,
   countMergedPullRequests,
@@ -34,6 +35,7 @@ interface GiteaRepository {
   has_issues?: boolean;
   has_pull_requests?: boolean;
   default_branch: string;
+  created_at?: string;
   updated_at: string;
   html_url: string;
   website?: string;
@@ -44,6 +46,18 @@ interface GiteaRepository {
     login?: string;
     username?: string;
     avatar_url?: string;
+  };
+}
+
+interface GiteaCommit {
+  id?: string;
+  sha?: string;
+  html_url?: string;
+  created?: string;
+  timestamp?: string;
+  commit?: {
+    author?: { date?: string };
+    committer?: { date?: string };
   };
 }
 
@@ -66,6 +80,56 @@ async function fetchGiteaCount(
 
     const items = await readJsonArray(response);
     return items.length < pageSize ? items.length : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchGiteaCommitsCount(
+  baseUrl: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetch(`${baseUrl}/commits?limit=1`, { headers });
+    if (!response?.ok) return null;
+
+    const total = readTotalCount(response);
+    if (total !== null) return total;
+
+    const items = await readJsonArray(response);
+    return items.length === 0 ? 0 : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchGiteaFirstCommit(
+  baseUrl: string,
+  headers: Record<string, string>,
+  commitsCount: number | null,
+  webUrl: string
+): Promise<FirstCommitInfo | null> {
+  if (commitsCount === null || commitsCount <= 0) return null;
+
+  try {
+    const response = await fetch(`${baseUrl}/commits?limit=1&page=${commitsCount}`, {
+      headers,
+    });
+    if (!response?.ok) return null;
+
+    const body = await response.json();
+    if (!Array.isArray(body) || body.length === 0) return null;
+
+    const commit = body[0] as GiteaCommit;
+    const date =
+      commit.commit?.author?.date ||
+      commit.commit?.committer?.date ||
+      commit.created ||
+      commit.timestamp;
+    const sha = commit.sha || commit.id;
+    const url = commit.html_url || (sha ? `${webUrl}/commit/${sha}` : undefined);
+
+    return date || url ? { date, url } : null;
   } catch {
     return null;
   }
@@ -220,6 +284,13 @@ export class GiteaDriver implements PlatformDriver {
         prsDisabled,
       });
       const issueMetrics = issueResult.isAvailable ? issueResult.metrics : null;
+      const commitsCount = await fetchGiteaCommitsCount(baseUrl, headers);
+      const firstCommit = await fetchGiteaFirstCommit(
+        baseUrl,
+        headers,
+        commitsCount,
+        repository.html_url || `https://${host}/${owner}/${repo}`
+      );
 
       return normalizeGiteaRepository(
         repository,
@@ -229,7 +300,9 @@ export class GiteaDriver implements PlatformDriver {
         prsDisabled,
         owner,
         repo,
-        host
+        host,
+        commitsCount,
+        firstCommit
       );
     } catch (error) {
       if (error instanceof PlatformApiError) {
@@ -302,11 +375,17 @@ function normalizeGiteaRepository(
   prsDisabled: boolean,
   fallbackOwner: string,
   fallbackRepo: string,
-  host: string
+  host: string,
+  commitsCount: number | null = null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const owner = repository.owner?.login || repository.owner?.username || fallbackOwner;
   const repo = repository.name || fallbackRepo;
   const branch = repository.default_branch || 'main';
+  const firstCommitMeta = buildFirstCommitMeta(
+    firstCommit?.date || repository.created_at,
+    firstCommit?.url
+  );
 
   return {
     platform: 'gitea',
@@ -320,6 +399,8 @@ function normalizeGiteaRepository(
     stars: repository.stars_count || 0,
     forks: repository.forks_count || 0,
     openIssues: issuesDisabled ? 0 : issueMetrics?.issuesOpen ?? repository.open_issues_count ?? 0,
+    commitsCount: commitsCount ?? undefined,
+    ...firstCommitMeta,
     issueMetrics,
     issuesDisabled,
     prsDisabled,

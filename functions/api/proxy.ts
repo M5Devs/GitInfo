@@ -8,7 +8,8 @@ export const PROXY_CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
   'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, PRIVATE-TOKEN',
-  'Access-Control-Expose-Headers': 'X-GitInfo-Proxy-Error, Content-Type',
+  'Access-Control-Expose-Headers':
+    'X-GitInfo-Proxy-Error, Content-Type, Content-Length, X-Total, X-Total-Count, Link',
   'Access-Control-Max-Age': '86400',
 };
 
@@ -37,6 +38,27 @@ const BLOCKED_HOST_SUFFIXES = [
 ];
 
 const ALLOWED_API_PATH = /^\/api\/(?:v4|v1)\/.+/;
+
+const GOOGLESOURCE_HOST_SUFFIX = '.googlesource.com';
+
+// Only well-known public Gerrit/Gitiles hosts belong here. Private and
+// self-hosted instances remain direct-only.
+const KNOWN_GERRIT_HOSTS = new Set([
+  'gerrit.wikimedia.org',
+  'codereview.qt-project.org',
+  'git.eclipse.org',
+  'review.opendev.org',
+  'gerrit.libreoffice.org',
+  'git.libreoffice.org',
+  'review.lineageos.org',
+  'review.tizen.org',
+  'git.tizen.org',
+  'gerrithub.io',
+  'review.gerrithub.io',
+]);
+
+const GITILES_PATH = /(?:\/\+refs\/|\/\+archive\/|\/\+)/;
+const GERRIT_REST_PATH = /\/(?:projects|changes)\//;
 
 export interface ProxyValidationResult {
   ok: boolean;
@@ -124,6 +146,25 @@ function isBlockedHostname(rawHostname: string): boolean {
   return !unwrapped.includes('.');
 }
 
+function normalizeProxyHostname(hostname: string): string {
+  return hostname.toLowerCase().replace(/\.$/, '');
+}
+
+function isGoogleSourceHost(hostname: string): boolean {
+  return hostname.endsWith(GOOGLESOURCE_HOST_SUFFIX);
+}
+
+function isKnownGerritHost(hostname: string): boolean {
+  return KNOWN_GERRIT_HOSTS.has(hostname);
+}
+
+function isGitilesOrGerritRequest(url: URL): boolean {
+  const format = (url.searchParams.get('format') || '').toLowerCase();
+  if (format === 'json') return true;
+
+  return GITILES_PATH.test(url.pathname) || GERRIT_REST_PATH.test(url.pathname);
+}
+
 export function validateProxyTarget(rawUrl: string | null): ProxyValidationResult {
   if (!rawUrl) {
     return { ok: false, status: 400, error: 'Missing url parameter' };
@@ -148,8 +189,17 @@ export function validateProxyTarget(rawUrl: string | null): ProxyValidationResul
     return { ok: false, status: 403, error: 'Private, internal, or loopback hosts are not allowed' };
   }
 
-  if (!ALLOWED_API_PATH.test(url.pathname)) {
-    return { ok: false, status: 403, error: 'Only Git API paths (/api/v4/* or /api/v1/*) are allowed' };
+  const hostname = normalizeProxyHostname(url.hostname);
+  const isGitApiRequest = ALLOWED_API_PATH.test(url.pathname);
+  const isAllowlistedGerritHost = isGoogleSourceHost(hostname) || isKnownGerritHost(hostname);
+
+  if (!isGitApiRequest && !(isAllowlistedGerritHost && isGitilesOrGerritRequest(url))) {
+    return {
+      ok: false,
+      status: 403,
+      error:
+        'Only Git API paths (/api/v4/* or /api/v1/*) and allowlisted GoogleSource/Gerrit endpoints are allowed',
+    };
   }
 
   return { ok: true, status: 200, url };
@@ -228,13 +278,24 @@ export async function onRequest(context: EventContext): Promise<Response> {
         ? null
         : await upstream.arrayBuffer();
 
+    const responseHeaders: Record<string, string> = {
+      'Content-Type': upstream.headers.get('Content-Type') || 'application/json',
+      ...PROXY_CACHE_HEADERS,
+      ...PROXY_CORS_HEADERS,
+    };
+    const contentLength = upstream.headers.get('Content-Length');
+    if (request.method === 'HEAD' && contentLength) {
+      responseHeaders['Content-Length'] = contentLength;
+    }
+
+    for (const header of ['X-Total', 'X-Total-Count', 'Link']) {
+      const value = upstream.headers.get(header);
+      if (value) responseHeaders[header] = value;
+    }
+
     return new Response(body, {
       status: upstream.status,
-      headers: {
-        'Content-Type': upstream.headers.get('Content-Type') || 'application/json',
-        ...PROXY_CACHE_HEADERS,
-        ...PROXY_CORS_HEADERS,
-      },
+      headers: responseHeaders,
     });
   } catch (error) {
     return errorResponse(

@@ -1,4 +1,5 @@
 import { clearGitHubSession } from '../utils/auth';
+import { buildFirstCommitMeta, type FirstCommitInfo } from '../utils/projectAge';
 import { getEffectiveGitHubToken } from './tokens';
 import {
   PlatformApiError,
@@ -80,10 +81,21 @@ export interface GitHubTreeResponse {
   truncated: boolean;
 }
 
+interface GitHubCommitSummary {
+  sha?: string;
+  html_url?: string;
+  commit?: {
+    author?: { date?: string };
+    committer?: { date?: string };
+  };
+}
+
 interface GitHubRepoResponse {
   repo: GitHubRepoData;
   languages: GitHubLanguagesData;
   issueMetrics: IssueMetrics | null;
+  commitsCount: number | null;
+  firstCommit: FirstCommitInfo | null;
 }
 
 export interface RateLimitStatus {
@@ -105,7 +117,15 @@ export class GitHubDriver implements PlatformDriver {
 
   async fetchRepo(owner: string, repo: string, tokenOverride?: string): Promise<RepoData> {
     const raw = await fetchGitHubRepo(owner, repo, tokenOverride);
-    return normalizeGitHubRepo(raw.repo, raw.languages, owner, repo, raw.issueMetrics);
+    return normalizeGitHubRepo(
+      raw.repo,
+      raw.languages,
+      owner,
+      repo,
+      raw.issueMetrics,
+      raw.commitsCount,
+      raw.firstCommit
+    );
   }
 
   async getIssuesAndPrs(
@@ -146,12 +166,18 @@ function normalizeGitHubRepo(
   languages: GitHubLanguagesData,
   fallbackOwner: string,
   fallbackRepo: string,
-  issueMetrics: IssueMetrics | null = null
+  issueMetrics: IssueMetrics | null = null,
+  commitsCount: number | null = null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const owner = repoData.owner?.login || fallbackOwner;
   const repo = repoData.name || fallbackRepo;
   const branch = repoData.default_branch || 'main';
   const issuesDisabled = repoData.has_issues === false;
+  const firstCommitMeta = buildFirstCommitMeta(
+    firstCommit?.date || repoData.created_at,
+    firstCommit?.url
+  );
 
   return {
     platform: 'github',
@@ -164,6 +190,8 @@ function normalizeGitHubRepo(
     stars: repoData.stargazers_count || 0,
     forks: repoData.forks_count || 0,
     openIssues: issuesDisabled ? 0 : repoData.open_issues_count || 0,
+    commitsCount: commitsCount ?? undefined,
+    ...firstCommitMeta,
     issueMetrics,
     issuesDisabled,
     watchers: repoData.subscribers_count ?? repoData.watchers_count,
@@ -380,6 +408,83 @@ export async function fetchGitHubTree(
   return (await res.json()) as GitHubTreeResponse;
 }
 
+export function parseGitHubLastPage(linkHeader: string | null | undefined): number | null {
+  if (!linkHeader) return null;
+
+  const lastLink = linkHeader
+    .split(',')
+    .map((part) => part.trim())
+    .find((part) => /rel="?last"?/i.test(part));
+  const match = lastLink?.match(/[?&]page=(\d+)/);
+  if (!match) return null;
+
+  const page = Number(match[1]);
+  return Number.isFinite(page) && page >= 0 ? page : null;
+}
+
+async function fetchGitHubCommitsCount(
+  owner: string,
+  repo: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetch(
+      `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(
+        repo
+      )}/commits?per_page=1`,
+      { headers }
+    );
+
+    if (!response) return null;
+    if (response.status === 409) return 0;
+    if (!response.ok) return null;
+
+    const fromLink = parseGitHubLastPage(response.headers?.get?.('Link'));
+    if (fromLink !== null) return fromLink;
+
+    if (typeof response.json === 'function') {
+      const body = await response.json();
+      if (Array.isArray(body)) return body.length > 0 ? 1 : 0;
+    }
+
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchGitHubFirstCommit(
+  owner: string,
+  repo: string,
+  headers: Record<string, string>,
+  commitsCount: number | null
+): Promise<FirstCommitInfo | null> {
+  if (commitsCount === null || commitsCount <= 0) return null;
+
+  try {
+    const response = await fetch(
+      `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(
+        repo
+      )}/commits?per_page=1&page=${commitsCount}`,
+      { headers }
+    );
+    if (!response?.ok) return null;
+
+    const body = await response.json();
+    if (!Array.isArray(body) || body.length === 0) return null;
+
+    const commit = body[0] as GitHubCommitSummary;
+    const date = commit.commit?.author?.date || commit.commit?.committer?.date;
+    const url = commit.html_url || (commit.sha
+      ? `https://github.com/${owner}/${repo}/commit/${commit.sha}`
+      : undefined);
+
+    return date || url ? { date, url } : null;
+  } catch {
+    return null;
+  }
+}
+
 async function fetchGitHubRepo(owner: string, repo: string, customPat?: string): Promise<GitHubRepoResponse> {
   const pat = customPat !== undefined ? customPat : getEffectiveGitHubToken();
 
@@ -463,11 +568,20 @@ async function fetchGitHubRepo(owner: string, repo: string, customPat?: string):
             canonicalRepo,
             pat ?? undefined,
           ).catch(() => null);
+    const commitsCount = await fetchGitHubCommitsCount(canonicalOwner, canonicalRepo, headers);
+    const firstCommit = await fetchGitHubFirstCommit(
+      canonicalOwner,
+      canonicalRepo,
+      headers,
+      commitsCount
+    );
 
     return {
       repo: repoData,
       languages: languagesData,
       issueMetrics,
+      commitsCount,
+      firstCommit,
     };
   } catch (error) {
     if (error instanceof GitHubApiError) {

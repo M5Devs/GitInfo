@@ -1,5 +1,6 @@
 import { isGoogleSourceHost } from '../utils/gerritHosts';
-import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
+import { buildFirstCommitMeta, type FirstCommitInfo } from '../utils/projectAge';
+import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsProxy } from './corsProxy';
 import {
   PlatformApiError,
   type IssueMetricsResult,
@@ -36,6 +37,11 @@ interface GitilesCommit {
   author?: GitilesPerson;
   committer?: GitilesPerson;
   message?: string;
+}
+
+interface GitilesLogResponse {
+  log?: GitilesCommit[];
+  next?: string;
 }
 
 interface GerritProject {
@@ -123,7 +129,7 @@ function isHtmlResponse(response: Response): boolean {
 }
 
 async function fetchGerritJson<T>(url: string): Promise<T> {
-  const response = await fetchWithCorsFallback(url, {
+  const response = await fetchWithCorsProxy(url, {
     headers: { Accept: 'application/json' },
   });
 
@@ -173,7 +179,7 @@ async function probeArchiveSizeKb(archiveUrl: string): Promise<number | null> {
   const timeout = setTimeout(() => controller.abort(), 3500);
 
   try {
-    const response = await fetchWithCorsFallback(archiveUrl, {
+    const response = await fetchWithCorsProxy(archiveUrl, {
       method: 'HEAD',
       signal: controller.signal,
     });
@@ -195,6 +201,40 @@ function buildArchiveUrl(host: string, project: string, branch: string): string 
   return `https://${host}/${encodeProject(project)}/+archive/refs/heads/${encodeRef(
     branch
   )}.tar.gz`;
+}
+
+function getGitilesWebUrl(projectInfo: GerritProject): string | null {
+  const link = projectInfo.web_links?.find((item) => {
+    const url = item.url || '';
+    const name = item.name?.toLowerCase() || '';
+    return (
+      Boolean(url) &&
+      (name.includes('gitiles') ||
+        url.includes('googlesource.com') ||
+        url.includes('/g/') ||
+        url.includes('git.libreoffice.org'))
+    );
+  });
+
+  return link?.url?.replace(/\/+$/g, '') || null;
+}
+
+async function fetchGitilesFirstCommit(
+  logBaseUrl: string,
+  branch: string
+): Promise<FirstCommitInfo | null> {
+  const response = await fetchOptionalGerritJson<GitilesLogResponse>(
+    `${logBaseUrl}/+log/refs/heads/${encodeRef(branch)}?format=JSON&n=100`
+  );
+
+  if (!response?.next || !Array.isArray(response.log) || response.log.length === 0) {
+    const root = response?.log?.[response.log.length - 1];
+    const sha = root?.commit;
+    const date = root?.author?.time || root?.committer?.time;
+    return date || sha ? { date, url: sha ? `${logBaseUrl}/+/${sha}` : undefined } : null;
+  }
+
+  return null;
 }
 
 function buildGerritArchiveUrl(
@@ -236,16 +276,19 @@ function buildGitilesRepo(
   projectInfo: GitilesProject,
   branches: GitilesRefs,
   commit: GitilesCommit | null,
-  archiveSizeKb: number | null
+  archiveSizeKb: number | null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const branch = pickBranch(Object.keys(branches));
   const { owner, repo } = splitProject(project, host);
   const archiveUrl = buildArchiveUrl(host, project, branch);
   const webUrl = `https://${host}/${encodeProject(project)}`;
+  const latestCommit = commit?.commit || branches[branch]?.value || '';
   const lastCommitTime =
     commit?.author?.time || commit?.committer?.time || '';
   const sizeSource: RepoSizeSource | undefined =
     archiveSizeKb !== null ? 'archive' : undefined;
+  const firstCommitMeta = buildFirstCommitMeta(firstCommit?.date, firstCommit?.url);
 
   return {
     platform: 'gerrit',
@@ -263,6 +306,8 @@ function buildGitilesRepo(
     stars: 0,
     forks: 0,
     openIssues: 0,
+    latestCommit: latestCommit || undefined,
+    ...firstCommitMeta,
     issueMetrics: null,
     issuesDisabled: true,
     prsDisabled: true,
@@ -291,14 +336,20 @@ function buildGerritRestRepo(
   branches: GerritBranch[],
   latestChange: GerritChange | null,
   archiveUrl: string,
-  archiveSizeKb: number | null
+  archiveSizeKb: number | null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const branch = pickGerritBranch(branches);
   const { owner, repo } = splitProject(project, host);
   const baseUrl = getBaseUrl(host, basePath);
   const webLink = projectInfo.web_links?.find((link) => link.url)?.url;
+  const latestCommit =
+    branches.find((item) => item.ref === `refs/heads/${branch}`)?.revision ||
+    branches.find((item) => item.ref === 'HEAD')?.revision ||
+    '';
   const sizeSource: RepoSizeSource | undefined =
     archiveSizeKb !== null ? 'archive' : undefined;
+  const firstCommitMeta = buildFirstCommitMeta(firstCommit?.date, firstCommit?.url);
 
   return {
     platform: 'gerrit',
@@ -316,6 +367,8 @@ function buildGerritRestRepo(
     stars: 0,
     forks: 0,
     openIssues: 0,
+    latestCommit: latestCommit || undefined,
+    ...firstCommitMeta,
     issueMetrics: null,
     issuesDisabled: true,
     prsDisabled: true,
@@ -366,11 +419,20 @@ export class GerritDriver implements PlatformDriver {
         const commit = await fetchOptionalGerritJson<GitilesCommit>(
           `${baseUrl}/${encodedProject}/+/refs/heads/${encodeRef(branch)}?format=JSON`
         );
-        const archiveSizeKb = await probeArchiveSizeKb(
-          buildArchiveUrl(host, project, branch)
-        );
+        const [archiveSizeKb, firstCommit] = await Promise.all([
+          probeArchiveSizeKb(buildArchiveUrl(host, project, branch)),
+          fetchGitilesFirstCommit(`${baseUrl}/${encodedProject}`, branch),
+        ]);
 
-        return buildGitilesRepo(host, project, projectInfo, branches, commit, archiveSizeKb);
+        return buildGitilesRepo(
+          host,
+          project,
+          projectInfo,
+          branches,
+          commit,
+          archiveSizeKb,
+          firstCommit
+        );
       }
 
       const baseUrl = getBaseUrl(host, normalizedBasePath);
@@ -394,7 +456,13 @@ export class GerritDriver implements PlatformDriver {
         branch,
         projectInfo
       );
-      const archiveSizeKb = await probeArchiveSizeKb(archiveUrl);
+      const gitilesWebUrl = getGitilesWebUrl(projectInfo);
+      const [archiveSizeKb, firstCommit] = await Promise.all([
+        probeArchiveSizeKb(archiveUrl),
+        gitilesWebUrl
+          ? fetchGitilesFirstCommit(gitilesWebUrl, branch)
+          : Promise.resolve(null),
+      ]);
 
       return buildGerritRestRepo(
         host,
@@ -404,7 +472,8 @@ export class GerritDriver implements PlatformDriver {
         branches,
         latestChange,
         archiveUrl,
-        archiveSizeKb
+        archiveSizeKb,
+        firstCommit
       );
     } catch (error) {
       if (error instanceof PlatformApiError) {

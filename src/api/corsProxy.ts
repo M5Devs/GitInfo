@@ -17,7 +17,7 @@ export function buildProxyUrl(targetUrl: string): string {
   return `/api/proxy?url=${encodeURIComponent(targetUrl)}`;
 }
 
-export async function fetchWithCorsFallback(
+export async function fetchWithCorsProxy(
   targetUrl: string,
   init?: RequestInit
 ): Promise<Response> {
@@ -45,3 +45,5 @@ export async function fetchWithCorsFallback(
     return proxyResponse;
   }
 }
+
+export const fetchWithCorsFallback = fetchWithCorsProxy;

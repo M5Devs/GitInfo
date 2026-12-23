@@ -188,6 +188,16 @@ describe('GerritDriver', () => {
         };
       }
 
+      if (target.includes('+log/refs/heads/main?format=JSON&n=100')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () =>
+            `)]}'\n{"log":[{"commit":"root","author":{"name":"Root","time":"Sat Jan 01 00:00:00 2011 +0000"}}]}`,
+        };
+      }
+
       if (target.endsWith('/?format=JSON')) {
         return {
           ok: true,
@@ -226,6 +236,10 @@ describe('GerritDriver', () => {
       repo: 'base',
       name: 'platform/frameworks/base',
       description: 'Android framework classes and services',
+      latestCommit: 'abc',
+      firstCommitDate: '2011-01-01T00:00:00.000Z',
+      firstCommitUrl: 'https://android.googlesource.com/platform/frameworks/base/+/root',
+      projectAgeFormatted: expect.stringContaining('Born: Jan 2011'),
       sizeRawKb: 2,
       zipSnapshotSizeKb: 2,
       sizeSource: 'archive',
@@ -280,6 +294,16 @@ describe('GerritDriver', () => {
         };
       }
 
+      if (target.includes('+log/refs/heads/master?format=JSON&n=100')) {
+        return {
+          ok: true,
+          status: 200,
+          headers: new Headers({ 'content-type': 'application/json' }),
+          text: async () =>
+            `)]}'\n{"log":[{"commit":"root","author":{"name":"Root","time":"Sun Jan 15 00:00:00 2006 +0000"}}]}`,
+        };
+      }
+
       if (target.includes('+archive/refs/heads/master.tar.gz') && init?.method === 'HEAD') {
         return {
           ok: true,
@@ -309,6 +333,10 @@ describe('GerritDriver', () => {
       repo: 'core',
       name: 'mediawiki/core',
       description: 'MediaWiki core',
+      latestCommit: 'abc',
+      firstCommitDate: '2006-01-15T00:00:00.000Z',
+      firstCommitUrl: 'https://gerrit.wikimedia.org/g/mediawiki/core/+/root',
+      projectAgeFormatted: expect.stringContaining('Born: Jan 2006'),
       sizeRawKb: 4,
       defaultBranch: 'master',
       lastPushed: '2026-12-17T07:35:21.000Z',

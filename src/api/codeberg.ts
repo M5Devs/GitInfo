@@ -1,4 +1,5 @@
 import { setStoredCodebergToken } from '../utils/auth';
+import { buildFirstCommitMeta, type FirstCommitInfo } from '../utils/projectAge';
 import { CORS_PROXY_FALLBACK_MESSAGE, CorsProxyError, fetchWithCorsFallback } from './corsProxy';
 import {
   buildIssueMetrics,
@@ -30,6 +31,7 @@ interface CodebergRepo {
   has_pull_requests?: boolean;
   watchers_count?: number;
   default_branch: string;
+  created_at?: string;
   updated_at: string;
   html_url: string;
   website?: string;
@@ -38,6 +40,18 @@ interface CodebergRepo {
     login?: string;
     username?: string;
     avatar_url?: string;
+  };
+}
+
+interface ForgejoCommit {
+  id?: string;
+  sha?: string;
+  html_url?: string;
+  created?: string;
+  timestamp?: string;
+  commit?: {
+    author?: { date?: string };
+    committer?: { date?: string };
   };
 }
 
@@ -60,6 +74,57 @@ async function fetchCodebergCount(
 
     const items = await readJsonArray(response);
     return items.length < pageSize ? items.length : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchCodebergCommitsCount(
+  baseUrl: string,
+  headers: Record<string, string>
+): Promise<number | null> {
+  try {
+    const response = await fetchWithCorsFallback(`${baseUrl}/commits?limit=1`, { headers });
+    if (!response?.ok) return null;
+
+    const total = readTotalCount(response);
+    if (total !== null) return total;
+
+    const items = await readJsonArray(response);
+    return items.length === 0 ? 0 : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fetchCodebergFirstCommit(
+  baseUrl: string,
+  headers: Record<string, string>,
+  commitsCount: number | null,
+  webUrl: string
+): Promise<FirstCommitInfo | null> {
+  if (commitsCount === null || commitsCount <= 0) return null;
+
+  try {
+    const response = await fetchWithCorsFallback(
+      `${baseUrl}/commits?limit=1&page=${commitsCount}`,
+      { headers }
+    );
+    if (!response?.ok) return null;
+
+    const body = await response.json();
+    if (!Array.isArray(body) || body.length === 0) return null;
+
+    const commit = body[0] as ForgejoCommit;
+    const date =
+      commit.commit?.author?.date ||
+      commit.commit?.committer?.date ||
+      commit.created ||
+      commit.timestamp;
+    const sha = commit.sha || commit.id;
+    const url = commit.html_url || (sha ? `${webUrl}/commit/${sha}` : undefined);
+
+    return date || url ? { date, url } : null;
   } catch {
     return null;
   }
@@ -217,6 +282,13 @@ export class CodebergDriver implements PlatformDriver {
         prsDisabled,
       });
       const issueMetrics = issueResult.isAvailable ? issueResult.metrics : null;
+      const commitsCount = await fetchCodebergCommitsCount(baseUrl, headers);
+      const firstCommit = await fetchCodebergFirstCommit(
+        baseUrl,
+        headers,
+        commitsCount,
+        repoData.html_url || `https://${host}/${owner}/${repo}`
+      );
 
       return normalizeCodebergRepo(
         repoData,
@@ -226,7 +298,9 @@ export class CodebergDriver implements PlatformDriver {
         prsDisabled,
         owner,
         repo,
-        host
+        host,
+        commitsCount,
+        firstCommit
       );
     } catch (error) {
       if (error instanceof PlatformApiError) {
@@ -295,11 +369,17 @@ function normalizeCodebergRepo(
   prsDisabled: boolean,
   fallbackOwner: string,
   fallbackRepo: string,
-  host: string
+  host: string,
+  commitsCount: number | null = null,
+  firstCommit: FirstCommitInfo | null = null
 ): RepoData {
   const owner = repoData.owner?.login || repoData.owner?.username || fallbackOwner;
   const repo = repoData.name || fallbackRepo;
   const branch = repoData.default_branch || 'main';
+  const firstCommitMeta = buildFirstCommitMeta(
+    firstCommit?.date || repoData.created_at,
+    firstCommit?.url
+  );
 
   return {
     platform: 'codeberg',
@@ -313,6 +393,8 @@ function normalizeCodebergRepo(
     stars: repoData.stars_count || 0,
     forks: repoData.forks_count || 0,
     openIssues: issuesDisabled ? 0 : issueMetrics?.issuesOpen ?? repoData.open_issues_count ?? 0,
+    commitsCount: commitsCount ?? undefined,
+    ...firstCommitMeta,
     issueMetrics,
     issuesDisabled,
     prsDisabled,

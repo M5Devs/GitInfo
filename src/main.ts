@@ -223,6 +223,8 @@ const downloadZipLabel = document.getElementById('download-zip-label') as HTMLEl
 const statStars = document.getElementById('stat-stars') as HTMLElement;
 const statForks = document.getElementById('stat-forks') as HTMLElement;
 const statWatchers = document.getElementById('stat-watchers') as HTMLElement;
+const statIssues = document.getElementById('stat-issues') as HTMLElement;
+const statCommits = document.getElementById('stat-commits') as HTMLElement;
 
 // Community Health
 const communityHealthStatus = document.getElementById('community-health-status') as HTMLElement;
@@ -274,6 +276,7 @@ const metaLicense = document.getElementById('meta-license') as HTMLElement;
 const metaBranch = document.getElementById('meta-branch') as HTMLElement;
 const metaPushedLabel = document.getElementById('meta-pushed-label') as HTMLElement;
 const metaPushed = document.getElementById('meta-pushed') as HTMLElement;
+const metaProjectAge = document.getElementById('meta-project-age') as HTMLAnchorElement;
 
 // Languages
 const languagesTotalCount = document.getElementById('languages-total-count') as HTMLElement;
@@ -1606,12 +1609,30 @@ function renderDashboard(repo: RepoData): void {
   statStars.textContent = formatNumber(repo.stars);
   statForks.textContent = formatNumber(repo.forks);
   statWatchers.textContent = formatNumber(repo.watchers ?? repo.stars);
+  statIssues.textContent = formatNumber(repo.openIssues);
+  statCommits.textContent =
+    typeof repo.commitsCount === 'number'
+      ? formatNumber(repo.commitsCount)
+      : repo.latestCommit
+        ? repo.latestCommit.slice(0, 7)
+        : '—';
+  statCommits.title = repo.latestCommit || '';
   renderCommunityHealth(repo, communityHealthElements);
 
   metaLicense.textContent = repo.license || 'No License';
   metaBranch.textContent = repo.defaultBranch || 'main';
   metaPushedLabel.textContent = repo.platform === 'gerrit' ? 'Last Commit' : 'Last Pushed';
   metaPushed.textContent = formatRelativeTime(repo.lastPushed);
+
+  metaProjectAge.textContent = repo.projectAgeFormatted || 'N/A';
+  metaProjectAge.title = repo.firstCommitDate || '';
+  if (repo.firstCommitUrl) {
+    metaProjectAge.href = repo.firstCommitUrl;
+    metaProjectAge.className = 'font-mono text-slate-100 hover:text-emerald-300 hover:underline';
+  } else {
+    metaProjectAge.removeAttribute('href');
+    metaProjectAge.className = 'font-mono text-slate-100';
+  }
 
   // Render ZIP Snapshot direct download and estimate
   const isGerrit = repo.platform === 'gerrit';

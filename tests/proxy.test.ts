@@ -26,6 +26,45 @@ describe('SSRF-guarded proxy validation', () => {
     expect(validateProxyTarget('https://example.com:8443/api/v1/repos/a/b').status).toBe(200);
   });
 
+  it('allows GoogleSource Gitiles metadata, refs, commits, and archives', () => {
+    [
+      'https://chromium.googlesource.com/chromium/src/?format=JSON',
+      'https://chromium.googlesource.com/chromium/src/+refs/heads/?format=JSON',
+      'https://chromium.googlesource.com/chromium/src/+/refs/heads/main?format=JSON',
+      'https://chromium.googlesource.com/chromium/src/+archive/refs/heads/main.tar.gz',
+      'https://android.googlesource.com/platform/frameworks/base/?format=json',
+      'https://android.googlesource.com/platform/frameworks/base/+refs/heads/',
+    ].forEach((target) => expect(validateProxyTarget(target).status).toBe(200));
+  });
+
+  it('allows known Gerrit REST and Gitiles archive endpoints', () => {
+    [
+      'https://gerrit.wikimedia.org/r/projects/mediawiki%2Fcore',
+      'https://gerrit.wikimedia.org/r/projects/mediawiki%2Fcore/branches',
+      'https://gerrit.wikimedia.org/r/changes/?q=project%3Amediawiki%2Fcore',
+      'https://gerrit.wikimedia.org/g/mediawiki/core/+archive/refs/heads/master.tar.gz',
+      'https://review.opendev.org/projects/openstack%2Fnova',
+      'https://review.tizen.org/gerrit/changes/?q=project%3Aplatform%2Fcore',
+      'https://review.lineageos.org/projects/LineageOS%2Fandroid_frameworks_base',
+      'https://codereview.qt-project.org/changes/?q=project%3Aqt%2Fqtbase',
+      'https://git.eclipse.org/r/projects/platform%2Feclipse.platform.ui',
+    ].forEach((target) => expect(validateProxyTarget(target).status).toBe(200));
+  });
+
+  it('rejects unsupported GoogleSource/Gerrit hosts and paths', () => {
+    [
+      'https://chromium.googlesource.com/',
+      'https://chromium.googlesource.com/chromium/src',
+      'https://chromium.googlesource.com.evil.example/chromium/src/?format=JSON',
+      'https://notgooglesource.com/chromium/src/?format=JSON',
+      'https://evil.example/chromium/src/?format=JSON',
+      'https://gerrit.example.com/projects/a',
+      'https://gerrit.wikimedia.org/r/',
+      'https://gerrit.wikimedia.org/r/accounts/self',
+      'https://127.0.0.1/chromium/src/?format=JSON',
+    ].forEach((target) => expect(validateProxyTarget(target).status).toBe(403));
+  });
+
   it('rejects non-https and credential-bearing URLs', () => {
     expect(validateProxyTarget('http://example.com/api/v1/repos/a/b').status).toBe(400);
     expect(validateProxyTarget('https://user:pass@example.com/api/v1/repos/a/b').status).toBe(400);
@@ -111,6 +150,70 @@ describe('proxy endpoint', () => {
     expect(init.headers.Authorization).toBe('Bearer token');
     expect(init.headers['PRIVATE-TOKEN']).toBe('glpat-test');
     expect(init.headers.Cookie).toBeUndefined();
+  });
+
+  it('proxies GoogleSource Gitiles JSON with CORS headers', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(
+      new Response(JSON.stringify({ name: 'chromium/src' }), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json; charset=UTF-8' },
+      })
+    );
+    vi.stubGlobal('fetch', fetchMock);
+
+    const target = 'https://chromium.googlesource.com/chromium/src/?format=JSON';
+    const response = await onRequest(contextFor(target));
+
+    expect(response.status).toBe(200);
+    expect(response.headers.get('access-control-allow-origin')).toBe('*');
+    expect(await response.json()).toEqual({ name: 'chromium/src' });
+    expect(fetchMock.mock.calls[0][0]).toBe(target);
+  });
+
+  it('forwards Content-Length for HEAD archive probes', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue(
+        new Response(null, {
+          status: 200,
+          headers: { 'Content-Length': '4096', 'Content-Type': 'application/gzip' },
+        })
+      )
+    );
+
+    const target =
+      'https://chromium.googlesource.com/chromium/src/+archive/refs/heads/main.tar.gz';
+    const response = await onRequest(contextFor(target, 'HEAD'));
+
+    expect(response.status).toBe(200);
+    expect(response.headers.get('content-length')).toBe('4096');
+    expect(response.headers.get('access-control-allow-origin')).toBe('*');
+  });
+
+  it('forwards pagination headers used for commit counts', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue(
+        new Response('[]', {
+          status: 200,
+          headers: {
+            'Content-Type': 'application/json',
+            'X-Total': '123',
+            'X-Total-Count': '456',
+            Link: '<https://example.com/commits?page=123>; rel="last"',
+          },
+        })
+      )
+    );
+
+    const target =
+      'https://gitlab.archlinux.org/api/v4/projects/archlinux/repository/commits?per_page=1';
+    const response = await onRequest(contextFor(target));
+
+    expect(response.headers.get('x-total')).toBe('123');
+    expect(response.headers.get('x-total-count')).toBe('456');
+    expect(response.headers.get('link')).toContain('rel="last"');
+    expect(response.headers.get('access-control-expose-headers')).toContain('X-Total-Count');
   });
 
   it('returns 403 for internal targets', async () => {

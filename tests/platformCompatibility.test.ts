@@ -100,7 +100,46 @@ describe('Platform compatibility', () => {
     expect(result.issuesDisabled).toBe(true);
     expect(result.issueMetrics).toBeNull();
     expect(result.openIssues).toBe(0);
-    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(result.firstCommitDate).toBe('2025-01-01T00:00:00.000Z');
+    expect(result.firstCommitUrl).toBeUndefined();
+    expect(fetch).toHaveBeenCalledTimes(3);
+  });
+
+  it('reads GitHub commit counts from the Link header', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce(jsonResponse(githubRepo))
+      .mockResolvedValueOnce(jsonResponse({ TypeScript: 1000 }))
+      .mockResolvedValueOnce(
+        jsonResponse([], {
+          Link: '<https://api.github.com/repos/acme/demo/commits?per_page=1&page=1250300>; rel="last"',
+        })
+      )
+      .mockResolvedValueOnce(
+        jsonResponse([
+          {
+            sha: 'root123',
+            html_url: 'https://github.com/acme/demo/commit/root123',
+            commit: { author: { date: '2018-10-15T12:00:00Z' } },
+          },
+        ])
+      );
+
+    const result = await new GitHubDriver().fetchRepo('acme', 'demo');
+
+    expect(result.commitsCount).toBe(1250300);
+    expect(result.firstCommitDate).toBe('2018-10-15T12:00:00.000Z');
+    expect(result.firstCommitUrl).toBe('https://github.com/acme/demo/commit/root123');
+    expect(result.projectAgeFormatted).toContain('Born: Oct 2018');
+    expect(fetch).toHaveBeenNthCalledWith(
+      3,
+      'https://api.github.com/repos/acme/demo/commits?per_page=1',
+      expect.any(Object)
+    );
+    expect(fetch).toHaveBeenNthCalledWith(
+      4,
+      'https://api.github.com/repos/acme/demo/commits?per_page=1&page=1250300',
+      expect.any(Object)
+    );
   });
 
   it('marks GitLab issues and merge requests as disabled', async () => {
@@ -114,7 +153,42 @@ describe('Platform compatibility', () => {
     expect(result.prsDisabled).toBe(true);
     expect(result.issueMetrics).toBeNull();
     expect(result.openIssues).toBe(0);
-    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(fetch).toHaveBeenCalledTimes(3);
+  });
+
+  it('reads GitLab commit counts from the X-Total header', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce(jsonResponse(gitlabProject))
+      .mockResolvedValueOnce(jsonResponse({ TypeScript: 1000 }))
+      .mockResolvedValueOnce(jsonResponse([], { 'x-total': '987654' }))
+      .mockResolvedValueOnce(
+        jsonResponse([
+          {
+            id: 'root123',
+            committed_date: '2018-10-15T12:00:00Z',
+            web_url: 'https://gitlab.com/acme/demo/-/commit/root123',
+          },
+        ])
+      );
+
+    const result = await new GitLabDriver().fetchRepo('acme', 'demo');
+
+    expect(result.commitsCount).toBe(987654);
+    expect(result.firstCommitDate).toBe('2018-10-15T12:00:00.000Z');
+    expect(result.firstCommitUrl).toBe(
+      'https://gitlab.com/acme/demo/-/commit/root123'
+    );
+    expect(result.projectAgeFormatted).toContain('Born: Oct 2018');
+    expect(fetch).toHaveBeenNthCalledWith(
+      3,
+      'https://gitlab.com/api/v4/projects/acme%2Fdemo/repository/commits?per_page=1',
+      expect.any(Object)
+    );
+    expect(fetch).toHaveBeenNthCalledWith(
+      4,
+      'https://gitlab.com/api/v4/projects/acme%2Fdemo/repository/commits?per_page=1&page=987654',
+      expect.any(Object)
+    );
   });
 
   it('still loads GitLab pull request metrics when only issues are disabled', async () => {
@@ -188,7 +262,42 @@ describe('Platform compatibility', () => {
     expect(result.prsDisabled).toBe(true);
     expect(result.issueMetrics).toBeNull();
     expect(result.openIssues).toBe(0);
-    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(fetch).toHaveBeenCalledTimes(3);
+  });
+
+  it('reads Codeberg commit counts from the X-Total-Count header', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce(jsonResponse(codebergRepo))
+      .mockResolvedValueOnce(jsonResponse({ TypeScript: 1000 }))
+      .mockResolvedValueOnce(jsonResponse([], { 'x-total-count': '54321' }))
+      .mockResolvedValueOnce(
+        jsonResponse([
+          {
+            id: 'root123',
+            html_url: 'https://codeberg.org/acme/demo/commit/root123',
+            commit: { author: { date: '2019-05-02T12:00:00Z' } },
+          },
+        ])
+      );
+
+    const result = await new CodebergDriver().fetchRepo('acme', 'demo');
+
+    expect(result.commitsCount).toBe(54321);
+    expect(result.firstCommitDate).toBe('2019-05-02T12:00:00.000Z');
+    expect(result.firstCommitUrl).toBe(
+      'https://codeberg.org/acme/demo/commit/root123'
+    );
+    expect(result.projectAgeFormatted).toContain('Born: May 2019');
+    expect(fetch).toHaveBeenNthCalledWith(
+      3,
+      'https://codeberg.org/api/v1/repos/acme/demo/commits?limit=1',
+      expect.any(Object)
+    );
+    expect(fetch).toHaveBeenNthCalledWith(
+      4,
+      'https://codeberg.org/api/v1/repos/acme/demo/commits?limit=1&page=54321',
+      expect.any(Object)
+    );
   });
 
   it('subtracts merged Codeberg pull requests from the closed count', async () => {
@@ -281,7 +390,42 @@ describe('Platform compatibility', () => {
     expect(result.prsDisabled).toBe(true);
     expect(result.issueMetrics).toBeNull();
     expect(result.openIssues).toBe(0);
-    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(fetch).toHaveBeenCalledTimes(3);
+  });
+
+  it('reads Gitea commit counts from the X-Total-Count header', async () => {
+    (fetch as any)
+      .mockResolvedValueOnce(jsonResponse(giteaRepo))
+      .mockResolvedValueOnce(jsonResponse({ TypeScript: 1000 }))
+      .mockResolvedValueOnce(jsonResponse([], { 'x-total-count': '24680' }))
+      .mockResolvedValueOnce(
+        jsonResponse([
+          {
+            id: 'root123',
+            html_url: 'https://gitea.com/acme/demo/commit/root123',
+            commit: { author: { date: '2020-02-03T12:00:00Z' } },
+          },
+        ])
+      );
+
+    const result = await new GiteaDriver().fetchRepo('acme', 'demo');
+
+    expect(result.commitsCount).toBe(24680);
+    expect(result.firstCommitDate).toBe('2020-02-03T12:00:00.000Z');
+    expect(result.firstCommitUrl).toBe(
+      'https://gitea.com/acme/demo/commit/root123'
+    );
+    expect(result.projectAgeFormatted).toContain('Born: Feb 2020');
+    expect(fetch).toHaveBeenNthCalledWith(
+      3,
+      'https://gitea.com/api/v1/repos/acme/demo/commits?limit=1',
+      expect.any(Object)
+    );
+    expect(fetch).toHaveBeenNthCalledWith(
+      4,
+      'https://gitea.com/api/v1/repos/acme/demo/commits?limit=1&page=24680',
+      expect.any(Object)
+    );
   });
 
   it('builds GitHub file links for the language tree', async () => {

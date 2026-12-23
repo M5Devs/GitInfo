@@ -39,6 +39,11 @@ export interface RepoData {
   stars: number;
   forks: number;
   openIssues: number;
+  commitsCount?: number;
+  latestCommit?: string;
+  firstCommitDate?: string;
+  firstCommitUrl?: string;
+  projectAgeFormatted?: string;
   issueMetrics?: IssueMetrics | null;
   issuesDisabled?: boolean;
   prsDisabled?: boolean;

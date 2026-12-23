@@ -6,6 +6,7 @@ import {
   fetchWithCorsFallback,
 } from '../src/api/corsProxy';
 import { CodebergDriver } from '../src/api/codeberg';
+import { GerritDriver } from '../src/api/gerrit';
 import { GitLabDriver } from '../src/api/gitlab';
 
 const gitlabProject = {
@@ -164,6 +165,84 @@ describe('driver CORS fallback', () => {
       message: expect.stringContaining('npx @m5dev/gitinfo'),
     });
     expect(CORS_PROXY_FALLBACK_MESSAGE).toContain('npx @m5dev/gitinfo');
+  });
+
+  it('loads GoogleSource Gitiles metadata through the proxy when direct requests are blocked', async () => {
+    const fetchMock = vi.mocked(fetch).mockImplementation(async (input, init) => {
+      const url = String(input);
+      if (url.startsWith('https://chromium.googlesource.com/')) {
+        throw new TypeError('Failed to fetch');
+      }
+
+      const target = decodeURIComponent(url.split('url=')[1] || '');
+      if (target.includes('+refs/heads/?format=JSON')) {
+        return new Response(`)]}'\n{"main":{"value":"abc"}}`, {
+          status: 200,
+          headers: { 'Content-Type': 'application/json' },
+        });
+      }
+      if (target.includes('/+/refs/heads/main?format=JSON')) {
+        return new Response(
+          `)]}'\n{"commit":"abc","author":{"name":"A","time":"Wed Mar 26 20:38:51 2025 -0700"},"message":"Latest change"}`,
+          { status: 200, headers: { 'Content-Type': 'application/json' } }
+        );
+      }
+      if (target.includes('+archive/refs/heads/main.tar.gz') && init?.method === 'HEAD') {
+        return new Response(null, {
+          status: 200,
+          headers: { 'Content-Length': '8192' },
+        });
+      }
+      if (target.endsWith('/?format=JSON')) {
+        return new Response(
+          `)]}'\n{"name":"chromium/src","description":"Chromium browser source"}`,
+          { status: 200, headers: { 'Content-Type': 'application/json' } }
+        );
+      }
+
+      throw new Error(`Unexpected URL: ${target}`);
+    });
+
+    const data = await new GerritDriver().fetchRepo(
+      'chromium',
+      'src',
+      undefined,
+      'chromium.googlesource.com',
+      undefined,
+      'chromium/src'
+    );
+
+    expect(data).toMatchObject({
+      platform: 'gerrit',
+      host: 'chromium.googlesource.com',
+      owner: 'chromium',
+      repo: 'src',
+      description: 'Chromium browser source',
+      defaultBranch: 'main',
+      sizeRawKb: 8,
+      sizeSource: 'archive',
+    });
+    expect(String(fetchMock.mock.calls[1][0])).toContain('/api/proxy?url=');
+  });
+
+  it('surfaces the CLI fallback when Gerrit direct and proxy requests both fail', async () => {
+    vi.mocked(fetch).mockRejectedValue(new TypeError('Failed to fetch'));
+
+    await expect(
+      new GerritDriver().fetchRepo(
+        'chromium',
+        'src',
+        undefined,
+        'chromium.googlesource.com',
+        undefined,
+        'chromium/src'
+      )
+    ).rejects.toMatchObject({
+      platform: 'gerrit',
+      status: 0,
+      isCorsBlocked: true,
+      message: CORS_PROXY_FALLBACK_MESSAGE,
+    });
   });
 
   it('loads Codeberg/Gitea metadata through the proxy when the direct request is blocked', async () => {

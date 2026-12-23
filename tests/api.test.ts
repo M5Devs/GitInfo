@@ -6,6 +6,7 @@ import {
   checkUserStarredRepo,
   checkUserSponsoringAccount,
   detectPrivateRepoScope,
+  parseGitHubLastPage,
   GitHubApiError,
   setStoredPat,
   getStoredPat,
@@ -28,6 +29,16 @@ describe('GitHub API Module', () => {
   beforeEach(() => {
     vi.stubGlobal('fetch', vi.fn());
     localStorage.clear();
+  });
+
+  it('parses the last page from a GitHub Link header', () => {
+    expect(
+      parseGitHubLastPage(
+        '<https://api.github.com/repos/acme/demo/commits?per_page=1&page=2>; rel="next", <https://api.github.com/repos/acme/demo/commits?per_page=1&page=1250300>; rel="last"'
+      )
+    ).toBe(1250300);
+    expect(parseGitHubLastPage('<https://api.github.com/commits?page=2>; rel="next"')).toBeNull();
+    expect(parseGitHubLastPage(null)).toBeNull();
   });
 
   afterEach(() => {
