@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2026-12-22T13:11:06.050Z",
+  "lastUpdated": "2026-12-23T05:16:52.044Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "gradle",
       "avatar_url": "https://github.com/gradle.png?size=80",
       "html_url": "https://github.com/gradle/gradle",
-      "stars": 18980,
-      "forks": 5223,
+      "stars": 18981,
+      "forks": 5226,
       "language": "Groovy",
       "description": "Adaptable, fast automation for all",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "bregman-arie",
       "avatar_url": "https://github.com/bregman-arie.png?size=80",
       "html_url": "https://github.com/bregman-arie/devops-resources",
-      "stars": 9755,
+      "stars": 9754,
       "forks": 2423,
       "language": "Groovy",
       "description": "DevOps resources - Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP",
@@ -38,8 +38,8 @@
       "owner": "rundeck",
       "avatar_url": "https://github.com/rundeck.png?size=80",
       "html_url": "https://github.com/rundeck/rundeck",
-      "stars": 6399,
-      "forks": 994,
+      "stars": 6401,
+      "forks": 992,
       "language": "Groovy",
       "description": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts",
       "size": 0
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/groovy",
       "stars": 5508,
-      "forks": 1918,
+      "forks": 1919,
       "language": "Groovy",
       "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
       "size": 0
@@ -77,8 +77,8 @@
       "owner": "ben-manes",
       "avatar_url": "https://github.com/ben-manes.png?size=80",
       "html_url": "https://github.com/ben-manes/gradle-versions-plugin",
-      "stars": 4089,
-      "forks": 204,
+      "stars": 4090,
+      "forks": 203,
       "language": "Groovy",
       "description": "Gradle plugin to discover dependency updates",
       "size": 0
@@ -104,7 +104,7 @@
       "avatar_url": "https://github.com/nextflow-io.png?size=80",
       "html_url": "https://github.com/nextflow-io/nextflow",
       "stars": 3556,
-      "forks": 837,
+      "forks": 836,
       "language": "Groovy",
       "description": "A workflow language for data-driven computational pipelines",
       "size": 0
@@ -142,8 +142,8 @@
       "owner": "SmartThingsCommunity",
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
-      "stars": 2674,
-      "forks": 85561,
+      "stars": 2673,
+      "forks": 85553,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "size": 0
@@ -169,7 +169,7 @@
       "avatar_url": "https://github.com/jenkinsci.png?size=80",
       "html_url": "https://github.com/jenkinsci/job-dsl-plugin",
       "stars": 1925,
-      "forks": 819,
+      "forks": 820,
       "language": "Groovy",
       "description": "A Groovy DSL for Jenkins Jobs",
       "size": 0
@@ -182,7 +182,7 @@
       "avatar_url": "https://github.com/google.png?size=80",
       "html_url": "https://github.com/google/protobuf-gradle-plugin",
       "stars": 1833,
-      "forks": 294,
+      "forks": 295,
       "language": "Groovy",
       "description": "Protobuf Plugin for Gradle",
       "size": 0
@@ -507,7 +507,7 @@
       "avatar_url": "https://github.com/spockframework.png?size=80",
       "html_url": "https://github.com/spockframework/spock-example",
       "stars": 786,
-      "forks": 502,
+      "forks": 503,
       "language": "Groovy",
       "description": "Spock example specifications along with ready-to-go Gradle and Maven builds",
       "size": 0
@@ -520,7 +520,7 @@
       "avatar_url": "https://github.com/airbnb.png?size=80",
       "html_url": "https://github.com/airbnb/okreplay",
       "stars": 781,
-      "forks": 71,
+      "forks": 70,
       "language": "Groovy",
       "description": "📼 Record and replay OkHttp network interaction in your tests.",
       "size": 0
@@ -611,7 +611,7 @@
       "avatar_url": "https://github.com/NationalSecurityAgency.png?size=80",
       "html_url": "https://github.com/NationalSecurityAgency/skills-service",
       "stars": 722,
-      "forks": 139,
+      "forks": 140,
       "language": "Groovy",
       "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
       "size": 0
@@ -688,7 +688,7 @@
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/bigtop",
-      "stars": 684,
+      "stars": 685,
       "forks": 529,
       "language": "Groovy",
       "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components.",
@@ -844,7 +844,7 @@
       "owner": "ajoberstar",
       "avatar_url": "https://github.com/ajoberstar.png?size=80",
       "html_url": "https://github.com/ajoberstar/gradle-git",
-      "stars": 561,
+      "stars": 560,
       "forks": 87,
       "language": "Groovy",
       "description": "Git plugin for Gradle",
