@@ -50,6 +50,8 @@ export interface GitHubRepoData {
   updated_at: string;
   subscribers_count?: number;
   network_count?: number;
+  mirror_url?: string | null;
+  original_url?: string | null;
 }
 
 export type GitHubLanguagesData = Record<string, number>;
@@ -204,6 +206,8 @@ function normalizeGitHubRepo(
     htmlUrl: repoData.html_url || `https://github.com/${owner}/${repo}`,
     avatarUrl: repoData.owner?.avatar_url || '',
     homepage: repoData.homepage || null,
+    mirrorUrl: repoData.mirror_url || undefined,
+    originalUrl: repoData.original_url || undefined,
   };
 }
 

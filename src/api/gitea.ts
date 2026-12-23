@@ -40,6 +40,8 @@ interface GiteaRepository {
   html_url: string;
   website?: string;
   avatar_url?: string;
+  mirror_url?: string | null;
+  original_url?: string | null;
   licenses?: string[] | null;
   license?: string | GiteaLicense | null;
   owner?: {
@@ -414,5 +416,7 @@ function normalizeGiteaRepository(
     htmlUrl: repository.html_url || `https://${host}/${owner}/${repo}`,
     avatarUrl: repository.owner?.avatar_url || repository.avatar_url || '',
     homepage: repository.website || null,
+    mirrorUrl: repository.mirror_url || undefined,
+    originalUrl: repository.original_url || undefined,
   };
 }

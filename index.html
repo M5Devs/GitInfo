@@ -523,6 +523,19 @@
               </div>
             </div>
 
+            <!-- MIRROR DETECTION BANNER -->
+            <div id="mirror-banner" class="hidden flex-col gap-3 rounded-2xl border border-indigo-500/30 bg-indigo-500/5 p-4 sm:p-5 shadow-lg z-10 max-w-full" aria-live="polite">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex flex-col min-w-0">
+                  <h3 class="text-xs sm:text-sm font-bold text-indigo-200">🪞 Repository Mirror Detected</h3>
+                  <p id="mirror-subtitle" class="mt-1 text-[11px] sm:text-xs text-slate-400 leading-relaxed break-words"></p>
+                </div>
+                <button id="mirror-switch-btn" type="button" class="w-full sm:w-auto shrink-0 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-semibold shadow-lg shadow-indigo-500/20 transition-all focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                  Switch to Mirror →
+                </button>
+              </div>
+            </div>
+
             <!-- HERO SIZE DISPLAY & GAUGE BAR -->
             <div class="bg-slate-950/80 border border-indigo-500/20 rounded-2xl p-4 sm:p-6 flex flex-col gap-4 relative overflow-hidden shadow-inner z-10 max-w-full">
               <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 max-w-full">

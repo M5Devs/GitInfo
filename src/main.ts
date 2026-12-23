@@ -9,6 +9,7 @@ import {
   formatProjectAge,
 } from './utils/formatters';
 import { renderCommitMetric } from './utils/commitMetric';
+import { findRepositoryMirror, type MirrorInfo } from './utils/mirrors';
 import {
   calculateLanguageBreakdown,
   getLanguageColor,
@@ -209,6 +210,9 @@ const shareLinkBtn = document.getElementById('share-link-btn') as HTMLButtonElem
 const repoDescription = document.getElementById('repo-description') as HTMLParagraphElement;
 const homepageContainer = document.getElementById('homepage-container') as HTMLElement;
 const homepageLink = document.getElementById('homepage-link') as HTMLAnchorElement;
+const mirrorBanner = document.getElementById('mirror-banner') as HTMLElement;
+const mirrorSubtitle = document.getElementById('mirror-subtitle') as HTMLElement;
+const mirrorSwitchBtn = document.getElementById('mirror-switch-btn') as HTMLButtonElement;
 
 // Hero Metrics
 const heroSizeValue = document.getElementById('hero-size-value') as HTMLElement;
@@ -333,6 +337,7 @@ let currentBillingCycle: 'monthly' | 'annually' = 'monthly';
 let currentRepoIsPrivate = false;
 let currentInspection: ParsedRepo | null = null;
 let currentRepoData: RepoData | null = null;
+let currentMirror: MirrorInfo | null = null;
 let recentActivityKind: 'issues' | 'prs' | null = null;
 let recentActivityRequest = 0;
 let languageXrayLanguage: string | null = null;
@@ -1039,6 +1044,13 @@ function setupEventListeners(): void {
     }
   });
 
+  mirrorSwitchBtn?.addEventListener('click', () => {
+    if (!currentMirror) return;
+    repoInput.value = currentMirror.canonicalUrl;
+    hideInputError();
+    navigateTo(`/?repo=${encodeURIComponent(currentMirror.canonicalUrl)}`);
+  });
+
   copyShallowCmdBtn?.addEventListener('click', () => {
     const cmdText = shallowCloneCmd.textContent || '';
     if (navigator.clipboard && cmdText) {
@@ -1517,6 +1529,35 @@ function showError(
   errorCard.classList.remove('hidden');
 }
 
+function renderMirrorBanner(repo: RepoData): void {
+  const inspectionTarget =
+    currentInspection && currentInspection.platform === repo.platform
+      ? currentInspection.project
+      : undefined;
+  const mirror = findRepositoryMirror(
+    repo.platform,
+    repo.host || '',
+    inspectionTarget || `${repo.owner}/${repo.repo}`,
+    repo.description,
+    repo.originalUrl || repo.mirrorUrl
+  );
+
+  currentMirror = mirror;
+
+  if (!mirror) {
+    mirrorBanner.classList.add('hidden');
+    mirrorBanner.classList.remove('flex');
+    mirrorSubtitle.textContent = '';
+    mirrorSwitchBtn.textContent = 'Switch to Mirror →';
+    return;
+  }
+
+  mirrorSubtitle.textContent = `A synchronized mirror exists on ${mirror.label}. Switch to inspect full community metrics and formatted weights.`;
+  mirrorSwitchBtn.textContent = `Switch to Mirror (${mirror.target}) →`;
+  mirrorBanner.classList.remove('hidden');
+  mirrorBanner.classList.add('flex');
+}
+
 function renderDashboard(repo: RepoData): void {
   loadingSkeleton.classList.add('hidden');
   loadingSkeleton.classList.remove('flex');
@@ -1526,6 +1567,7 @@ function renderDashboard(repo: RepoData): void {
   closeLanguageXray();
   closeRecentActivity();
   currentRepoIsPrivate = repo.isPrivate;
+  renderMirrorBanner(repo);
   applyRepoVisibilityBadge(repoVisibility, currentRepoIsPrivate);
   applyPlatformBadge(repoPlatformBadge, repo.platform, repo.host);
 

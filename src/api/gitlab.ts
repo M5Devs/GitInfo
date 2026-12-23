@@ -54,6 +54,8 @@ interface GitLabProject {
     nickname?: string;
     spdx_identifier?: string;
   } | null;
+  mirror_url?: string | null;
+  original_url?: string | null;
 }
 
 interface GitLabCommit {
@@ -577,5 +579,7 @@ function normalizeGitLabProject(
     htmlUrl: project.web_url || `https://${host}/${pathWithNamespace}`,
     avatarUrl: project.avatar_url || project.namespace?.avatar_url || '',
     homepage: null,
+    mirrorUrl: project.mirror_url || undefined,
+    originalUrl: project.original_url || undefined,
   };
 }

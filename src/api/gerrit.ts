@@ -18,6 +18,8 @@ interface GitilesProject {
   name?: string;
   clone_url?: string;
   description?: string;
+  mirror_url?: string;
+  original_url?: string;
 }
 
 interface GitilesRef {
@@ -49,6 +51,8 @@ interface GerritProject {
   name?: string;
   description?: string;
   state?: string;
+  mirror_url?: string;
+  original_url?: string;
   web_links?: Array<{ name?: string; url?: string }>;
 }
 
@@ -359,6 +363,8 @@ function buildGitilesRepo(
     htmlUrl: webUrl,
     avatarUrl: GERRIT_AVATAR,
     homepage: null,
+    mirrorUrl: projectInfo.mirror_url,
+    originalUrl: projectInfo.original_url,
   };
 }
 
@@ -431,6 +437,8 @@ function buildGerritRestRepo(
     htmlUrl: webLink || `${baseUrl}/${encodeProject(project)}`,
     avatarUrl: GERRIT_AVATAR,
     homepage: null,
+    mirrorUrl: projectInfo.mirror_url,
+    originalUrl: projectInfo.original_url,
   };
 }
 

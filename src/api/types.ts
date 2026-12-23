@@ -59,6 +59,8 @@ export interface RepoData {
   htmlUrl: string;
   avatarUrl: string;
   homepage?: string | null;
+  mirrorUrl?: string;
+  originalUrl?: string;
 }
 
 export interface PlatformDriver {

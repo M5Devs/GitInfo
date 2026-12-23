@@ -35,6 +35,8 @@ interface CodebergRepo {
   updated_at: string;
   html_url: string;
   website?: string;
+  mirror_url?: string | null;
+  original_url?: string | null;
   license?: string | { name?: string; spdx_id?: string; spdx?: string } | null;
   owner?: {
     login?: string;
@@ -408,5 +410,7 @@ function normalizeCodebergRepo(
     htmlUrl: repoData.html_url || `https://${host}/${owner}/${repo}`,
     avatarUrl: repoData.owner?.avatar_url || '',
     homepage: repoData.website || null,
+    mirrorUrl: repoData.mirror_url || undefined,
+    originalUrl: repoData.original_url || undefined,
   };
 }
