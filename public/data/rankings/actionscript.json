@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-23T05:16:49.819Z",
+  "lastUpdated": "2026-12-24T05:22:35.971Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "TerryCavanagh",
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
-      "stars": 8071,
-      "forks": 614,
+      "stars": 8072,
+      "forks": 615,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "open-source-flash",
       "avatar_url": "https://github.com/open-source-flash.png?size=80",
       "html_url": "https://github.com/open-source-flash/open-source-flash",
-      "stars": 7315,
+      "stars": 7316,
       "forks": 111,
       "language": "ActionScript",
       "description": "Petition to open source Flash and Shockwave spec",
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3141,
+      "stars": 3142,
       "forks": 811,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -350,7 +350,7 @@
       "owner": "analgesicproductions",
       "avatar_url": "https://github.com/analgesicproductions.png?size=80",
       "html_url": "https://github.com/analgesicproductions/Anodyne-1-Repo",
-      "stars": 392,
+      "stars": 393,
       "forks": 38,
       "language": "ActionScript",
       "description": "Anodyne 1 Source Code",
@@ -1144,7 +1144,7 @@
       "avatar_url": "https://github.com/st33d.png?size=80",
       "html_url": "https://github.com/st33d/red-rogue",
       "stars": 151,
-      "forks": 16,
+      "forks": 17,
       "language": "ActionScript",
       "description": "flex roguelike",
       "size": 0
@@ -1248,7 +1248,7 @@
       "avatar_url": "https://github.com/sephiroth74.png?size=80",
       "html_url": "https://github.com/sephiroth74/purePDF",
       "stars": 139,
-      "forks": 60,
+      "forks": 59,
       "language": "ActionScript",
       "description": "A complete actionscript PDF library",
       "size": 0
@@ -1268,6 +1268,19 @@
     },
     {
       "rank": 98,
+      "name": "BleachVsNaruto",
+      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
+      "owner": "5DPLAY-Game-Studio",
+      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
+      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
+      "stars": 136,
+      "forks": 30,
+      "language": "ActionScript",
+      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
+      "size": 0
+    },
+    {
+      "rank": 99,
       "name": "secure-swfupload",
       "full_name": "WordPress/secure-swfupload",
       "owner": "WordPress",
@@ -1277,19 +1290,6 @@
       "forks": 45,
       "language": "ActionScript",
       "description": "A fork of the long-abandoned SWFUpload project, maintained by WordPress and others to ensure that a secure version of SWFUpload exists. Report security vulnerabilities to swfupload-security@wordpress.org.",
-      "size": 0
-    },
-    {
-      "rank": 99,
-      "name": "BleachVsNaruto",
-      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
-      "owner": "5DPLAY-Game-Studio",
-      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
-      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
-      "stars": 135,
-      "forks": 30,
-      "language": "ActionScript",
-      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     },
     {
