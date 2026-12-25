@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-24T05:22:35.971Z",
+  "lastUpdated": "2026-12-25T05:05:18.100Z",
   "repos": [
     {
       "rank": 1,
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3142,
+      "stars": 3141,
       "forks": 811,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -155,7 +155,7 @@
       "owner": "InQuest",
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
-      "stars": 946,
+      "stars": 945,
       "forks": 203,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
@@ -234,7 +234,7 @@
       "avatar_url": "https://github.com/away3d.png?size=80",
       "html_url": "https://github.com/away3d/away3d-core-fp11",
       "stars": 642,
-      "forks": 264,
+      "forks": 265,
       "language": "ActionScript",
       "description": "Away3D engine for Flash Player 11",
       "size": 0
@@ -631,6 +631,19 @@
     },
     {
       "rank": 49,
+      "name": "raisetheempires",
+      "full_name": "AcidCaos/raisetheempires",
+      "owner": "AcidCaos",
+      "avatar_url": "https://github.com/AcidCaos.png?size=80",
+      "html_url": "https://github.com/AcidCaos/raisetheempires",
+      "stars": 265,
+      "forks": 72,
+      "language": "ActionScript",
+      "description": "The Empires & Allies preservation project",
+      "size": 0
+    },
+    {
+      "rank": 50,
       "name": "Flint",
       "full_name": "richardlord/Flint",
       "owner": "richardlord",
@@ -643,7 +656,7 @@
       "size": 0
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "SWFWire",
       "full_name": "magicalhobo/SWFWire",
       "owner": "magicalhobo",
@@ -656,7 +669,7 @@
       "size": 0
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "AS3WebSocket",
       "full_name": "theturtle32/AS3WebSocket",
       "owner": "theturtle32",
@@ -669,7 +682,7 @@
       "size": 0
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "DragonBonesAS",
       "full_name": "DragonBones/DragonBonesAS",
       "owner": "DragonBones",
@@ -682,7 +695,7 @@
       "size": 0
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Flixel-Power-Tools",
       "full_name": "photonstorm/Flixel-Power-Tools",
       "owner": "photonstorm",
@@ -695,7 +708,7 @@
       "size": 0
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "MMORPG",
       "full_name": "dianbaer/MMORPG",
       "owner": "dianbaer",
@@ -708,7 +721,7 @@
       "size": 0
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "as3httpclient",
       "full_name": "gabriel/as3httpclient",
       "owner": "gabriel",
@@ -721,7 +734,7 @@
       "size": 0
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "FlashWavRecorder",
       "full_name": "michalstocki/FlashWavRecorder",
       "owner": "michalstocki",
@@ -734,7 +747,7 @@
       "size": 0
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "Papervision3D",
       "full_name": "Papervision3D/Papervision3D",
       "owner": "Papervision3D",
@@ -747,7 +760,7 @@
       "size": 0
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "avmplus",
       "full_name": "adobe/avmplus",
       "owner": "adobe",
@@ -760,7 +773,7 @@
       "size": 0
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "ovmeet",
       "full_name": "ccallcn/ovmeet",
       "owner": "ccallcn",
@@ -773,7 +786,7 @@
       "size": 0
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "swiz-framework",
       "full_name": "swiz/swiz-framework",
       "owner": "swiz",
@@ -786,7 +799,7 @@
       "size": 0
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "avmplus",
       "full_name": "adobe-flash/avmplus",
       "owner": "adobe-flash",
@@ -799,7 +812,7 @@
       "size": 0
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "kingdom",
       "full_name": "noio/kingdom",
       "owner": "noio",
@@ -812,7 +825,7 @@
       "size": 0
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "glitch-avatars",
       "full_name": "tinyspeck/glitch-avatars",
       "owner": "tinyspeck",
@@ -825,7 +838,7 @@
       "size": 0
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "FlashSocket.IO",
       "full_name": "simb/FlashSocket.IO",
       "owner": "simb",
@@ -838,7 +851,7 @@
       "size": 0
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "GrindPlayer",
       "full_name": "kutu/GrindPlayer",
       "owner": "kutu",
@@ -851,7 +864,7 @@
       "size": 0
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "Starling-Filters",
       "full_name": "devon-o/Starling-Filters",
       "owner": "devon-o",
@@ -864,7 +877,7 @@
       "size": 0
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "Flashbang",
       "full_name": "cure53/Flashbang",
       "owner": "cure53",
@@ -877,7 +890,7 @@
       "size": 0
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "flexlib",
       "full_name": "flex-users/flexlib",
       "owner": "flex-users",
@@ -890,7 +903,7 @@
       "size": 0
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "grapefrukt-export",
       "full_name": "grapefrukt/grapefrukt-export",
       "owner": "grapefrukt",
@@ -903,7 +916,7 @@
       "size": 0
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "DesignPanel",
       "full_name": "DragonBones/DesignPanel",
       "owner": "DragonBones",
@@ -916,7 +929,7 @@
       "size": 0
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "FileReader",
       "full_name": "AVapps/FileReader",
       "owner": "AVapps",
@@ -929,7 +942,7 @@
       "size": 0
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "WebViewANE",
       "full_name": "tuarua/WebViewANE",
       "owner": "tuarua",
@@ -942,7 +955,7 @@
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "books",
       "full_name": "zengfeng/books",
       "owner": "zengfeng",
@@ -955,7 +968,7 @@
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "rtmp-streamer",
       "full_name": "chxj1992/rtmp-streamer",
       "owner": "chxj1992",
@@ -968,7 +981,7 @@
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "glitch-items",
       "full_name": "tinyspeck/glitch-items",
       "owner": "tinyspeck",
@@ -981,7 +994,7 @@
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "fzip",
       "full_name": "claus/fzip",
       "owner": "claus",
@@ -994,7 +1007,7 @@
       "size": 0
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "glitch-client",
       "full_name": "tinyspeck/glitch-client",
       "owner": "tinyspeck",
@@ -1007,7 +1020,7 @@
       "size": 0
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "osmf-hls-plugin",
       "full_name": "denivip/osmf-hls-plugin",
       "owner": "denivip",
@@ -1020,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "ElonaPlusCustom-GX",
       "full_name": "Ruin0x11/ElonaPlusCustom-GX",
       "owner": "Ruin0x11",
@@ -1033,7 +1046,7 @@
       "size": 0
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "hamcrest-as3",
       "full_name": "drewbourne/hamcrest-as3",
       "owner": "drewbourne",
@@ -1046,7 +1059,7 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "AutoAni",
       "full_name": "LePtC/AutoAni",
       "owner": "LePtC",
@@ -1059,7 +1072,7 @@
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "ArcusNode",
       "full_name": "OpenRTMFP/ArcusNode",
       "owner": "OpenRTMFP",
@@ -1072,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "GPUImage",
       "full_name": "inspirit/GPUImage",
       "owner": "inspirit",
@@ -1085,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "promise-as3",
       "full_name": "CC-Archived/promise-as3",
       "owner": "CC-Archived",
@@ -1098,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "Hungry-Hero",
       "full_name": "hsharma-design/Hungry-Hero",
       "owner": "hsharma-design",
@@ -1111,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "standingwave3",
       "full_name": "maxl0rd/standingwave3",
       "owner": "maxl0rd",
@@ -1124,7 +1137,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "as3delaunay",
       "full_name": "nodename/as3delaunay",
       "owner": "nodename",
@@ -1137,7 +1150,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "red-rogue",
       "full_name": "st33d/red-rogue",
       "owner": "st33d",
@@ -1150,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "django-filebrowser-no-grappelli",
       "full_name": "wardi/django-filebrowser-no-grappelli",
       "owner": "wardi",
@@ -1163,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "signals-extensions-CommandSignal",
       "full_name": "joelhooks/signals-extensions-CommandSignal",
       "owner": "joelhooks",
@@ -1176,20 +1189,20 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "backyard-monsters-refitted",
       "full_name": "bym-refitted/backyard-monsters-refitted",
       "owner": "bym-refitted",
       "avatar_url": "https://github.com/bym-refitted.png?size=80",
       "html_url": "https://github.com/bym-refitted/backyard-monsters-refitted",
       "stars": 148,
-      "forks": 61,
+      "forks": 60,
       "language": "ActionScript",
       "description": "The Backyard Monsters preservation project 🎮",
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "mockolate",
       "full_name": "drewbourne/mockolate",
       "owner": "drewbourne",
@@ -1202,7 +1215,7 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "numeric-springing",
       "full_name": "TheAllenChou/numeric-springing",
       "owner": "TheAllenChou",
@@ -1215,7 +1228,7 @@
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "Moonshine-IDE",
       "full_name": "Moonshine-IDE/Moonshine-IDE",
       "owner": "Moonshine-IDE",
@@ -1228,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "SoundAS",
       "full_name": "treefortress/SoundAS",
       "owner": "treefortress",
@@ -1241,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "purePDF",
       "full_name": "sephiroth74/purePDF",
       "owner": "sephiroth74",
@@ -1254,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "StarlingPunk",
       "full_name": "asaia/StarlingPunk",
       "owner": "asaia",
@@ -1267,20 +1280,20 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "BleachVsNaruto",
       "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
       "owner": "5DPLAY-Game-Studio",
       "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
       "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
-      "stars": 136,
+      "stars": 137,
       "forks": 30,
       "language": "ActionScript",
       "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "secure-swfupload",
       "full_name": "WordPress/secure-swfupload",
       "owner": "WordPress",
@@ -1290,19 +1303,6 @@
       "forks": 45,
       "language": "ActionScript",
       "description": "A fork of the long-abandoned SWFUpload project, maintained by WordPress and others to ensure that a secure version of SWFUpload exists. Report security vulnerabilities to swfupload-security@wordpress.org.",
-      "size": 0
-    },
-    {
-      "rank": 100,
-      "name": "arcgis-viewer-flex",
-      "full_name": "Esri/arcgis-viewer-flex",
-      "owner": "Esri",
-      "avatar_url": "https://github.com/Esri.png?size=80",
-      "html_url": "https://github.com/Esri/arcgis-viewer-flex",
-      "stars": 134,
-      "forks": 147,
-      "language": "ActionScript",
-      "description": "Source code for ArcGIS Viewer for Flex - a great application framework for web applications.",
       "size": 0
     }
   ]

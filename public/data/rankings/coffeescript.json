@@ -3,7 +3,7 @@
   "label": "CoffeeScript",
   "title": "Top 100 CoffeeScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CoffeeScript.md",
-  "lastUpdated": "2026-12-24T05:22:38.448Z",
+  "lastUpdated": "2026-12-25T05:05:19.014Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "FelisCatus",
       "avatar_url": "https://github.com/FelisCatus.png?size=80",
       "html_url": "https://github.com/FelisCatus/SwitchyOmega",
-      "stars": 22593,
-      "forks": 3661,
+      "stars": 22595,
+      "forks": 3663,
       "language": "CoffeeScript",
       "description": "No longer maintained, see pinned issues",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "mojs",
       "avatar_url": "https://github.com/mojs.png?size=80",
       "html_url": "https://github.com/mojs/mojs",
-      "stars": 19009,
+      "stars": 19012,
       "forks": 915,
       "language": "CoffeeScript",
       "description": "The motion graphics toolbelt for the web",
@@ -52,7 +52,7 @@
       "avatar_url": "https://github.com/dropbox.png?size=80",
       "html_url": "https://github.com/dropbox/zxcvbn",
       "stars": 16106,
-      "forks": 1005,
+      "forks": 1006,
       "language": "CoffeeScript",
       "description": "Low-Budget Password Strength Estimation",
       "size": 0
@@ -104,7 +104,7 @@
       "avatar_url": "https://github.com/Leonidas-from-XIV.png?size=80",
       "html_url": "https://github.com/Leonidas-from-XIV/node-xml2js",
       "stars": 4957,
-      "forks": 605,
+      "forks": 606,
       "language": "CoffeeScript",
       "description": "XML to JavaScript object converter.",
       "size": 0
@@ -116,7 +116,7 @@
       "owner": "danielgtaylor",
       "avatar_url": "https://github.com/danielgtaylor.png?size=80",
       "html_url": "https://github.com/danielgtaylor/aglio",
-      "stars": 4736,
+      "stars": 4735,
       "forks": 470,
       "language": "CoffeeScript",
       "description": "An API Blueprint renderer with theme support that outputs static HTML",
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/sorich87.png?size=80",
       "html_url": "https://github.com/sorich87/bootstrap-tour",
       "stars": 4394,
-      "forks": 905,
+      "forks": 904,
       "language": "CoffeeScript",
       "description": "Quick and easy product tours with Twitter Bootstrap Popovers",
       "size": 0
@@ -220,7 +220,7 @@
       "owner": "github",
       "avatar_url": "https://github.com/github.png?size=80",
       "html_url": "https://github.com/github/hubot-scripts",
-      "stars": 3520,
+      "stars": 3519,
       "forks": 1792,
       "language": "CoffeeScript",
       "description": "DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in via hubot-scripts.json",
@@ -403,7 +403,7 @@
       "avatar_url": "https://github.com/angular-ui.png?size=80",
       "html_url": "https://github.com/angular-ui/angular-google-maps",
       "stars": 2501,
-      "forks": 1050,
+      "forks": 1049,
       "language": "CoffeeScript",
       "description": "AngularJS directives for the Google Maps Javascript API",
       "size": 0
@@ -650,7 +650,7 @@
       "avatar_url": "https://github.com/ExpediaGroup.png?size=80",
       "html_url": "https://github.com/ExpediaGroup/cyclotron",
       "stars": 1538,
-      "forks": 108,
+      "forks": 109,
       "language": "CoffeeScript",
       "description": "A web platform for constructing dashboards.",
       "size": 0
@@ -741,7 +741,7 @@
       "avatar_url": "https://github.com/f.png?size=80",
       "html_url": "https://github.com/f/omelette",
       "stars": 1404,
-      "forks": 40,
+      "forks": 41,
       "language": "CoffeeScript",
       "description": "Omelette is a simple, template based autocompletion tool for Node and Deno projects with super easy API. (For Bash, Zsh and Fish)",
       "size": 0
@@ -936,7 +936,7 @@
       "avatar_url": "https://github.com/boennemann.png?size=80",
       "html_url": "https://github.com/boennemann/badges",
       "stars": 1200,
-      "forks": 718,
+      "forks": 717,
       "language": "CoffeeScript",
       "description": ":flower_playing_cards: Readme Badges – Gotta catch 'em all",
       "size": 0
@@ -948,7 +948,7 @@
       "owner": "pksunkara",
       "avatar_url": "https://github.com/pksunkara.png?size=80",
       "html_url": "https://github.com/pksunkara/octonode",
-      "stars": 1182,
+      "stars": 1181,
       "forks": 232,
       "language": "CoffeeScript",
       "description": "github api v3 in nodejs",
@@ -1261,7 +1261,7 @@
       "avatar_url": "https://github.com/openstf.png?size=80",
       "html_url": "https://github.com/openstf/adbkit",
       "stars": 875,
-      "forks": 259,
+      "forks": 258,
       "language": "CoffeeScript",
       "description": "A pure Node.js client for the Android Debug Bridge.",
       "size": 0
