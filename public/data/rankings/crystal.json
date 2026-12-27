@@ -3,7 +3,7 @@
   "label": "Crystal",
   "title": "Top 100 Crystal Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ACrystal&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-26T05:04:29.555Z",
+  "lastUpdated": "2026-12-27T04:53:11.546Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "iv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/68407447?v=4",
       "html_url": "https://github.com/iv-org/invidious",
-      "stars": 26456,
-      "forks": 2959,
+      "stars": 26465,
+      "forks": 2962,
       "language": "Crystal",
       "description": "Invidious is an alternative front-end to YouTube",
       "size": 26818,
@@ -27,8 +27,8 @@
       "owner": "crystal-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/crystal",
-      "stars": 20552,
-      "forks": 1746,
+      "stars": 20555,
+      "forks": 1747,
       "language": "Crystal",
       "description": "The Crystal Programming Language",
       "size": 64982,
@@ -57,7 +57,7 @@
       "owner": "kemalcr",
       "avatar_url": "https://avatars.githubusercontent.com/u/15321198?v=4",
       "html_url": "https://github.com/kemalcr/kemal",
-      "stars": 3930,
+      "stars": 3932,
       "forks": 207,
       "language": "Crystal",
       "description": "Fast, Effective, Simple Web Framework",
@@ -72,12 +72,12 @@
       "owner": "vitobotta",
       "avatar_url": "https://avatars.githubusercontent.com/u/283811?v=4",
       "html_url": "https://github.com/vitobotta/hetzner-k3s",
-      "stars": 3744,
+      "stars": 3743,
       "forks": 232,
       "language": "Crystal",
       "description": "The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud",
-      "size": 16385,
-      "sizeFormatted": "16.00 MB",
+      "size": 16397,
+      "sizeFormatted": "16.01 MB",
       "weightTier": "light"
     },
     {
@@ -88,7 +88,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/3624712?v=4",
       "html_url": "https://github.com/veelenga/awesome-crystal",
       "stars": 3580,
-      "forks": 333,
+      "forks": 334,
       "language": "Crystal",
       "description": ":gem: A collection of awesome Crystal libraries, tools, frameworks and software",
       "size": 1041,
@@ -106,8 +106,8 @@
       "forks": 175,
       "language": "Crystal",
       "description": "A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that lasts.",
-      "size": 18376,
-      "sizeFormatted": "17.95 MB",
+      "size": 18421,
+      "sizeFormatted": "17.99 MB",
       "weightTier": "light"
     },
     {
@@ -118,11 +118,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/27691024?v=4",
       "html_url": "https://github.com/amberframework/amber",
       "stars": 2605,
-      "forks": 207,
+      "forks": 206,
       "language": "Crystal",
       "description": "Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final release v1.5.0) is hard deprecated.",
-      "size": 144486,
-      "sizeFormatted": "141.10 MB",
+      "size": 146150,
+      "sizeFormatted": "142.72 MB",
       "weightTier": "heavy"
     },
     {
@@ -147,12 +147,12 @@
       "owner": "owasp-noir",
       "avatar_url": "https://avatars.githubusercontent.com/u/150104587?v=4",
       "html_url": "https://github.com/owasp-noir/noir",
-      "stars": 1686,
+      "stars": 1685,
       "forks": 234,
       "language": "Crystal",
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
-      "size": 214979,
-      "sizeFormatted": "209.94 MB",
+      "size": 216048,
+      "sizeFormatted": "210.98 MB",
       "weightTier": "heavy"
     },
     {
@@ -207,12 +207,12 @@
       "owner": "cloudamqp",
       "avatar_url": "https://avatars.githubusercontent.com/u/1513401?v=4",
       "html_url": "https://github.com/cloudamqp/lavinmq",
-      "stars": 1053,
+      "stars": 1054,
       "forks": 71,
       "language": "Crystal",
       "description": "Ultra quick message queue and streaming server",
-      "size": 25257,
-      "sizeFormatted": "24.67 MB",
+      "size": 25227,
+      "sizeFormatted": "24.64 MB",
       "weightTier": "medium"
     },
     {
@@ -253,7 +253,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/shards",
       "stars": 797,
-      "forks": 119,
+      "forks": 120,
       "language": "Crystal",
       "description": "Dependency manager for the Crystal language",
       "size": 1008,
@@ -331,8 +331,8 @@
       "forks": 40,
       "language": "Crystal",
       "description": "A Language Server Protocol implementation for Crystal. 🔮",
-      "size": 10453,
-      "sizeFormatted": "10.21 MB",
+      "size": 10532,
+      "sizeFormatted": "10.29 MB",
       "weightTier": "light"
     },
     {
@@ -412,21 +412,6 @@
     },
     {
       "rank": 28,
-      "name": "irs",
-      "full_name": "cooperhammond/irs",
-      "owner": "cooperhammond",
-      "avatar_url": "https://avatars.githubusercontent.com/u/11763039?v=4",
-      "html_url": "https://github.com/cooperhammond/irs",
-      "stars": 406,
-      "forks": 24,
-      "language": "Crystal",
-      "description": ":guitar: :notes: A music downloader that understands your metadata needs.",
-      "size": 6733,
-      "sizeFormatted": "6.58 MB",
-      "weightTier": "light"
-    },
-    {
-      "rank": 29,
       "name": "amqproxy",
       "full_name": "cloudamqp/amqproxy",
       "owner": "cloudamqp",
@@ -439,6 +424,21 @@
       "size": 553,
       "sizeFormatted": "553 KB",
       "weightTier": "feather"
+    },
+    {
+      "rank": 29,
+      "name": "irs",
+      "full_name": "cooperhammond/irs",
+      "owner": "cooperhammond",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11763039?v=4",
+      "html_url": "https://github.com/cooperhammond/irs",
+      "stars": 405,
+      "forks": 24,
+      "language": "Crystal",
+      "description": ":guitar: :notes: A music downloader that understands your metadata needs.",
+      "size": 6733,
+      "sizeFormatted": "6.58 MB",
+      "weightTier": "light"
     },
     {
       "rank": 30,
@@ -916,8 +916,8 @@
       "forks": 21,
       "language": "Crystal",
       "description": "SHAInet - a pure Crystal machine learning library",
-      "size": 34814,
-      "sizeFormatted": "34.00 MB",
+      "size": 35260,
+      "sizeFormatted": "34.43 MB",
       "weightTier": "medium"
     },
     {
@@ -1021,12 +1021,27 @@
       "forks": 76,
       "language": "Crystal",
       "description": "📞📱☎️📡🌐 Cloud Native Telecom Initiative (CNTi) Test Suite is a tool to check for and provide feedback on the use of K8s + cloud native best practices in networking applications and platforms",
-      "size": 42176,
+      "size": 42181,
       "sizeFormatted": "41.19 MB",
       "weightTier": "medium"
     },
     {
       "rank": 69,
+      "name": "iyi",
+      "full_name": "iyilang/iyi",
+      "owner": "iyilang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
+      "html_url": "https://github.com/iyilang/iyi",
+      "stars": 186,
+      "forks": 13,
+      "language": "Crystal",
+      "description": "A friendly, fast programming language for people and their agents.",
+      "size": 185035,
+      "sizeFormatted": "180.70 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 70,
       "name": "deadfinder",
       "full_name": "hahwul/deadfinder",
       "owner": "hahwul",
@@ -1039,21 +1054,6 @@
       "size": 25067,
       "sizeFormatted": "24.48 MB",
       "weightTier": "medium"
-    },
-    {
-      "rank": 70,
-      "name": "iyi",
-      "full_name": "iyilang/iyi",
-      "owner": "iyilang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
-      "html_url": "https://github.com/iyilang/iyi",
-      "stars": 185,
-      "forks": 13,
-      "language": "Crystal",
-      "description": "A friendly, fast programming language for people and their agents.",
-      "size": 190078,
-      "sizeFormatted": "185.62 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 71,
@@ -1252,6 +1252,21 @@
     },
     {
       "rank": 84,
+      "name": "gori",
+      "full_name": "hahwul/gori",
+      "owner": "hahwul",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
+      "html_url": "https://github.com/hahwul/gori",
+      "stars": 162,
+      "forks": 22,
+      "language": "Crystal",
+      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
+      "size": 108424,
+      "sizeFormatted": "105.88 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 85,
       "name": "crystal-sqlite3",
       "full_name": "crystal-lang/crystal-sqlite3",
       "owner": "crystal-lang",
@@ -1264,21 +1279,6 @@
       "size": 132,
       "sizeFormatted": "132 KB",
       "weightTier": "feather"
-    },
-    {
-      "rank": 85,
-      "name": "gori",
-      "full_name": "hahwul/gori",
-      "owner": "hahwul",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
-      "html_url": "https://github.com/hahwul/gori",
-      "stars": 160,
-      "forks": 22,
-      "language": "Crystal",
-      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
-      "size": 109341,
-      "sizeFormatted": "106.78 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 86,
@@ -1462,21 +1462,6 @@
     },
     {
       "rank": 98,
-      "name": "msgpack-crystal",
-      "full_name": "crystal-community/msgpack-crystal",
-      "owner": "crystal-community",
-      "avatar_url": "https://avatars.githubusercontent.com/u/30921794?v=4",
-      "html_url": "https://github.com/crystal-community/msgpack-crystal",
-      "stars": 144,
-      "forks": 18,
-      "language": "Crystal",
-      "description": "MessagePack implementation in Crystal msgpack.org[Crystal]",
-      "size": 452,
-      "sizeFormatted": "452 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 99,
       "name": "admiral.cr",
       "full_name": "jwaldrip/admiral.cr",
       "owner": "jwaldrip",
@@ -1491,7 +1476,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "crystal_lib",
       "full_name": "crystal-lang/crystal_lib",
       "owner": "crystal-lang",
@@ -1503,6 +1488,21 @@
       "description": "Automatic binding generator for native libraries in Crystal",
       "size": 144,
       "sizeFormatted": "144 KB",
+      "weightTier": "feather"
+    },
+    {
+      "rank": 100,
+      "name": "msgpack-crystal",
+      "full_name": "crystal-community/msgpack-crystal",
+      "owner": "crystal-community",
+      "avatar_url": "https://avatars.githubusercontent.com/u/30921794?v=4",
+      "html_url": "https://github.com/crystal-community/msgpack-crystal",
+      "stars": 142,
+      "forks": 18,
+      "language": "Crystal",
+      "description": "MessagePack implementation in Crystal msgpack.org[Crystal]",
+      "size": 452,
+      "sizeFormatted": "452 KB",
       "weightTier": "feather"
     }
   ]
