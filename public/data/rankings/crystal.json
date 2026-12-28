@@ -3,7 +3,7 @@
   "label": "Crystal",
   "title": "Top 100 Crystal Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3ACrystal&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-27T04:53:11.546Z",
+  "lastUpdated": "2026-12-28T05:20:50.594Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "iv-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/68407447?v=4",
       "html_url": "https://github.com/iv-org/invidious",
-      "stars": 26465,
-      "forks": 2962,
+      "stars": 26470,
+      "forks": 2963,
       "language": "Crystal",
       "description": "Invidious is an alternative front-end to YouTube",
       "size": 26818,
@@ -27,8 +27,8 @@
       "owner": "crystal-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/6539796?v=4",
       "html_url": "https://github.com/crystal-lang/crystal",
-      "stars": 20555,
-      "forks": 1747,
+      "stars": 20560,
+      "forks": 1748,
       "language": "Crystal",
       "description": "The Crystal Programming Language",
       "size": 64982,
@@ -57,7 +57,7 @@
       "owner": "kemalcr",
       "avatar_url": "https://avatars.githubusercontent.com/u/15321198?v=4",
       "html_url": "https://github.com/kemalcr/kemal",
-      "stars": 3932,
+      "stars": 3933,
       "forks": 207,
       "language": "Crystal",
       "description": "Fast, Effective, Simple Web Framework",
@@ -72,12 +72,12 @@
       "owner": "vitobotta",
       "avatar_url": "https://avatars.githubusercontent.com/u/283811?v=4",
       "html_url": "https://github.com/vitobotta/hetzner-k3s",
-      "stars": 3743,
+      "stars": 3744,
       "forks": 232,
       "language": "Crystal",
       "description": "The easiest and fastest way to create production-ready Kubernetes clusters on Hetzner Cloud",
-      "size": 16397,
-      "sizeFormatted": "16.01 MB",
+      "size": 15807,
+      "sizeFormatted": "15.44 MB",
       "weightTier": "light"
     },
     {
@@ -91,8 +91,8 @@
       "forks": 334,
       "language": "Crystal",
       "description": ":gem: A collection of awesome Crystal libraries, tools, frameworks and software",
-      "size": 1041,
-      "sizeFormatted": "1.02 MB",
+      "size": 1064,
+      "sizeFormatted": "1.04 MB",
       "weightTier": "light"
     },
     {
@@ -102,7 +102,7 @@
       "owner": "luckyframework",
       "avatar_url": "https://avatars.githubusercontent.com/u/24882045?v=4",
       "html_url": "https://github.com/luckyframework/lucky",
-      "stars": 2734,
+      "stars": 2733,
       "forks": 175,
       "language": "Crystal",
       "description": "A full-featured Crystal web framework that catches bugs for you, runs incredibly fast, and helps you write code that lasts.",
@@ -121,8 +121,8 @@
       "forks": 206,
       "language": "Crystal",
       "description": "Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final release v1.5.0) is hard deprecated.",
-      "size": 146150,
-      "sizeFormatted": "142.72 MB",
+      "size": 146583,
+      "sizeFormatted": "143.15 MB",
       "weightTier": "heavy"
     },
     {
@@ -147,12 +147,12 @@
       "owner": "owasp-noir",
       "avatar_url": "https://avatars.githubusercontent.com/u/150104587?v=4",
       "html_url": "https://github.com/owasp-noir/noir",
-      "stars": 1685,
+      "stars": 1688,
       "forks": 234,
       "language": "Crystal",
       "description": "Hunt every Endpoint in your code, expose Shadow APIs, map the Attack Surface.",
-      "size": 216048,
-      "sizeFormatted": "210.98 MB",
+      "size": 214674,
+      "sizeFormatted": "209.64 MB",
       "weightTier": "heavy"
     },
     {
@@ -211,8 +211,8 @@
       "forks": 71,
       "language": "Crystal",
       "description": "Ultra quick message queue and streaming server",
-      "size": 25227,
-      "sizeFormatted": "24.64 MB",
+      "size": 25249,
+      "sizeFormatted": "24.66 MB",
       "weightTier": "medium"
     },
     {
@@ -298,7 +298,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/50491450?v=4",
       "html_url": "https://github.com/crystal-ameba/ameba",
       "stars": 574,
-      "forks": 47,
+      "forks": 46,
       "language": "Crystal",
       "description": "A static code analysis tool for Crystal",
       "size": 48130,
@@ -361,7 +361,7 @@
       "forks": 35,
       "language": "Crystal",
       "description": "The batteries-included web framework for Crystal.",
-      "size": 17071,
+      "size": 17069,
       "sizeFormatted": "16.67 MB",
       "weightTier": "light"
     },
@@ -391,8 +391,8 @@
       "forks": 22,
       "language": "Crystal",
       "description": "ActivityPub (https://www.w3.org/TR/activitypub/) server for individual users and small groups.",
-      "size": 25520,
-      "sizeFormatted": "24.92 MB",
+      "size": 25598,
+      "sizeFormatted": "25.00 MB",
       "weightTier": "medium"
     },
     {
@@ -676,8 +676,8 @@
       "forks": 16,
       "language": "Crystal",
       "description": "HTTP and REST client for Crystal",
-      "size": 1000,
-      "sizeFormatted": "1000 KB",
+      "size": 1004,
+      "sizeFormatted": "1004 KB",
       "weightTier": "feather"
     },
     {
@@ -982,6 +982,21 @@
     },
     {
       "rank": 66,
+      "name": "iyi",
+      "full_name": "iyilang/iyi",
+      "owner": "iyilang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
+      "html_url": "https://github.com/iyilang/iyi",
+      "stars": 189,
+      "forks": 13,
+      "language": "Crystal",
+      "description": "A friendly, fast programming language for people and their agents.",
+      "size": 195630,
+      "sizeFormatted": "191.04 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 67,
       "name": "active_record.cr",
       "full_name": "waterlink/active_record.cr",
       "owner": "waterlink",
@@ -996,7 +1011,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "baked_file_system",
       "full_name": "schovi/baked_file_system",
       "owner": "schovi",
@@ -1011,7 +1026,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "testsuite",
       "full_name": "lfn-cnti/testsuite",
       "owner": "lfn-cnti",
@@ -1024,21 +1039,6 @@
       "size": 42181,
       "sizeFormatted": "41.19 MB",
       "weightTier": "medium"
-    },
-    {
-      "rank": 69,
-      "name": "iyi",
-      "full_name": "iyilang/iyi",
-      "owner": "iyilang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/327116875?v=4",
-      "html_url": "https://github.com/iyilang/iyi",
-      "stars": 186,
-      "forks": 13,
-      "language": "Crystal",
-      "description": "A friendly, fast programming language for people and their agents.",
-      "size": 185035,
-      "sizeFormatted": "180.70 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 70,
@@ -1078,7 +1078,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/24882045?v=4",
       "html_url": "https://github.com/luckyframework/avram",
       "stars": 183,
-      "forks": 69,
+      "forks": 70,
       "language": "Crystal",
       "description": "A Crystal database wrapper for reading, writing, and migrating Postgres databases.",
       "size": 34606,
@@ -1237,6 +1237,21 @@
     },
     {
       "rank": 83,
+      "name": "gori",
+      "full_name": "hahwul/gori",
+      "owner": "hahwul",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
+      "html_url": "https://github.com/hahwul/gori",
+      "stars": 163,
+      "forks": 22,
+      "language": "Crystal",
+      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
+      "size": 109166,
+      "sizeFormatted": "106.61 MB",
+      "weightTier": "heavy"
+    },
+    {
+      "rank": 84,
       "name": "num.cr",
       "full_name": "crystal-data/num.cr",
       "owner": "crystal-data",
@@ -1249,21 +1264,6 @@
       "size": 5413,
       "sizeFormatted": "5.29 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 84,
-      "name": "gori",
-      "full_name": "hahwul/gori",
-      "owner": "hahwul",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13212227?v=4",
-      "html_url": "https://github.com/hahwul/gori",
-      "stars": 162,
-      "forks": 22,
-      "language": "Crystal",
-      "description": "A fast, keyboard-driven HTTP intercepting proxy and pentesting toolkit for the terminal built for humans and AI agents alike.",
-      "size": 108424,
-      "sizeFormatted": "105.88 MB",
-      "weightTier": "heavy"
     },
     {
       "rank": 85,
