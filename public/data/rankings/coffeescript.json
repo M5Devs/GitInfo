@@ -3,7 +3,7 @@
   "label": "CoffeeScript",
   "title": "Top 100 CoffeeScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/CoffeeScript.md",
-  "lastUpdated": "2026-12-28T05:19:47.431Z",
+  "lastUpdated": "2026-12-29T06:24:10.053Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "FelisCatus",
       "avatar_url": "https://github.com/FelisCatus.png?size=80",
       "html_url": "https://github.com/FelisCatus/SwitchyOmega",
-      "stars": 22597,
-      "forks": 3668,
+      "stars": 22594,
+      "forks": 3669,
       "language": "CoffeeScript",
       "description": "No longer maintained, see pinned issues",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "mojs",
       "avatar_url": "https://github.com/mojs.png?size=80",
       "html_url": "https://github.com/mojs/mojs",
-      "stars": 19020,
+      "stars": 19023,
       "forks": 916,
       "language": "CoffeeScript",
       "description": "The motion graphics toolbelt for the web",
@@ -38,7 +38,7 @@
       "owner": "jashkenas",
       "avatar_url": "https://github.com/jashkenas.png?size=80",
       "html_url": "https://github.com/jashkenas/coffeescript",
-      "stars": 16597,
+      "stars": 16596,
       "forks": 1974,
       "language": "CoffeeScript",
       "description": "Unfancy JavaScript",
@@ -51,8 +51,8 @@
       "owner": "dropbox",
       "avatar_url": "https://github.com/dropbox.png?size=80",
       "html_url": "https://github.com/dropbox/zxcvbn",
-      "stars": 16108,
-      "forks": 1005,
+      "stars": 16107,
+      "forks": 1004,
       "language": "CoffeeScript",
       "description": "Low-Budget Password Strength Estimation",
       "size": 0
@@ -64,7 +64,7 @@
       "owner": "michaelvillar",
       "avatar_url": "https://github.com/michaelvillar.png?size=80",
       "html_url": "https://github.com/michaelvillar/dynamics.js",
-      "stars": 7532,
+      "stars": 7531,
       "forks": 398,
       "language": "CoffeeScript",
       "description": "Javascript library to create physics-based animations",
@@ -103,7 +103,7 @@
       "owner": "Leonidas-from-XIV",
       "avatar_url": "https://github.com/Leonidas-from-XIV.png?size=80",
       "html_url": "https://github.com/Leonidas-from-XIV/node-xml2js",
-      "stars": 4958,
+      "stars": 4957,
       "forks": 606,
       "language": "CoffeeScript",
       "description": "XML to JavaScript object converter.",
@@ -116,7 +116,7 @@
       "owner": "danielgtaylor",
       "avatar_url": "https://github.com/danielgtaylor.png?size=80",
       "html_url": "https://github.com/danielgtaylor/aglio",
-      "stars": 4735,
+      "stars": 4736,
       "forks": 470,
       "language": "CoffeeScript",
       "description": "An API Blueprint renderer with theme support that outputs static HTML",
@@ -129,7 +129,7 @@
       "owner": "jariz",
       "avatar_url": "https://github.com/jariz.png?size=80",
       "html_url": "https://github.com/jariz/vibrant.js",
-      "stars": 4573,
+      "stars": 4571,
       "forks": 226,
       "language": "CoffeeScript",
       "description": "Extract prominent colors from an image. JS port of Android's Palette.",
@@ -208,7 +208,7 @@
       "avatar_url": "https://github.com/Pagedraw.png?size=80",
       "html_url": "https://github.com/Pagedraw/pagedraw",
       "stars": 3551,
-      "forks": 457,
+      "forks": 456,
       "language": "CoffeeScript",
       "description": "a UI builder for React web apps",
       "size": 0
@@ -220,8 +220,8 @@
       "owner": "github",
       "avatar_url": "https://github.com/github.png?size=80",
       "html_url": "https://github.com/github/hubot-scripts",
-      "stars": 3519,
-      "forks": 1792,
+      "stars": 3518,
+      "forks": 1791,
       "language": "CoffeeScript",
       "description": "DEPRECATED, see https://github.com/github/hubot-scripts/issues/1113 for details - optional scripts for hubot, opt in via hubot-scripts.json",
       "size": 0
@@ -298,7 +298,7 @@
       "owner": "dmauro",
       "avatar_url": "https://github.com/dmauro.png?size=80",
       "html_url": "https://github.com/dmauro/Keypress",
-      "stars": 3146,
+      "stars": 3145,
       "forks": 307,
       "language": "CoffeeScript",
       "description": "A keyboard input capturing utility in which any key can be a modifier key.",
@@ -337,7 +337,7 @@
       "owner": "leafo",
       "avatar_url": "https://github.com/leafo.png?size=80",
       "html_url": "https://github.com/leafo/sticky-kit",
-      "stars": 2865,
+      "stars": 2866,
       "forks": 492,
       "language": "CoffeeScript",
       "description": "A jQuery plugin for creating smart sticky elements",
@@ -623,7 +623,7 @@
       "owner": "sgentle",
       "avatar_url": "https://github.com/sgentle.png?size=80",
       "html_url": "https://github.com/sgentle/caniuse-cmd",
-      "stars": 1641,
+      "stars": 1640,
       "forks": 50,
       "language": "CoffeeScript",
       "description": "Caniuse command line tool",
@@ -636,7 +636,7 @@
       "owner": "Pathgather",
       "avatar_url": "https://github.com/Pathgather.png?size=80",
       "html_url": "https://github.com/Pathgather/please-wait",
-      "stars": 1575,
+      "stars": 1574,
       "forks": 147,
       "language": "CoffeeScript",
       "description": "A simple library to show your users a beautiful splash page while your application loads.",
@@ -662,7 +662,7 @@
       "owner": "AriaMinaei",
       "avatar_url": "https://github.com/AriaMinaei.png?size=80",
       "html_url": "https://github.com/AriaMinaei/pretty-error",
-      "stars": 1525,
+      "stars": 1524,
       "forks": 51,
       "language": "CoffeeScript",
       "description": "See node.js errors with less clutter",
@@ -818,7 +818,7 @@
       "owner": "dansinker",
       "avatar_url": "https://github.com/dansinker.png?size=80",
       "html_url": "https://github.com/dansinker/tacofancy",
-      "stars": 1305,
+      "stars": 1304,
       "forks": 432,
       "language": "CoffeeScript",
       "description": "community-driven taco repo. stars stars stars.",
@@ -917,19 +917,6 @@
     },
     {
       "rank": 71,
-      "name": "json-diff",
-      "full_name": "andreyvit/json-diff",
-      "owner": "andreyvit",
-      "avatar_url": "https://github.com/andreyvit.png?size=80",
-      "html_url": "https://github.com/andreyvit/json-diff",
-      "stars": 1203,
-      "forks": 135,
-      "language": "CoffeeScript",
-      "description": "Structural diff for JSON files",
-      "size": 0
-    },
-    {
-      "rank": 72,
       "name": "badges",
       "full_name": "boennemann/badges",
       "owner": "boennemann",
@@ -942,7 +929,7 @@
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "octonode",
       "full_name": "pksunkara/octonode",
       "owner": "pksunkara",
@@ -955,20 +942,20 @@
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "4chan-x",
       "full_name": "ccd0/4chan-x",
       "owner": "ccd0",
       "avatar_url": "https://github.com/ccd0.png?size=80",
       "html_url": "https://github.com/ccd0/4chan-x",
-      "stars": 1169,
+      "stars": 1170,
       "forks": 158,
       "language": "CoffeeScript",
       "description": "Adds various features to anonymous imageboards.",
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "lineman",
       "full_name": "linemanjs/lineman",
       "owner": "linemanjs",
@@ -981,7 +968,7 @@
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "pushd",
       "full_name": "rs/pushd",
       "owner": "rs",
@@ -994,7 +981,7 @@
       "size": 0
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "literallycanvas",
       "full_name": "literallycanvas/literallycanvas",
       "owner": "literallycanvas",
@@ -1007,7 +994,7 @@
       "size": 0
     },
     {
-      "rank": 78,
+      "rank": 77,
       "name": "git-time-machine",
       "full_name": "littlebee/git-time-machine",
       "owner": "littlebee",
@@ -1020,20 +1007,7 @@
       "size": 0
     },
     {
-      "rank": 79,
-      "name": "angular-masonry",
-      "full_name": "passy/angular-masonry",
-      "owner": "passy",
-      "avatar_url": "https://github.com/passy.png?size=80",
-      "html_url": "https://github.com/passy/angular-masonry",
-      "stars": 1098,
-      "forks": 209,
-      "language": "CoffeeScript",
-      "description": "An AngularJS directive for Masonry.",
-      "size": 0
-    },
-    {
-      "rank": 80,
+      "rank": 78,
       "name": "node-rtsp-rtmp-server",
       "full_name": "iizukanao/node-rtsp-rtmp-server",
       "owner": "iizukanao",
@@ -1046,7 +1020,20 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 79,
+      "name": "angular-masonry",
+      "full_name": "passy/angular-masonry",
+      "owner": "passy",
+      "avatar_url": "https://github.com/passy.png?size=80",
+      "html_url": "https://github.com/passy/angular-masonry",
+      "stars": 1097,
+      "forks": 209,
+      "language": "CoffeeScript",
+      "description": "An AngularJS directive for Masonry.",
+      "size": 0
+    },
+    {
+      "rank": 80,
       "name": "hubble",
       "full_name": "jaymedavis/hubble",
       "owner": "jaymedavis",
@@ -1059,7 +1046,7 @@
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 81,
       "name": "node-slug",
       "full_name": "dodo/node-slug",
       "owner": "dodo",
@@ -1072,7 +1059,7 @@
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 82,
       "name": "apparatus",
       "full_name": "cdglabs/apparatus",
       "owner": "cdglabs",
@@ -1085,7 +1072,7 @@
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "Coffee-Physics",
       "full_name": "soulwire/Coffee-Physics",
       "owner": "soulwire",
@@ -1098,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "buckets",
       "full_name": "bucketsio/buckets",
       "owner": "bucketsio",
@@ -1111,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "stitch",
       "full_name": "sstephenson/stitch",
       "owner": "sstephenson",
@@ -1124,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "jquery.turbolinks",
       "full_name": "kossnocorp/jquery.turbolinks",
       "owner": "kossnocorp",
@@ -1137,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "sloc",
       "full_name": "flosse/sloc",
       "owner": "flosse",
@@ -1150,20 +1137,20 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "dploy",
       "full_name": "lucasmotta/dploy",
       "owner": "lucasmotta",
       "avatar_url": "https://github.com/lucasmotta.png?size=80",
       "html_url": "https://github.com/lucasmotta/dploy",
-      "stars": 966,
+      "stars": 965,
       "forks": 85,
       "language": "CoffeeScript",
       "description": "⛔️ currently unmaintained ⛔️",
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "zappa",
       "full_name": "mauricemach/zappa",
       "owner": "mauricemach",
@@ -1176,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "muplayer",
       "full_name": "BaiduMusic/muplayer",
       "owner": "BaiduMusic",
@@ -1189,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "xmlbuilder-js",
       "full_name": "oozcitak/xmlbuilder-js",
       "owner": "oozcitak",
@@ -1202,7 +1189,7 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "node-neo4j",
       "full_name": "thingdom/node-neo4j",
       "owner": "thingdom",
@@ -1215,7 +1202,7 @@
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "webgl-heatmap",
       "full_name": "pyalot/webgl-heatmap",
       "owner": "pyalot",
@@ -1228,7 +1215,7 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "pt",
       "full_name": "williamngan/pt",
       "owner": "williamngan",
@@ -1241,7 +1228,7 @@
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "yaml.js",
       "full_name": "jeremyfa/yaml.js",
       "owner": "jeremyfa",
@@ -1254,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "adbkit",
       "full_name": "openstf/adbkit",
       "owner": "openstf",
@@ -1267,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "bone.io",
       "full_name": "techpines/bone.io",
       "owner": "techpines",
@@ -1280,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "jquery-gridly",
       "full_name": "ksylvest/jquery-gridly",
       "owner": "ksylvest",
@@ -1293,7 +1280,7 @@
       "size": 0
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "jquery-endless-scroll",
       "full_name": "fredwu/jquery-endless-scroll",
       "owner": "fredwu",
@@ -1303,6 +1290,19 @@
       "forks": 172,
       "language": "CoffeeScript",
       "description": "Endless/infinite scrolling/pagination.",
+      "size": 0
+    },
+    {
+      "rank": 100,
+      "name": "longjohn",
+      "full_name": "mattinsler/longjohn",
+      "owner": "mattinsler",
+      "avatar_url": "https://github.com/mattinsler.png?size=80",
+      "html_url": "https://github.com/mattinsler/longjohn",
+      "stars": 835,
+      "forks": 36,
+      "language": "CoffeeScript",
+      "description": "Long stack traces for node.js inspired by https://github.com/tlrobinson/long-stack-traces",
       "size": 0
     }
   ]

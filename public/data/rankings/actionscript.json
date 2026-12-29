@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-28T05:19:45.285Z",
+  "lastUpdated": "2026-12-29T06:24:08.986Z",
   "repos": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
       "owner": "open-source-flash",
       "avatar_url": "https://github.com/open-source-flash.png?size=80",
       "html_url": "https://github.com/open-source-flash/open-source-flash",
-      "stars": 7315,
+      "stars": 7316,
       "forks": 111,
       "language": "ActionScript",
       "description": "Petition to open source Flash and Shockwave spec",
@@ -77,7 +77,7 @@
       "owner": "amitp",
       "avatar_url": "https://github.com/amitp.png?size=80",
       "html_url": "https://github.com/amitp/mapgen2",
-      "stars": 1381,
+      "stars": 1383,
       "forks": 212,
       "language": "ActionScript",
       "description": "Map generator for games written in Flash. *There's an HTML5 version* on github/redblobgames/mapgen2 . Generates island maps with a focus on mountains, rivers, coastlines.",
@@ -143,7 +143,7 @@
       "avatar_url": "https://github.com/robotlegs.png?size=80",
       "html_url": "https://github.com/robotlegs/robotlegs-framework",
       "stars": 959,
-      "forks": 251,
+      "forks": 250,
       "language": "ActionScript",
       "description": "An ActionScript 3 application framework for Flash and Flex",
       "size": 0
@@ -155,8 +155,8 @@
       "owner": "InQuest",
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
-      "stars": 946,
-      "forks": 203,
+      "stars": 948,
+      "forks": 204,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
       "size": 0
@@ -1170,7 +1170,7 @@
       "avatar_url": "https://github.com/bym-refitted.png?size=80",
       "html_url": "https://github.com/bym-refitted/backyard-monsters-refitted",
       "stars": 149,
-      "forks": 59,
+      "forks": 58,
       "language": "ActionScript",
       "description": "The Backyard Monsters preservation project 🎮",
       "size": 0
@@ -1229,6 +1229,19 @@
     },
     {
       "rank": 95,
+      "name": "BleachVsNaruto",
+      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
+      "owner": "5DPLAY-Game-Studio",
+      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
+      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
+      "stars": 139,
+      "forks": 33,
+      "language": "ActionScript",
+      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
+      "size": 0
+    },
+    {
+      "rank": 96,
       "name": "SoundAS",
       "full_name": "treefortress/SoundAS",
       "owner": "treefortress",
@@ -1241,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "purePDF",
       "full_name": "sephiroth74/purePDF",
       "owner": "sephiroth74",
@@ -1254,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "StarlingPunk",
       "full_name": "asaia/StarlingPunk",
       "owner": "asaia",
@@ -1264,19 +1277,6 @@
       "forks": 28,
       "language": "ActionScript",
       "description": "StarlingPunk is a framework built on top the Starling library designed to add structure and organization to your 2D game projects. It’s perfect for rapidly prototyping ideas and promotes code reuse between projects.  As you may have been able to tell from the name, StarlingPunk is heavily inspired by the popular FlashPunk framework, although its not a direct port.",
-      "size": 0
-    },
-    {
-      "rank": 98,
-      "name": "BleachVsNaruto",
-      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
-      "owner": "5DPLAY-Game-Studio",
-      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
-      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
-      "stars": 137,
-      "forks": 32,
-      "language": "ActionScript",
-      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     },
     {
