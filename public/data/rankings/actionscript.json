@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-29T06:24:08.986Z",
+  "lastUpdated": "2026-12-30T05:30:16.900Z",
   "repos": [
     {
       "rank": 1,
@@ -12,7 +12,7 @@
       "owner": "TerryCavanagh",
       "avatar_url": "https://github.com/TerryCavanagh.png?size=80",
       "html_url": "https://github.com/TerryCavanagh/VVVVVV",
-      "stars": 8076,
+      "stars": 8077,
       "forks": 615,
       "language": "ActionScript",
       "description": "The source code to VVVVVV! http://thelettervsixtim.es/",
@@ -25,7 +25,7 @@
       "owner": "open-source-flash",
       "avatar_url": "https://github.com/open-source-flash.png?size=80",
       "html_url": "https://github.com/open-source-flash/open-source-flash",
-      "stars": 7316,
+      "stars": 7317,
       "forks": 111,
       "language": "ActionScript",
       "description": "Petition to open source Flash and Shockwave spec",
@@ -38,7 +38,7 @@
       "owner": "Gamua",
       "avatar_url": "https://github.com/Gamua.png?size=80",
       "html_url": "https://github.com/Gamua/Starling-Framework",
-      "stars": 3145,
+      "stars": 3146,
       "forks": 811,
       "language": "ActionScript",
       "description": "The Cross Platform Game Engine",
@@ -533,7 +533,7 @@
       "avatar_url": "https://github.com/schlangster.png?size=80",
       "html_url": "https://github.com/schlangster/skyui",
       "stars": 305,
-      "forks": 162,
+      "forks": 163,
       "language": "ActionScript",
       "description": "SkyUI interface mod for Skyrim.",
       "size": 0
@@ -1216,6 +1216,19 @@
     },
     {
       "rank": 94,
+      "name": "BleachVsNaruto",
+      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
+      "owner": "5DPLAY-Game-Studio",
+      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
+      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
+      "stars": 140,
+      "forks": 33,
+      "language": "ActionScript",
+      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
+      "size": 0
+    },
+    {
+      "rank": 95,
       "name": "Moonshine-IDE",
       "full_name": "Moonshine-IDE/Moonshine-IDE",
       "owner": "Moonshine-IDE",
@@ -1225,19 +1238,6 @@
       "forks": 16,
       "language": "ActionScript",
       "description": "Moonshine is a free and open source middleweight IDE built with ActionScript 3 for ActionScript 3, Apache Flex®, Apache Royale™, and Feathers development, with Cloud and Desktop support.",
-      "size": 0
-    },
-    {
-      "rank": 95,
-      "name": "BleachVsNaruto",
-      "full_name": "5DPLAY-Game-Studio/BleachVsNaruto",
-      "owner": "5DPLAY-Game-Studio",
-      "avatar_url": "https://github.com/5DPLAY-Game-Studio.png?size=80",
-      "html_url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto",
-      "stars": 139,
-      "forks": 33,
-      "language": "ActionScript",
-      "description": "死神vs火影 是一个由 剑jian 及其所属制作组 5DPLAY Game Studio 制作的同人新概念策略格斗游戏。  在这里，你可以挑战自己操作与反应的极限，也可以作为团队的核心决策这体验运筹帷幄的畅快。",
       "size": 0
     },
     {

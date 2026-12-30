@@ -3,7 +3,7 @@
   "label": "Perl",
   "title": "Top 100 Perl Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Perl.md",
-  "lastUpdated": "2026-12-29T06:24:09.904Z",
+  "lastUpdated": "2026-12-30T05:30:17.969Z",
   "repos": [
     {
       "rank": 1,
@@ -12,8 +12,8 @@
       "owner": "AlDanial",
       "avatar_url": "https://github.com/AlDanial.png?size=80",
       "html_url": "https://github.com/AlDanial/cloc",
-      "stars": 23744,
-      "forks": 1136,
+      "stars": 23747,
+      "forks": 1138,
       "language": "Perl",
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "size": 0
@@ -25,7 +25,7 @@
       "owner": "brendangregg",
       "avatar_url": "https://github.com/brendangregg.png?size=80",
       "html_url": "https://github.com/brendangregg/FlameGraph",
-      "stars": 19894,
+      "stars": 19896,
       "forks": 2110,
       "language": "Perl",
       "description": "Stack trace visualizer",
@@ -38,8 +38,8 @@
       "owner": "so-fancy",
       "avatar_url": "https://github.com/so-fancy.png?size=80",
       "html_url": "https://github.com/so-fancy/diff-so-fancy",
-      "stars": 18137,
-      "forks": 358,
+      "stars": 18138,
+      "forks": 359,
       "language": "Perl",
       "description": "Make your diffs human readable for improved code quality and faster defect detection. :tada:",
       "size": 0
@@ -51,8 +51,8 @@
       "owner": "sullo",
       "avatar_url": "https://github.com/sullo.png?size=80",
       "html_url": "https://github.com/sullo/nikto",
-      "stars": 10941,
-      "forks": 1496,
+      "stars": 10940,
+      "forks": 1497,
       "language": "Perl",
       "description": "Nikto web server scanner",
       "size": 0
@@ -64,7 +64,7 @@
       "owner": "major",
       "avatar_url": "https://github.com/major.png?size=80",
       "html_url": "https://github.com/major/MySQLTuner-perl",
-      "stars": 9482,
+      "stars": 9484,
       "forks": 1277,
       "language": "Perl",
       "description": "MySQLTuner is a script written in Perl that will assist you with your MySQL configuration and make recommendations for increased performance and stability.",
@@ -77,7 +77,7 @@
       "owner": "sitaramc",
       "avatar_url": "https://github.com/sitaramc.png?size=80",
       "html_url": "https://github.com/sitaramc/gitolite",
-      "stars": 8599,
+      "stars": 8600,
       "forks": 997,
       "language": "Perl",
       "description": "Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access control and many (many!) more powerful features.",
@@ -103,7 +103,7 @@
       "owner": "exiftool",
       "avatar_url": "https://github.com/exiftool.png?size=80",
       "html_url": "https://github.com/exiftool/exiftool",
-      "stars": 5494,
+      "stars": 5498,
       "forks": 528,
       "language": "Perl",
       "description": "ExifTool meta information reader/writer",
@@ -116,7 +116,7 @@
       "owner": "jlord",
       "avatar_url": "https://github.com/jlord.png?size=80",
       "html_url": "https://github.com/jlord/git-it-electron",
-      "stars": 4883,
+      "stars": 4882,
       "forks": 1211,
       "language": "Perl",
       "description": ":computer: :mortar_board: Git-it is a (Mac, Win, Linux) Desktop App for Learning Git and GitHub",
@@ -143,7 +143,7 @@
       "avatar_url": "https://github.com/Jack000.png?size=80",
       "html_url": "https://github.com/Jack000/Expose",
       "stars": 4418,
-      "forks": 257,
+      "forks": 256,
       "language": "Perl",
       "description": "A simple static site generator for photoessays",
       "size": 0
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/x0rz.png?size=80",
       "html_url": "https://github.com/x0rz/EQGRP",
       "stars": 4205,
-      "forks": 2064,
+      "forks": 2062,
       "language": "Perl",
       "description": "Decrypted content of eqgrp-auction-file.tar.xz",
       "size": 0
@@ -168,7 +168,7 @@
       "owner": "holzschu",
       "avatar_url": "https://github.com/holzschu.png?size=80",
       "html_url": "https://github.com/holzschu/a-shell",
-      "stars": 4117,
+      "stars": 4120,
       "forks": 252,
       "language": "Perl",
       "description": "A terminal for iOS, with multiple windows",
@@ -181,7 +181,7 @@
       "owner": "darold",
       "avatar_url": "https://github.com/darold.png?size=80",
       "html_url": "https://github.com/darold/pgbadger",
-      "stars": 4089,
+      "stars": 4090,
       "forks": 381,
       "language": "Perl",
       "description": "A fast PostgreSQL Log Analyzer",
@@ -194,8 +194,8 @@
       "owner": "jimsalterjrs",
       "avatar_url": "https://github.com/jimsalterjrs.png?size=80",
       "html_url": "https://github.com/jimsalterjrs/sanoid",
-      "stars": 3938,
-      "forks": 352,
+      "stars": 3939,
+      "forks": 353,
       "language": "Perl",
       "description": "These are policy-driven snapshot management and replication tools which use OpenZFS for underlying next-gen storage. (Btrfs support plans are shelved unless and until btrfs becomes reliable.)",
       "size": 0
@@ -208,7 +208,7 @@
       "avatar_url": "https://github.com/rsnapshot.png?size=80",
       "html_url": "https://github.com/rsnapshot/rsnapshot",
       "stars": 3696,
-      "forks": 273,
+      "forks": 274,
       "language": "Perl",
       "description": "a tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinfo/rsnapshot-discuss)",
       "size": 0
@@ -220,7 +220,7 @@
       "owner": "ddclient",
       "avatar_url": "https://github.com/ddclient.png?size=80",
       "html_url": "https://github.com/ddclient/ddclient",
-      "stars": 3606,
+      "stars": 3607,
       "forks": 402,
       "language": "Perl",
       "description": "ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.",
@@ -233,7 +233,7 @@
       "owner": "ThePrimeagen",
       "avatar_url": "https://github.com/ThePrimeagen.png?size=80",
       "html_url": "https://github.com/ThePrimeagen/.dotfiles",
-      "stars": 3470,
+      "stars": 3469,
       "forks": 306,
       "language": "Perl",
       "description": "None",
@@ -241,19 +241,6 @@
     },
     {
       "rank": 19,
-      "name": "trurl",
-      "full_name": "curl/trurl",
-      "owner": "curl",
-      "avatar_url": "https://github.com/curl.png?size=80",
-      "html_url": "https://github.com/curl/trurl",
-      "stars": 3390,
-      "forks": 122,
-      "language": "Perl",
-      "description": "a command line tool for URL parsing and manipulation.",
-      "size": 0
-    },
-    {
-      "rank": 20,
       "name": "sherloq",
       "full_name": "GuidoBartoli/sherloq",
       "owner": "GuidoBartoli",
@@ -266,7 +253,7 @@
       "size": 0
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "rcm",
       "full_name": "thoughtbot/rcm",
       "owner": "thoughtbot",
@@ -279,33 +266,33 @@
       "size": 0
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "LANraragi",
       "full_name": "Difegue/LANraragi",
       "owner": "Difegue",
       "avatar_url": "https://github.com/Difegue.png?size=80",
       "html_url": "https://github.com/Difegue/LANraragi",
-      "stars": 3184,
-      "forks": 240,
+      "stars": 3186,
+      "forks": 239,
       "language": "Perl",
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
       "size": 0
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "sqitch",
       "full_name": "sqitchers/sqitch",
       "owner": "sqitchers",
       "avatar_url": "https://github.com/sqitchers.png?size=80",
       "html_url": "https://github.com/sqitchers/sqitch",
-      "stars": 3180,
+      "stars": 3181,
       "forks": 210,
       "language": "Perl",
       "description": "Sensible database change management",
       "size": 0
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "nginx-tutorials",
       "full_name": "openresty/nginx-tutorials",
       "owner": "openresty",
@@ -318,7 +305,7 @@
       "size": 0
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "mojo",
       "full_name": "mojolicious/mojo",
       "owner": "mojolicious",
@@ -331,7 +318,7 @@
       "size": 0
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "postgresqltuner",
       "full_name": "jfcoz/postgresqltuner",
       "owner": "jfcoz",
@@ -344,7 +331,7 @@
       "size": 0
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Th3inspector",
       "full_name": "Moham3dRiahi/Th3inspector",
       "owner": "Moham3dRiahi",
@@ -357,46 +344,46 @@
       "size": 0
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "get_iplayer",
       "full_name": "get-iplayer/get_iplayer",
       "owner": "get-iplayer",
       "avatar_url": "https://github.com/get-iplayer.png?size=80",
       "html_url": "https://github.com/get-iplayer/get_iplayer",
-      "stars": 2591,
-      "forks": 252,
+      "stars": 2592,
+      "forks": 253,
       "language": "Perl",
       "description": "A utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds",
       "size": 0
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "owasp-modsecurity-crs",
       "full_name": "SpiderLabs/owasp-modsecurity-crs",
       "owner": "SpiderLabs",
       "avatar_url": "https://github.com/SpiderLabs.png?size=80",
       "html_url": "https://github.com/SpiderLabs/owasp-modsecurity-crs",
-      "stars": 2484,
+      "stars": 2485,
       "forks": 720,
       "language": "Perl",
       "description": "OWASP ModSecurity Core Rule Set (CRS) Project (Official Repository)",
       "size": 0
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "nipe",
       "full_name": "htrgouvea/nipe",
       "owner": "htrgouvea",
       "avatar_url": "https://github.com/htrgouvea.png?size=80",
       "html_url": "https://github.com/htrgouvea/nipe",
-      "stars": 2436,
+      "stars": 2437,
       "forks": 340,
       "language": "Perl",
       "description": "An engine to make Tor network your default gateway",
       "size": 0
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "perl5",
       "full_name": "Perl/perl5",
       "owner": "Perl",
@@ -409,33 +396,33 @@
       "size": 0
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "ABTestingGateway",
       "full_name": "CNSRE/ABTestingGateway",
       "owner": "CNSRE",
       "avatar_url": "https://github.com/CNSRE.png?size=80",
       "html_url": "https://github.com/CNSRE/ABTestingGateway",
-      "stars": 2343,
+      "stars": 2342,
       "forks": 750,
       "language": "Perl",
       "description": "None",
       "size": 0
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "everything-curl",
       "full_name": "curl/everything-curl",
       "owner": "curl",
       "avatar_url": "https://github.com/curl.png?size=80",
       "html_url": "https://github.com/curl/everything-curl",
-      "stars": 2282,
+      "stars": 2283,
       "forks": 346,
       "language": "Perl",
       "description": "The book documenting the curl project, the curl tool, libcurl and more. Simply put: everything curl.",
       "size": 0
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "the-bastion",
       "full_name": "ovh/the-bastion",
       "owner": "ovh",
@@ -448,20 +435,20 @@
       "size": 0
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "btrbk",
       "full_name": "digint/btrbk",
       "owner": "digint",
       "avatar_url": "https://github.com/digint.png?size=80",
       "html_url": "https://github.com/digint/btrbk",
-      "stars": 2201,
+      "stars": 2202,
       "forks": 140,
       "language": "Perl",
       "description": "Tool for creating snapshots and remote backups of btrfs subvolumes",
       "size": 0
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "munin",
       "full_name": "munin-monitoring/munin",
       "owner": "munin-monitoring",
@@ -474,13 +461,26 @@
       "size": 0
     },
     {
+      "rank": 36,
+      "name": "PVE-mods",
+      "full_name": "Meliox/PVE-mods",
+      "owner": "Meliox",
+      "avatar_url": "https://github.com/Meliox.png?size=80",
+      "html_url": "https://github.com/Meliox/PVE-mods",
+      "stars": 2082,
+      "forks": 117,
+      "language": "Perl",
+      "description": "PVE-mods is a Debian package that extends the Proxmox Virtual Environment (PVE) web interface with mods.",
+      "size": 0
+    },
+    {
       "rank": 37,
       "name": "afterglow-theme",
       "full_name": "YabataDesign/afterglow-theme",
       "owner": "YabataDesign",
       "avatar_url": "https://github.com/YabataDesign.png?size=80",
       "html_url": "https://github.com/YabataDesign/afterglow-theme",
-      "stars": 2081,
+      "stars": 2080,
       "forks": 134,
       "language": "Perl",
       "description": "[DEPRECATED] A minimal dark Theme for Sublime Text 2 and 3",
@@ -488,32 +488,19 @@
     },
     {
       "rank": 38,
-      "name": "PVE-mods",
-      "full_name": "Meliox/PVE-mods",
-      "owner": "Meliox",
-      "avatar_url": "https://github.com/Meliox.png?size=80",
-      "html_url": "https://github.com/Meliox/PVE-mods",
-      "stars": 2079,
-      "forks": 117,
-      "language": "Perl",
-      "description": "PVE-mods is a Debian package that extends the Proxmox Virtual Environment (PVE) web interface with mods.",
-      "size": 0
-    },
-    {
-      "rank": 39,
       "name": "SmokePing",
       "full_name": "oetiker/SmokePing",
       "owner": "oetiker",
       "avatar_url": "https://github.com/oetiker.png?size=80",
       "html_url": "https://github.com/oetiker/SmokePing",
-      "stars": 2012,
+      "stars": 2011,
       "forks": 217,
       "language": "Perl",
       "description": "The Active Monitoring System",
       "size": 0
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "slipstream",
       "full_name": "samyk/slipstream",
       "owner": "samyk",
@@ -526,7 +513,7 @@
       "size": 0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "linux-exploit-suggester-2",
       "full_name": "jondonas/linux-exploit-suggester-2",
       "owner": "jondonas",
@@ -539,7 +526,7 @@
       "size": 0
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "ua-parser",
       "full_name": "tobie/ua-parser",
       "owner": "tobie",
@@ -552,7 +539,7 @@
       "size": 0
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "ModSecurity-nginx",
       "full_name": "owasp-modsecurity/ModSecurity-nginx",
       "owner": "owasp-modsecurity",
@@ -565,20 +552,20 @@
       "size": 0
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "slimserver",
       "full_name": "LMS-Community/slimserver",
       "owner": "LMS-Community",
       "avatar_url": "https://github.com/LMS-Community.png?size=80",
       "html_url": "https://github.com/LMS-Community/slimserver",
       "stars": 1851,
-      "forks": 402,
+      "forks": 403,
       "language": "Perl",
       "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
       "size": 0
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Linux_Exploit_Suggester",
       "full_name": "InteliSecureLabs/Linux_Exploit_Suggester",
       "owner": "InteliSecureLabs",
@@ -591,72 +578,72 @@
       "size": 0
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "duckduckgo",
       "full_name": "duckduckgo/duckduckgo",
       "owner": "duckduckgo",
       "avatar_url": "https://github.com/duckduckgo.png?size=80",
       "html_url": "https://github.com/duckduckgo/duckduckgo",
       "stars": 1812,
-      "forks": 236,
+      "forks": 235,
       "language": "Perl",
       "description": "DuckDuckGo Instant Answer Infrastructure",
       "size": 0
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "dvcs-ripper",
       "full_name": "kost/dvcs-ripper",
       "owner": "kost",
       "avatar_url": "https://github.com/kost.png?size=80",
       "html_url": "https://github.com/kost/dvcs-ripper",
-      "stars": 1790,
+      "stars": 1791,
       "forks": 314,
       "language": "Perl",
       "description": "Rip web accessible (distributed) version control systems: SVN/GIT/HG...",
       "size": 0
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "XAttacker",
       "full_name": "Moham3dRiahi/XAttacker",
       "owner": "Moham3dRiahi",
       "avatar_url": "https://github.com/Moham3dRiahi.png?size=80",
       "html_url": "https://github.com/Moham3dRiahi/XAttacker",
-      "stars": 1785,
+      "stars": 1784,
       "forks": 470,
       "language": "Perl",
       "description": "X Attacker Tool ☣ Website Vulnerability Scanner & Auto Exploiter",
       "size": 0
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "packetfence",
       "full_name": "inverse-inc/packetfence",
       "owner": "inverse-inc",
       "avatar_url": "https://github.com/inverse-inc.png?size=80",
       "html_url": "https://github.com/inverse-inc/packetfence",
-      "stars": 1761,
+      "stars": 1763,
       "forks": 349,
       "language": "Perl",
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence can be used to effectively secure networks small to very large heterogeneous networks.",
       "size": 0
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "vRain",
       "full_name": "shanleiguang/vRain",
       "owner": "shanleiguang",
       "avatar_url": "https://github.com/shanleiguang.png?size=80",
       "html_url": "https://github.com/shanleiguang/vRain",
-      "stars": 1713,
+      "stars": 1714,
       "forks": 193,
       "language": "Perl",
       "description": "中文古籍刻本風格直排電子書製作工具 Chinese Ancient eBooks Generator",
       "size": 0
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "Mojo-Webqq",
       "full_name": "hexsum/Mojo-Webqq",
       "owner": "hexsum",
@@ -669,7 +656,7 @@
       "size": 0
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "ggplot2-book",
       "full_name": "hadley/ggplot2-book",
       "owner": "hadley",
@@ -682,7 +669,7 @@
       "size": 0
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "openresty-systemtap-toolkit",
       "full_name": "openresty/openresty-systemtap-toolkit",
       "owner": "openresty",
@@ -695,20 +682,20 @@
       "size": 0
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "backuppc",
       "full_name": "backuppc/backuppc",
       "owner": "backuppc",
       "avatar_url": "https://github.com/backuppc.png?size=80",
       "html_url": "https://github.com/backuppc/backuppc",
       "stars": 1633,
-      "forks": 204,
+      "forks": 205,
       "language": "Perl",
       "description": "BackupPC is a high-performance, enterprise-grade system for backing up to a server's disk.",
       "size": 0
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "ATSCAN",
       "full_name": "AlisamTechnology/ATSCAN",
       "owner": "AlisamTechnology",
@@ -721,46 +708,46 @@
       "size": 0
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "percona-toolkit",
       "full_name": "percona/percona-toolkit",
       "owner": "percona",
       "avatar_url": "https://github.com/percona.png?size=80",
       "html_url": "https://github.com/percona/percona-toolkit",
-      "stars": 1574,
-      "forks": 383,
+      "stars": 1575,
+      "forks": 384,
       "language": "Perl",
       "description": "Percona Toolkit: a collection of advanced open source command-line tools.",
       "size": 0
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "openkore",
       "full_name": "OpenKore/openkore",
       "owner": "OpenKore",
       "avatar_url": "https://github.com/OpenKore.png?size=80",
       "html_url": "https://github.com/OpenKore/openkore",
-      "stars": 1572,
+      "stars": 1573,
       "forks": 1236,
       "language": "Perl",
       "description": "A free/open source client and automation tool for Ragnarok Online",
       "size": 0
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "fwknop",
       "full_name": "mrash/fwknop",
       "owner": "mrash",
       "avatar_url": "https://github.com/mrash.png?size=80",
       "html_url": "https://github.com/mrash/fwknop",
-      "stars": 1522,
+      "stars": 1523,
       "forks": 260,
       "language": "Perl",
       "description": "Single Packet Authorization > Port Knocking",
       "size": 0
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "mha4mysql-manager",
       "full_name": "yoshinorim/mha4mysql-manager",
       "owner": "yoshinorim",
@@ -773,7 +760,7 @@
       "size": 0
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "ack2",
       "full_name": "beyondgrep/ack2",
       "owner": "beyondgrep",
@@ -786,7 +773,7 @@
       "size": 0
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "enum4linux",
       "full_name": "CiscoCXSecurity/enum4linux",
       "owner": "CiscoCXSecurity",
@@ -799,33 +786,33 @@
       "size": 0
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "checkinpanel",
       "full_name": "OreosLab/checkinpanel",
       "owner": "OreosLab",
       "avatar_url": "https://github.com/OreosLab.png?size=80",
       "html_url": "https://github.com/OreosLab/checkinpanel",
-      "stars": 1393,
+      "stars": 1392,
       "forks": 327,
       "language": "Perl",
       "description": "一个主要运行在 𝐞𝐥𝐞𝐜𝐕𝟐𝐏 或 𝐪𝐢𝐧𝐠𝐥𝐨𝐧𝐠 等定时面板，同时支持系统运行环境的签到项目（环境：𝑷𝒚𝒕𝒉𝒐𝒏 3.8+ / 𝑵𝒐𝒅𝒆.𝒋𝒔 10+ / 𝑩𝒂𝒔𝒉 4+ / 𝑶𝒑𝒆𝒏𝑱𝑫𝑲8 / 𝑷𝒆𝒓𝒍5）",
       "size": 0
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "swaks",
       "full_name": "jetmore/swaks",
       "owner": "jetmore",
       "avatar_url": "https://github.com/jetmore.png?size=80",
       "html_url": "https://github.com/jetmore/swaks",
-      "stars": 1365,
+      "stars": 1366,
       "forks": 96,
       "language": "Perl",
       "description": "Swaks - Swiss Army Knife for SMTP",
       "size": 0
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "LaTeXML",
       "full_name": "brucemiller/LaTeXML",
       "owner": "brucemiller",
@@ -838,7 +825,7 @@
       "size": 0
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "evilgrade",
       "full_name": "infobyte/evilgrade",
       "owner": "infobyte",
@@ -851,7 +838,7 @@
       "size": 0
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "lua-resty-waf",
       "full_name": "p0pr0ck5/lua-resty-waf",
       "owner": "p0pr0ck5",
@@ -864,7 +851,7 @@
       "size": 0
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "youtube-viewer",
       "full_name": "trizen/youtube-viewer",
       "owner": "trizen",
@@ -877,7 +864,7 @@
       "size": 0
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "asciiquarium",
       "full_name": "cmatsuoka/asciiquarium",
       "owner": "cmatsuoka",
@@ -890,7 +877,7 @@
       "size": 0
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "asbru-cm",
       "full_name": "asbru-cm/asbru-cm",
       "owner": "asbru-cm",
@@ -903,7 +890,7 @@
       "size": 0
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "pixload",
       "full_name": "sighook/pixload",
       "owner": "sighook",
@@ -916,7 +903,7 @@
       "size": 0
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "inxi",
       "full_name": "smxi/inxi",
       "owner": "smxi",
@@ -929,7 +916,7 @@
       "size": 0
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "speedread",
       "full_name": "pasky/speedread",
       "owner": "pasky",
@@ -942,7 +929,7 @@
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "Betty",
       "full_name": "alx-tools/Betty",
       "owner": "alx-tools",
@@ -955,7 +942,7 @@
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "Mojo-Weixin",
       "full_name": "hexsum/Mojo-Weixin",
       "owner": "hexsum",
@@ -968,29 +955,42 @@
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "ora2pg",
       "full_name": "darold/ora2pg",
       "owner": "darold",
       "avatar_url": "https://github.com/darold.png?size=80",
       "html_url": "https://github.com/darold/ora2pg",
       "stars": 1249,
-      "forks": 392,
+      "forks": 391,
       "language": "Perl",
       "description": "Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It connects your Oracle database, scan it automatically and extracts its structure or data, it then generates SQL scripts that you can load into PostgreSQL.",
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "halflife-list",
       "full_name": "sbwml/halflife-list",
       "owner": "sbwml",
       "avatar_url": "https://github.com/sbwml.png?size=80",
       "html_url": "https://github.com/sbwml/halflife-list",
-      "stars": 1222,
+      "stars": 1223,
       "forks": 102,
       "language": "Perl",
       "description": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）",
+      "size": 0
+    },
+    {
+      "rank": 76,
+      "name": "thinkpad-ec",
+      "full_name": "hamishcoleman/thinkpad-ec",
+      "owner": "hamishcoleman",
+      "avatar_url": "https://github.com/hamishcoleman.png?size=80",
+      "html_url": "https://github.com/hamishcoleman/thinkpad-ec",
+      "stars": 1214,
+      "forks": 128,
+      "language": "Perl",
+      "description": "Infrastructure for examining and patching Thinkpad embedded controller firmware",
       "size": 0
     },
     {
@@ -1008,19 +1008,6 @@
     },
     {
       "rank": 78,
-      "name": "thinkpad-ec",
-      "full_name": "hamishcoleman/thinkpad-ec",
-      "owner": "hamishcoleman",
-      "avatar_url": "https://github.com/hamishcoleman.png?size=80",
-      "html_url": "https://github.com/hamishcoleman/thinkpad-ec",
-      "stars": 1213,
-      "forks": 128,
-      "language": "Perl",
-      "description": "Infrastructure for examining and patching Thinkpad embedded controller firmware",
-      "size": 0
-    },
-    {
-      "rank": 79,
       "name": "rainbarf",
       "full_name": "creaktive/rainbarf",
       "owner": "creaktive",
@@ -1033,7 +1020,7 @@
       "size": 0
     },
     {
-      "rank": 80,
+      "rank": 79,
       "name": "rt",
       "full_name": "bestpractical/rt",
       "owner": "bestpractical",
@@ -1046,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 80,
       "name": "stow",
       "full_name": "aspiers/stow",
       "owner": "aspiers",
@@ -1059,33 +1046,33 @@
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 81,
       "name": "lm-sensors",
       "full_name": "lm-sensors/lm-sensors",
       "owner": "lm-sensors",
       "avatar_url": "https://github.com/lm-sensors.png?size=80",
       "html_url": "https://github.com/lm-sensors/lm-sensors",
-      "stars": 1170,
+      "stars": 1171,
       "forks": 310,
       "language": "Perl",
       "description": "lm-sensors repository",
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 82,
       "name": "musicbrainz-server",
       "full_name": "metabrainz/musicbrainz-server",
       "owner": "metabrainz",
       "avatar_url": "https://github.com/metabrainz.png?size=80",
       "html_url": "https://github.com/metabrainz/musicbrainz-server",
       "stars": 1136,
-      "forks": 361,
+      "forks": 362,
       "language": "Perl",
       "description": "Server for the MusicBrainz project (website, API, database tools)",
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "Golang-Regex-Tutorial",
       "full_name": "StefanSchroeder/Golang-Regex-Tutorial",
       "owner": "StefanSchroeder",
@@ -1098,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "dotdotpwn",
       "full_name": "wireghoul/dotdotpwn",
       "owner": "wireghoul",
@@ -1111,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "git-cal",
       "full_name": "k4rthik/git-cal",
       "owner": "k4rthik",
@@ -1124,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "sortphotos",
       "full_name": "andrewning/sortphotos",
       "owner": "andrewning",
@@ -1137,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "AirChat",
       "full_name": "arboliva/AirChat",
       "owner": "arboliva",
@@ -1150,7 +1137,7 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "broadcom-bt-firmware",
       "full_name": "winterheart/broadcom-bt-firmware",
       "owner": "winterheart",
@@ -1163,7 +1150,7 @@
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "MultiMarkdown",
       "full_name": "fletcher/MultiMarkdown",
       "owner": "fletcher",
@@ -1176,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "nodebrew",
       "full_name": "hokaccha/nodebrew",
       "owner": "hokaccha",
@@ -1189,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "contrib",
       "full_name": "munin-monitoring/contrib",
       "owner": "munin-monitoring",
@@ -1202,7 +1189,7 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "vanilla",
       "full_name": "idevz/vanilla",
       "owner": "idevz",
@@ -1215,7 +1202,7 @@
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "xcode_shell",
       "full_name": "webfrogs/xcode_shell",
       "owner": "webfrogs",
@@ -1228,20 +1215,20 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "defects4j",
       "full_name": "rjust/defects4j",
       "owner": "rjust",
       "avatar_url": "https://github.com/rjust.png?size=80",
       "html_url": "https://github.com/rjust/defects4j",
-      "stars": 1024,
+      "stars": 1025,
       "forks": 386,
       "language": "Perl",
       "description": "A Database of Real Faults and an Experimental Infrastructure to Enable Controlled Experiments in Software Engineering Research",
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "rtpengine",
       "full_name": "sipwise/rtpengine",
       "owner": "sipwise",
@@ -1254,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "prokka",
       "full_name": "tseemann/prokka",
       "owner": "tseemann",
@@ -1267,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "sysadmin-util",
       "full_name": "skx/sysadmin-util",
       "owner": "skx",
@@ -1280,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "clusterssh",
       "full_name": "duncs/clusterssh",
       "owner": "duncs",
@@ -1293,16 +1280,29 @@
       "size": 0
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "zeroclickinfo-goodies",
       "full_name": "duckduckgo/zeroclickinfo-goodies",
       "owner": "duckduckgo",
       "avatar_url": "https://github.com/duckduckgo.png?size=80",
       "html_url": "https://github.com/duckduckgo/zeroclickinfo-goodies",
-      "stars": 985,
+      "stars": 984,
       "forks": 1712,
       "language": "Perl",
       "description": "DuckDuckGo Instant Answers based on Perl & JavaScript",
+      "size": 0
+    },
+    {
+      "rank": 100,
+      "name": "netdisco",
+      "full_name": "netdisco/netdisco",
+      "owner": "netdisco",
+      "avatar_url": "https://github.com/netdisco.png?size=80",
+      "html_url": "https://github.com/netdisco/netdisco",
+      "stars": 967,
+      "forks": 118,
+      "language": "Perl",
+      "description": "A web-based network management tool.",
       "size": 0
     }
   ]

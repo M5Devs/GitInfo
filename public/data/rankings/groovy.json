@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2026-12-29T06:24:09.991Z",
+  "lastUpdated": "2026-12-30T05:30:18.029Z",
   "repos": [
     {
       "rank": 1,
@@ -51,7 +51,7 @@
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/groovy",
-      "stars": 5507,
+      "stars": 5508,
       "forks": 1920,
       "language": "Groovy",
       "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
@@ -65,7 +65,7 @@
       "avatar_url": "https://github.com/jenkinsci.png?size=80",
       "html_url": "https://github.com/jenkinsci/pipeline-examples",
       "stars": 4276,
-      "forks": 3554,
+      "forks": 3552,
       "language": "Groovy",
       "description": "A collection of examples, tips and tricks and snippets of scripting for the Jenkins Pipeline plugin",
       "size": 0
@@ -103,7 +103,7 @@
       "owner": "nextflow-io",
       "avatar_url": "https://github.com/nextflow-io.png?size=80",
       "html_url": "https://github.com/nextflow-io/nextflow",
-      "stars": 3562,
+      "stars": 3563,
       "forks": 837,
       "language": "Groovy",
       "description": "A workflow language for data-driven computational pipelines",
@@ -142,8 +142,8 @@
       "owner": "SmartThingsCommunity",
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
-      "stars": 2672,
-      "forks": 85486,
+      "stars": 2673,
+      "forks": 85475,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "size": 0
@@ -324,8 +324,8 @@
       "owner": "openboxes",
       "avatar_url": "https://github.com/openboxes.png?size=80",
       "html_url": "https://github.com/openboxes/openboxes",
-      "stars": 952,
-      "forks": 527,
+      "stars": 953,
+      "forks": 526,
       "language": "Groovy",
       "description": "OpenBoxes is a warehouse management system designed to manage inventory and track stock movements for healthcare facilities.",
       "size": 0
@@ -442,7 +442,7 @@
       "avatar_url": "https://github.com/geerlingguy.png?size=80",
       "html_url": "https://github.com/geerlingguy/ansible-role-jenkins",
       "stars": 851,
-      "forks": 756,
+      "forks": 755,
       "language": "Groovy",
       "description": "Ansible Role - Jenkins CI",
       "size": 0
@@ -676,26 +676,13 @@
       "avatar_url": "https://github.com/cloudbees.png?size=80",
       "html_url": "https://github.com/cloudbees/jenkins-scripts",
       "stars": 690,
-      "forks": 407,
+      "forks": 406,
       "language": "Groovy",
       "description": "None",
       "size": 0
     },
     {
       "rank": 53,
-      "name": "bigtop",
-      "full_name": "apache/bigtop",
-      "owner": "apache",
-      "avatar_url": "https://github.com/apache.png?size=80",
-      "html_url": "https://github.com/apache/bigtop",
-      "stars": 685,
-      "forks": 530,
-      "language": "Groovy",
-      "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components.",
-      "size": 0
-    },
-    {
-      "rank": 54,
       "name": "Mess",
       "full_name": "eleme/Mess",
       "owner": "eleme",
@@ -705,6 +692,19 @@
       "forks": 110,
       "language": "Groovy",
       "description": "a gradle plugin for minifying activities, services, receivers, providers and custom view",
+      "size": 0
+    },
+    {
+      "rank": 54,
+      "name": "bigtop",
+      "full_name": "apache/bigtop",
+      "owner": "apache",
+      "avatar_url": "https://github.com/apache.png?size=80",
+      "html_url": "https://github.com/apache/bigtop",
+      "stars": 684,
+      "forks": 530,
+      "language": "Groovy",
+      "description": "Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Scientists looking for comprehensive packaging, testing, and configuration of the leading open source big data components.",
       "size": 0
     },
     {
