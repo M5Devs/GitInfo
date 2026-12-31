@@ -3,17 +3,32 @@
   "label": "Fortran",
   "title": "Top 100 Fortran Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AFortran&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-30T05:31:23.813Z",
+  "lastUpdated": "2026-12-31T05:32:34.691Z",
   "repos": [
     {
       "rank": 1,
+      "name": "Primes",
+      "full_name": "PlummersSoftwareLLC/Primes",
+      "owner": "PlummersSoftwareLLC",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83871427?v=4",
+      "html_url": "https://github.com/PlummersSoftwareLLC/Primes",
+      "stars": 3055,
+      "forks": 618,
+      "language": "Fortran",
+      "description": "Prime number projects in 100+ programming languages, to compare their speed - and their programmer's cleverness",
+      "size": 8904,
+      "sizeFormatted": "8.70 MB",
+      "weightTier": "light"
+    },
+    {
+      "rank": 2,
       "name": "lapack",
       "full_name": "Reference-LAPACK/lapack",
       "owner": "Reference-LAPACK",
       "avatar_url": "https://avatars.githubusercontent.com/u/18730638?v=4",
       "html_url": "https://github.com/Reference-LAPACK/lapack",
       "stars": 1935,
-      "forks": 534,
+      "forks": 536,
       "language": "Fortran",
       "description": "LAPACK development repository",
       "size": 42397,
@@ -21,22 +36,22 @@
       "weightTier": "medium"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "elmerfem",
       "full_name": "ElmerCSC/elmerfem",
       "owner": "ElmerCSC",
       "avatar_url": "https://avatars.githubusercontent.com/u/6661362?v=4",
       "html_url": "https://github.com/ElmerCSC/elmerfem",
-      "stars": 1862,
+      "stars": 1865,
       "forks": 431,
       "language": "Fortran",
       "description": "Official git repository of Elmer FEM software",
-      "size": 151185,
-      "sizeFormatted": "147.64 MB",
+      "size": 152135,
+      "sizeFormatted": "148.57 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "WRF",
       "full_name": "wrf-model/WRF",
       "owner": "wrf-model",
@@ -51,14 +66,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "stdlib",
       "full_name": "fortran-lang/stdlib",
       "owner": "fortran-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/53436240?v=4",
       "html_url": "https://github.com/fortran-lang/stdlib",
       "stars": 1381,
-      "forks": 256,
+      "forks": 259,
       "language": "Fortran",
       "description": "Fortran Standard Library",
       "size": 40281,
@@ -66,28 +81,28 @@
       "weightTier": "medium"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "cp2k",
       "full_name": "cp2k/cp2k",
       "owner": "cp2k",
       "avatar_url": "https://avatars.githubusercontent.com/u/1212942?v=4",
       "html_url": "https://github.com/cp2k/cp2k",
       "stars": 1269,
-      "forks": 538,
+      "forks": 540,
       "language": "Fortran",
       "description": "Quantum chemistry and solid state physics software package",
-      "size": 334240,
-      "sizeFormatted": "326.41 MB",
+      "size": 334463,
+      "sizeFormatted": "326.62 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "fpm",
       "full_name": "fortran-lang/fpm",
       "owner": "fortran-lang",
       "avatar_url": "https://avatars.githubusercontent.com/u/53436240?v=4",
       "html_url": "https://github.com/fortran-lang/fpm",
-      "stars": 1096,
+      "stars": 1095,
       "forks": 167,
       "language": "Fortran",
       "description": "Fortran Package Manager (fpm)",
@@ -96,14 +111,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "openfast",
       "full_name": "OpenFAST/openfast",
       "owner": "OpenFAST",
       "avatar_url": "https://avatars.githubusercontent.com/u/15838605?v=4",
       "html_url": "https://github.com/OpenFAST/openfast",
-      "stars": 1007,
-      "forks": 565,
+      "stars": 1009,
+      "forks": 566,
       "language": "Fortran",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
       "size": 355403,
@@ -111,22 +126,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "fds",
       "full_name": "firemodels/fds",
       "owner": "firemodels",
       "avatar_url": "https://avatars.githubusercontent.com/u/12767911?v=4",
       "html_url": "https://github.com/firemodels/fds",
-      "stars": 934,
+      "stars": 935,
       "forks": 703,
       "language": "Fortran",
       "description": "Fire Dynamics Simulator",
-      "size": 439816,
-      "sizeFormatted": "429.51 MB",
+      "size": 439766,
+      "sizeFormatted": "429.46 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "xtb",
       "full_name": "grimme-lab/xtb",
       "owner": "grimme-lab",
@@ -141,14 +156,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "pymc2",
       "full_name": "pymc-devs/pymc2",
       "owner": "pymc-devs",
       "avatar_url": "https://avatars.githubusercontent.com/u/81121?v=4",
       "html_url": "https://github.com/pymc-devs/pymc2",
       "stars": 876,
-      "forks": 224,
+      "forks": 223,
       "language": "Fortran",
       "description": "THIS IS THE **OLD** PYMC PROJECT (VERSION 2). PLEASE USE PYMC INSTEAD:",
       "size": 28008,
@@ -156,13 +171,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "fortran-machine",
       "full_name": "mapmeld/fortran-machine",
       "owner": "mapmeld",
       "avatar_url": "https://avatars.githubusercontent.com/u/643918?v=4",
       "html_url": "https://github.com/mapmeld/fortran-machine",
-      "stars": 812,
+      "stars": 811,
       "forks": 43,
       "language": "Fortran",
       "description": "Finally a Fortran MVC web platform",
@@ -171,7 +186,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "q-e",
       "full_name": "QEF/q-e",
       "owner": "QEF",
@@ -186,7 +201,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "netlib-java",
       "full_name": "fommil/netlib-java",
       "owner": "fommil",
@@ -201,14 +216,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "nwchem",
       "full_name": "nwchemgit/nwchem",
       "owner": "nwchemgit",
       "avatar_url": "https://avatars.githubusercontent.com/u/33767317?v=4",
       "html_url": "https://github.com/nwchemgit/nwchem",
       "stars": 635,
-      "forks": 199,
+      "forks": 200,
       "language": "Fortran",
       "description": "NWChem: Open Source High-Performance Computational Chemistry",
       "size": 364810,
@@ -216,7 +231,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "NASTRAN-95",
       "full_name": "nasa/NASTRAN-95",
       "owner": "nasa",
@@ -231,7 +246,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "specfem3d",
       "full_name": "SPECFEM/specfem3d",
       "owner": "SPECFEM",
@@ -246,13 +261,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "OpenCourant",
       "full_name": "OpenCourant/OpenCourant",
       "owner": "OpenCourant",
       "avatar_url": "https://avatars.githubusercontent.com/u/336905271?v=4",
       "html_url": "https://github.com/OpenCourant/OpenCourant",
-      "stars": 504,
+      "stars": 505,
       "forks": 140,
       "language": "Fortran",
       "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events.",
@@ -261,14 +276,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Nek5000",
       "full_name": "Nek5000/Nek5000",
       "owner": "Nek5000",
       "avatar_url": "https://avatars.githubusercontent.com/u/11303440?v=4",
       "html_url": "https://github.com/Nek5000/Nek5000",
       "stars": 500,
-      "forks": 271,
+      "forks": 272,
       "language": "Fortran",
       "description": "our classic",
       "size": 22233,
@@ -276,13 +291,13 @@
       "weightTier": "medium"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "neural-fortran",
       "full_name": "modern-fortran/neural-fortran",
       "owner": "modern-fortran",
       "avatar_url": "https://avatars.githubusercontent.com/u/33155798?v=4",
       "html_url": "https://github.com/modern-fortran/neural-fortran",
-      "stars": 482,
+      "stars": 481,
       "forks": 110,
       "language": "Fortran",
       "description": "A parallel framework for deep learning",
@@ -291,22 +306,22 @@
       "weightTier": "medium"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "MFC",
       "full_name": "MFlowCode/MFC",
       "owner": "MFlowCode",
       "avatar_url": "https://avatars.githubusercontent.com/u/95656352?v=4",
       "html_url": "https://github.com/MFlowCode/MFC",
-      "stars": 461,
+      "stars": 462,
       "forks": 197,
       "language": "Fortran",
       "description": "Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs",
-      "size": 735535,
-      "sizeFormatted": "718.30 MB",
+      "size": 737098,
+      "sizeFormatted": "719.82 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "E3SM",
       "full_name": "E3SM-Project/E3SM",
       "owner": "E3SM-Project",
@@ -316,12 +331,12 @@
       "forks": 494,
       "language": "Fortran",
       "description": "Energy Exascale Earth System Model source code.  NOTE:  use \"maint\" branches for your work.  Head of master is not validated.",
-      "size": 597352,
-      "sizeFormatted": "583.35 MB",
+      "size": 598140,
+      "sizeFormatted": "584.12 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "dftbplus",
       "full_name": "dftbplus/dftbplus",
       "owner": "dftbplus",
@@ -336,7 +351,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Cmathtuts",
       "full_name": "Foadsf/Cmathtuts",
       "owner": "Foadsf",
@@ -351,7 +366,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "functional-fortran",
       "full_name": "wavebitscientific/functional-fortran",
       "owner": "wavebitscientific",
@@ -366,7 +381,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "prima",
       "full_name": "libprima/prima",
       "owner": "libprima",
@@ -381,7 +396,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "fortran2018-examples",
       "full_name": "scivision/fortran2018-examples",
       "owner": "scivision",
@@ -396,14 +411,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "MITgcm",
       "full_name": "MITgcm/MITgcm",
       "owner": "MITgcm",
       "avatar_url": "https://avatars.githubusercontent.com/u/11047419?v=4",
       "html_url": "https://github.com/MITgcm/MITgcm",
       "stars": 416,
-      "forks": 302,
+      "forks": 303,
       "language": "Fortran",
       "description": "M.I.T General Circulation Model master code and documentation repository",
       "size": 382827,
@@ -411,22 +426,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Yggdrasil",
       "full_name": "JuliaPackaging/Yggdrasil",
       "owner": "JuliaPackaging",
       "avatar_url": "https://avatars.githubusercontent.com/u/19329590?v=4",
       "html_url": "https://github.com/JuliaPackaging/Yggdrasil",
       "stars": 411,
-      "forks": 826,
+      "forks": 829,
       "language": "Fortran",
       "description": "Collection of builder repositories for BinaryBuilder.jl",
-      "size": 159744,
-      "sizeFormatted": "156.00 MB",
+      "size": 159816,
+      "sizeFormatted": "156.07 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "QUIP",
       "full_name": "libAtoms/QUIP",
       "owner": "libAtoms",
@@ -441,22 +456,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "modflow6",
       "full_name": "MODFLOW-ORG/modflow6",
       "owner": "MODFLOW-ORG",
       "avatar_url": "https://avatars.githubusercontent.com/u/34482102?v=4",
       "html_url": "https://github.com/MODFLOW-ORG/modflow6",
-      "stars": 397,
+      "stars": 398,
       "forks": 178,
       "language": "Fortran",
       "description": "USGS Modular Hydrologic Model",
-      "size": 40563,
-      "sizeFormatted": "39.61 MB",
+      "size": 40732,
+      "sizeFormatted": "39.78 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "fluidity",
       "full_name": "FluidityProject/fluidity",
       "owner": "FluidityProject",
@@ -471,7 +486,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "packmol",
       "full_name": "m3g/packmol",
       "owner": "m3g",
@@ -486,7 +501,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "json-fortran",
       "full_name": "jacobwilliams/json-fortran",
       "owner": "jacobwilliams",
@@ -501,7 +516,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "crest",
       "full_name": "crest-lab/crest",
       "owner": "crest-lab",
@@ -516,13 +531,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "SISSO",
       "full_name": "rouyang2017/SISSO",
       "owner": "rouyang2017",
       "avatar_url": "https://avatars.githubusercontent.com/u/32838731?v=4",
       "html_url": "https://github.com/rouyang2017/SISSO",
-      "stars": 384,
+      "stars": 385,
       "forks": 95,
       "language": "Fortran",
       "description": "A data-driven method combining symbolic regression and compressed sensing for accurate & interpretable models.",
@@ -531,7 +546,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "CMAQ",
       "full_name": "USEPA/CMAQ",
       "owner": "USEPA",
@@ -546,13 +561,13 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "UCNS3D",
       "full_name": "ucns3d-team/UCNS3D",
       "owner": "ucns3d-team",
       "avatar_url": "https://avatars.githubusercontent.com/u/54443107?v=4",
       "html_url": "https://github.com/ucns3d-team/UCNS3D",
-      "stars": 370,
+      "stars": 371,
       "forks": 110,
       "language": "Fortran",
       "description": "Unstructured Compressible Navier Stokes 3D code (UCNS3D) ",
@@ -561,22 +576,22 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "WW3",
       "full_name": "NOAA-EMC/WW3",
       "owner": "NOAA-EMC",
       "avatar_url": "https://avatars.githubusercontent.com/u/37810995?v=4",
       "html_url": "https://github.com/NOAA-EMC/WW3",
-      "stars": 368,
+      "stars": 369,
       "forks": 686,
       "language": "Fortran",
       "description": "WAVEWATCH III",
-      "size": 86730,
+      "size": 86734,
       "sizeFormatted": "84.70 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "CTSM",
       "full_name": "ESCOMP/CTSM",
       "owner": "ESCOMP",
@@ -586,12 +601,12 @@
       "forks": 374,
       "language": "Fortran",
       "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
-      "size": 55309,
-      "sizeFormatted": "54.01 MB",
+      "size": 55316,
+      "sizeFormatted": "54.02 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "arpack-ng",
       "full_name": "opencollab/arpack-ng",
       "owner": "opencollab",
@@ -606,7 +621,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "wannier90",
       "full_name": "wannier-developers/wannier90",
       "owner": "wannier-developers",
@@ -621,7 +636,7 @@
       "weightTier": "titan"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "CFL3D",
       "full_name": "nasa/CFL3D",
       "owner": "nasa",
@@ -636,7 +651,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "examples",
       "full_name": "Allen-Tildesley/examples",
       "owner": "Allen-Tildesley",
@@ -651,7 +666,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "adflow",
       "full_name": "mdolab/adflow",
       "owner": "mdolab",
@@ -666,7 +681,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "wannier_tools",
       "full_name": "quanshengwu/wannier_tools",
       "owner": "quanshengwu",
@@ -681,14 +696,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "CrystalPlasticity",
       "full_name": "TarletonGroup/CrystalPlasticity",
       "owner": "TarletonGroup",
       "avatar_url": "https://avatars.githubusercontent.com/u/29540925?v=4",
       "html_url": "https://github.com/TarletonGroup/CrystalPlasticity",
       "stars": 340,
-      "forks": 106,
+      "forks": 107,
       "language": "Fortran",
       "description": "CP UMAT and CZM UEL for Abaqus",
       "size": 25824,
@@ -696,22 +711,22 @@
       "weightTier": "medium"
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "MPAS-Model",
       "full_name": "MPAS-Dev/MPAS-Model",
       "owner": "MPAS-Dev",
       "avatar_url": "https://avatars.githubusercontent.com/u/4063217?v=4",
       "html_url": "https://github.com/MPAS-Dev/MPAS-Model",
       "stars": 327,
-      "forks": 445,
+      "forks": 446,
       "language": "Fortran",
       "description": "Repository for MPAS models and shared framework releases.",
-      "size": 48331,
-      "sizeFormatted": "47.20 MB",
+      "size": 48442,
+      "sizeFormatted": "47.31 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "fortranlib",
       "full_name": "astrofrog/fortranlib",
       "owner": "astrofrog",
@@ -726,7 +741,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "ewptool",
       "full_name": "UnderUk/ewptool",
       "owner": "UnderUk",
@@ -741,7 +756,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "paramonte",
       "full_name": "cdslaborg/paramonte",
       "owner": "cdslaborg",
@@ -756,7 +771,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "wavelets",
       "full_name": "ct6502/wavelets",
       "owner": "ct6502",
@@ -771,7 +786,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "CalculiX",
       "full_name": "Dhondtguido/CalculiX",
       "owner": "Dhondtguido",
@@ -786,7 +801,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "flexi",
       "full_name": "flexi-framework/flexi",
       "owner": "flexi-framework",
@@ -801,7 +816,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "gtk-fortran",
       "full_name": "vmagnin/gtk-fortran",
       "owner": "vmagnin",
@@ -816,7 +831,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "CaNS",
       "full_name": "CaNS-World/CaNS",
       "owner": "CaNS-World",
@@ -826,12 +841,12 @@
       "forks": 98,
       "language": "Fortran",
       "description": "A code for fast, massively-parallel direct numerical simulations (DNS) of canonical flows",
-      "size": 1517,
-      "sizeFormatted": "1.48 MB",
+      "size": 1541,
+      "sizeFormatted": "1.50 MB",
       "weightTier": "light"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "OpenCoarrays",
       "full_name": "sourceryinstitute/OpenCoarrays",
       "owner": "sourceryinstitute",
@@ -846,7 +861,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "netcdf-fortran",
       "full_name": "Unidata/netcdf-fortran",
       "owner": "Unidata",
@@ -861,7 +876,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "spacepy",
       "full_name": "spacepy/spacepy",
       "owner": "spacepy",
@@ -876,7 +891,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "abinit",
       "full_name": "abinit/abinit",
       "owner": "abinit",
@@ -891,7 +906,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "DART",
       "full_name": "NCAR/DART",
       "owner": "NCAR",
@@ -901,27 +916,27 @@
       "forks": 190,
       "language": "Fortran",
       "description": "Data Assimilation Research Testbed",
-      "size": 726093,
-      "sizeFormatted": "709.08 MB",
+      "size": 726140,
+      "sizeFormatted": "709.12 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "mesa",
       "full_name": "MESAHub/mesa",
       "owner": "MESAHub",
       "avatar_url": "https://avatars.githubusercontent.com/u/13661175?v=4",
       "html_url": "https://github.com/MESAHub/mesa",
       "stars": 270,
-      "forks": 94,
+      "forks": 96,
       "language": "Fortran",
       "description": "Modules for Experiments in Stellar Astrophysics",
-      "size": 155578,
-      "sizeFormatted": "151.93 MB",
+      "size": 155236,
+      "sizeFormatted": "151.60 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "CAMB",
       "full_name": "cmbant/CAMB",
       "owner": "cmbant",
@@ -931,19 +946,19 @@
       "forks": 201,
       "language": "Fortran",
       "description": "Code for Anisotropies in the Microwave Background",
-      "size": 182733,
-      "sizeFormatted": "178.45 MB",
+      "size": 177813,
+      "sizeFormatted": "173.65 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "WPS",
       "full_name": "wrf-model/WPS",
       "owner": "wrf-model",
       "avatar_url": "https://avatars.githubusercontent.com/u/12666893?v=4",
       "html_url": "https://github.com/wrf-model/WPS",
       "stars": 267,
-      "forks": 207,
+      "forks": 208,
       "language": "Fortran",
       "description": "The official repository for the WRF Preprocessing System (WPS)",
       "size": 6357,
@@ -951,14 +966,14 @@
       "weightTier": "light"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "epoch",
       "full_name": "epochpic/epoch",
       "owner": "epochpic",
       "avatar_url": "https://avatars.githubusercontent.com/u/48051121?v=4",
       "html_url": "https://github.com/epochpic/epoch",
       "stars": 267,
-      "forks": 85,
+      "forks": 84,
       "language": "Fortran",
       "description": "Particle-in-cell code for plasma physics simulations",
       "size": 17183,
@@ -966,13 +981,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "atomsk",
       "full_name": "pierrehirel/atomsk",
       "owner": "pierrehirel",
       "avatar_url": "https://avatars.githubusercontent.com/u/20334353?v=4",
       "html_url": "https://github.com/pierrehirel/atomsk",
-      "stars": 261,
+      "stars": 262,
       "forks": 84,
       "language": "Fortran",
       "description": "Atomsk: A Tool For Manipulating And Converting Atomic Data Files - ",
@@ -981,7 +996,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "libflame",
       "full_name": "flame/libflame",
       "owner": "flame",
@@ -996,7 +1011,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "neko",
       "full_name": "ExtremeFLOW/neko",
       "owner": "ExtremeFLOW",
@@ -1006,12 +1021,12 @@
       "forks": 64,
       "language": "Fortran",
       "description": "/ᐠ. ｡.ᐟ\\ᵐᵉᵒʷˎˊ˗",
-      "size": 3374612,
+      "size": 3374614,
       "sizeFormatted": "3.22 GB",
       "weightTier": "titan"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "opencalphad",
       "full_name": "sundmanbo/opencalphad",
       "owner": "sundmanbo",
@@ -1026,7 +1041,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "wrf_hydro_nwm_public",
       "full_name": "NCAR/wrf_hydro_nwm_public",
       "owner": "NCAR",
@@ -1036,12 +1051,12 @@
       "forks": 157,
       "language": "Fortran",
       "description": "WRF-Hydro model code",
-      "size": 30842,
+      "size": 30847,
       "sizeFormatted": "30.12 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "cea",
       "full_name": "nasa/cea",
       "owner": "nasa",
@@ -1056,7 +1071,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "aomp",
       "full_name": "ROCm/aomp",
       "owner": "ROCm",
@@ -1071,7 +1086,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "ABAQUS-US",
       "full_name": "jgomezc1/ABAQUS-US",
       "owner": "jgomezc1",
@@ -1086,7 +1101,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "pencil-code",
       "full_name": "pencil-code/pencil-code",
       "owner": "pencil-code",
@@ -1101,14 +1116,14 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "geos-chem",
       "full_name": "geoschem/geos-chem",
       "owner": "geoschem",
       "avatar_url": "https://avatars.githubusercontent.com/u/8321017?v=4",
       "html_url": "https://github.com/geoschem/geos-chem",
       "stars": 244,
-      "forks": 204,
+      "forks": 205,
       "language": "Fortran",
       "description": "GEOS-Chem \"Science Codebase\" repository.  Contains GEOS-Chem science routines, run directory generation scripts, and interface code.  This repository is used as a submodule within the GCClassic and GCHP wrappers, as well as in other modeling contexts (external ESMs).",
       "size": 105154,
@@ -1116,7 +1131,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "forpy",
       "full_name": "ylikx/forpy",
       "owner": "ylikx",
@@ -1131,7 +1146,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "dssat-csm-os",
       "full_name": "DSSAT/dssat-csm-os",
       "owner": "DSSAT",
@@ -1146,7 +1161,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "ABAQUS_PDALAC",
       "full_name": "ammarkh95/ABAQUS_PDALAC",
       "owner": "ammarkh95",
@@ -1161,7 +1176,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "tblite",
       "full_name": "tblite/tblite",
       "owner": "tblite",
@@ -1176,7 +1191,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "dftd4",
       "full_name": "dftd4/dftd4",
       "owner": "dftd4",
@@ -1191,7 +1206,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "fortran-utils",
       "full_name": "certik/fortran-utils",
       "owner": "certik",
@@ -1206,14 +1221,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "MOM6",
       "full_name": "mom-ocean/MOM6",
       "owner": "mom-ocean",
       "avatar_url": "https://avatars.githubusercontent.com/u/26398454?v=4",
       "html_url": "https://github.com/mom-ocean/MOM6",
       "stars": 229,
-      "forks": 297,
+      "forks": 298,
       "language": "Fortran",
       "description": "Modular Ocean Model",
       "size": 76393,
@@ -1221,7 +1236,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "pyplot-fortran",
       "full_name": "jacobwilliams/pyplot-fortran",
       "owner": "jacobwilliams",
@@ -1236,7 +1251,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "pyeconomics",
       "full_name": "davidrpugh/pyeconomics",
       "owner": "davidrpugh",
@@ -1251,7 +1266,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "MPM3D-F90",
       "full_name": "xzhang66/MPM3D-F90",
       "owner": "xzhang66",
@@ -1266,13 +1281,13 @@
       "weightTier": "light"
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "Incompact3d",
       "full_name": "xcompact3d/Incompact3d",
       "owner": "xcompact3d",
       "avatar_url": "https://avatars.githubusercontent.com/u/37588006?v=4",
       "html_url": "https://github.com/xcompact3d/Incompact3d",
-      "stars": 220,
+      "stars": 221,
       "forks": 148,
       "language": "Fortran",
       "description": "Current CPU version of our solver for the Navier-Stokes equations",
@@ -1281,7 +1296,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "starlink",
       "full_name": "Starlink/starlink",
       "owner": "Starlink",
@@ -1291,12 +1306,12 @@
       "forks": 73,
       "language": "Fortran",
       "description": "Starlink Software Collection",
-      "size": 883230,
-      "sizeFormatted": "862.53 MB",
+      "size": 884447,
+      "sizeFormatted": "863.72 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "Fortran-Astrodynamics-Toolkit",
       "full_name": "jacobwilliams/Fortran-Astrodynamics-Toolkit",
       "owner": "jacobwilliams",
@@ -1311,7 +1326,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "ABAQUS_subroutines",
       "full_name": "davidmorinNTNU/ABAQUS_subroutines",
       "owner": "davidmorinNTNU",
@@ -1326,7 +1341,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "FTorch",
       "full_name": "Cambridge-ICCS/FTorch",
       "owner": "Cambridge-ICCS",
@@ -1341,7 +1356,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "SciFortran",
       "full_name": "SciFortran/SciFortran",
       "owner": "SciFortran",
@@ -1356,7 +1371,7 @@
       "weightTier": "medium"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "esmf",
       "full_name": "esmf-org/esmf",
       "owner": "esmf-org",
@@ -1371,7 +1386,7 @@
       "weightTier": "heavy"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "pFUnit",
       "full_name": "Goddard-Fortran-Ecosystem/pFUnit",
       "owner": "Goddard-Fortran-Ecosystem",
@@ -1386,7 +1401,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "CFD",
       "full_name": "brli3/CFD",
       "owner": "brli3",
@@ -1401,7 +1416,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "fastGPT",
       "full_name": "certik/fastGPT",
       "owner": "certik",
@@ -1416,7 +1431,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "ufs-weather-model",
       "full_name": "ufs-community/ufs-weather-model",
       "owner": "ufs-community",
@@ -1426,12 +1441,12 @@
       "forks": 293,
       "language": "Fortran",
       "description": "UFS Weather Model",
-      "size": 87097,
-      "sizeFormatted": "85.06 MB",
+      "size": 87132,
+      "sizeFormatted": "85.09 MB",
       "weightTier": "medium"
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "tennessee-eastman-profBraatz",
       "full_name": "camaramm/tennessee-eastman-profBraatz",
       "owner": "camaramm",
@@ -1446,7 +1461,7 @@
       "weightTier": "light"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "Anura3D_OpenSource",
       "full_name": "Anura3D/Anura3D_OpenSource",
       "owner": "Anura3D",
@@ -1461,7 +1476,7 @@
       "weightTier": "blackHole"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "climt",
       "full_name": "CliMT/climt",
       "owner": "CliMT",
@@ -1471,12 +1486,12 @@
       "forks": 49,
       "language": "Fortran",
       "description": "The official home of climt, a Python based climate modelling toolkit.",
-      "size": 197814,
-      "sizeFormatted": "193.18 MB",
+      "size": 198270,
+      "sizeFormatted": "193.62 MB",
       "weightTier": "heavy"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "bspline-fortran",
       "full_name": "jacobwilliams/bspline-fortran",
       "owner": "jacobwilliams",
@@ -1489,21 +1504,6 @@
       "size": 3952,
       "sizeFormatted": "3.86 MB",
       "weightTier": "light"
-    },
-    {
-      "rank": 100,
-      "name": "mopac",
-      "full_name": "openmopac/mopac",
-      "owner": "openmopac",
-      "avatar_url": "https://avatars.githubusercontent.com/u/83091952?v=4",
-      "html_url": "https://github.com/openmopac/mopac",
-      "stars": 189,
-      "forks": 49,
-      "language": "Fortran",
-      "description": "Molecular Orbital PACkage",
-      "size": 46340,
-      "sizeFormatted": "45.25 MB",
-      "weightTier": "medium"
     }
   ]
 }

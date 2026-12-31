@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-30T05:30:39.781Z",
+  "lastUpdated": "2026-12-31T05:31:50.258Z",
   "repos": [
     {
       "rank": 1,
@@ -12,12 +12,12 @@
       "owner": "dotnet",
       "avatar_url": "https://avatars.githubusercontent.com/u/9141961?v=4",
       "html_url": "https://github.com/dotnet/fsharp",
-      "stars": 4368,
+      "stars": 4370,
       "forks": 896,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 608528,
-      "sizeFormatted": "594.27 MB",
+      "size": 608106,
+      "sizeFormatted": "593.85 MB",
       "weightTier": "heavy"
     },
     {
@@ -31,8 +31,8 @@
       "forks": 83,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
-      "size": 10575,
-      "sizeFormatted": "10.33 MB",
+      "size": 10653,
+      "sizeFormatted": "10.40 MB",
       "weightTier": "light"
     },
     {
@@ -42,12 +42,12 @@
       "owner": "fable-compiler",
       "avatar_url": "https://avatars.githubusercontent.com/u/21062526?v=4",
       "html_url": "https://github.com/fable-compiler/Fable",
-      "stars": 3171,
-      "forks": 337,
+      "stars": 3173,
+      "forks": 336,
       "language": "F#",
       "description": "F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler",
-      "size": 473462,
-      "sizeFormatted": "462.37 MB",
+      "size": 473569,
+      "sizeFormatted": "462.47 MB",
       "weightTier": "heavy"
     },
     {
@@ -57,7 +57,7 @@
       "owner": "giraffe-fsharp",
       "avatar_url": "https://avatars.githubusercontent.com/u/34080808?v=4",
       "html_url": "https://github.com/giraffe-fsharp/Giraffe",
-      "stars": 2260,
+      "stars": 2259,
       "forks": 269,
       "language": "F#",
       "description": "A native functional ASP.NET Core web framework for F# developers.",
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 88940,
-      "sizeFormatted": "86.86 MB",
+      "size": 89176,
+      "sizeFormatted": "87.09 MB",
       "weightTier": "medium"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 529,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 255132,
-      "sizeFormatted": "249.15 MB",
+      "size": 255345,
+      "sizeFormatted": "249.36 MB",
       "weightTier": "heavy"
     },
     {
@@ -132,7 +132,7 @@
       "owner": "yatli",
       "avatar_url": "https://avatars.githubusercontent.com/u/20684720?v=4",
       "html_url": "https://github.com/yatli/fvim",
-      "stars": 1402,
+      "stars": 1403,
       "forks": 36,
       "language": "F#",
       "description": "Cross platform Neovim front-end UI, built with F# + Avalonia",
@@ -147,12 +147,12 @@
       "owner": "bryanedds",
       "avatar_url": "https://avatars.githubusercontent.com/u/1625560?v=4",
       "html_url": "https://github.com/bryanedds/Nu",
-      "stars": 1383,
+      "stars": 1384,
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 768627,
-      "sizeFormatted": "750.61 MB",
+      "size": 767676,
+      "sizeFormatted": "749.68 MB",
       "weightTier": "heavy"
     },
     {
@@ -177,7 +177,7 @@
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/FAKE",
-      "stars": 1327,
+      "stars": 1325,
       "forks": 570,
       "language": "F#",
       "description": "FAKE - F# Make",
@@ -211,8 +211,8 @@
       "forks": 122,
       "language": "F#",
       "description": "Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F#",
-      "size": 65712,
-      "sizeFormatted": "64.17 MB",
+      "size": 65729,
+      "sizeFormatted": "64.19 MB",
       "weightTier": "medium"
     },
     {
@@ -271,8 +271,8 @@
       "forks": 98,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 104617,
-      "sizeFormatted": "102.17 MB",
+      "size": 107956,
+      "sizeFormatted": "105.43 MB",
       "weightTier": "heavy"
     },
     {
@@ -282,7 +282,7 @@
       "owner": "razzmatazz",
       "avatar_url": "https://avatars.githubusercontent.com/u/563556?v=4",
       "html_url": "https://github.com/razzmatazz/csharp-language-server",
-      "stars": 1035,
+      "stars": 1036,
       "forks": 78,
       "language": "F#",
       "description": "Roslyn-based LSP server for C#",
@@ -297,7 +297,7 @@
       "owner": "fslaborg",
       "avatar_url": "https://avatars.githubusercontent.com/u/8771492?v=4",
       "html_url": "https://github.com/fslaborg/Deedle",
-      "stars": 1007,
+      "stars": 1006,
       "forks": 189,
       "language": "F#",
       "description": "Easy to use .NET library for data and time series manipulation and for scientific programming",
@@ -406,8 +406,8 @@
       "forks": 213,
       "language": "F#",
       "description": "FSharp source code formatter",
-      "size": 258793,
-      "sizeFormatted": "252.73 MB",
+      "size": 260788,
+      "sizeFormatted": "254.68 MB",
       "weightTier": "heavy"
     },
     {
@@ -421,8 +421,8 @@
       "forks": 309,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 75041,
-      "sizeFormatted": "73.28 MB",
+      "size": 75055,
+      "sizeFormatted": "73.30 MB",
       "weightTier": "medium"
     },
     {
@@ -432,7 +432,7 @@
       "owner": "haf",
       "avatar_url": "https://avatars.githubusercontent.com/u/193115?v=4",
       "html_url": "https://github.com/haf/expecto",
-      "stars": 742,
+      "stars": 741,
       "forks": 101,
       "language": "F#",
       "description": "A smooth testing lib for F#. APIs made for humans! Strong testing methodologies for everyone!",
@@ -582,12 +582,12 @@
       "owner": "ScottArbeit",
       "avatar_url": "https://avatars.githubusercontent.com/u/2406993?v=4",
       "html_url": "https://github.com/ScottArbeit/Grace",
-      "stars": 588,
+      "stars": 589,
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 36071,
-      "sizeFormatted": "35.23 MB",
+      "size": 36005,
+      "sizeFormatted": "35.16 MB",
       "weightTier": "medium"
     },
     {
@@ -598,11 +598,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/485415?v=4",
       "html_url": "https://github.com/fsharp/fslang-design",
       "stars": 564,
-      "forks": 149,
+      "forks": 150,
       "language": "F#",
       "description": "RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit ideas ",
-      "size": 2407,
-      "sizeFormatted": "2.35 MB",
+      "size": 2413,
+      "sizeFormatted": "2.36 MB",
       "weightTier": "light"
     },
     {
@@ -612,7 +612,7 @@
       "owner": "stephan-tolksdorf",
       "avatar_url": "https://avatars.githubusercontent.com/u/898695?v=4",
       "html_url": "https://github.com/stephan-tolksdorf/fparsec",
-      "stars": 563,
+      "stars": 562,
       "forks": 48,
       "language": "F#",
       "description": "A parser combinator library for F#",
@@ -627,12 +627,12 @@
       "owner": "B2R2-org",
       "avatar_url": "https://avatars.githubusercontent.com/u/46162851?v=4",
       "html_url": "https://github.com/B2R2-org/B2R2",
-      "stars": 559,
-      "forks": 70,
+      "stars": 558,
+      "forks": 69,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 35820,
-      "sizeFormatted": "34.98 MB",
+      "size": 36048,
+      "sizeFormatted": "35.20 MB",
       "weightTier": "medium"
     },
     {
@@ -706,7 +706,7 @@
       "forks": 23,
       "language": "F#",
       "description": "Cross-platform coverage gathering and processing tool set for dotnet/.Net Framework and Mono",
-      "size": 21004,
+      "size": 21007,
       "sizeFormatted": "20.51 MB",
       "weightTier": "medium"
     },
@@ -841,8 +841,8 @@
       "forks": 161,
       "language": "F#",
       "description": "F# tools for generating documentation (Markdown processor and F# code formatter)",
-      "size": 21825,
-      "sizeFormatted": "21.31 MB",
+      "size": 21867,
+      "sizeFormatted": "21.35 MB",
       "weightTier": "medium"
     },
     {
@@ -961,7 +961,7 @@
       "forks": 74,
       "language": "F#",
       "description": "FsUnit makes unit-testing with F# more enjoyable. It adds a special syntax to your favorite .NET testing framework.",
-      "size": 75365,
+      "size": 75367,
       "sizeFormatted": "73.60 MB",
       "weightTier": "medium"
     },
@@ -1032,12 +1032,12 @@
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/FSharp.Data.GraphQL",
-      "stars": 407,
+      "stars": 406,
       "forks": 75,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 12336,
-      "sizeFormatted": "12.05 MB",
+      "size": 11852,
+      "sizeFormatted": "11.57 MB",
       "weightTier": "light"
     },
     {
@@ -1107,7 +1107,7 @@
       "owner": "dev-cycles",
       "avatar_url": "https://avatars.githubusercontent.com/u/93067431?v=4",
       "html_url": "https://github.com/dev-cycles/contextive",
-      "stars": 370,
+      "stars": 371,
       "forks": 11,
       "language": "F#",
       "description": "Get on the same page.",
@@ -1186,8 +1186,8 @@
       "forks": 56,
       "language": "F#",
       "description": "F# support in JetBrains Rider",
-      "size": 24760,
-      "sizeFormatted": "24.18 MB",
+      "size": 24772,
+      "sizeFormatted": "24.19 MB",
       "weightTier": "medium"
     },
     {
@@ -1291,8 +1291,8 @@
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
-      "size": 2727,
-      "sizeFormatted": "2.66 MB",
+      "size": 2731,
+      "sizeFormatted": "2.67 MB",
       "weightTier": "light"
     },
     {
@@ -1452,7 +1452,7 @@
       "owner": "kjnilsson",
       "avatar_url": "https://avatars.githubusercontent.com/u/1180564?v=4",
       "html_url": "https://github.com/kjnilsson/fez",
-      "stars": 286,
+      "stars": 285,
       "forks": 16,
       "language": "F#",
       "description": "F# to core erlang compiler experiment",
@@ -1486,8 +1486,8 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228387,
-      "sizeFormatted": "223.03 MB",
+      "size": 228738,
+      "sizeFormatted": "223.38 MB",
       "weightTier": "heavy"
     },
     {
