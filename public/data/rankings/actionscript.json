@@ -3,7 +3,7 @@
   "label": "ActionScript",
   "title": "Top 100 ActionScript Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/ActionScript.md",
-  "lastUpdated": "2026-12-31T05:31:26.195Z",
+  "lastUpdated": "2027-01-01T05:53:16.016Z",
   "repos": [
     {
       "rank": 1,
@@ -25,7 +25,7 @@
       "owner": "open-source-flash",
       "avatar_url": "https://github.com/open-source-flash.png?size=80",
       "html_url": "https://github.com/open-source-flash/open-source-flash",
-      "stars": 7316,
+      "stars": 7315,
       "forks": 111,
       "language": "ActionScript",
       "description": "Petition to open source Flash and Shockwave spec",
@@ -156,7 +156,7 @@
       "avatar_url": "https://github.com/InQuest.png?size=80",
       "html_url": "https://github.com/InQuest/malware-samples",
       "stars": 948,
-      "forks": 203,
+      "forks": 202,
       "language": "ActionScript",
       "description": "A collection of malware samples and relevant dissection information, most probably referenced from http://blog.inquest.net",
       "size": 0
@@ -337,7 +337,7 @@
       "owner": "useflashpunk",
       "avatar_url": "https://github.com/useflashpunk.png?size=80",
       "html_url": "https://github.com/useflashpunk/FlashPunk",
-      "stars": 395,
+      "stars": 394,
       "forks": 134,
       "language": "ActionScript",
       "description": "A free ActionScript 3 library designed for developing 2D Flash games. It provides you with a fast, clean framework to prototype and develop your games in. This means that most of the dirty work (timestep, animation, input, and collision to name a few) is already coded for you and ready to go, giving you more time and energy to concentrate on the design and testing of your game.",
@@ -1021,19 +1021,6 @@
     },
     {
       "rank": 79,
-      "name": "ElonaPlusCustom-GX",
-      "full_name": "Ruin0x11/ElonaPlusCustom-GX",
-      "owner": "Ruin0x11",
-      "avatar_url": "https://github.com/Ruin0x11.png?size=80",
-      "html_url": "https://github.com/Ruin0x11/ElonaPlusCustom-GX",
-      "stars": 175,
-      "forks": 27,
-      "language": "ActionScript",
-      "description": "Elona+ variant based on Custom-G",
-      "size": 0
-    },
-    {
-      "rank": 80,
       "name": "hamcrest-as3",
       "full_name": "drewbourne/hamcrest-as3",
       "owner": "drewbourne",
@@ -1046,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 80,
       "name": "AutoAni",
       "full_name": "LePtC/AutoAni",
       "owner": "LePtC",
@@ -1056,6 +1043,19 @@
       "forks": 37,
       "language": "ActionScript",
       "description": "免编译自适应 swf 可视化模版",
+      "size": 0
+    },
+    {
+      "rank": 81,
+      "name": "ElonaPlusCustom-GX",
+      "full_name": "Ruin0x11/ElonaPlusCustom-GX",
+      "owner": "Ruin0x11",
+      "avatar_url": "https://github.com/Ruin0x11.png?size=80",
+      "html_url": "https://github.com/Ruin0x11/ElonaPlusCustom-GX",
+      "stars": 174,
+      "forks": 27,
+      "language": "ActionScript",
+      "description": "Elona+ variant based on Custom-G",
       "size": 0
     },
     {

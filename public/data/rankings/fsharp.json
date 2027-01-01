@@ -3,7 +3,7 @@
   "label": "F#",
   "title": "Top 100 F# Repositories",
   "source": "https://api.github.com/search/repositories?q=language%3AF%23&sort=stars&order=desc&per_page=100",
-  "lastUpdated": "2026-12-31T05:31:50.258Z",
+  "lastUpdated": "2027-01-01T05:53:40.343Z",
   "repos": [
     {
       "rank": 1,
@@ -16,8 +16,8 @@
       "forks": 896,
       "language": "F#",
       "description": "The F# compiler, F# core library, F# language service, and F# tooling integration for Visual Studio",
-      "size": 608106,
-      "sizeFormatted": "593.85 MB",
+      "size": 612317,
+      "sizeFormatted": "597.97 MB",
       "weightTier": "heavy"
     },
     {
@@ -28,7 +28,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/2338443?v=4",
       "html_url": "https://github.com/artempyanykh/marksman",
       "stars": 3446,
-      "forks": 83,
+      "forks": 84,
       "language": "F#",
       "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
       "size": 10653,
@@ -76,8 +76,8 @@
       "forks": 116,
       "language": "F#",
       "description": "Darklang main repo, including language, backend, and infra",
-      "size": 89176,
-      "sizeFormatted": "87.09 MB",
+      "size": 89466,
+      "sizeFormatted": "87.37 MB",
       "weightTier": "medium"
     },
     {
@@ -106,8 +106,8 @@
       "forks": 529,
       "language": "F#",
       "description": "A dependency manager for .NET with support for NuGet packages and Git repositories.",
-      "size": 255345,
-      "sizeFormatted": "249.36 MB",
+      "size": 255517,
+      "sizeFormatted": "249.53 MB",
       "weightTier": "heavy"
     },
     {
@@ -151,8 +151,8 @@
       "forks": 204,
       "language": "F#",
       "description": "Repository hosting the functional Nu Game Engine and related projects.",
-      "size": 767676,
-      "sizeFormatted": "749.68 MB",
+      "size": 766893,
+      "sizeFormatted": "748.92 MB",
       "weightTier": "heavy"
     },
     {
@@ -211,8 +211,8 @@
       "forks": 122,
       "language": "F#",
       "description": "Declarative UI framework for cross-platform mobile & desktop apps, using MVU and functional programming in F#",
-      "size": 65729,
-      "sizeFormatted": "64.19 MB",
+      "size": 65792,
+      "sizeFormatted": "64.25 MB",
       "weightTier": "medium"
     },
     {
@@ -267,13 +267,13 @@
       "owner": "leafOfTree",
       "avatar_url": "https://avatars.githubusercontent.com/u/13349592?v=4",
       "html_url": "https://github.com/leafOfTree/WindowTabs",
-      "stars": 1081,
-      "forks": 98,
+      "stars": 1083,
+      "forks": 101,
       "language": "F#",
       "description": "Browser-style tabs for your desktop windows.",
-      "size": 107956,
-      "sizeFormatted": "105.43 MB",
-      "weightTier": "heavy"
+      "size": 99054,
+      "sizeFormatted": "96.73 MB",
+      "weightTier": "medium"
     },
     {
       "rank": 19,
@@ -361,7 +361,7 @@
       "forks": 298,
       "language": "F#",
       "description": "VS Code plugin for F# development",
-      "size": 33165,
+      "size": 33166,
       "sizeFormatted": "32.39 MB",
       "weightTier": "medium"
     },
@@ -406,8 +406,8 @@
       "forks": 213,
       "language": "F#",
       "description": "FSharp source code formatter",
-      "size": 260788,
-      "sizeFormatted": "254.68 MB",
+      "size": 260911,
+      "sizeFormatted": "254.80 MB",
       "weightTier": "heavy"
     },
     {
@@ -421,8 +421,8 @@
       "forks": 309,
       "language": "F#",
       "description": "This repo contains benchmarks used for testing the performance of all .NET Runtimes",
-      "size": 75055,
-      "sizeFormatted": "73.30 MB",
+      "size": 75067,
+      "sizeFormatted": "73.31 MB",
       "weightTier": "medium"
     },
     {
@@ -541,8 +541,8 @@
       "forks": 148,
       "language": "F#",
       "description": "A general F# SQL database erasing type provider, supporting LINQ queries, schema exploration, individuals, CRUD operations and much more besides.",
-      "size": 55459,
-      "sizeFormatted": "54.16 MB",
+      "size": 55503,
+      "sizeFormatted": "54.20 MB",
       "weightTier": "medium"
     },
     {
@@ -586,8 +586,8 @@
       "forks": 19,
       "language": "F#",
       "description": "Grace Version Control System",
-      "size": 36005,
-      "sizeFormatted": "35.16 MB",
+      "size": 37327,
+      "sizeFormatted": "36.45 MB",
       "weightTier": "medium"
     },
     {
@@ -601,8 +601,8 @@
       "forks": 150,
       "language": "F#",
       "description": "RFCs and docs related to the F# language design process, see https://github.com/fsharp/fslang-suggestions to submit ideas ",
-      "size": 2413,
-      "sizeFormatted": "2.36 MB",
+      "size": 2451,
+      "sizeFormatted": "2.39 MB",
       "weightTier": "light"
     },
     {
@@ -628,11 +628,11 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/46162851?v=4",
       "html_url": "https://github.com/B2R2-org/B2R2",
       "stars": 558,
-      "forks": 69,
+      "forks": 70,
       "language": "F#",
       "description": "B2R2 is a fully managed binary analysis framework written in F#. It provides a rich set of algorithms, functions, and tools for reverse engineering, program analysis, and binary-level inspection.",
-      "size": 36048,
-      "sizeFormatted": "35.20 MB",
+      "size": 36034,
+      "sizeFormatted": "35.19 MB",
       "weightTier": "medium"
     },
     {
@@ -841,8 +841,8 @@
       "forks": 161,
       "language": "F#",
       "description": "F# tools for generating documentation (Markdown processor and F# code formatter)",
-      "size": 21867,
-      "sizeFormatted": "21.35 MB",
+      "size": 21948,
+      "sizeFormatted": "21.43 MB",
       "weightTier": "medium"
     },
     {
@@ -961,8 +961,8 @@
       "forks": 74,
       "language": "F#",
       "description": "FsUnit makes unit-testing with F# more enjoyable. It adds a special syntax to your favorite .NET testing framework.",
-      "size": 75367,
-      "sizeFormatted": "73.60 MB",
+      "size": 75372,
+      "sizeFormatted": "73.61 MB",
       "weightTier": "medium"
     },
     {
@@ -988,7 +988,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/3329606?v=4",
       "html_url": "https://github.com/Lanayx/Oxpecker",
       "stars": 437,
-      "forks": 24,
+      "forks": 23,
       "language": "F#",
       "description": "Backend and Frontend F# frameworks",
       "size": 2041,
@@ -1036,8 +1036,8 @@
       "forks": 75,
       "language": "F#",
       "description": "FSharp implementation of Facebook GraphQL query language.",
-      "size": 11852,
-      "sizeFormatted": "11.57 MB",
+      "size": 11857,
+      "sizeFormatted": "11.58 MB",
       "weightTier": "light"
     },
     {
@@ -1186,8 +1186,8 @@
       "forks": 56,
       "language": "F#",
       "description": "F# support in JetBrains Rider",
-      "size": 24772,
-      "sizeFormatted": "24.19 MB",
+      "size": 24776,
+      "sizeFormatted": "24.20 MB",
       "weightTier": "medium"
     },
     {
@@ -1198,7 +1198,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/3287599?v=4",
       "html_url": "https://github.com/esa/asn1scc",
       "stars": 349,
-      "forks": 79,
+      "forks": 78,
       "language": "F#",
       "description": "ASN1SCC: An open source ASN.1 compiler for embedded systems",
       "size": 182009,
@@ -1291,7 +1291,7 @@
       "forks": 64,
       "language": "F#",
       "description": "Apache Pulsar native client for .NET (C#/F#/VB)",
-      "size": 2731,
+      "size": 2738,
       "sizeFormatted": "2.67 MB",
       "weightTier": "light"
     },
@@ -1321,7 +1321,7 @@
       "forks": 91,
       "language": "F#",
       "description": "The SDK for creating F# type providers",
-      "size": 5405,
+      "size": 5406,
       "sizeFormatted": "5.28 MB",
       "weightTier": "light"
     },
@@ -1486,7 +1486,7 @@
       "forks": 124,
       "language": "F#",
       "description": "Doc build for FSharp.Compiler.Service",
-      "size": 228738,
+      "size": 228740,
       "sizeFormatted": "223.38 MB",
       "weightTier": "heavy"
     },
