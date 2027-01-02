@@ -3,7 +3,7 @@
   "label": "Groovy",
   "title": "Top 100 Groovy Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Groovy.md",
-  "lastUpdated": "2027-01-01T05:53:18.174Z",
+  "lastUpdated": "2027-01-02T05:21:15.710Z",
   "repos": [
     {
       "rank": 1,
@@ -12,7 +12,7 @@
       "owner": "gradle",
       "avatar_url": "https://github.com/gradle.png?size=80",
       "html_url": "https://github.com/gradle/gradle",
-      "stars": 19004,
+      "stars": 19006,
       "forks": 5219,
       "language": "Groovy",
       "description": "Adaptable, fast automation for all",
@@ -33,32 +33,45 @@
     },
     {
       "rank": 3,
+      "name": "sdkman-cli",
+      "full_name": "sdkman/sdkman-cli",
+      "owner": "sdkman",
+      "avatar_url": "https://github.com/sdkman.png?size=80",
+      "html_url": "https://github.com/sdkman/sdkman-cli",
+      "stars": 6907,
+      "forks": 646,
+      "language": "Groovy",
+      "description": "The SDKMAN! Command Line Interface",
+      "size": 0
+    },
+    {
+      "rank": 4,
       "name": "rundeck",
       "full_name": "rundeck/rundeck",
       "owner": "rundeck",
       "avatar_url": "https://github.com/rundeck.png?size=80",
       "html_url": "https://github.com/rundeck/rundeck",
-      "stars": 6404,
+      "stars": 6406,
       "forks": 992,
       "language": "Groovy",
       "description": "Enable Self-Service Operations: Give specific users access to your existing tools, services, and scripts",
       "size": 0
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "groovy",
       "full_name": "apache/groovy",
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/groovy",
-      "stars": 5507,
+      "stars": 5506,
       "forks": 1921,
       "language": "Groovy",
       "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform",
       "size": 0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "pipeline-examples",
       "full_name": "jenkinsci/pipeline-examples",
       "owner": "jenkinsci",
@@ -71,7 +84,7 @@
       "size": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "gradle-versions-plugin",
       "full_name": "ben-manes/gradle-versions-plugin",
       "owner": "ben-manes",
@@ -84,20 +97,20 @@
       "size": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "gradle_plugin_android_aspectjx",
       "full_name": "HujiangTechnology/gradle_plugin_android_aspectjx",
       "owner": "HujiangTechnology",
       "avatar_url": "https://github.com/HujiangTechnology.png?size=80",
       "html_url": "https://github.com/HujiangTechnology/gradle_plugin_android_aspectjx",
       "stars": 3945,
-      "forks": 566,
+      "forks": 567,
       "language": "Groovy",
       "description": "A Android gradle plugin that effects AspectJ on Android project and can hook methods in Kotlin, aar and jar file.",
       "size": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "nextflow",
       "full_name": "nextflow-io/nextflow",
       "owner": "nextflow-io",
@@ -110,7 +123,7 @@
       "size": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "fat-aar-android",
       "full_name": "kezong/fat-aar-android",
       "owner": "kezong",
@@ -123,33 +136,33 @@
       "size": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "grails-core",
       "full_name": "apache/grails-core",
       "owner": "apache",
       "avatar_url": "https://github.com/apache.png?size=80",
       "html_url": "https://github.com/apache/grails-core",
-      "stars": 2940,
+      "stars": 2941,
       "forks": 976,
       "language": "Groovy",
       "description": "Grails - the Web Application Framework",
       "size": 0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "SmartThingsPublic",
       "full_name": "SmartThingsCommunity/SmartThingsPublic",
       "owner": "SmartThingsCommunity",
       "avatar_url": "https://github.com/SmartThingsCommunity.png?size=80",
       "html_url": "https://github.com/SmartThingsCommunity/SmartThingsPublic",
       "stars": 2673,
-      "forks": 85451,
+      "forks": 85441,
       "language": "Groovy",
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "size": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "asgard",
       "full_name": "Netflix/asgard",
       "owner": "Netflix",
@@ -162,20 +175,20 @@
       "size": 0
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "job-dsl-plugin",
       "full_name": "jenkinsci/job-dsl-plugin",
       "owner": "jenkinsci",
       "avatar_url": "https://github.com/jenkinsci.png?size=80",
       "html_url": "https://github.com/jenkinsci/job-dsl-plugin",
       "stars": 1924,
-      "forks": 821,
+      "forks": 822,
       "language": "Groovy",
       "description": "A Groovy DSL for Jenkins Jobs",
       "size": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "protobuf-gradle-plugin",
       "full_name": "google/protobuf-gradle-plugin",
       "owner": "google",
@@ -188,7 +201,7 @@
       "size": 0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "bintray-release",
       "full_name": "novoda/bintray-release",
       "owner": "novoda",
@@ -201,7 +214,7 @@
       "size": 0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "JenkinsPipelineUnit",
       "full_name": "jenkinsci/JenkinsPipelineUnit",
       "owner": "jenkinsci",
@@ -214,7 +227,7 @@
       "size": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "sdk-manager-plugin",
       "full_name": "JakeWharton/sdk-manager-plugin",
       "owner": "JakeWharton",
@@ -227,7 +240,7 @@
       "size": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "gradle-packer-plugin",
       "full_name": "mcxiaoke/gradle-packer-plugin",
       "owner": "mcxiaoke",
@@ -240,7 +253,7 @@
       "size": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "gradle-bintray-plugin",
       "full_name": "bintray/gradle-bintray-plugin",
       "owner": "bintray",
@@ -253,7 +266,7 @@
       "size": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "build-time-tracker-plugin",
       "full_name": "passy/build-time-tracker-plugin",
       "owner": "passy",
@@ -266,7 +279,7 @@
       "size": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "groovy-geb",
       "full_name": "apache/groovy-geb",
       "owner": "apache",
@@ -279,7 +292,7 @@
       "size": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "AutoRegister",
       "full_name": "luckybilly/AutoRegister",
       "owner": "luckybilly",
@@ -292,7 +305,7 @@
       "size": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "android-maven-gradle-plugin",
       "full_name": "dcendents/android-maven-gradle-plugin",
       "owner": "dcendents",
@@ -305,7 +318,7 @@
       "size": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "okcoin-leeks-reaper",
       "full_name": "richox/okcoin-leeks-reaper",
       "owner": "richox",
@@ -318,7 +331,7 @@
       "size": 0
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "openboxes",
       "full_name": "openboxes/openboxes",
       "owner": "openboxes",
@@ -331,7 +344,7 @@
       "size": 0
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "jenkins-scripts",
       "full_name": "jenkinsci/jenkins-scripts",
       "owner": "jenkinsci",
@@ -344,7 +357,7 @@
       "size": 0
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "buildstep",
       "full_name": "progrium/buildstep",
       "owner": "progrium",
@@ -357,7 +370,7 @@
       "size": 0
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "gradle-task-tree",
       "full_name": "dorongold/gradle-task-tree",
       "owner": "dorongold",
@@ -370,7 +383,7 @@
       "size": 0
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "gradle-release",
       "full_name": "researchgate/gradle-release",
       "owner": "researchgate",
@@ -383,7 +396,7 @@
       "size": 0
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "docker-registry-ui",
       "full_name": "atcol/docker-registry-ui",
       "owner": "atcol",
@@ -396,7 +409,7 @@
       "size": 0
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "gradle-test-logger-plugin",
       "full_name": "radarsh/gradle-test-logger-plugin",
       "owner": "radarsh",
@@ -409,7 +422,7 @@
       "size": 0
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "docToolchain",
       "full_name": "docToolchain/docToolchain",
       "owner": "docToolchain",
@@ -422,7 +435,7 @@
       "size": 0
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "gradle-node-plugin",
       "full_name": "srs/gradle-node-plugin",
       "owner": "srs",
@@ -435,7 +448,7 @@
       "size": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "ansible-role-jenkins",
       "full_name": "geerlingguy/ansible-role-jenkins",
       "owner": "geerlingguy",
@@ -448,7 +461,7 @@
       "size": 0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "groovy-android-gradle-plugin",
       "full_name": "groovy/groovy-android-gradle-plugin",
       "owner": "groovy",
@@ -461,7 +474,7 @@
       "size": 0
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "docker-ci-tool-stack",
       "full_name": "marcelbirkner/docker-ci-tool-stack",
       "owner": "marcelbirkner",
@@ -474,7 +487,7 @@
       "size": 0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "gradle-lint-plugin",
       "full_name": "nebula-plugins/gradle-lint-plugin",
       "owner": "nebula-plugins",
@@ -487,7 +500,7 @@
       "size": 0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "img-optimizer-gradle-plugin",
       "full_name": "chenenyu/img-optimizer-gradle-plugin",
       "owner": "chenenyu",
@@ -500,7 +513,7 @@
       "size": 0
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "spock-example",
       "full_name": "spockframework/spock-example",
       "owner": "spockframework",
@@ -513,7 +526,7 @@
       "size": 0
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "okreplay",
       "full_name": "airbnb/okreplay",
       "owner": "airbnb",
@@ -526,7 +539,7 @@
       "size": 0
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "gogradle",
       "full_name": "gogradle/gogradle",
       "owner": "gogradle",
@@ -539,7 +552,7 @@
       "size": 0
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "AppJoint",
       "full_name": "PrototypeZ/AppJoint",
       "owner": "PrototypeZ",
@@ -552,7 +565,7 @@
       "size": 0
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "gradle-docker",
       "full_name": "palantir/gradle-docker",
       "owner": "palantir",
@@ -565,7 +578,7 @@
       "size": 0
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "awesome-groovy",
       "full_name": "kdabir/awesome-groovy",
       "owner": "kdabir",
@@ -578,7 +591,7 @@
       "size": 0
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "thymeleaf-layout-dialect",
       "full_name": "ultraq/thymeleaf-layout-dialect",
       "owner": "ultraq",
@@ -591,7 +604,7 @@
       "size": 0
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "jmh-gradle-plugin",
       "full_name": "melix/jmh-gradle-plugin",
       "owner": "melix",
@@ -604,20 +617,20 @@
       "size": 0
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "skills-service",
       "full_name": "NationalSecurityAgency/skills-service",
       "owner": "NationalSecurityAgency",
       "avatar_url": "https://github.com/NationalSecurityAgency.png?size=80",
       "html_url": "https://github.com/NationalSecurityAgency/skills-service",
-      "stars": 724,
+      "stars": 725,
       "forks": 141,
       "language": "Groovy",
       "description": "SkillTree is a micro-learning gamification platform supporting the rapid integration of a gamified tool training approach into new and existing applications.",
       "size": 0
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Tinker_imitator",
       "full_name": "zzz40500/Tinker_imitator",
       "owner": "zzz40500",
@@ -630,7 +643,7 @@
       "size": 0
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "hibeaver",
       "full_name": "hydraxman/hibeaver",
       "owner": "hydraxman",
@@ -643,7 +656,7 @@
       "size": 0
     },
     {
-      "rank": 50,
+      "rank": 51,
       "name": "plugins",
       "full_name": "ihub-pub/plugins",
       "owner": "ihub-pub",
@@ -656,7 +669,7 @@
       "size": 0
     },
     {
-      "rank": 51,
+      "rank": 52,
       "name": "lint-cleaner-plugin",
       "full_name": "marcoRS/lint-cleaner-plugin",
       "owner": "marcoRS",
@@ -669,7 +682,7 @@
       "size": 0
     },
     {
-      "rank": 52,
+      "rank": 53,
       "name": "jenkins-scripts",
       "full_name": "cloudbees/jenkins-scripts",
       "owner": "cloudbees",
@@ -682,7 +695,7 @@
       "size": 0
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Mess",
       "full_name": "eleme/Mess",
       "owner": "eleme",
@@ -695,7 +708,7 @@
       "size": 0
     },
     {
-      "rank": 54,
+      "rank": 55,
       "name": "bigtop",
       "full_name": "apache/bigtop",
       "owner": "apache",
@@ -708,7 +721,7 @@
       "size": 0
     },
     {
-      "rank": 55,
+      "rank": 56,
       "name": "gradle-node-plugin",
       "full_name": "node-gradle/gradle-node-plugin",
       "owner": "node-gradle",
@@ -721,7 +734,7 @@
       "size": 0
     },
     {
-      "rank": 56,
+      "rank": 57,
       "name": "gradle-docker",
       "full_name": "Transmode/gradle-docker",
       "owner": "Transmode",
@@ -734,7 +747,7 @@
       "size": 0
     },
     {
-      "rank": 57,
+      "rank": 58,
       "name": "gretty",
       "full_name": "akhikhl/gretty",
       "owner": "akhikhl",
@@ -747,7 +760,7 @@
       "size": 0
     },
     {
-      "rank": 58,
+      "rank": 59,
       "name": "axion-release-plugin",
       "full_name": "allegro/axion-release-plugin",
       "owner": "allegro",
@@ -760,7 +773,7 @@
       "size": 0
     },
     {
-      "rank": 59,
+      "rank": 60,
       "name": "dict_uk",
       "full_name": "brown-uk/dict_uk",
       "owner": "brown-uk",
@@ -773,7 +786,7 @@
       "size": 0
     },
     {
-      "rank": 60,
+      "rank": 61,
       "name": "lazybones",
       "full_name": "pledbrook/lazybones",
       "owner": "pledbrook",
@@ -786,7 +799,7 @@
       "size": 0
     },
     {
-      "rank": 61,
+      "rank": 62,
       "name": "aem-project-archetype",
       "full_name": "adobe/aem-project-archetype",
       "owner": "adobe",
@@ -799,7 +812,7 @@
       "size": 0
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "DevOps",
       "full_name": "dqzboy/DevOps",
       "owner": "dqzboy",
@@ -812,7 +825,7 @@
       "size": 0
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "pipeline-model-definition-plugin",
       "full_name": "jenkinsci/pipeline-model-definition-plugin",
       "owner": "jenkinsci",
@@ -825,7 +838,7 @@
       "size": 0
     },
     {
-      "rank": 64,
+      "rank": 65,
       "name": "jacoco-android-gradle-plugin",
       "full_name": "arturdm/jacoco-android-gradle-plugin",
       "owner": "arturdm",
@@ -838,7 +851,7 @@
       "size": 0
     },
     {
-      "rank": 65,
+      "rank": 66,
       "name": "gradle-git",
       "full_name": "ajoberstar/gradle-git",
       "owner": "ajoberstar",
@@ -851,7 +864,7 @@
       "size": 0
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "gradle-jooq-plugin",
       "full_name": "etiennestuder/gradle-jooq-plugin",
       "owner": "etiennestuder",
@@ -864,7 +877,7 @@
       "size": 0
     },
     {
-      "rank": 67,
+      "rank": 68,
       "name": "docker-registry-web",
       "full_name": "mkuchin/docker-registry-web",
       "owner": "mkuchin",
@@ -877,20 +890,20 @@
       "size": 0
     },
     {
-      "rank": 68,
+      "rank": 69,
       "name": "SmartThings",
       "full_name": "krlaframboise/SmartThings",
       "owner": "krlaframboise",
       "avatar_url": "https://github.com/krlaframboise.png?size=80",
       "html_url": "https://github.com/krlaframboise/SmartThings",
       "stars": 540,
-      "forks": 1415,
+      "forks": 1414,
       "language": "Groovy",
       "description": "None",
       "size": 0
     },
     {
-      "rank": 69,
+      "rank": 70,
       "name": "font-mfizz",
       "full_name": "fizzed/font-mfizz",
       "owner": "fizzed",
@@ -903,7 +916,7 @@
       "size": 0
     },
     {
-      "rank": 70,
+      "rank": 71,
       "name": "gradle-tomcat-plugin",
       "full_name": "bmuschko/gradle-tomcat-plugin",
       "owner": "bmuschko",
@@ -916,7 +929,7 @@
       "size": 0
     },
     {
-      "rank": 71,
+      "rank": 72,
       "name": "android-cache-fix-gradle-plugin",
       "full_name": "gradle/android-cache-fix-gradle-plugin",
       "owner": "gradle",
@@ -929,7 +942,7 @@
       "size": 0
     },
     {
-      "rank": 72,
+      "rank": 73,
       "name": "grgit",
       "full_name": "ajoberstar/grgit",
       "owner": "ajoberstar",
@@ -942,20 +955,20 @@
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 74,
       "name": "glu",
       "full_name": "pongasoft/glu",
       "owner": "pongasoft",
       "avatar_url": "https://github.com/pongasoft.png?size=80",
       "html_url": "https://github.com/pongasoft/glu",
       "stars": 519,
-      "forks": 93,
+      "forks": 92,
       "language": "Groovy",
       "description": "Deployment Automation Platform",
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 75,
       "name": "p2rank",
       "full_name": "rdk/p2rank",
       "owner": "rdk",
@@ -968,7 +981,7 @@
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 76,
       "name": "betamax",
       "full_name": "betamaxteam/betamax",
       "owner": "betamaxteam",
@@ -981,7 +994,7 @@
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 77,
       "name": "jenkins-script-console-scripts",
       "full_name": "samrocketman/jenkins-script-console-scripts",
       "owner": "samrocketman",
@@ -994,7 +1007,7 @@
       "size": 0
     },
     {
-      "rank": 77,
+      "rank": 78,
       "name": "GradlePluginDevelop",
       "full_name": "UCodeUStory/GradlePluginDevelop",
       "owner": "UCodeUStory",
@@ -1007,7 +1020,7 @@
       "size": 0
     },
     {
-      "rank": 78,
+      "rank": 79,
       "name": "gradle-xcodePlugin",
       "full_name": "openbakery/gradle-xcodePlugin",
       "owner": "openbakery",
@@ -1020,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 79,
+      "rank": 80,
       "name": "grails",
       "full_name": "grails/grails",
       "owner": "grails",
@@ -1033,7 +1046,7 @@
       "size": 0
     },
     {
-      "rank": 80,
+      "rank": 81,
       "name": "job-dsl-gradle-example",
       "full_name": "sheehan/job-dsl-gradle-example",
       "owner": "sheehan",
@@ -1046,7 +1059,7 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 82,
       "name": "gradle-license-plugin",
       "full_name": "jaredsburrows/gradle-license-plugin",
       "owner": "jaredsburrows",
@@ -1059,7 +1072,7 @@
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 83,
       "name": "clouddriver",
       "full_name": "spinnaker/clouddriver",
       "owner": "spinnaker",
@@ -1072,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 84,
       "name": "fabric8-pipeline-library",
       "full_name": "fabric8io/fabric8-pipeline-library",
       "owner": "fabric8io",
@@ -1085,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 85,
       "name": "drawable-optimizer",
       "full_name": "fabiomsr/drawable-optimizer",
       "owner": "fabiomsr",
@@ -1098,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 86,
       "name": "gradle-docker-compose-plugin",
       "full_name": "avast/gradle-docker-compose-plugin",
       "owner": "avast",
@@ -1111,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 87,
       "name": "templates",
       "full_name": "embeddedartistry/templates",
       "owner": "embeddedartistry",
@@ -1124,7 +1137,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 88,
       "name": "badass-jlink-plugin",
       "full_name": "beryx/badass-jlink-plugin",
       "owner": "beryx",
@@ -1137,7 +1150,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 89,
       "name": "license-gradle-plugin",
       "full_name": "hierynomus/license-gradle-plugin",
       "owner": "hierynomus",
@@ -1150,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 90,
       "name": "robolectric-gradle-plugin",
       "full_name": "robolectric/robolectric-gradle-plugin",
       "owner": "robolectric",
@@ -1163,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 91,
       "name": "CompressPng",
       "full_name": "renxh4/CompressPng",
       "owner": "renxh4",
@@ -1176,7 +1189,7 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 92,
       "name": "gradle-android-plugin",
       "full_name": "jvoegele/gradle-android-plugin",
       "owner": "jvoegele",
@@ -1189,7 +1202,7 @@
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 93,
       "name": "gradle-static-analysis-plugin",
       "full_name": "novoda/gradle-static-analysis-plugin",
       "owner": "novoda",
@@ -1202,7 +1215,7 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 94,
       "name": "groovy-wslite",
       "full_name": "jwagenleitner/groovy-wslite",
       "owner": "jwagenleitner",
@@ -1215,7 +1228,7 @@
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 95,
       "name": "gradle-android-junit-jacoco-plugin",
       "full_name": "vanniktech/gradle-android-junit-jacoco-plugin",
       "owner": "vanniktech",
@@ -1228,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 96,
       "name": "gradle-ospackage-plugin",
       "full_name": "nebula-plugins/gradle-ospackage-plugin",
       "owner": "nebula-plugins",
@@ -1241,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 97,
       "name": "android-gradle-study",
       "full_name": "JeremyLiao/android-gradle-study",
       "owner": "JeremyLiao",
@@ -1254,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 98,
       "name": "nest-manager",
       "full_name": "tonesto7/nest-manager",
       "owner": "tonesto7",
@@ -1267,7 +1280,7 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "dependency-check-gradle",
       "full_name": "dependency-check/dependency-check-gradle",
       "owner": "dependency-check",
@@ -1280,7 +1293,7 @@
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "Gradle-License-Report",
       "full_name": "jk1/Gradle-License-Report",
       "owner": "jk1",
@@ -1290,19 +1303,6 @@
       "forks": 112,
       "language": "Groovy",
       "description": "A plugin for generating reports about the licenses of third party software using Gradle",
-      "size": 0
-    },
-    {
-      "rank": 100,
-      "name": "calces-gradle-plugin",
-      "full_name": "tangpj/calces-gradle-plugin",
-      "owner": "tangpj",
-      "avatar_url": "https://github.com/tangpj.png?size=80",
-      "html_url": "https://github.com/tangpj/calces-gradle-plugin",
-      "stars": 384,
-      "forks": 47,
-      "language": "Groovy",
-      "description": "Android构建工具集：包含快速实现组件化构建脚本，快速实现屏幕最小宽度适配脚本",
       "size": 0
     }
   ]

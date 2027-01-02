@@ -3,7 +3,7 @@
   "label": "Objective-C",
   "title": "Top 100 Objective-C Repositories",
   "source": "https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Objective-C.md",
-  "lastUpdated": "2027-01-01T05:53:18.670Z",
+  "lastUpdated": "2027-01-02T05:21:16.139Z",
   "repos": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "avatar_url": "https://github.com/AFNetworking.png?size=80",
       "html_url": "https://github.com/AFNetworking/AFNetworking",
       "stars": 33291,
-      "forks": 10573,
+      "forks": 10571,
       "language": "Objective-C",
       "description": "A delightful networking framework for iOS, macOS, watchOS, and tvOS.",
       "size": 0
@@ -38,8 +38,8 @@
       "owner": "opa334",
       "avatar_url": "https://github.com/opa334.png?size=80",
       "html_url": "https://github.com/opa334/TrollStore",
-      "stars": 23130,
-      "forks": 1769,
+      "stars": 23169,
+      "forks": 1771,
       "language": "Objective-C",
       "description": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple",
       "size": 0
@@ -51,7 +51,7 @@
       "owner": "MustangYM",
       "avatar_url": "https://github.com/MustangYM.png?size=80",
       "html_url": "https://github.com/MustangYM/WeChatExtension-ForMac",
-      "stars": 22454,
+      "stars": 22453,
       "forks": 3503,
       "language": "Objective-C",
       "description": "A plugin for Mac WeChat",
@@ -72,45 +72,32 @@
     },
     {
       "rank": 6,
-      "name": "nxnative",
-      "full_name": "seedds/nxnative",
-      "owner": "seedds",
-      "avatar_url": "https://github.com/seedds.png?size=80",
-      "html_url": "https://github.com/seedds/nxnative",
-      "stars": 18370,
-      "forks": 3392,
-      "language": "Objective-C",
-      "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-      "size": 0
-    },
-    {
-      "rank": 7,
       "name": "Masonry",
       "full_name": "SnapKit/Masonry",
       "owner": "SnapKit",
       "avatar_url": "https://github.com/SnapKit.png?size=80",
       "html_url": "https://github.com/SnapKit/Masonry",
       "stars": 18105,
-      "forks": 3139,
+      "forks": 3138,
       "language": "Objective-C",
       "description": "Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable and expressive syntax. Supports iOS and OSX Auto Layout",
       "size": 0
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "hammerspoon",
       "full_name": "Hammerspoon/hammerspoon",
       "owner": "Hammerspoon",
       "avatar_url": "https://github.com/Hammerspoon.png?size=80",
       "html_url": "https://github.com/Hammerspoon/hammerspoon",
-      "stars": 16637,
+      "stars": 16643,
       "forks": 742,
       "language": "Objective-C",
       "description": "Staggeringly powerful macOS desktop automation with Lua",
       "size": 0
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "realm-swift",
       "full_name": "realm/realm-swift",
       "owner": "realm",
@@ -123,7 +110,7 @@
       "size": 0
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "MBProgressHUD",
       "full_name": "jdg/MBProgressHUD",
       "owner": "jdg",
@@ -136,33 +123,33 @@
       "size": 0
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "keycastr",
       "full_name": "keycastr/keycastr",
       "owner": "keycastr",
       "avatar_url": "https://github.com/keycastr.png?size=80",
       "html_url": "https://github.com/keycastr/keycastr",
-      "stars": 15241,
+      "stars": 15244,
       "forks": 587,
       "language": "Objective-C",
       "description": "KeyCastr, an open-source keystroke visualizer",
       "size": 0
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "FLEX",
       "full_name": "FLEXTool/FLEX",
       "owner": "FLEXTool",
       "avatar_url": "https://github.com/FLEXTool.png?size=80",
       "html_url": "https://github.com/FLEXTool/FLEX",
-      "stars": 14661,
+      "stars": 14662,
       "forks": 1799,
       "language": "Objective-C",
       "description": "An in-app debugging and exploration tool for iOS",
       "size": 0
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "WebViewJavascriptBridge",
       "full_name": "marcuswestin/WebViewJavascriptBridge",
       "owner": "marcuswestin",
@@ -175,46 +162,46 @@
       "size": 0
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "WeChatPlugin-MacOS",
       "full_name": "TKkk-iOSer/WeChatPlugin-MacOS",
       "owner": "TKkk-iOSer",
       "avatar_url": "https://github.com/TKkk-iOSer.png?size=80",
       "html_url": "https://github.com/TKkk-iOSer/WeChatPlugin-MacOS",
-      "stars": 14280,
+      "stars": 14281,
       "forks": 2418,
       "language": "Objective-C",
       "description": "微信小助手",
       "size": 0
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "darling",
       "full_name": "darlinghq/darling",
       "owner": "darlinghq",
       "avatar_url": "https://github.com/darlinghq.png?size=80",
       "html_url": "https://github.com/darlinghq/darling",
-      "stars": 14140,
+      "stars": 14141,
       "forks": 616,
       "language": "Objective-C",
       "description": "Darwin/macOS emulation layer for Linux",
       "size": 0
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "LuLu",
       "full_name": "objective-see/LuLu",
       "owner": "objective-see",
       "avatar_url": "https://github.com/objective-see.png?size=80",
       "html_url": "https://github.com/objective-see/LuLu",
-      "stars": 14001,
+      "stars": 14008,
       "forks": 654,
       "language": "Objective-C",
       "description": "LuLu is the free open-source macOS firewall",
       "size": 0
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "YYKit",
       "full_name": "ibireme/YYKit",
       "owner": "ibireme",
@@ -227,7 +214,7 @@
       "size": 0
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "fmdb",
       "full_name": "ccgus/fmdb",
       "owner": "ccgus",
@@ -240,7 +227,7 @@
       "size": 0
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "MJRefresh",
       "full_name": "CoderMJLee/MJRefresh",
       "owner": "CoderMJLee",
@@ -253,7 +240,7 @@
       "size": 0
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "spectacle",
       "full_name": "eczarny/spectacle",
       "owner": "eczarny",
@@ -266,7 +253,7 @@
       "size": 0
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "CocoaLumberjack",
       "full_name": "CocoaLumberjack/CocoaLumberjack",
       "owner": "CocoaLumberjack",
@@ -279,7 +266,7 @@
       "size": 0
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "IGListKit",
       "full_name": "Instagram/IGListKit",
       "owner": "Instagram",
@@ -292,7 +279,7 @@
       "size": 0
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "CocoaAsyncSocket",
       "full_name": "robbiehanson/CocoaAsyncSocket",
       "owner": "robbiehanson",
@@ -305,59 +292,59 @@
       "size": 0
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "SVProgressHUD",
       "full_name": "SVProgressHUD/SVProgressHUD",
       "owner": "SVProgressHUD",
       "avatar_url": "https://github.com/SVProgressHUD.png?size=80",
       "html_url": "https://github.com/SVProgressHUD/SVProgressHUD",
-      "stars": 12431,
+      "stars": 12430,
       "forks": 2659,
       "language": "Objective-C",
       "description": "A clean and lightweight progress HUD for your iOS and tvOS app.",
       "size": 0
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "chameleon",
       "full_name": "vicc/chameleon",
       "owner": "vicc",
       "avatar_url": "https://github.com/vicc.png?size=80",
       "html_url": "https://github.com/vicc/chameleon",
       "stars": 12278,
-      "forks": 1274,
+      "forks": 1273,
       "language": "Objective-C",
       "description": "Color framework for Swift & Objective-C (Gradient colors, hexcode support, colors from images & more).",
       "size": 0
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "GitUp",
       "full_name": "git-up/GitUp",
       "owner": "git-up",
       "avatar_url": "https://github.com/git-up.png?size=80",
       "html_url": "https://github.com/git-up/GitUp",
       "stars": 12208,
-      "forks": 1525,
+      "forks": 1526,
       "language": "Objective-C",
       "description": "The Git interface you've been missing all your life has finally arrived.",
       "size": 0
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "iCarousel",
       "full_name": "nicklockwood/iCarousel",
       "owner": "nicklockwood",
       "avatar_url": "https://github.com/nicklockwood.png?size=80",
       "html_url": "https://github.com/nicklockwood/iCarousel",
-      "stars": 12075,
+      "stars": 12076,
       "forks": 2514,
       "language": "Objective-C",
       "description": "A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS",
       "size": 0
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "DZNEmptyDataSet",
       "full_name": "dzenbot/DZNEmptyDataSet",
       "owner": "dzenbot",
@@ -370,20 +357,20 @@
       "size": 0
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "mac-mouse-fix",
       "full_name": "noah-nuebling/mac-mouse-fix",
       "owner": "noah-nuebling",
       "avatar_url": "https://github.com/noah-nuebling.png?size=80",
       "html_url": "https://github.com/noah-nuebling/mac-mouse-fix",
-      "stars": 11422,
-      "forks": 495,
+      "stars": 11423,
+      "forks": 497,
       "language": "Objective-C",
       "description": "Mac Mouse Fix - Make Your $10 Mouse Better Than an Apple Trackpad!",
       "size": 0
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "JSPatch",
       "full_name": "bang590/JSPatch",
       "owner": "bang590",
@@ -396,20 +383,20 @@
       "size": 0
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Mantle",
       "full_name": "Mantle/Mantle",
       "owner": "Mantle",
       "avatar_url": "https://github.com/Mantle.png?size=80",
       "html_url": "https://github.com/Mantle/Mantle",
-      "stars": 11229,
+      "stars": 11228,
       "forks": 1460,
       "language": "Objective-C",
       "description": "Model framework for Cocoa and Cocoa Touch",
       "size": 0
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "JSQMessagesViewController",
       "full_name": "jessesquires/JSQMessagesViewController",
       "owner": "jessesquires",
@@ -422,59 +409,59 @@
       "size": 0
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "MagicalRecord",
       "full_name": "magicalpanda/MagicalRecord",
       "owner": "magicalpanda",
       "avatar_url": "https://github.com/magicalpanda.png?size=80",
       "html_url": "https://github.com/magicalpanda/MagicalRecord",
-      "stars": 10686,
+      "stars": 10687,
       "forks": 1751,
       "language": "Objective-C",
       "description": "Super Awesome Easy Fetching for Core Data!",
       "size": 0
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "FSCalendar",
       "full_name": "WenchaoD/FSCalendar",
       "owner": "WenchaoD",
       "avatar_url": "https://github.com/WenchaoD.png?size=80",
       "html_url": "https://github.com/WenchaoD/FSCalendar",
       "stars": 10621,
-      "forks": 1935,
+      "forks": 1934,
       "language": "Objective-C",
       "description": "A fully customizable iOS calendar library, compatible with Objective-C and Swift",
       "size": 0
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Sparkle",
       "full_name": "sparkle-project/Sparkle",
       "owner": "sparkle-project",
       "avatar_url": "https://github.com/sparkle-project.png?size=80",
       "html_url": "https://github.com/sparkle-project/Sparkle",
-      "stars": 10137,
-      "forks": 1167,
+      "stars": 10141,
+      "forks": 1168,
       "language": "Objective-C",
       "description": "A software update framework for macOS",
       "size": 0
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "RestKit",
       "full_name": "RestKit/RestKit",
       "owner": "RestKit",
       "avatar_url": "https://github.com/RestKit.png?size=80",
       "html_url": "https://github.com/RestKit/RestKit",
-      "stars": 10065,
+      "stars": 10067,
       "forks": 2054,
       "language": "Objective-C",
       "description": "RestKit is a framework for consuming and modeling RESTful web resources on iOS and OS X",
       "size": 0
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "UITableView-FDTemplateLayoutCell",
       "full_name": "forkingdog/UITableView-FDTemplateLayoutCell",
       "owner": "forkingdog",
@@ -487,7 +474,7 @@
       "size": 0
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Alcatraz",
       "full_name": "alcatraz/Alcatraz",
       "owner": "alcatraz",
@@ -500,7 +487,7 @@
       "size": 0
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "PNChart",
       "full_name": "kevinzhow/PNChart",
       "owner": "kevinzhow",
@@ -513,7 +500,7 @@
       "size": 0
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "SocketRocket",
       "full_name": "facebookincubator/SocketRocket",
       "owner": "facebookincubator",
@@ -526,7 +513,7 @@
       "size": 0
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Shimmer",
       "full_name": "facebookarchive/Shimmer",
       "owner": "facebookarchive",
@@ -539,7 +526,7 @@
       "size": 0
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "sequelpro",
       "full_name": "sequelpro/sequelpro",
       "owner": "sequelpro",
@@ -552,7 +539,7 @@
       "size": 0
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Sloth",
       "full_name": "sveinbjornt/Sloth",
       "owner": "sveinbjornt",
@@ -565,20 +552,20 @@
       "size": 0
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "BaiduNetdiskPlugin-macOS",
       "full_name": "CodeTips/BaiduNetdiskPlugin-macOS",
       "owner": "CodeTips",
       "avatar_url": "https://github.com/CodeTips.png?size=80",
       "html_url": "https://github.com/CodeTips/BaiduNetdiskPlugin-macOS",
-      "stars": 8920,
+      "stars": 8921,
       "forks": 1730,
       "language": "Objective-C",
       "description": "For macOS.百度网盘 破解SVIP、下载速度限制~",
       "size": 0
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "YYText",
       "full_name": "ibireme/YYText",
       "owner": "ibireme",
@@ -591,7 +578,7 @@
       "size": 0
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "MWPhotoBrowser",
       "full_name": "mwaterfall/MWPhotoBrowser",
       "owner": "mwaterfall",
@@ -604,7 +591,7 @@
       "size": 0
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "TTTAttributedLabel",
       "full_name": "TTTAttributedLabel/TTTAttributedLabel",
       "owner": "TTTAttributedLabel",
@@ -617,7 +604,7 @@
       "size": 0
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "MJExtension",
       "full_name": "CoderMJLee/MJExtension",
       "owner": "CoderMJLee",
@@ -630,7 +617,7 @@
       "size": 0
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Aspects",
       "full_name": "steipete/Aspects",
       "owner": "steipete",
@@ -643,7 +630,7 @@
       "size": 0
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "SlackTextViewController",
       "full_name": "slackhq/SlackTextViewController",
       "owner": "slackhq",
@@ -656,7 +643,7 @@
       "size": 0
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "VVDocumenter-Xcode",
       "full_name": "onevcat/VVDocumenter-Xcode",
       "owner": "onevcat",
@@ -669,20 +656,20 @@
       "size": 0
     },
     {
-      "rank": 52,
+      "rank": 51,
       "name": "TZImagePickerController",
       "full_name": "banchichen/TZImagePickerController",
       "owner": "banchichen",
       "avatar_url": "https://github.com/banchichen.png?size=80",
       "html_url": "https://github.com/banchichen/TZImagePickerController",
-      "stars": 8136,
-      "forks": 1878,
+      "stars": 8137,
+      "forks": 1877,
       "language": "Objective-C",
       "description": "一个支持多选、选原图和视频的图片选择器，同时有预览、裁剪功能，支持iOS6+。  A clone of UIImagePickerController, support picking multiple photos、original photo、video, also allow preview photo and video, support iOS6+",
       "size": 0
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "shadowsocks-iOS",
       "full_name": "shadowsocks/shadowsocks-iOS",
       "owner": "shadowsocks",
@@ -695,7 +682,7 @@
       "size": 0
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "analyze",
       "full_name": "draveness/analyze",
       "owner": "draveness",
@@ -708,7 +695,7 @@
       "size": 0
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "FastImageCache",
       "full_name": "path/FastImageCache",
       "owner": "path",
@@ -721,7 +708,7 @@
       "size": 0
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "iOS-Runtime-Headers",
       "full_name": "nst/iOS-Runtime-Headers",
       "owner": "nst",
@@ -734,7 +721,7 @@
       "size": 0
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "FLAnimatedImage",
       "full_name": "Flipboard/FLAnimatedImage",
       "owner": "Flipboard",
@@ -747,7 +734,7 @@
       "size": 0
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "trip-to-iOS",
       "full_name": "Aufree/trip-to-iOS",
       "owner": "Aufree",
@@ -760,7 +747,7 @@
       "size": 0
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "slate",
       "full_name": "jigish/slate",
       "owner": "jigish",
@@ -773,7 +760,7 @@
       "size": 0
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "FlatUIKit",
       "full_name": "Grouper/FlatUIKit",
       "owner": "Grouper",
@@ -786,72 +773,72 @@
       "size": 0
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "V2RayX",
       "full_name": "Cenmrev/V2RayX",
       "owner": "Cenmrev",
       "avatar_url": "https://github.com/Cenmrev.png?size=80",
       "html_url": "https://github.com/Cenmrev/V2RayX",
-      "stars": 7595,
+      "stars": 7594,
       "forks": 1106,
       "language": "Objective-C",
       "description": "GUI for v2ray-core on macOS",
       "size": 0
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "Sequel-Ace",
       "full_name": "Sequel-Ace/Sequel-Ace",
       "owner": "Sequel-Ace",
       "avatar_url": "https://github.com/Sequel-Ace.png?size=80",
       "html_url": "https://github.com/Sequel-Ace/Sequel-Ace",
-      "stars": 7572,
+      "stars": 7571,
       "forks": 351,
       "language": "Objective-C",
       "description": "MySQL/MariaDB database management for macOS",
       "size": 0
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "PureLayout",
       "full_name": "PureLayout/PureLayout",
       "owner": "PureLayout",
       "avatar_url": "https://github.com/PureLayout.png?size=80",
       "html_url": "https://github.com/PureLayout/PureLayout",
-      "stars": 7568,
+      "stars": 7569,
       "forks": 726,
       "language": "Objective-C",
       "description": "The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely powerful. Objective-C and Swift compatible.",
       "size": 0
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "terminal-notifier",
       "full_name": "julienXX/terminal-notifier",
       "owner": "julienXX",
       "avatar_url": "https://github.com/julienXX.png?size=80",
       "html_url": "https://github.com/julienXX/terminal-notifier",
-      "stars": 7407,
+      "stars": 7409,
       "forks": 365,
       "language": "Objective-C",
       "description": "Send User Notifications on macOS from the command-line.",
       "size": 0
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "ANE",
       "full_name": "maderix/ANE",
       "owner": "maderix",
       "avatar_url": "https://github.com/maderix.png?size=80",
       "html_url": "https://github.com/maderix/ANE",
-      "stars": 7345,
+      "stars": 7348,
       "forks": 950,
       "language": "Objective-C",
       "description": "Training neural networks on Apple Neural Engine via reverse-engineered private APIs",
       "size": 0
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "KVOController",
       "full_name": "facebookarchive/KVOController",
       "owner": "facebookarchive",
@@ -864,20 +851,20 @@
       "size": 0
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "QMUI_iOS",
       "full_name": "Tencent/QMUI_iOS",
       "owner": "Tencent",
       "avatar_url": "https://github.com/Tencent.png?size=80",
       "html_url": "https://github.com/Tencent/QMUI_iOS",
-      "stars": 7193,
+      "stars": 7192,
       "forks": 1443,
       "language": "Objective-C",
       "description": "QMUI iOS——致力于提高项目 UI 开发效率的解决方案",
       "size": 0
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "DateTools",
       "full_name": "MatthewYork/DateTools",
       "owner": "MatthewYork",
@@ -890,20 +877,20 @@
       "size": 0
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "KeepingYouAwake",
       "full_name": "newmarcel/KeepingYouAwake",
       "owner": "newmarcel",
       "avatar_url": "https://github.com/newmarcel.png?size=80",
       "html_url": "https://github.com/newmarcel/KeepingYouAwake",
-      "stars": 7157,
+      "stars": 7160,
       "forks": 290,
       "language": "Objective-C",
       "description": "Prevents your Mac from going to sleep.",
       "size": 0
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "three20",
       "full_name": "facebookarchive/three20",
       "owner": "facebookarchive",
@@ -916,7 +903,7 @@
       "size": 0
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "JVFloatLabeledTextField",
       "full_name": "jverdi/JVFloatLabeledTextField",
       "owner": "jverdi",
@@ -929,20 +916,20 @@
       "size": 0
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "ZFPlayer",
       "full_name": "renzifeng/ZFPlayer",
       "owner": "renzifeng",
       "avatar_url": "https://github.com/renzifeng.png?size=80",
       "html_url": "https://github.com/renzifeng/ZFPlayer",
-      "stars": 7124,
+      "stars": 7126,
       "forks": 1767,
       "language": "Objective-C",
       "description": "Support customization of any player SDK and control layer(支持定制任何播放器SDK和控制层)",
       "size": 0
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "Dash-iOS",
       "full_name": "Kapeli/Dash-iOS",
       "owner": "Kapeli",
@@ -955,7 +942,7 @@
       "size": 0
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "SWTableViewCell",
       "full_name": "CEWendel/SWTableViewCell",
       "owner": "CEWendel",
@@ -968,7 +955,7 @@
       "size": 0
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "RESideMenu",
       "full_name": "romaonthego/RESideMenu",
       "owner": "romaonthego",
@@ -981,7 +968,7 @@
       "size": 0
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "Reachability",
       "full_name": "tonymillion/Reachability",
       "owner": "tonymillion",
@@ -994,20 +981,20 @@
       "size": 0
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "MacPass",
       "full_name": "MacPass/MacPass",
       "owner": "MacPass",
       "avatar_url": "https://github.com/MacPass.png?size=80",
       "html_url": "https://github.com/MacPass/MacPass",
       "stars": 6918,
-      "forks": 477,
+      "forks": 478,
       "language": "Objective-C",
       "description": "A native macOS KeePass client",
       "size": 0
     },
     {
-      "rank": 78,
+      "rank": 77,
       "name": "MGSwipeTableCell",
       "full_name": "MortimerGoro/MGSwipeTableCell",
       "owner": "MortimerGoro",
@@ -1020,7 +1007,7 @@
       "size": 0
     },
     {
-      "rank": 79,
+      "rank": 78,
       "name": "xctool",
       "full_name": "facebookarchive/xctool",
       "owner": "facebookarchive",
@@ -1033,7 +1020,7 @@
       "size": 0
     },
     {
-      "rank": 80,
+      "rank": 79,
       "name": "BlocksKit",
       "full_name": "BlocksKit/BlocksKit",
       "owner": "BlocksKit",
@@ -1046,7 +1033,7 @@
       "size": 0
     },
     {
-      "rank": 81,
+      "rank": 80,
       "name": "jsonmodel",
       "full_name": "jsonmodel/jsonmodel",
       "owner": "jsonmodel",
@@ -1059,7 +1046,7 @@
       "size": 0
     },
     {
-      "rank": 82,
+      "rank": 81,
       "name": "MMDrawerController",
       "full_name": "griddynamics-archive/MMDrawerController",
       "owner": "griddynamics-archive",
@@ -1072,20 +1059,20 @@
       "size": 0
     },
     {
-      "rank": 83,
+      "rank": 82,
       "name": "VipVideo",
       "full_name": "iodefog/VipVideo",
       "owner": "iodefog",
       "avatar_url": "https://github.com/iodefog.png?size=80",
       "html_url": "https://github.com/iodefog/VipVideo",
-      "stars": 6625,
+      "stars": 6633,
       "forks": 750,
       "language": "Objective-C",
       "description": "这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等",
       "size": 0
     },
     {
-      "rank": 84,
+      "rank": 83,
       "name": "GCDWebServer",
       "full_name": "swisspol/GCDWebServer",
       "owner": "swisspol",
@@ -1098,7 +1085,7 @@
       "size": 0
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "Onboard",
       "full_name": "mamaral/Onboard",
       "owner": "mamaral",
@@ -1111,7 +1098,7 @@
       "size": 0
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "injectionforxcode",
       "full_name": "johnno1962/injectionforxcode",
       "owner": "johnno1962",
@@ -1124,7 +1111,7 @@
       "size": 0
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "YTKNetwork",
       "full_name": "kanyun-inc/YTKNetwork",
       "owner": "kanyun-inc",
@@ -1137,7 +1124,7 @@
       "size": 0
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "lemon-cleaner",
       "full_name": "Tencent/lemon-cleaner",
       "owner": "Tencent",
@@ -1150,7 +1137,7 @@
       "size": 0
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "nimbus",
       "full_name": "jverkoey/nimbus",
       "owner": "jverkoey",
@@ -1163,7 +1150,7 @@
       "size": 0
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "ios-app-signer",
       "full_name": "DanTheMan827/ios-app-signer",
       "owner": "DanTheMan827",
@@ -1176,7 +1163,7 @@
       "size": 0
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "JazzHands",
       "full_name": "IFTTT/JazzHands",
       "owner": "IFTTT",
@@ -1189,7 +1176,7 @@
       "size": 0
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "react-native-image-crop-picker",
       "full_name": "ivpusic/react-native-image-crop-picker",
       "owner": "ivpusic",
@@ -1202,20 +1189,20 @@
       "size": 0
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "NWPusher",
       "full_name": "noodlewerk/NWPusher",
       "owner": "noodlewerk",
       "avatar_url": "https://github.com/noodlewerk.png?size=80",
       "html_url": "https://github.com/noodlewerk/NWPusher",
-      "stars": 6286,
+      "stars": 6284,
       "forks": 658,
       "language": "Objective-C",
       "description": "OS X and iOS application and framework to play with the Apple Push Notification service (APNs)",
       "size": 0
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "KIF",
       "full_name": "kif-framework/KIF",
       "owner": "kif-framework",
@@ -1228,20 +1215,20 @@
       "size": 0
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "SDCycleScrollView",
       "full_name": "gsdios/SDCycleScrollView",
       "owner": "gsdios",
       "avatar_url": "https://github.com/gsdios.png?size=80",
       "html_url": "https://github.com/gsdios/SDCycleScrollView",
-      "stars": 6171,
+      "stars": 6170,
       "forks": 1482,
       "language": "Objective-C",
       "description": "Autoscroll Banner.   无限循环图片、文字轮播器。",
       "size": 0
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "JSONKit",
       "full_name": "johnezang/JSONKit",
       "owner": "johnezang",
@@ -1254,7 +1241,7 @@
       "size": 0
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "JXCategoryView",
       "full_name": "pujiaxin33/JXCategoryView",
       "owner": "pujiaxin33",
@@ -1267,7 +1254,7 @@
       "size": 0
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "MobileIMSDK",
       "full_name": "JackJiang2011/MobileIMSDK",
       "owner": "JackJiang2011",
@@ -1280,7 +1267,7 @@
       "size": 0
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "AnyBar",
       "full_name": "tonsky/AnyBar",
       "owner": "tonsky",
@@ -1293,16 +1280,29 @@
       "size": 0
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "HexFiend",
       "full_name": "HexFiend/HexFiend",
       "owner": "HexFiend",
       "avatar_url": "https://github.com/HexFiend.png?size=80",
       "html_url": "https://github.com/HexFiend/HexFiend",
-      "stars": 5930,
+      "stars": 5929,
       "forks": 453,
       "language": "Objective-C",
       "description": "A fast and clever hex editor for macOS",
+      "size": 0
+    },
+    {
+      "rank": 100,
+      "name": "XMPPFramework",
+      "full_name": "robbiehanson/XMPPFramework",
+      "owner": "robbiehanson",
+      "avatar_url": "https://github.com/robbiehanson.png?size=80",
+      "html_url": "https://github.com/robbiehanson/XMPPFramework",
+      "stars": 5870,
+      "forks": 2043,
+      "language": "Objective-C",
+      "description": "An XMPP Framework in Objective-C for Mac and iOS",
       "size": 0
     }
   ]

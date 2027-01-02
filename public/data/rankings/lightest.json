@@ -3,7 +3,7 @@
   "label": "Featherweight",
   "title": "Top 100 Featherweight Repositories",
   "source": "Aggregated from GitInfo ranking datasets",
-  "lastUpdated": "2027-01-01T05:54:28.523Z",
+  "lastUpdated": "2027-01-02T05:22:26.612Z",
   "repos": [
     {
       "rank": 1,
@@ -27,7 +27,7 @@
       "owner": "golang-standards",
       "avatar_url": "https://avatars.githubusercontent.com/u/31396365?v=4",
       "html_url": "https://github.com/golang-standards/project-layout",
-      "stars": 56766,
+      "stars": 56763,
       "forks": 5394,
       "language": "Makefile",
       "description": "Standard Go Project Layout",
@@ -42,8 +42,8 @@
       "owner": "uber-go",
       "avatar_url": "https://avatars.githubusercontent.com/u/19262598?v=4",
       "html_url": "https://github.com/uber-go/guide",
-      "stars": 17834,
-      "forks": 1810,
+      "stars": 17832,
+      "forks": 1811,
       "language": "Makefile",
       "description": "The Uber Go Style Guide.",
       "size": 282,
@@ -57,8 +57,8 @@
       "owner": "ashishb",
       "avatar_url": "https://avatars.githubusercontent.com/u/389236?v=4",
       "html_url": "https://github.com/ashishb/android-security-awesome",
-      "stars": 9949,
-      "forks": 1616,
+      "stars": 9951,
+      "forks": 1614,
       "language": "Makefile",
       "description": "A collection of android security related resources",
       "size": 458,
@@ -72,7 +72,7 @@
       "owner": "zardus",
       "avatar_url": "https://avatars.githubusercontent.com/u/3453847?v=4",
       "html_url": "https://github.com/zardus/ctf-tools",
-      "stars": 9621,
+      "stars": 9622,
       "forks": 1901,
       "language": "Nix",
       "description": "Some setup scripts for security research tools.",
@@ -102,7 +102,7 @@
       "owner": "yuk7",
       "avatar_url": "https://avatars.githubusercontent.com/u/29954265?v=4",
       "html_url": "https://github.com/yuk7/ArchWSL",
-      "stars": 7380,
+      "stars": 7381,
       "forks": 198,
       "language": "Makefile",
       "description": "ArchLinux based WSL Distribution. Supports multiple install.",
@@ -117,7 +117,7 @@
       "owner": "jmechner",
       "avatar_url": "https://avatars.githubusercontent.com/u/1650049?v=4",
       "html_url": "https://github.com/jmechner/Prince-of-Persia-Apple-II",
-      "stars": 6939,
+      "stars": 6940,
       "forks": 751,
       "language": "Assembly",
       "description": "A running-jumping-swordfighting game I made on the Apple II from 1985-89",
@@ -132,7 +132,7 @@
       "owner": "below",
       "avatar_url": "https://avatars.githubusercontent.com/u/26421?v=4",
       "html_url": "https://github.com/below/HelloSilicon",
-      "stars": 5024,
+      "stars": 5026,
       "forks": 328,
       "language": "Assembly",
       "description": "An introduction to ARM64 assembly on Apple Silicon Macs",
@@ -207,7 +207,7 @@
       "owner": "transmissions11",
       "avatar_url": "https://avatars.githubusercontent.com/u/26209401?v=4",
       "html_url": "https://github.com/transmissions11/solmate",
-      "stars": 4289,
+      "stars": 4288,
       "forks": 701,
       "language": "Solidity",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
@@ -282,7 +282,7 @@
       "owner": "P3TERX",
       "avatar_url": "https://avatars.githubusercontent.com/u/25927179?v=4",
       "html_url": "https://github.com/P3TERX/Aria2-Pro-Docker",
-      "stars": 3742,
+      "stars": 3743,
       "forks": 402,
       "language": "Dockerfile",
       "description": "Aria2 Pro | A perfect Aria2 Docker image | 更好用的 Aria2 Docker 容器镜像",
@@ -312,7 +312,7 @@
       "owner": "hackclub",
       "avatar_url": "https://avatars.githubusercontent.com/u/5633654?v=4",
       "html_url": "https://github.com/hackclub/some-assembly-required",
-      "stars": 3559,
+      "stars": 3560,
       "forks": 151,
       "language": "Assembly",
       "description": "📖 An approachable introduction to Assembly.",
@@ -403,7 +403,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/5151193?v=4",
       "html_url": "https://github.com/byt3bl33d3r/OffensiveNim",
       "stars": 3088,
-      "forks": 361,
+      "forks": 360,
       "language": "Nim",
       "description": "My experiments in weaponizing Nim (https://nim-lang.org/)",
       "size": 380,
@@ -432,7 +432,7 @@
       "owner": "sprintcube",
       "avatar_url": "https://avatars.githubusercontent.com/u/33540895?v=4",
       "html_url": "https://github.com/sprintcube/docker-compose-lamp",
-      "stars": 2843,
+      "stars": 2842,
       "forks": 1452,
       "language": "Dockerfile",
       "description": "A basic LAMP stack environment built using Docker Compose.",
@@ -481,8 +481,8 @@
       "forks": 204,
       "language": "Makefile",
       "description": "A collaborative list of awesome Zig libraries and resources. ",
-      "size": 683,
-      "sizeFormatted": "683 KB",
+      "size": 717,
+      "sizeFormatted": "717 KB",
       "weightTier": "feather"
     },
     {
@@ -507,7 +507,7 @@
       "owner": "northwesternfintech",
       "avatar_url": "https://avatars.githubusercontent.com/u/106123643?v=4",
       "html_url": "https://github.com/northwesternfintech/2027QuantInternships",
-      "stars": 2549,
+      "stars": 2548,
       "forks": 149,
       "language": "OCaml",
       "description": "Public quant internship repository, maintained by NUFT but available for everyone. ",
@@ -642,7 +642,7 @@
       "owner": "grimdoomer",
       "avatar_url": "https://avatars.githubusercontent.com/u/15973121?v=4",
       "html_url": "https://github.com/grimdoomer/Xbox360BadUpdate",
-      "stars": 2267,
+      "stars": 2269,
       "forks": 243,
       "language": "Assembly",
       "description": "Software only hypervisor exploit for Xbox 360",
@@ -657,7 +657,7 @@
       "owner": "nix-community",
       "avatar_url": "https://avatars.githubusercontent.com/u/33221035?v=4",
       "html_url": "https://github.com/nix-community/nix-on-droid",
-      "stars": 2246,
+      "stars": 2245,
       "forks": 178,
       "language": "Nix",
       "description": "Nix-enabled environment for your Android device. [maintainers=@t184256] ",
@@ -688,7 +688,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/95674753?v=4",
       "html_url": "https://github.com/libevm/subway",
       "stars": 2203,
-      "forks": 519,
+      "forks": 518,
       "language": "Solidity",
       "description": "A practical example on how to perform sandwich attacks on Ethereum",
       "size": 87,
@@ -702,7 +702,7 @@
       "owner": "nanochess",
       "avatar_url": "https://avatars.githubusercontent.com/u/9663372?v=4",
       "html_url": "https://github.com/nanochess/bootOS",
-      "stars": 2180,
+      "stars": 2179,
       "forks": 122,
       "language": "Assembly",
       "description": "bootOS is a monolithic operating system in 512 bytes of x86 machine code.",
@@ -727,17 +727,17 @@
     },
     {
       "rank": 49,
-      "name": "elastdocker",
-      "full_name": "sherifabdlnaby/elastdocker",
-      "owner": "sherifabdlnaby",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16992394?v=4",
-      "html_url": "https://github.com/sherifabdlnaby/elastdocker",
-      "stars": 2068,
-      "forks": 340,
-      "language": "Dockerfile",
-      "description": "🐳  Elastic Stack (ELK) v9+ on Docker with Compose. Pre-configured out of the box to enable Logging, Metrics, APM, Alerting, ML, and SIEM features. Up with a Single Command.",
-      "size": 415,
-      "sizeFormatted": "415 KB",
+      "name": "poop",
+      "full_name": "andrewrk/poop",
+      "owner": "andrewrk",
+      "avatar_url": "https://avatars.githubusercontent.com/u/106511?v=4",
+      "html_url": "https://github.com/andrewrk/poop",
+      "stars": 2063,
+      "forks": 97,
+      "language": "Zig",
+      "description": "Performance Optimizer Observation Platform",
+      "size": 46,
+      "sizeFormatted": "46 KB",
       "weightTier": "feather"
     },
     {
@@ -757,21 +757,6 @@
     },
     {
       "rank": 51,
-      "name": "poop",
-      "full_name": "andrewrk/poop",
-      "owner": "andrewrk",
-      "avatar_url": "https://avatars.githubusercontent.com/u/106511?v=4",
-      "html_url": "https://github.com/andrewrk/poop",
-      "stars": 2062,
-      "forks": 97,
-      "language": "Zig",
-      "description": "Performance Optimizer Observation Platform",
-      "size": 46,
-      "sizeFormatted": "46 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 52,
       "name": "learning-solidity",
       "full_name": "willitscale/learning-solidity",
       "owner": "willitscale",
@@ -786,7 +771,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 53,
+      "rank": 52,
       "name": "dockerpi",
       "full_name": "lukechilds/dockerpi",
       "owner": "lukechilds",
@@ -801,7 +786,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 54,
+      "rank": 53,
       "name": "SysWhispers",
       "full_name": "jthuraisamy/SysWhispers",
       "owner": "jthuraisamy",
@@ -816,7 +801,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "name": "docker-code-server",
       "full_name": "linuxserver/docker-code-server",
       "owner": "linuxserver",
@@ -831,7 +816,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 56,
+      "rank": 55,
       "name": "nativefiledialog",
       "full_name": "mlabbe/nativefiledialog",
       "owner": "mlabbe",
@@ -846,13 +831,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 57,
+      "rank": 56,
       "name": "impermanence",
       "full_name": "nix-community/impermanence",
       "owner": "nix-community",
       "avatar_url": "https://avatars.githubusercontent.com/u/33221035?v=4",
       "html_url": "https://github.com/nix-community/impermanence",
-      "stars": 1991,
+      "stars": 1992,
       "forks": 150,
       "language": "Nix",
       "description": "Modules to help you handle persistent state on systems with ephemeral root storage [maintainer=@talyz]",
@@ -861,7 +846,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 58,
+      "rank": 57,
       "name": "DeFiVulnLabs",
       "full_name": "SunWeb3Sec/DeFiVulnLabs",
       "owner": "SunWeb3Sec",
@@ -876,7 +861,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 59,
+      "rank": 58,
       "name": "esp-open-sdk",
       "full_name": "pfalcon/esp-open-sdk",
       "owner": "pfalcon",
@@ -891,14 +876,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "amm-arbitrageur",
       "full_name": "paco0x/amm-arbitrageur",
       "owner": "paco0x",
       "avatar_url": "https://avatars.githubusercontent.com/u/6123425?v=4",
       "html_url": "https://github.com/paco0x/amm-arbitrageur",
       "stars": 1985,
-      "forks": 804,
+      "forks": 803,
       "language": "Solidity",
       "description": "An arbitrage bot between Uniswap AMMs",
       "size": 371,
@@ -906,7 +891,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "sail",
       "full_name": "laravel/sail",
       "owner": "laravel",
@@ -921,7 +906,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "mssql-docker",
       "full_name": "microsoft/mssql-docker",
       "owner": "microsoft",
@@ -936,13 +921,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "fasm",
       "full_name": "tgrysztar/fasm",
       "owner": "tgrysztar",
       "avatar_url": "https://avatars.githubusercontent.com/u/41294369?v=4",
       "html_url": "https://github.com/tgrysztar/fasm",
-      "stars": 1852,
+      "stars": 1855,
       "forks": 72,
       "language": "Assembly",
       "description": "flat assembler 1 - reconstructed source history",
@@ -951,7 +936,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "awesome-threat-modelling",
       "full_name": "hysnsec/awesome-threat-modelling",
       "owner": "hysnsec",
@@ -966,7 +951,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 65,
+      "rank": 64,
       "name": "SysWhispers2",
       "full_name": "jthuraisamy/SysWhispers2",
       "owner": "jthuraisamy",
@@ -981,7 +966,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 66,
+      "rank": 65,
       "name": "docker-qbittorrent",
       "full_name": "linuxserver/docker-qbittorrent",
       "owner": "linuxserver",
@@ -996,7 +981,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 67,
+      "rank": 66,
       "name": "TinyRetroPad",
       "full_name": "PlummersSoftwareLLC/TinyRetroPad",
       "owner": "PlummersSoftwareLLC",
@@ -1011,22 +996,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "nixos-apple-silicon",
       "full_name": "nix-community/nixos-apple-silicon",
       "owner": "nix-community",
       "avatar_url": "https://avatars.githubusercontent.com/u/33221035?v=4",
       "html_url": "https://github.com/nix-community/nixos-apple-silicon",
-      "stars": 1757,
+      "stars": 1759,
       "forks": 184,
       "language": "Nix",
       "description": "Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]",
-      "size": 1018,
-      "sizeFormatted": "1018 KB",
+      "size": 1020,
+      "sizeFormatted": "1020 KB",
       "weightTier": "feather"
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "launchpad",
       "full_name": "timothystewart6/launchpad",
       "owner": "timothystewart6",
@@ -1041,7 +1026,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 70,
+      "rank": 69,
       "name": "wide-snes",
       "full_name": "VitorVilela7/wide-snes",
       "owner": "VitorVilela7",
@@ -1056,7 +1041,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "weird-erc20",
       "full_name": "d-xo/weird-erc20",
       "owner": "d-xo",
@@ -1071,7 +1056,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 72,
+      "rank": 71,
       "name": "docker-jetbrains-license-server",
       "full_name": "crazy-max/docker-jetbrains-license-server",
       "owner": "crazy-max",
@@ -1086,7 +1071,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 73,
+      "rank": 72,
       "name": "GenericMakefile",
       "full_name": "mbcrawfo/GenericMakefile",
       "owner": "mbcrawfo",
@@ -1101,7 +1086,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "ecs-refarch-cloudformation",
       "full_name": "aws-samples/ecs-refarch-cloudformation",
       "owner": "aws-samples",
@@ -1116,7 +1101,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 75,
+      "rank": 74,
       "name": "riscv-asm-manual",
       "full_name": "riscv-non-isa/riscv-asm-manual",
       "owner": "riscv-non-isa",
@@ -1131,13 +1116,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "name": "flake-utils",
       "full_name": "numtide/flake-utils",
       "owner": "numtide",
       "avatar_url": "https://avatars.githubusercontent.com/u/20373834?v=4",
       "html_url": "https://github.com/numtide/flake-utils",
-      "stars": 1671,
+      "stars": 1672,
       "forks": 90,
       "language": "Nix",
       "description": "Pure Nix flake utility functions [maintainer=@zimbatm]",
@@ -1146,13 +1131,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 77,
+      "rank": 76,
       "name": "zig-clap",
       "full_name": "Hejsil/zig-clap",
       "owner": "Hejsil",
       "avatar_url": "https://avatars.githubusercontent.com/u/3759175?v=4",
       "html_url": "https://github.com/Hejsil/zig-clap",
-      "stars": 1661,
+      "stars": 1662,
       "forks": 101,
       "language": "Zig",
       "description": "Command line argument parsing library",
@@ -1161,7 +1146,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 78,
+      "rank": 77,
       "name": "jester",
       "full_name": "dom96/jester",
       "owner": "dom96",
@@ -1176,13 +1161,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "name": "awesome-niri",
       "full_name": "niri-wm/awesome-niri",
       "owner": "niri-wm",
       "avatar_url": "https://avatars.githubusercontent.com/u/259576467?v=4",
       "html_url": "https://github.com/niri-wm/awesome-niri",
-      "stars": 1627,
+      "stars": 1629,
       "forks": 72,
       "language": "Nix",
       "description": "An awesome list for niri related projects [Maintainer - @Vortriz]",
@@ -1191,7 +1176,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "name": "type-systems",
       "full_name": "tomprimozic/type-systems",
       "owner": "tomprimozic",
@@ -1203,6 +1188,21 @@
       "description": "Implementations of various type systems in OCaml.",
       "size": 451,
       "sizeFormatted": "451 KB",
+      "weightTier": "feather"
+    },
+    {
+      "rank": 80,
+      "name": "incremental",
+      "full_name": "janestreet/incremental",
+      "owner": "janestreet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3384712?v=4",
+      "html_url": "https://github.com/janestreet/incremental",
+      "stars": 1607,
+      "forks": 87,
+      "language": "OCaml",
+      "description": "A library for incremental computations",
+      "size": 886,
+      "sizeFormatted": "886 KB",
       "weightTier": "feather"
     },
     {
@@ -1227,7 +1227,7 @@
       "owner": "postgis",
       "avatar_url": "https://avatars.githubusercontent.com/u/1759716?v=4",
       "html_url": "https://github.com/postgis/docker-postgis",
-      "stars": 1605,
+      "stars": 1603,
       "forks": 483,
       "language": "Dockerfile",
       "description": "Docker image for PostGIS",
@@ -1237,21 +1237,6 @@
     },
     {
       "rank": 83,
-      "name": "incremental",
-      "full_name": "janestreet/incremental",
-      "owner": "janestreet",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3384712?v=4",
-      "html_url": "https://github.com/janestreet/incremental",
-      "stars": 1604,
-      "forks": 87,
-      "language": "OCaml",
-      "description": "A library for incremental computations",
-      "size": 886,
-      "sizeFormatted": "886 KB",
-      "weightTier": "feather"
-    },
-    {
-      "rank": 84,
       "name": "musl-cross-make",
       "full_name": "richfelker/musl-cross-make",
       "owner": "richfelker",
@@ -1266,7 +1251,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 85,
+      "rank": 84,
       "name": "useful-solidity-patterns",
       "full_name": "dragonfly-xyz/useful-solidity-patterns",
       "owner": "dragonfly-xyz",
@@ -1281,7 +1266,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "rust-musl-builder",
       "full_name": "emk/rust-musl-builder",
       "owner": "emk",
@@ -1296,7 +1281,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "nimpy",
       "full_name": "yglukhov/nimpy",
       "owner": "yglukhov",
@@ -1311,14 +1296,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "awesome-nim",
       "full_name": "ringabout/awesome-nim",
       "owner": "ringabout",
       "avatar_url": "https://avatars.githubusercontent.com/u/43030857?v=4",
       "html_url": "https://github.com/ringabout/awesome-nim",
       "stars": 1561,
-      "forks": 101,
+      "forks": 102,
       "language": "Nim",
       "description": "A curated list of awesome Nim frameworks, libraries, software and resources.",
       "size": 191,
@@ -1326,22 +1311,22 @@
       "weightTier": "feather"
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "pianotrans",
       "full_name": "azuwis/pianotrans",
       "owner": "azuwis",
       "avatar_url": "https://avatars.githubusercontent.com/u/9315?v=4",
       "html_url": "https://github.com/azuwis/pianotrans",
-      "stars": 1554,
-      "forks": 151,
+      "stars": 1555,
+      "forks": 152,
       "language": "Nix",
       "description": "Simple GUI for ByteDance's Piano Transcription with Pedals",
-      "size": 271,
-      "sizeFormatted": "271 KB",
+      "size": 270,
+      "sizeFormatted": "270 KB",
       "weightTier": "feather"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "name": "flake-parts",
       "full_name": "hercules-ci/flake-parts",
       "owner": "hercules-ci",
@@ -1351,18 +1336,18 @@
       "forks": 89,
       "language": "Nix",
       "description": "❄️ Simplify Nix Flakes with the module system",
-      "size": 403,
-      "sizeFormatted": "403 KB",
+      "size": 400,
+      "sizeFormatted": "400 KB",
       "weightTier": "feather"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "name": "docker-php-nginx",
       "full_name": "TrafeX/docker-php-nginx",
       "owner": "TrafeX",
       "avatar_url": "https://avatars.githubusercontent.com/u/415312?v=4",
       "html_url": "https://github.com/TrafeX/docker-php-nginx",
-      "stars": 1532,
+      "stars": 1531,
       "forks": 755,
       "language": "Dockerfile",
       "description": "Docker image with PHP-FPM 8.5 & Nginx 1.30 on Alpine Linux",
@@ -1371,7 +1356,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 92,
+      "rank": 91,
       "name": "List-All-Programming-Telegram-Group",
       "full_name": "hendisantika/List-All-Programming-Telegram-Group",
       "owner": "hendisantika",
@@ -1386,7 +1371,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "name": "nix-portable",
       "full_name": "DavHau/nix-portable",
       "owner": "DavHau",
@@ -1401,7 +1386,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 94,
+      "rank": 93,
       "name": "docker-plex",
       "full_name": "linuxserver/docker-plex",
       "owner": "linuxserver",
@@ -1416,13 +1401,13 @@
       "weightTier": "feather"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "name": "Web3_tutorial_Chinese",
       "full_name": "smartcontractkit/Web3_tutorial_Chinese",
       "owner": "smartcontractkit",
       "avatar_url": "https://avatars.githubusercontent.com/u/25111032?v=4",
       "html_url": "https://github.com/smartcontractkit/Web3_tutorial_Chinese",
-      "stars": 1448,
+      "stars": 1447,
       "forks": 383,
       "language": "Solidity",
       "description": "This repo is the sample code that goes with the video tutorials. It’s no longer maintained. 这个仓库（repo）是视频教程的配套代码，目前已经停止维护了。   视频地址是：https://www.bilibili.com/video/BV1RFsfe5Ek5",
@@ -1431,14 +1416,14 @@
       "weightTier": "feather"
     },
     {
-      "rank": 96,
+      "rank": 95,
       "name": "awesome-fsharp",
       "full_name": "fsprojects/awesome-fsharp",
       "owner": "fsprojects",
       "avatar_url": "https://avatars.githubusercontent.com/u/6001315?v=4",
       "html_url": "https://github.com/fsprojects/awesome-fsharp",
       "stars": 1445,
-      "forks": 106,
+      "forks": 107,
       "language": "F#",
       "description": "A curated list of awesome F# frameworks, libraries, software and resources.",
       "size": 314,
@@ -1446,7 +1431,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 97,
+      "rank": 96,
       "name": "yii2-cookbook",
       "full_name": "samdark/yii2-cookbook",
       "owner": "samdark",
@@ -1461,7 +1446,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 98,
+      "rank": 97,
       "name": "PyZh",
       "full_name": "MrKiven/PyZh",
       "owner": "MrKiven",
@@ -1476,7 +1461,7 @@
       "weightTier": "feather"
     },
     {
-      "rank": 99,
+      "rank": 98,
       "name": "Docker_Microsoft365_E5_Renew_X",
       "full_name": "hongyonghan/Docker_Microsoft365_E5_Renew_X",
       "owner": "hongyonghan",
@@ -1491,18 +1476,33 @@
       "weightTier": "feather"
     },
     {
-      "rank": 100,
+      "rank": 99,
       "name": "OmniDrive",
       "full_name": "RibShark/OmniDrive",
       "owner": "RibShark",
       "avatar_url": "https://avatars.githubusercontent.com/u/1957489?v=4",
       "html_url": "https://github.com/RibShark/OmniDrive",
-      "stars": 1352,
+      "stars": 1353,
       "forks": 67,
       "language": "Assembly",
       "description": "",
       "size": 48,
       "sizeFormatted": "48 KB",
+      "weightTier": "feather"
+    },
+    {
+      "rank": 100,
+      "name": "getting-started",
+      "full_name": "singer-io/getting-started",
+      "owner": "singer-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25538203?v=4",
+      "html_url": "https://github.com/singer-io/getting-started",
+      "stars": 1351,
+      "forks": 136,
+      "language": "Makefile",
+      "description": "This repository is a getting started guide to Singer.",
+      "size": 204,
+      "sizeFormatted": "204 KB",
       "weightTier": "feather"
     }
   ]
